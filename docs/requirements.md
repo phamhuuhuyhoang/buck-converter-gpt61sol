@@ -1,0 +1,99 @@
+# Converter requirements baseline — revision 0.3
+
+Updated November 21, 2026. This document and `requirements.json` define the current requirements. Git retains the earlier, stricter combined ±2% interpretation. The current baseline separates steady-state regulation and transient excursion.
+
+**Status:** user decisions recorded; input-bus stress limits and several acceptance details remain open. This is not schematic-placement or production-release approval.
+
+## 1. Confirmed user requirements
+
+| ID | Requirement | Current definition |
+|---|---|---|
+| R01 | Input source | Shared DC bus |
+| R02 | Steady input range | 22.5 V nominal ±7%: 20.925–24.075 V |
+| R03 | Nominal output | 6.25 V |
+| R04 | Regulation measurement point | Converter board output terminals; external distribution voltage drop excluded |
+| R05 | Steady-state output tolerance | ±2% of nominal: **6.125–6.375 V** |
+| R06 | Load-ramp output excursion | ±3% of nominal: **6.0625–6.4375 V** during the specified load ramps |
+| R07 | Load slew | Up to 3.5 A/us between 10% and 90% load |
+| R08 | Continuous rating | 2,000 W continuous at 40°C ambient |
+| R09 | Ambient range | -10 to +40°C |
+| R10 | Cooling | Natural convection; open, unobstructed room air with vertical heatsink fins |
+| R11 | Power density | 42.25 W/in³ target, treated as a minimum density for sizing |
+| R12 | Assembly shape | Optimize footprint and height; **200 × 140 mm is not a requirement** |
+| R13 | Efficiency curve | At least 90%, 94%, 96%, 91% at 10%, 20%, 50%, 100% rated power respectively; engineering targets without a certification claim |
+| R14 | Sourcing | Two independent manufacturers for every BOM item; qualified implementation variants may be necessary |
+| R15 | Design process | Calculations and worst-case analysis before electrical component placement; readable KiCad schematic and layout; fabrication and assembly deliverables; Git iteration tracking |
+
+The ±3% transient band is an **absolute band around 6.25 V**, not an additional ±3% on top of steady-state error. For example, 6.10 V during a specified ramp is within the transient band but is outside the settled ±2% band. The allowable time before returning to the steady band remains to be set.
+
+## 2. Derived design quantities
+
+| Quantity | Value | Meaning |
+|---|---:|---|
+| Nominal full-load current | 320 A | 2,000 W / 6.25 V |
+| Steady-state current-path sizing basis | 326.531 A | Support 2 kW at 6.125 V; not a released current-limit setting |
+| Nominal 10–90% current endpoints | 32 A to 288 A | Working interpretation using 320 A rated current; endpoint/load-mode definition remains open |
+| Nominal ramp amplitude | 256 A | 288 - 32 A |
+| Nominal ramp duration at maximum slew | 73.143 us | 256 A / 3.5 A/us |
+| Existing conservative analysis ramp | 261.224 A in 74.636 us | Uses 10–90% of 326.531 A; an analysis stress case, not a newly confirmed load requirement |
+| Maximum complete assembly volume | 47.337 in³ / 775.719 cm³ | 2,000 W / 42.25 W/in³ |
+| Full-load input-current allowance at 91% efficiency, minimum input | About 105.0 A | 2,000 / (0.91 × 20.925); excludes inrush and faults |
+| Full-load dissipated power at 91% efficiency | 197.802 W | Efficiency compliance alone does not demonstrate natural-convection feasibility |
+
+## 3. Proposed acceptance definitions — not yet user-confirmed
+
+| ID | Proposed definition | Reason / consequence |
+|---|---|---|
+| P01 | Specify input range at the board input terminals, after upstream cable drop. | Prevents silently consuming the input tolerance in external cabling. |
+| P02 | Include PCB, components, heatsink, fitted busbars, terminals, fasteners and any enclosure in an enclosing rectangular assembly volume; exclude external wiring. | Makes density reproducible. Fin metal volume alone is not assembly volume. |
+| P03 | Include DC regulation, switching ripple, temperature drift, line/load changes and measurement uncertainty within the settled ±2% limit. | Keeps one unambiguous steady-state acceptance band. A separate ripple-only limit is still open. |
+| P04 | Require the specified ramp in both directions, including the worst supported phase-management state. | Load removal and wake-up from reduced-phase operation can be limiting. |
+| P05 | Treat load-ramp error as total voltage deviation at the defined board terminals, including the pre-ramp DC offset and ripple. | Avoids double-counting an allowed voltage excursion. |
+| P06 | Apply the efficiency curve across the specified steady input and ambient range, using DC power at board terminals after thermal stabilization; include all integral auxiliary losses. | Prevents reporting only favorable nominal-temperature points or excluding control/bias losses. |
+| P07 | Exclude startup, shutdown and fault events from R05/R06 and specify their own voltage/time boundaries. | Normal regulation is not meaningful before output enable or after protective shutdown. |
+| P08 | Use a short Kelvin connection at the board output terminals for voltage measurements. Specify the scope bandwidth, ripple-probe connection, power-meter accuracy and acceptance guard bands in the qualification procedure. | At >300 A, fixture resistance and measurement-loop inductance can dominate apparent error. No bandwidth or measurement uncertainty has yet been approved. |
+
+No 5 mV ripple allowance, 5 us controller response, 120 mF capacitance, 60 microohm ESR, 1 nH ESL, 90°C heatsink temperature, or 200 × 140 mm outline is a confirmed product requirement. They are design-study inputs that may be changed during optimization.
+
+## 4. Open requirements and closure evidence
+
+| ID | Information needed | What it controls | How to close |
+|---|---|---|---|
+| O01a | Highest/lowest bus voltage versus duration, including load dump and hot-plug | Controller/FET/capacitor voltage ratings; surge clamp and UVLO | Upstream bus specification or measured envelope with test conditions |
+| O01b | Upstream current limit, fault current and protective clearing time | Fuse/disconnect interruption rating, SOA, I²t and fault energy | Supply/protection specifications plus source/cable model |
+| O01c | Source impedance, input cable length/gauge, upstream/local bus capacitance | Input filter stability, ringing, hot-plug/inrush | Source model and wiring information; impedance measurement if necessary |
+| O01d | Reverse-energy policy and connection sequence | Reverse-current blocking and shutdown behavior | Define whether converter-to-bus energy flow is permitted and whether hot-plug is required |
+| O02a | Current-, resistance- or constant-power load; endpoint definition | Exact load-step conditions and dynamic stability | Load specification; confirm whether 32–288 A is the intended nominal test |
+| O02b | Settling time back into ±2%; transient repetition and high/low dwell | Loop design, output capacitance and repetitive thermal stress | Load timing specification; do not invent a settling-time pass criterion |
+| O02c | Minimum operating load, ripple-only limit and maximum attached capacitance | Light-load behavior, compensation and startup | Load-interface requirements |
+| O03a | Allowed heatsink/accessible-surface temperature, altitude and clearance | Natural-convection thermal design and derating | Installation and mechanical limits |
+| O03b | Mounting constraints, load connection and terminal/cable attachment | Assembly outline, busbars and mechanical stress | Interface drawing; shape otherwise remains free to optimize |
+| O04 | Startup/shutdown timing, prebias, enable/PGOOD, restart behavior | Sequencing and auxiliary circuit design | System sequencing requirements |
+| O05a | Fault voltage limits, current-limit range and hiccup/latch/retry policy | Independent OVP, high-side-short isolation, overload behavior | Load withstand limits and source protection coordination |
+| O05b | Service life, EMC target and environmental conditions beyond ambient | Capacitor life, temperature margins and qualification plan | Application requirements; no compliance standard is presumed |
+| O06 | Whether controller-specific circuit/PCB variants satisfy the two-manufacturer requirement | Realistic implementation of R14 | Agree the allowed alternate strategy before calling any BOM line dual sourced |
+
+Shared-bus information is the next priority. A ±7% steady input range does not define transient survival or prospective fault current. No surge voltage, TVS, input fuse, disconnect rating or inrush acceptance criterion is released until O01 is bounded.
+
+## 5. Current analysis against this baseline
+
+Only the acceptance threshold was changed; no circuit was optimized and no device performance was established.
+
+| Existing assumed transient envelope | Total error bound | Allowed total error | Conditional margin |
+|---|---:|---:|---:|
+| Initial: 80 mF, 100 microohms, 2 nH, 10 us delay | ±145.776 mV | ±187.5 mV | 41.724 mV |
+| Revised: 120 mF, 60 microohms, 1 nH, 5 us delay | ±110.058 mV | ±187.5 mV | 77.442 mV |
+
+Both are conditional parameter-envelope passes under R06. They do not prove settling time, stability, actual capacitance/ESR/ESL, switching ripple, or behavior on a real shared bus. The earlier statement that the initial transient study failed was correct for the superseded ±2% combined band.
+
+Efficiency estimates and their shortfalls are unchanged. Requirements clarification does not change the underlying predicted losses. `analysis/calculate.py` now reads the current steady/transient tolerances and efficiency curve from `requirements.json`; it remains an illustrative bounded-parameter study.
+
+## 6. Step 1 exit criteria
+
+- Confirm R01–R15 are the intended product requirements.
+- Agree proposed acceptance definitions P01–P08, revising them where needed.
+- Close O01 before selecting input-protection voltage/energy ratings.
+- Close load timing, thermal limits, sequencing, fault behavior and alternate strategy before freezing the corresponding circuit.
+- Record any still-open item with its owner, planned evidence and impact. Do not convert an unknown into a guaranteed component or product rating.
+
+Step 2 topology/loss comparisons can proceed using explicitly labeled assumptions while these inputs are collected. Final component-selection confidence and schematic placement still require the relevant open requirements and feasibility issues to be resolved.

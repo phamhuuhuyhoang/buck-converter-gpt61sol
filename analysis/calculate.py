@@ -3,11 +3,15 @@
 from pathlib import Path
 import csv, itertools, json, math
 ROOT = Path(__file__).resolve().parents[1]
-N=8; VN=6.25; P=2000.; VLO=6.125; VHI=6.375
-VINS=[20.925,22.5,24.075]; FS=[270e3,300e3,330e3]
+REQ = json.loads((ROOT/'docs/requirements.json').read_text())
+N=8; VN=REQ['output_nominal_V']; P=REQ['output_maximum_W']
+VLO=VN*(1-REQ['output_tolerance_fraction']); VHI=VN*(1+REQ['output_tolerance_fraction'])
+TRANSIENT_ERROR=VN*REQ['output_transient_tolerance_fraction']
+TRANSIENT_VHI=VN+TRANSIENT_ERROR
+VINS=REQ['input_V']; FS=[270e3,300e3,330e3]
 # 1uH +/-20%, and as much as 30% extra DC-bias/temperature reduction.
 LS=[0.56e-6,1e-6,1.2e-6]
-IMAX=P/VLO; DI=.8*IMAX; S=3.5e6; STEP_TIME=DI/S
+IMAX=P/VLO; DI=.8*IMAX; S=REQ['load_slew_A_per_us']*1e6; STEP_TIME=DI/S
 rows=[]
 for vin,vo,f,l,sharing in itertools.product(VINS,[VLO,VN,VHI],FS,LS,[1,1.10]):
     current=P/vo/N*sharing
@@ -61,8 +65,9 @@ def transient(c,esr,esl,delay,dc=.012,ripple_peak=.005):
         charge_deficit_C=q,capacitive_V=cap,ESR_bound_V=res,ESL_bound_V=ind,
         ripple_peak_V=ripple_peak,DC_error_V=VN*dc,total_error_bound_V=excursion,
         min_output_V=VN-excursion,max_output_V=VN+excursion,
-        tolerance_margin_V=.125-excursion,
-        conditional_model_pass=excursion<=.125)
+        allowed_error_V=TRANSIENT_ERROR,
+        tolerance_margin_V=TRANSIENT_ERROR-excursion,
+        conditional_model_pass=excursion<=TRANSIENT_ERROR)
 
 # Export actual delayed-ramp waveform for scrutiny (not just the algebraic bound).
 def ramp(t):return min(DI,max(0.,S*t))
@@ -84,7 +89,7 @@ with (ROOT/'analysis/transient_envelope.csv').open('w',newline='') as f:
     w=csv.DictWriter(f,fieldnames=wave[0]);w.writeheader();w.writerows(wave)
 
 eff=[]
-for x,target in [(.1,.90),(.2,.94),(.5,.96),(1.,.91)]:
+for x,target in [(float(k),v) for k,v in REQ['efficiency_targets'].items()]:
     a=loss(x,'initial'); b=loss(x,'revised')
     eff.append(dict(load_fraction=x,target=target,loss_budget_W=x*P*(1/target-1),
        initial=a,revised=b,initial_conditional_pass=a['efficiency']>=target,
@@ -95,8 +100,8 @@ ts=[]
 for c,e,el,d in itertools.product([.08,.10,.12],[60e-6,100e-6,150e-6],[1e-9,2e-9],[5e-6,10e-6,20e-6]):
     ts.append(transient(c,e,el,d))
 with (ROOT/'analysis/transient_corners.csv').open('w',newline='') as f:
-    w=csv.DictWriter(f,fieldnames=ts[0]);w.writeheader();w.writerows(ts)
-maxvol=P/42.25
+    w=csv.DictWriter(f,fieldnames=ts[0],lineterminator="\n");w.writeheader();w.writerows(ts)
+maxvol=P/REQ['density_W_per_in3']
 # 1.2% DC allocation requires a separate verified manufacturer-specific budget.
 # Feedback ratio sensitivity is exact at tolerance endpoints, not RSS.
 ratio=VN/.6-1
@@ -110,6 +115,10 @@ for eta in [.91,.94,.96,.97,.98]:
         illustrative_finned_area_m2_at_h5_and_50K=heat/(5*50)))
 result=dict(
     status='HOLD: no pre-placement confidence signoff',
+    requirements_revision=REQ['revision'],
+    steady_state_output_range_V=[VLO,VHI],
+    transient_output_range_V=[VN-TRANSIENT_ERROR,TRANSIENT_VHI],
+    output_measurement_location=REQ['output_measurement_location'],
     nominal_current_A=P/VN,worst_current_A=IMAX,
     nominal_load_step_A=.8*P/VN,tolerance_load_step_A=DI,
     nominal_load_ramp_us=(.8*P/VN)/S*1e6,worst_load_ramp_us=STEP_TIME*1e6,
@@ -127,13 +136,15 @@ result=dict(
     revised_transient=transient(.12,.00006,1e-9,5e-6),thermal_requirements=thermal,
     required_bus_resistance_for_10mV_drop_ohm=.01/IMAX,
     total_bus_loss_at_120uohm_W=IMAX**2*120e-6,
-    output_cap_energy_J=.5*.12*VHI**2,
+    output_cap_energy_J=.5*.12*TRANSIENT_VHI**2,
     approximate_output_startup_current_A_for_20ms=.12*VN/.02,
     hypothesis_notes=[
        'Loss inputs include non-guaranteed assumed bounds. Efficiency is an illustrative all-phase-hot envelope, not validated worst case.',
        'Reference and resistor corner is LTC3855-like only; not valid for TI without a distinct error budget.',
        'LTC3855 internal differential amplifier cannot directly sense 6.25V; separate verified sensing circuit required.',
-       'No controller compensation, phase management, protection, aging or alternate-manufacturer design has been validated.'
+       'No controller compensation, phase management, protection, aging or alternate-manufacturer design has been validated.',
+       'Transient current endpoints are conservatively expanded to 10-90% of P/Vout_min; user test endpoint/load-mode interpretation remains open.',
+       '200x140mm is only a study shape; the requirement permits shape optimization within total volume.'
     ])
 (ROOT/'analysis/results.json').write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps({k:result[k] for k in ['worst_current_A','max_volume_in3','max_assembly_height_mm','worst_peak_A','worst_ripple_pp_A','initial_transient','revised_transient']},indent=2))

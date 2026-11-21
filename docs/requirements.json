@@ -24,8 +24,56 @@
     "0.5": 0.96,
     "1.0": 0.91
   },
-  "sources": "two independent manufacturers per component",
-  "output_tolerance_includes_transients": "conservative design assumption; not yet explicitly confirmed",
+  "sources": "two independent manufacturers per component; compatibility and implementation variants require qualification",
+  "output_tolerance_includes_transients": false,
   "release_state": "HOLD",
-  "installation": "open, unobstructed room air; vertical heatsink fins (user selected)"
+  "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
+  "revision": "0.3",
+  "revision_date": "2026-11-21",
+  "input_source": "shared DC bus",
+  "output_measurement_location": "converter board output terminals; external distribution excluded",
+  "output_transient_tolerance_fraction": 0.03,
+  "output_continuous_W_at_40C": 2000,
+  "mechanical_shape": "optimize footprint and height; 200 x 140 mm is not a requirement",
+  "requirement_status": {
+    "input_source": "confirmed",
+    "output_measurement_location": "confirmed",
+    "output_tolerance_fraction": "confirmed steady-state only",
+    "output_transient_tolerance_fraction": "confirmed; absolute band around nominal output",
+    "output_continuous_W_at_40C": "confirmed",
+    "mechanical_shape": "confirmed",
+    "input_voltage_range_at_board_terminals": "interpretation pending bus-interface definition",
+    "volume_includes_heatsink_terminals_enclosure": "proposed; includes complete converter, excluding external cables",
+    "slew_both_directions": "proposed; rising and falling must be considered",
+    "efficiency_conditions": "curve confirmed; measurement conditions proposed in requirements.md"
+  },
+  "open_decisions": [
+    {
+      "id": "O01",
+      "topic": "shared bus",
+      "needed": "surge/undershoot voltage-duration envelope, source fault current and current limit, hot-plug behavior, source impedance and input cable geometry"
+    },
+    {
+      "id": "O02",
+      "topic": "transient timing",
+      "needed": "settling time and load-step repetition/dwell; load type and endpoint current interpretation"
+    },
+    {
+      "id": "O03",
+      "topic": "thermal environment",
+      "needed": "allowed accessible-surface temperature, altitude and installation clearance"
+    },
+    {
+      "id": "O04",
+      "topic": "startup and sequencing",
+      "needed": "startup time, prebias behavior, enable/PGOOD and reverse-current policy"
+    },
+    {
+      "id": "O05",
+      "topic": "qualification",
+      "needed": "service life, EMC/environmental targets and fault-response limits"
+    }
+  ],
+  "requirements_gate": "partially baselined; bus stress and acceptance details open",
+  "analysis_status": "parameter bounds only; no hardware validation or schematic placement signoff"
 }
