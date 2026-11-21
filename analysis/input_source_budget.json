@@ -1,18 +1,67 @@
 {
-  "requirements_revision": "0.5",
+  "requirements_revision": "0.6",
   "source_power_limit_W": 3000,
   "source_current_limit_A": 150,
   "supply_fault_policy": {
-    "response": "immediate output shutdown on a supply-declared fault",
+    "response": "active supply output drive disabled after a 10 us shutdown delay on fault",
     "automatic_retries": 3,
     "final_state": "latched off after unsuccessful retries",
     "attempt_count_interpretation": "initial energization plus three retries, four faulted energizations maximum per latch cycle; interpretation pending confirmation",
     "maximum_faulted_energizations_per_latch_cycle": 4,
-    "trip_delay_s": null,
-    "retry_delay_s": null,
+    "trip_delay_s": 1e-05,
+    "retry_delay_s": 60,
     "retry_on_time_s": null,
-    "latch_reset_method": null,
-    "implementation_notes": "Immediate describes the requested control behavior; finite shutdown delay, current overshoot and output-capacitor discharge remain unbounded. Successful-retry counter reset policy is unspecified."
+    "latch_reset_method": "power cycle the bench supply",
+    "implementation_notes": "10 us shutdown delay, 60 s retry interval and bench-supply power-cycle reset are user-specified assumptions. Physical interruption waveform, current-limit tolerance/overshoot, supply output-capacitor discharge, restart ramp, successful-retry counter-reset policy and minimum power-off dwell remain unverified.",
+    "trip_delay_reference": "first-pass interpretation: total fault onset to active source disable; stored-charge discharge is separate",
+    "retry_interval_reference": "first-pass interpretation: 60 s from shutdown to the next re-energization attempt"
+  },
+  "fault_pulse_scenarios": {
+    "active_source_shutdown_delay_s": 1e-05,
+    "number_of_faulted_energizations": 4,
+    "flat_150A_pulse": {
+      "charge_per_pulse_C": 0.0015,
+      "I2t_per_pulse_A2s": 0.225,
+      "I2t_all_pulses_A2s": 0.9,
+      "assumed_voltage_for_energy_V": 24.075,
+      "energy_per_pulse_J_at_steady_Vmax": 0.036112500000000006,
+      "energy_all_pulses_J_at_steady_Vmax": 0.14445000000000002
+    },
+    "if_3kW_limit_is_instantaneous": {
+      "energy_per_pulse_J": 0.030000000000000002,
+      "energy_all_pulses_J": 0.12000000000000001
+    },
+    "persistent_fault_timeline": [
+      {
+        "attempt": 1,
+        "retry_number": 0,
+        "energize_or_initial_fault_time_s": 0.0,
+        "commanded_shutdown_time_s": 1e-05,
+        "latched_after_this_attempt": false
+      },
+      {
+        "attempt": 2,
+        "retry_number": 1,
+        "energize_or_initial_fault_time_s": 60.00001,
+        "commanded_shutdown_time_s": 60.000020000000006,
+        "latched_after_this_attempt": false
+      },
+      {
+        "attempt": 3,
+        "retry_number": 2,
+        "energize_or_initial_fault_time_s": 120.00002,
+        "commanded_shutdown_time_s": 120.00003000000001,
+        "latched_after_this_attempt": false
+      },
+      {
+        "attempt": 4,
+        "retry_number": 3,
+        "energize_or_initial_fault_time_s": 180.00003,
+        "commanded_shutdown_time_s": 180.00004,
+        "latched_after_this_attempt": true
+      }
+    ],
+    "limitations": "No dynamic 3kW clamping, flat 150A pulse, steady-Vmax bound, full capacitor discharge interruption, or complete cooling between retries is established. These are conditional scenarios, not total fault-energy or fuse/SOA qualification."
   },
   "source_power_current_crossover_V": 20.0,
   "margin_to_current_limit_A_at_max_normal_input": 44.96763690312078,
@@ -101,11 +150,11 @@
       "margin_to_continuous_envelope_A": 34.82672168794353
     }
   ],
-  "qualification_status": "CONDITIONAL: 3kW/150A limits and retry/latch behavior are specified assumptions; quantitative fault timing, stored energy, R/L and thermal cable rating remain unverified",
+  "qualification_status": "CONDITIONAL: 3kW/150A limits and retry/latch behavior are specified assumptions; 10us/60s/power-cycle settings are assumed; actual interruption waveform, stored energy, R/L and thermal cable rating remain unverified",
   "interpretation_notes": [
     "Continuous current is bounded algebraically by min(150A,3000W/Vsource); this is not a CV/CC/CP control or short-circuit model.",
     "150A is the assumed source current-limit setting, not a bound on capacitive discharge or inductive current overshoot.",
-    "Immediate fault shutdown is not modeled as zero physical delay or zero terminal voltage; no finite fault-energy bound is established.",
+    "The active-source shutdown delay is assumed 10us; shutdown is not assumed to instantaneously remove stored capacitor charge or terminal voltage. Total fault-energy bounds remain unverified.",
     "R values are sensitivity cases, not a selected wire gauge, connector specification or ampacity approval.",
     "Board input voltage is held at its minimum operating value; required supply setpoint includes cable drop.",
     "Other loads on the shared supply consume the same calculated headroom.",

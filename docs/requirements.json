@@ -28,7 +28,7 @@
   "output_tolerance_includes_transients": false,
   "release_state": "HOLD",
   "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
-  "revision": "0.5",
+  "revision": "0.6",
   "revision_date": "2026-11-21",
   "input_source": "shared DC bus powered by a bench power supply",
   "output_measurement_location": "converter board output terminals; external distribution excluded",
@@ -49,13 +49,13 @@
     "bench_supply.power_limit_W": "user-specified assumption: 3000 W",
     "input_cable.source_to_converter_length_in": "user-specified assumption: 12 in",
     "bench_supply.current_limit_A": "user-specified assumption: 150 A",
-    "bench_supply.fault_behavior": "user-specified assumption: immediate shutdown, 3 retries, then latch off"
+    "bench_supply.fault_behavior": "user-specified assumption: 10 us shutdown, 3 retries spaced 60 s, then latch off; reset by bench-supply power cycle"
   },
   "open_decisions": [
     {
       "id": "O01",
       "topic": "shared bus",
-      "needed": "quantitative trip delay and overshoot, current-limit tolerance, retry off/on timing and latch-reset/counter-reset policy; source output capacitance and disconnect behavior; other shared loads; cable gauge/routing and R/L; hot-plug and reverse-energy behavior (3 kW, 150 A, immediate shutdown/3 retries/latch, and 12 in source distance are specified assumptions)"
+      "needed": "current-limit tolerance and overshoot; physical active-output interruption waveform; supply output capacitance/discharge path; retry startup ramp and successful-retry counter-reset policy; minimum power-cycle off time; other shared loads; cable gauge/routing and R/L; hot-plug and reverse-energy behavior. Assumed settings now include 3 kW, 150 A, 10 us shutdown, three retries at 60 s intervals, power-cycle latch reset and 12 in source distance."
     },
     {
       "id": "O02",
@@ -87,18 +87,20 @@
     "current_limit_A": 150,
     "output_capacitance_F": null,
     "reverse_energy_absorption": null,
-    "surge_and_fault_response": "Shutdown / 3 retries / latch sequence specified as a design assumption; quantitative timing, tolerance, stored energy and voltage transients remain open",
+    "surge_and_fault_response": "10 us active-source shutdown delay / 60 s retry interval / three retries / latch until bench-supply power cycle; voltage overshoot, stored energy and physical interruption waveform remain open",
     "fault_behavior": {
-      "response": "immediate output shutdown on a supply-declared fault",
+      "response": "active supply output drive disabled after a 10 us shutdown delay on fault",
       "automatic_retries": 3,
       "final_state": "latched off after unsuccessful retries",
       "attempt_count_interpretation": "initial energization plus three retries, four faulted energizations maximum per latch cycle; interpretation pending confirmation",
       "maximum_faulted_energizations_per_latch_cycle": 4,
-      "trip_delay_s": null,
-      "retry_delay_s": null,
+      "trip_delay_s": 1e-05,
+      "retry_delay_s": 60,
       "retry_on_time_s": null,
-      "latch_reset_method": null,
-      "implementation_notes": "Immediate describes the requested control behavior; finite shutdown delay, current overshoot and output-capacitor discharge remain unbounded. Successful-retry counter reset policy is unspecified."
+      "latch_reset_method": "power cycle the bench supply",
+      "implementation_notes": "10 us shutdown delay, 60 s retry interval and bench-supply power-cycle reset are user-specified assumptions. Physical interruption waveform, current-limit tolerance/overshoot, supply output-capacitor discharge, restart ramp, successful-retry counter-reset policy and minimum power-off dwell remain unverified.",
+      "trip_delay_reference": "first-pass interpretation: total fault onset to active source disable; stored-charge discharge is separate",
+      "retry_interval_reference": "first-pass interpretation: 60 s from shutdown to the next re-energization attempt"
     }
   },
   "input_cable": {
