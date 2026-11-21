@@ -1,0 +1,288 @@
+{
+  "status": "HOLD: no pre-placement confidence signoff",
+  "nominal_current_A": 320.0,
+  "worst_current_A": 326.53061224489795,
+  "nominal_load_step_A": 256.0,
+  "tolerance_load_step_A": 261.2244897959184,
+  "nominal_load_ramp_us": 73.14285714285714,
+  "worst_load_ramp_us": 74.63556851311954,
+  "max_volume_in3": 47.337278106508876,
+  "max_volume_cm3": 775.7190059171597,
+  "study_footprint_mm": [
+    200,
+    140
+  ],
+  "max_assembly_height_mm": 27.704250211327132,
+  "duty_range": [
+    0.2544132917964694,
+    0.3046594982078853
+  ],
+  "number_of_power_stage_corners": 162,
+  "worst_peak_A": 59.99954181511072,
+  "worst_ripple_pp_A": 30.998120951391975,
+  "worst_phase_input_cap_rms_A": 19.103234993482708,
+  "minimum_aggregate_rising_slew_A_per_us": 97.00000000000001,
+  "minimum_aggregate_falling_slew_A_per_us": 40.833333333333336,
+  "feedback_reference_and_resistor_corners_V": [
+    6.191920954045956,
+    6.308271146146146
+  ],
+  "efficiency": [
+    {
+      "load_fraction": 0.1,
+      "target": 0.9,
+      "loss_budget_W": 22.222222222222232,
+      "initial": {
+        "load_fraction": 0.1,
+        "output_W": 200.0,
+        "loss_W": 33.67954391763243,
+        "efficiency": 0.8558729474005485,
+        "terms": {
+          "fet_conduction_W": 1.5766956706302542,
+          "switching_overlap_W": 5.188408163265306,
+          "gate_drive_W": 3.1679999999999997,
+          "inductor_copper_W": 0.28105092168097223,
+          "sense_shunts_W": 0.28105092168097223,
+          "output_bus_W": 0.1279466888796335,
+          "input_bus_W": 0.05639155149529337,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "revised": {
+        "load_fraction": 0.1,
+        "output_W": 200.0,
+        "loss_W": 29.62706128523576,
+        "efficiency": 0.8709774835796295,
+        "terms": {
+          "fet_conduction_W": 0.7307323963705278,
+          "switching_overlap_W": 2.594204081632653,
+          "gate_drive_W": 2.6399999999999997,
+          "inductor_copper_W": 0.19673564517668057,
+          "sense_shunts_W": 0.28105092168097223,
+          "output_bus_W": 0.1279466888796335,
+          "input_bus_W": 0.05639155149529337,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "initial_conditional_pass": false,
+      "revised_conditional_pass": false
+    },
+    {
+      "load_fraction": 0.2,
+      "target": 0.94,
+      "loss_budget_W": 25.531914893617014,
+      "initial": {
+        "load_fraction": 0.2,
+        "output_W": 400.0,
+        "loss_W": 40.94233289948191,
+        "efficiency": 0.9071481011354489,
+        "terms": {
+          "fet_conduction_W": 2.6982283653407917,
+          "switching_overlap_W": 10.376816326530612,
+          "gate_drive_W": 3.1679999999999997,
+          "inductor_copper_W": 0.4809676230553996,
+          "sense_shunts_W": 0.4809676230553996,
+          "output_bus_W": 0.511786755518534,
+          "input_bus_W": 0.22556620598117347,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "revised": {
+        "load_fraction": 0.2,
+        "output_W": 400.0,
+        "loss_W": 33.63392190390323,
+        "efficiency": 0.9224370599139687,
+        "terms": {
+          "fet_conduction_W": 1.250515819944039,
+          "switching_overlap_W": 5.188408163265306,
+          "gate_drive_W": 2.6399999999999997,
+          "inductor_copper_W": 0.3366773361387797,
+          "sense_shunts_W": 0.4809676230553996,
+          "output_bus_W": 0.511786755518534,
+          "input_bus_W": 0.22556620598117347,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "initial_conditional_pass": false,
+      "revised_conditional_pass": false
+    },
+    {
+      "load_fraction": 0.5,
+      "target": 0.96,
+      "loss_budget_W": 41.66666666666674,
+      "initial": {
+        "load_fraction": 0.5,
+        "output_W": 1000.0,
+        "loss_W": 71.02822311936704,
+        "efficiency": 0.9336822115550816,
+        "terms": {
+          "fet_conduction_W": 10.548957228314551,
+          "switching_overlap_W": 25.942040816326532,
+          "gate_drive_W": 3.1679999999999997,
+          "inductor_copper_W": 1.8803845326763906,
+          "sense_shunts_W": 1.8803845326763906,
+          "output_bus_W": 3.1986672219908368,
+          "input_bus_W": 1.409788787382334,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "revised": {
+        "load_fraction": 0.5,
+        "output_W": 1000.0,
+        "loss_W": 51.30512990804492,
+        "efficiency": 0.9511986306843834,
+        "terms": {
+          "fet_conduction_W": 4.8889997849586155,
+          "switching_overlap_W": 12.971020408163266,
+          "gate_drive_W": 2.6399999999999997,
+          "inductor_copper_W": 1.3162691728734734,
+          "sense_shunts_W": 1.8803845326763906,
+          "output_bus_W": 3.1986672219908368,
+          "input_bus_W": 1.409788787382334,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "initial_conditional_pass": false,
+      "revised_conditional_pass": false
+    },
+    {
+      "load_fraction": 1.0,
+      "target": 0.91,
+      "loss_budget_W": 197.80219780219755,
+      "initial": {
+        "load_fraction": 1.0,
+        "output_W": 2000.0,
+        "loss_W": 148.82978440029788,
+        "efficiency": 0.9307391467296542,
+        "terms": {
+          "fet_conduction_W": 38.587274596077975,
+          "switching_overlap_W": 51.884081632653064,
+          "gate_drive_W": 3.1679999999999997,
+          "inductor_copper_W": 6.878302067037073,
+          "sense_shunts_W": 6.878302067037073,
+          "output_bus_W": 12.794668887963347,
+          "input_bus_W": 5.639155149529336,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "revised": {
+        "load_fraction": 1.0,
+        "output_W": 2000.0,
+        "loss_W": 99.59256374207862,
+        "efficiency": 0.9525657665863628,
+        "terms": {
+          "fet_conduction_W": 17.88358537429639,
+          "switching_overlap_W": 25.942040816326532,
+          "gate_drive_W": 2.6399999999999997,
+          "inductor_copper_W": 4.814811446925951,
+          "sense_shunts_W": 6.878302067037073,
+          "output_bus_W": 12.794668887963347,
+          "input_bus_W": 5.639155149529336,
+          "core_loss_W": 8.0,
+          "coss_and_recovery_W": 8.0,
+          "controller_and_auxiliary_W": 4.0,
+          "capacitor_loss_W": 3.0
+        }
+      },
+      "initial_conditional_pass": true,
+      "revised_conditional_pass": true
+    }
+  ],
+  "initial_transient": {
+    "C_effective_F": 0.08,
+    "ESR_total_ohm": 0.0001,
+    "ESL_total_H": 2e-09,
+    "response_delay_s": 1e-05,
+    "charge_deficit_C": 0.002612244897959184,
+    "capacitive_V": 0.0326530612244898,
+    "ESR_bound_V": 0.026122448979591838,
+    "ESL_bound_V": 0.007,
+    "ripple_peak_V": 0.005,
+    "DC_error_V": 0.075,
+    "total_error_bound_V": 0.14577551020408164,
+    "min_output_V": 6.104224489795918,
+    "max_output_V": 6.395775510204082,
+    "tolerance_margin_V": -0.020775510204081638,
+    "conditional_model_pass": false
+  },
+  "revised_transient": {
+    "C_effective_F": 0.12,
+    "ESR_total_ohm": 6e-05,
+    "ESL_total_H": 1e-09,
+    "response_delay_s": 5e-06,
+    "charge_deficit_C": 0.001306122448979592,
+    "capacitive_V": 0.010884353741496601,
+    "ESR_bound_V": 0.0156734693877551,
+    "ESL_bound_V": 0.0035,
+    "ripple_peak_V": 0.005,
+    "DC_error_V": 0.075,
+    "total_error_bound_V": 0.11005782312925169,
+    "min_output_V": 6.139942176870749,
+    "max_output_V": 6.360057823129251,
+    "tolerance_margin_V": 0.014942176870748308,
+    "conditional_model_pass": true
+  },
+  "thermal_requirements": [
+    {
+      "efficiency": 0.91,
+      "heat_W": 197.80219780219755,
+      "max_sink_ambient_K_per_W_for_90C_sink": 0.2527777777777781,
+      "illustrative_finned_area_m2_at_h5_and_50K": 0.7912087912087902
+    },
+    {
+      "efficiency": 0.94,
+      "heat_W": 127.65957446808507,
+      "max_sink_ambient_K_per_W_for_90C_sink": 0.3916666666666668,
+      "illustrative_finned_area_m2_at_h5_and_50K": 0.5106382978723403
+    },
+    {
+      "efficiency": 0.96,
+      "heat_W": 83.33333333333348,
+      "max_sink_ambient_K_per_W_for_90C_sink": 0.5999999999999989,
+      "illustrative_finned_area_m2_at_h5_and_50K": 0.3333333333333339
+    },
+    {
+      "efficiency": 0.97,
+      "heat_W": 61.855670103093004,
+      "max_sink_ambient_K_per_W_for_90C_sink": 0.8083333333333305,
+      "illustrative_finned_area_m2_at_h5_and_50K": 0.247422680412372
+    },
+    {
+      "efficiency": 0.98,
+      "heat_W": 40.81632653061229,
+      "max_sink_ambient_K_per_W_for_90C_sink": 1.2249999999999988,
+      "illustrative_finned_area_m2_at_h5_and_50K": 0.16326530612244913
+    }
+  ],
+  "required_bus_resistance_for_10mV_drop_ohm": 3.0625e-05,
+  "total_bus_loss_at_120uohm_W": 12.794668887963347,
+  "output_cap_energy_J": 2.4384375,
+  "approximate_output_startup_current_A_for_20ms": 37.5,
+  "hypothesis_notes": [
+    "Loss inputs include non-guaranteed assumed bounds. Efficiency is an illustrative all-phase-hot envelope, not validated worst case.",
+    "Reference and resistor corner is LTC3855-like only; not valid for TI without a distinct error budget.",
+    "LTC3855 internal differential amplifier cannot directly sense 6.25V; separate verified sensing circuit required.",
+    "No controller compensation, phase management, protection, aging or alternate-manufacturer design has been validated."
+  ]
+}
