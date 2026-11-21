@@ -1,4 +1,4 @@
-# Converter requirements baseline — revision 0.3
+# Converter requirements baseline — revision 0.4
 
 Updated November 21, 2026. This document and `requirements.json` define the current requirements. Git retains the earlier, stricter combined ±2% interpretation. The current baseline separates steady-state regulation and transient excursion.
 
@@ -8,7 +8,7 @@ Updated November 21, 2026. This document and `requirements.json` define the curr
 
 | ID | Requirement | Current definition |
 |---|---|---|
-| R01 | Input source | Shared DC bus |
+| R01 | Input source | Shared DC bus powered by a bench supply; **3 kW power limit**, **12 in source-to-converter cable** (user-specified design assumptions) |
 | R02 | Steady input range | 22.5 V nominal ±7%: 20.925–24.075 V |
 | R03 | Nominal output | 6.25 V |
 | R04 | Regulation measurement point | Converter board output terminals; external distribution voltage drop excluded |
@@ -24,6 +24,8 @@ Updated November 21, 2026. This document and `requirements.json` define the curr
 | R14 | Sourcing | Two independent manufacturers for every BOM item; qualified implementation variants may be necessary |
 | R15 | Design process | Calculations and worst-case analysis before electrical component placement; readable KiCad schematic and layout; fabrication and assembly deliverables; Git iteration tracking |
 
+Input-cable interpretation: provisionally treat 12 in as the source-to-board distance, with each positive and return lead 12 in long (24 in total copper path). Gauge, routing, contact resistance and inductance remain unspecified. The 3 kW limit applies to total supply output; other loads on the shared bus have not been allocated.
+
 The ±3% transient band is an **absolute band around 6.25 V**, not an additional ±3% on top of steady-state error. For example, 6.10 V during a specified ramp is within the transient band but is outside the settled ±2% band. The allowable time before returning to the steady band remains to be set.
 
 ## 2. Derived design quantities
@@ -38,6 +40,7 @@ The ±3% transient band is an **absolute band around 6.25 V**, not an additional
 | Existing conservative analysis ramp | 261.224 A in 74.636 us | Uses 10–90% of 326.531 A; an analysis stress case, not a newly confirmed load requirement |
 | Maximum complete assembly volume | 47.337 in³ / 775.719 cm³ | 2,000 W / 42.25 W/in³ |
 | Full-load input-current allowance at 91% efficiency, minimum input | About 105.0 A | 2,000 / (0.91 × 20.925); excludes inrush and faults |
+| Bench-supply power headroom at full output and 91% efficiency | 802.198 W before cable loss and other shared loads | 3,000 - 2,000/0.91; conditional on the supply providing the required current at this voltage |
 | Full-load dissipated power at 91% efficiency | 197.802 W | Efficiency compliance alone does not demonstrate natural-convection feasibility |
 
 ## 3. Proposed acceptance definitions — not yet user-confirmed
@@ -60,8 +63,8 @@ No 5 mV ripple allowance, 5 us controller response, 120 mF capacitance, 60 micro
 | ID | Information needed | What it controls | How to close |
 |---|---|---|---|
 | O01a | Highest/lowest bus voltage versus duration, including load dump and hot-plug | Controller/FET/capacitor voltage ratings; surge clamp and UVLO | Upstream bus specification or measured envelope with test conditions |
-| O01b | Upstream current limit, fault current and protective clearing time | Fuse/disconnect interruption rating, SOA, I²t and fault energy | Supply/protection specifications plus source/cable model |
-| O01c | Source impedance, input cable length/gauge, upstream/local bus capacitance | Input filter stability, ringing, hot-plug/inrush | Source model and wiring information; impedance measurement if necessary |
+| O01b | Bench-supply current ceiling at the operating voltage, fault current and protective clearing time (3 kW power limit is specified) | Fuse/disconnect interruption rating, SOA, I²t and fault energy | Supply/protection specifications plus source/cable model |
+| O01c | Source impedance, input cable gauge/routing/R/L and upstream/local bus capacitance (source-to-board length is specified as 12 in) | Input filter stability, ringing, hot-plug/inrush | Source model and wiring information; impedance measurement if necessary |
 | O01d | Reverse-energy policy and connection sequence | Reverse-current blocking and shutdown behavior | Define whether converter-to-bus energy flow is permitted and whether hot-plug is required |
 | O02a | Current-, resistance- or constant-power load; endpoint definition | Exact load-step conditions and dynamic stability | Load specification; confirm whether 32–288 A is the intended nominal test |
 | O02b | Settling time back into ±2%; transient repetition and high/low dwell | Loop design, output capacitance and repetitive thermal stress | Load timing specification; do not invent a settling-time pass criterion |
@@ -73,7 +76,7 @@ No 5 mV ripple allowance, 5 us controller response, 120 mF capacitance, 60 micro
 | O05b | Service life, EMC target and environmental conditions beyond ambient | Capacitor life, temperature margins and qualification plan | Application requirements; no compliance standard is presumed |
 | O06 | Whether controller-specific circuit/PCB variants satisfy the two-manufacturer requirement | Realistic implementation of R14 | Agree the allowed alternate strategy before calling any BOM line dual sourced |
 
-Shared-bus information is the next priority. A ±7% steady input range does not define transient survival or prospective fault current. No surge voltage, TVS, input fuse, disconnect rating or inrush acceptance criterion is released until O01 is bounded.
+The user has specified a 3 kW bench-powered bus and a 12 in source-to-converter cable. These bound available nominal power and connection length but do not define transient survival or prospective fault current. In particular, a 3 kW rating is not a guaranteed 133 A current limit, and charged supply/output capacitors can deliver short current pulses above steady power-limit behavior. Cable length alone does not establish R/L or ampacity. See `input_source_interface.md` for the conditional power budget and remaining limits. No surge voltage, TVS, input fuse, disconnect rating or inrush acceptance criterion is released until O01 is bounded.
 
 ## 5. Current analysis against this baseline
 

@@ -4,11 +4,11 @@
 
 The requested final design is not complete. No electrically populated schematic, routed PCB, production BOM, Gerbers, or placement file is released. The KiCad files contain only an annotated architecture study and mechanical envelope, not an electrical implementation. This avoids implying that a failed/unverified design is manufacturable.
 
-## Current requirements (revision 0.3)
+## Current requirements (revision 0.4)
 
 See [docs/requirements.md](docs/requirements.md) for confirmed requirements, proposed acceptance details and open decisions. The machine-readable baseline is [docs/requirements.json](docs/requirements.json).
 
-- Input: shared DC bus, nominal 22.5 V with 20.925–24.075 V steady operating range. Surge, source impedance and fault current remain open.
+- Input: shared DC bus powered by a bench supply with a 3 kW power limit and a 12 in source-to-converter cable (user-specified assumptions). Nominal 22.5 V with 20.925–24.075 V steady operating range. Actual source current capability, cable gauge/R/L, surge and fault behavior remain open.
 - Output measured at board output terminals: 6.125–6.375 V in steady state (±2%); 6.0625–6.4375 V during specified load ramps (±3%). External cable/connector drop is excluded. Startup and fault behavior require separate limits.
 - Output power: 2,000 W continuous at 40 C ambient (confirmed). Rate the current path for 326.531 A to support 2 kW at minimum output voltage.
 - Load: nominal 32–288 A, up to 3.5 A/us in both directions assumed. Include tolerance-expanded current endpoints in analysis.

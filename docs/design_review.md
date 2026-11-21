@@ -1,8 +1,8 @@
 # Pre-placement design review and worst-case circuit analysis
 
-**Revision 0.3 — requirements rebaseline; design gate HOLD — preliminary, not production approved**
+**Revision 0.4 — requirements rebaseline; design gate HOLD — preliminary, not production approved**
 
-Current requirements and unresolved interfaces are in [requirements.md](requirements.md). User clarification: ±2% applies to steady state only; the specified load ramps use an absolute ±3% band measured at board terminals. The source is a shared DC bus, 2 kW is continuous at 40°C, and assembly shape is free to optimize. The circuit assumptions below remain unverified.
+Current requirements and unresolved interfaces are in [requirements.md](requirements.md). User clarification: ±2% applies to steady state only; the specified load ramps use an absolute ±3% band measured at board terminals. The source is a shared DC bus powered by a 3 kW-limited bench supply through 12 in of cable, 2 kW is continuous at 40°C, and assembly shape is free to optimize. The circuit assumptions below remain unverified.
 
 ## 1. Engineering decision
 
@@ -16,9 +16,9 @@ No physical impossibility has been established. A lower-loss optimized design wi
 
 The user's explicit selections are natural convection, independent manufacturers for all components, and a Titanium-like 90/94/96/91% curve at 10/20/50/100% load. The chosen curve corresponds to a published 230 V internal redundant Titanium table, used only as DC converter design targets. This is not certification of a 22.5 V DC-input product. Power factor requirements are not applied to the DC stage.
 
-Confirmed clarifications: 2 kW continuous at 40°C; output measured at board terminals; ±2% steady-state band and ±3% transient band; shared input DC bus; assembly shape free to optimize. Proposed acceptance definitions still include both ramp directions, 40°C local ambient without neighboring heat sources, and full steady output tolerance in current-path sizing. See requirements.md for open items.
+Confirmed clarifications: 2 kW continuous at 40°C; output measured at board terminals; ±2% steady-state band and ±3% transient band; shared input DC bus supplied by a 3 kW-limited bench supply through 12 in of cable; assembly shape free to optimize. Proposed acceptance definitions still include both ramp directions, 40°C local ambient without neighboring heat sources, and full steady output tolerance in current-path sizing. See requirements.md for open items.
 
-Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current limiting, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
+Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Known source assumptions: bench supply, 3 kW power limit, 12 in source-to-board cable. These do not bound fault pulses or guarantee current capability at 22.5 V. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current limiting, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
 
 ## 3. Plan and evidence gates
 

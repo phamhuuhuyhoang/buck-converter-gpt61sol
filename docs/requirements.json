@@ -28,15 +28,15 @@
   "output_tolerance_includes_transients": false,
   "release_state": "HOLD",
   "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
-  "revision": "0.3",
+  "revision": "0.4",
   "revision_date": "2026-11-21",
-  "input_source": "shared DC bus",
+  "input_source": "shared DC bus powered by a bench power supply",
   "output_measurement_location": "converter board output terminals; external distribution excluded",
   "output_transient_tolerance_fraction": 0.03,
   "output_continuous_W_at_40C": 2000,
   "mechanical_shape": "optimize footprint and height; 200 x 140 mm is not a requirement",
   "requirement_status": {
-    "input_source": "confirmed",
+    "input_source": "user-specified assumption: bench-powered shared bus",
     "output_measurement_location": "confirmed",
     "output_tolerance_fraction": "confirmed steady-state only",
     "output_transient_tolerance_fraction": "confirmed; absolute band around nominal output",
@@ -45,13 +45,15 @@
     "input_voltage_range_at_board_terminals": "interpretation pending bus-interface definition",
     "volume_includes_heatsink_terminals_enclosure": "proposed; includes complete converter, excluding external cables",
     "slew_both_directions": "proposed; rising and falling must be considered",
-    "efficiency_conditions": "curve confirmed; measurement conditions proposed in requirements.md"
+    "efficiency_conditions": "curve confirmed; measurement conditions proposed in requirements.md",
+    "bench_supply.power_limit_W": "user-specified assumption: 3000 W",
+    "input_cable.source_to_converter_length_in": "user-specified assumption: 12 in"
   },
   "open_decisions": [
     {
       "id": "O01",
       "topic": "shared bus",
-      "needed": "surge/undershoot voltage-duration envelope, source fault current and current limit, hot-plug behavior, source impedance and input cable geometry"
+      "needed": "bench supply model or bounded voltage/current/fault response; actual current ceiling at 20.925-24.075 V; source output capacitance; other shared loads; cable gauge/routing and R/L; hot-plug and reverse-energy behavior (3000 W and 12 in source-to-board distance are now specified assumptions)"
     },
     {
       "id": "O02",
@@ -75,5 +77,23 @@
     }
   ],
   "requirements_gate": "partially baselined; bus stress and acceptance details open",
-  "analysis_status": "parameter bounds only; no hardware validation or schematic placement signoff"
+  "analysis_status": "parameter bounds only; no hardware validation or schematic placement signoff",
+  "bench_supply": {
+    "power_limit_W": 3000,
+    "status": "user-specified design assumption",
+    "model": null,
+    "current_limit_A": null,
+    "output_capacitance_F": null,
+    "reverse_energy_absorption": null,
+    "surge_and_fault_response": "unbounded pending source specification or qualification"
+  },
+  "input_cable": {
+    "source_to_converter_length_in": 12,
+    "source_to_converter_length_m": 0.3048,
+    "gauge_AWG": null,
+    "routing": null,
+    "loop_resistance_ohm": null,
+    "loop_inductance_H": null,
+    "length_interpretation": "provisionally 12 in one-way for each positive and return lead; 24 in total copper path; confirm interpretation"
+  }
 }
