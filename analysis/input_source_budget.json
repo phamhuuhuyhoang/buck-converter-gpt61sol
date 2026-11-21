@@ -1,0 +1,72 @@
+{
+  "requirements_revision": "0.4",
+  "source_power_limit_W": 3000,
+  "source_to_converter_distance_in": 12,
+  "one_way_cable_length_interpretation": "proposed, not separately confirmed",
+  "converter_output_W": 2000,
+  "assumed_full_load_efficiency": 0.91,
+  "converter_input_power_before_external_cable_W": 2197.802197802198,
+  "required_current_A_at_min_input": 105.03236309687922,
+  "required_current_A_at_nominal_input": 97.68009768009769,
+  "power_headroom_before_cable_and_other_loads_W": 802.197802197802,
+  "theoretical_power_only_current_ceiling_A": [
+    {
+      "voltage_V": 20.925,
+      "P_over_V_A": 143.36917562724014
+    },
+    {
+      "voltage_V": 22.5,
+      "P_over_V_A": 133.33333333333334
+    },
+    {
+      "voltage_V": 24.075,
+      "P_over_V_A": 124.61059190031153
+    }
+  ],
+  "cable_loop_R_sensitivity": [
+    {
+      "assumed_total_loop_resistance_ohm": 0,
+      "input_current_A": 105.03236309687922,
+      "cable_and_contact_drop_V": 0.0,
+      "cable_and_contact_loss_W": 0.0,
+      "required_supply_terminal_voltage_V": 20.925,
+      "required_supply_output_W": 2197.802197802198,
+      "power_headroom_before_other_loads_W": 802.197802197802
+    },
+    {
+      "assumed_total_loop_resistance_ohm": 0.001,
+      "input_current_A": 105.03236309687922,
+      "cable_and_contact_drop_V": 0.10503236309687923,
+      "cable_and_contact_loss_W": 11.031797297714677,
+      "required_supply_terminal_voltage_V": 21.03003236309688,
+      "required_supply_output_W": 2208.8339950999125,
+      "power_headroom_before_other_loads_W": 791.1660049000874
+    },
+    {
+      "assumed_total_loop_resistance_ohm": 0.002,
+      "input_current_A": 105.03236309687922,
+      "cable_and_contact_drop_V": 0.21006472619375846,
+      "cable_and_contact_loss_W": 22.063594595429354,
+      "required_supply_terminal_voltage_V": 21.135064726193757,
+      "required_supply_output_W": 2219.8657923976275,
+      "power_headroom_before_other_loads_W": 780.1342076023727
+    },
+    {
+      "assumed_total_loop_resistance_ohm": 0.005,
+      "input_current_A": 105.03236309687922,
+      "cable_and_contact_drop_V": 0.5251618154843961,
+      "cable_and_contact_loss_W": 55.15898648857338,
+      "required_supply_terminal_voltage_V": 21.450161815484396,
+      "required_supply_output_W": 2252.961184290771,
+      "power_headroom_before_other_loads_W": 747.0388157092286
+    }
+  ],
+  "qualification_status": "CONDITIONAL: the source voltage-current envelope, fault behavior, R/L and thermal cable rating are unverified",
+  "interpretation_notes": [
+    "P/V current ceilings are arithmetic only, not an actual current-limit characteristic or short-circuit rating.",
+    "R values are sensitivity cases, not a selected wire gauge, connector specification or ampacity approval.",
+    "Board input voltage is held at its minimum operating value; required supply setpoint includes cable drop.",
+    "Other loads on the shared supply consume the same calculated headroom.",
+    "Do not infer cable inductance, hot-plug peak, inrush peak or capacitor discharge current from power and distance."
+  ]
+}
