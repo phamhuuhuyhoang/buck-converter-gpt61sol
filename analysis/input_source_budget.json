@@ -1,6 +1,38 @@
 {
-  "requirements_revision": "0.4",
+  "requirements_revision": "0.5",
   "source_power_limit_W": 3000,
+  "source_current_limit_A": 150,
+  "supply_fault_policy": {
+    "response": "immediate output shutdown on a supply-declared fault",
+    "automatic_retries": 3,
+    "final_state": "latched off after unsuccessful retries",
+    "attempt_count_interpretation": "initial energization plus three retries, four faulted energizations maximum per latch cycle; interpretation pending confirmation",
+    "maximum_faulted_energizations_per_latch_cycle": 4,
+    "trip_delay_s": null,
+    "retry_delay_s": null,
+    "retry_on_time_s": null,
+    "latch_reset_method": null,
+    "implementation_notes": "Immediate describes the requested control behavior; finite shutdown delay, current overshoot and output-capacitor discharge remain unbounded. Successful-retry counter reset policy is unspecified."
+  },
+  "source_power_current_crossover_V": 20.0,
+  "margin_to_current_limit_A_at_max_normal_input": 44.96763690312078,
+  "continuous_source_envelope": [
+    {
+      "source_terminal_voltage_V": 20.925,
+      "continuous_current_upper_bound_A": 143.36917562724014,
+      "active_algebraic_constraint": "power"
+    },
+    {
+      "source_terminal_voltage_V": 22.5,
+      "continuous_current_upper_bound_A": 133.33333333333334,
+      "active_algebraic_constraint": "power"
+    },
+    {
+      "source_terminal_voltage_V": 24.075,
+      "continuous_current_upper_bound_A": 124.61059190031153,
+      "active_algebraic_constraint": "power"
+    }
+  ],
   "source_to_converter_distance_in": 12,
   "one_way_cable_length_interpretation": "proposed, not separately confirmed",
   "converter_output_W": 2000,
@@ -31,7 +63,9 @@
       "cable_and_contact_loss_W": 0.0,
       "required_supply_terminal_voltage_V": 20.925,
       "required_supply_output_W": 2197.802197802198,
-      "power_headroom_before_other_loads_W": 802.197802197802
+      "power_headroom_before_other_loads_W": 802.197802197802,
+      "continuous_source_envelope_current_A": 143.36917562724014,
+      "margin_to_continuous_envelope_A": 38.336812530360916
     },
     {
       "assumed_total_loop_resistance_ohm": 0.001,
@@ -40,7 +74,9 @@
       "cable_and_contact_loss_W": 11.031797297714677,
       "required_supply_terminal_voltage_V": 21.03003236309688,
       "required_supply_output_W": 2208.8339950999125,
-      "power_headroom_before_other_loads_W": 791.1660049000874
+      "power_headroom_before_other_loads_W": 791.1660049000874,
+      "continuous_source_envelope_current_A": 142.65313282467153,
+      "margin_to_continuous_envelope_A": 37.62076972779231
     },
     {
       "assumed_total_loop_resistance_ohm": 0.002,
@@ -49,7 +85,9 @@
       "cable_and_contact_loss_W": 22.063594595429354,
       "required_supply_terminal_voltage_V": 21.135064726193757,
       "required_supply_output_W": 2219.8657923976275,
-      "power_headroom_before_other_loads_W": 780.1342076023727
+      "power_headroom_before_other_loads_W": 780.1342076023727,
+      "continuous_source_envelope_current_A": 141.94420688392535,
+      "margin_to_continuous_envelope_A": 36.911843787046124
     },
     {
       "assumed_total_loop_resistance_ohm": 0.005,
@@ -58,12 +96,16 @@
       "cable_and_contact_loss_W": 55.15898648857338,
       "required_supply_terminal_voltage_V": 21.450161815484396,
       "required_supply_output_W": 2252.961184290771,
-      "power_headroom_before_other_loads_W": 747.0388157092286
+      "power_headroom_before_other_loads_W": 747.0388157092286,
+      "continuous_source_envelope_current_A": 139.85908478482276,
+      "margin_to_continuous_envelope_A": 34.82672168794353
     }
   ],
-  "qualification_status": "CONDITIONAL: the source voltage-current envelope, fault behavior, R/L and thermal cable rating are unverified",
+  "qualification_status": "CONDITIONAL: 3kW/150A limits and retry/latch behavior are specified assumptions; quantitative fault timing, stored energy, R/L and thermal cable rating remain unverified",
   "interpretation_notes": [
-    "P/V current ceilings are arithmetic only, not an actual current-limit characteristic or short-circuit rating.",
+    "Continuous current is bounded algebraically by min(150A,3000W/Vsource); this is not a CV/CC/CP control or short-circuit model.",
+    "150A is the assumed source current-limit setting, not a bound on capacitive discharge or inductive current overshoot.",
+    "Immediate fault shutdown is not modeled as zero physical delay or zero terminal voltage; no finite fault-energy bound is established.",
     "R values are sensitivity cases, not a selected wire gauge, connector specification or ampacity approval.",
     "Board input voltage is held at its minimum operating value; required supply setpoint includes cable drop.",
     "Other loads on the shared supply consume the same calculated headroom.",

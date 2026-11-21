@@ -28,7 +28,7 @@
   "output_tolerance_includes_transients": false,
   "release_state": "HOLD",
   "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
-  "revision": "0.4",
+  "revision": "0.5",
   "revision_date": "2026-11-21",
   "input_source": "shared DC bus powered by a bench power supply",
   "output_measurement_location": "converter board output terminals; external distribution excluded",
@@ -47,13 +47,15 @@
     "slew_both_directions": "proposed; rising and falling must be considered",
     "efficiency_conditions": "curve confirmed; measurement conditions proposed in requirements.md",
     "bench_supply.power_limit_W": "user-specified assumption: 3000 W",
-    "input_cable.source_to_converter_length_in": "user-specified assumption: 12 in"
+    "input_cable.source_to_converter_length_in": "user-specified assumption: 12 in",
+    "bench_supply.current_limit_A": "user-specified assumption: 150 A",
+    "bench_supply.fault_behavior": "user-specified assumption: immediate shutdown, 3 retries, then latch off"
   },
   "open_decisions": [
     {
       "id": "O01",
       "topic": "shared bus",
-      "needed": "bench supply model or bounded voltage/current/fault response; actual current ceiling at 20.925-24.075 V; source output capacitance; other shared loads; cable gauge/routing and R/L; hot-plug and reverse-energy behavior (3000 W and 12 in source-to-board distance are now specified assumptions)"
+      "needed": "quantitative trip delay and overshoot, current-limit tolerance, retry off/on timing and latch-reset/counter-reset policy; source output capacitance and disconnect behavior; other shared loads; cable gauge/routing and R/L; hot-plug and reverse-energy behavior (3 kW, 150 A, immediate shutdown/3 retries/latch, and 12 in source distance are specified assumptions)"
     },
     {
       "id": "O02",
@@ -82,10 +84,22 @@
     "power_limit_W": 3000,
     "status": "user-specified design assumption",
     "model": null,
-    "current_limit_A": null,
+    "current_limit_A": 150,
     "output_capacitance_F": null,
     "reverse_energy_absorption": null,
-    "surge_and_fault_response": "unbounded pending source specification or qualification"
+    "surge_and_fault_response": "Shutdown / 3 retries / latch sequence specified as a design assumption; quantitative timing, tolerance, stored energy and voltage transients remain open",
+    "fault_behavior": {
+      "response": "immediate output shutdown on a supply-declared fault",
+      "automatic_retries": 3,
+      "final_state": "latched off after unsuccessful retries",
+      "attempt_count_interpretation": "initial energization plus three retries, four faulted energizations maximum per latch cycle; interpretation pending confirmation",
+      "maximum_faulted_energizations_per_latch_cycle": 4,
+      "trip_delay_s": null,
+      "retry_delay_s": null,
+      "retry_on_time_s": null,
+      "latch_reset_method": null,
+      "implementation_notes": "Immediate describes the requested control behavior; finite shutdown delay, current overshoot and output-capacitor discharge remain unbounded. Successful-retry counter reset policy is unspecified."
+    }
   },
   "input_cable": {
     "source_to_converter_length_in": 12,
