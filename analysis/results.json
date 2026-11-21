@@ -1,6 +1,6 @@
 {
   "status": "HOLD: no pre-placement confidence signoff",
-  "requirements_revision": "0.5",
+  "requirements_revision": "0.6",
   "steady_state_output_range_V": [
     6.125,
     6.375

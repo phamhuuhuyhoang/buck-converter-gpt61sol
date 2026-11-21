@@ -1,9 +1,9 @@
-# Bench-supply input interface — revision 0.5
+# Bench-supply input interface — revision 0.6
 
 ## Specified assumptions
 
 - Shared input bus powered by a bench supply with a **3,000 W power limit** and **150 A current limit**.
-- Supply fault policy: **immediate shutdown, three automatic retries, then latch off** if faults persist.
+- Supply fault policy: **10 us shutdown delay, three automatic retries at 60 s intervals, then latch off** if faults persist. Reset requires **power cycling the bench supply**.
 - **12 in (304.8 mm)** source-to-converter cable. Provisionally interpret this as 12 in per positive/return lead (24 in total copper path). Gauge, insulation, routing, contact resistance and inductance remain unspecified.
 - Existing 20.925–24.075 V steady input requirement is retained. Measuring that range at the board input terminals remains the proposed acceptance definition.
 - The bench supply is external test infrastructure and is excluded from converter density volume. Excluding external cable volume remains a proposed definition in requirements.md.
@@ -28,27 +28,44 @@ The two limits intersect at **20 V = 3,000 W / 150 A**, below the specified stea
 
 ## Supply fault state sequence
 
-Interpret the user's three retries as **three re-energization attempts after the initial fault**: up to four faulted energizations per latch cycle.
+Interpret three retries as three re-energization attempts after the initial fault: up to four faulted energizations per latch cycle. For the first-pass model, interpret 10 us as the total delay from fault onset to active source disable, and 60 s as off-time from each shutdown to the next retry. Stored-charge discharge is a separate path. Verify these timing reference points when qualifying the actual source.
 
-1. A supply-declared fault causes immediate commanded shutdown.
-2. After an unspecified retry delay, the supply makes retry 1.
-3. If the fault persists, the supply shuts down and similarly makes retries 2 and 3.
-4. If retry 3 faults, the supply remains latched off until reset.
+1. An initial fault commands shutdown after **10 us**.
+2. Wait **60 s**, then retry 1. If the fault persists, shut down after 10 us.
+3. Repeat the 60 s wait and fault response for retries 2 and 3.
+4. If retry 3 also faults, remain **latched off until the bench supply is power cycled**.
 
-The latch-reset mechanism and successful-retry counter-reset policy are unspecified. If a retry succeeds, subsequent operation and treatment of later faults depend on that policy; do not assume four pulses over the entire product lifetime.
+For a fault present immediately on each re-energization, neglecting additional startup ramps:
 
-**Immediate** is the specified functional response, not a demonstrated zero-second interruption time. Detection, switch turn-off, cable-current decay and output-capacitor discharge are physical processes. A disabled regulator may leave its output capacitor connected to the fault; shutdown is not presumed to be an isolating output disconnect.
+| Attempt | Fault onset / re-energization relative to initial fault | Active source disabled | State afterward |
+|---|---:|---:|---|
+| Initial | 0 s | 0.000010 s | Wait 60 s |
+| Retry 1 | 60.000010 s | 60.000020 s | Wait 60 s |
+| Retry 2 | 120.000020 s | 120.000030 s | Wait 60 s |
+| Retry 3 | 180.000030 s | 180.000040 s | Latched off |
+
+This is a functional timing model, not a measured source waveform. Minimum power-cycle off-time, successful-retry counter-reset behavior, restart ramp and healthy-output qualification time are still unspecified. The 60 s interval does not prove complete thermal recovery or capacitor discharge.
+
+Disabling active source drive does not necessarily disconnect the supply output capacitor. A disabled regulator can leave stored charge connected to the fault; current decay and terminal-voltage decay therefore require their own model.
+
+### Conditional source pulse calculations
+
+A flat 150 A pulse for 10 us gives:
+
+- Charge: `I t = 1.5 mC` per pulse.
+- `I²t = 0.225 A²s` per pulse; **0.900 A²s** for four identical pulses.
+- At the steady upper voltage of 24.075 V, `V I t = 36.1125 mJ` per pulse, or **144.45 mJ** for four pulses, without crediting instantaneous 3 kW power clamping.
+- If the 3 kW power limit is also enforced throughout each 10 us pulse, the corresponding active-source energy is at most **30 mJ per pulse / 120 mJ for four**. Dynamic enforcement of this power limit is not yet established.
+
+The flat-150-A scenario is a conservative current-setting calculation, not simultaneous proof of the 3 kW dynamic envelope. These figures exclude pre-detection current history, overshoot, supply/converter capacitor discharge and wiring-inductance effects. They do not bound total fault energy, rate a fuse, demonstrate MOSFET SOA, or guarantee survival of a shorted phase. I²t summed over four widely separated pulses is an accounting quantity, not an adiabatic fuse/thermal model.
 
 ### Consequences for converter protection
 
-- The converter still needs its own per-phase cycle-by-cycle current limit and defined output fault response. Supply-side 150 A protection cannot directly protect individual ~40 A output phases, and the converter can deliver >300 A output during normal operation.
-- Starting the converter and charging its capacitors must avoid nuisance supply trips or failed retry loops. Coordinate converter soft-start/UVLO with the supply's unspecified retry on/off times.
-- A high-side short still requires an input isolation strategy; stopping PWM does not interrupt a shorted semiconductor. The upstream policy helps coordinate isolation but is not a substitute for local protection design.
-- Inductive interruption can create overvoltage. Input clamp/snubber needs a bounded loop inductance, shutdown waveform and stored energy.
-- Supply and converter input capacitors can discharge into a fault independently of the regulated 150 A setting. Input and output capacitor energy, wiring inductance and local current paths remain in the worst-case fault analysis.
-- Repeated-start stress must consider the initial attempt plus three retries, including capacitor recharge, inrush, MOSFET SOA, fuse I²t and junction/inductor thermal accumulation.
-
-For a purely illustrative flat 150 A pulse lasting `ttrip`, one pulse has `I²t = 22,500 × ttrip` A²s and four identical pulses have `90,000 × ttrip` A²s (ttrip in seconds). These expressions exclude overshoot and stored-charge discharge and provide **no finite numerical stress bound** until pulse duration and waveforms are specified. They are not fuse-selection criteria.
+- Keep independent per-phase cycle-by-cycle current limiting and defined converter output-fault protection. A 150 A source limit does not directly protect individual output phases.
+- Coordinate converter UVLO/soft-start with supply re-energization. The retry wait is now specified; the restart voltage ramp and charge/inrush behavior are not.
+- A high-side short still needs an input isolation strategy: stopping PWM cannot interrupt a shorted semiconductor.
+- Evaluate inductive interruption using bounded cable R/L and an actual current-decay waveform before selecting a clamp or snubber.
+- Include supply/input/output capacitor discharge paths and repeated-restart stresses in protection analysis. The active-source pulse estimates do not replace these calculations.
 
 ## Cable resistance sensitivity
 
@@ -65,8 +82,8 @@ At fixed supply terminal voltage, wiring drop instead reduces board input voltag
 
 ## Remaining quantitative source requirements
 
-- Current-limit tolerance, transient overshoot and maximum trip-to-current-interruption delay.
-- Retry off-time, retry on-time/qualification window, restart ramp, latch reset and successful-retry counter reset.
+- Current-limit tolerance, transient overshoot and the physical active-output interruption waveform associated with the assumed 10 us shutdown.
+- Restart ramp, healthy-output qualification window, minimum bench power-cycle off-time and successful-retry counter-reset policy. Retry off-time is assumed 60 s and latch reset is bench power cycling.
 - Power-limit regulation/trip behavior and response to other shared loads.
 - Supply output capacitance, its discharge path and whether shutdown opens an output disconnect.
 - Cable/contact R/L, thermal rating and routing.
@@ -81,4 +98,4 @@ Connect with the supply output disabled, energize the input with the converter d
 
 ## Reproducibility
 
-Run `python3 analysis/input_source_budget.py`. Results are in `analysis/input_source_budget.json`. This is a steady budget and resistance-sensitivity calculation; no source control-loop, timed fault, inrush, inductive hot-plug or cable thermal model is claimed.
+Run `python3 analysis/input_source_budget.py`. Results are in `analysis/input_source_budget.json`. This is a steady budget and resistance-sensitivity calculation; it also calculates the conditional active-source pulse quantities and idealized retry timeline. No source control-loop, switched fault-current waveform, inrush, inductive hot-plug or cable thermal simulation is claimed.

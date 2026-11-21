@@ -1,6 +1,6 @@
 # Pre-placement design review and worst-case circuit analysis
 
-**Revision 0.5 — requirements rebaseline; design gate HOLD — preliminary, not production approved**
+**Revision 0.6 — requirements rebaseline; design gate HOLD — preliminary, not production approved**
 
 Current requirements and unresolved interfaces are in [requirements.md](requirements.md). User clarification: ±2% applies to steady state only; the specified load ramps use an absolute ±3% band measured at board terminals. The source is a shared DC bus powered by a 3 kW / 150 A-limited bench supply through 12 in of cable, 2 kW is continuous at 40°C, and assembly shape is free to optimize. The circuit assumptions below remain unverified.
 
@@ -18,7 +18,7 @@ The user's explicit selections are natural convection, independent manufacturers
 
 Confirmed clarifications: 2 kW continuous at 40°C; output measured at board terminals; ±2% steady-state band and ±3% transient band; shared input DC bus supplied by a 3 kW / 150 A-limited bench supply through 12 in of cable; assembly shape free to optimize. Proposed acceptance definitions still include both ramp directions, 40°C local ambient without neighboring heat sources, and full steady output tolerance in current-path sizing. See requirements.md for open items.
 
-Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Known source assumptions: bench supply, 3 kW power limit, 150 A current limit, 12 in source-to-board cable; immediate fault shutdown with three retries then latch-off. These define first-pass operating limits and a fault sequence, but not shutdown timing, current overshoot or stored-energy fault pulses. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current-limit tolerance and timing, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
+Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Known source assumptions: bench supply, 3 kW power limit, 150 A current limit, 12 in source-to-board cable; 10 us fault shutdown with three retries at 60 s intervals, then latch until bench-supply power cycle. These define first-pass settings and a fault sequence, but not current overshoot, the physical interruption waveform or stored-energy fault pulses. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current-limit tolerance and physical interruption waveform, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
 
 ## 3. Plan and evidence gates
 
