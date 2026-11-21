@@ -4,6 +4,7 @@ from pathlib import Path
 import csv, itertools, json, math
 ROOT = Path(__file__).resolve().parents[1]
 REQ = json.loads((ROOT/'docs/requirements.json').read_text())
+IS_CPL = REQ.get('load_profile',{}).get('type') == 'constant_power'
 N=8; VN=REQ['output_nominal_V']; P=REQ['output_maximum_W']
 VLO=VN*(1-REQ['output_tolerance_fraction']); VHI=VN*(1+REQ['output_tolerance_fraction'])
 TRANSIENT_ERROR=VN*REQ['output_transient_tolerance_fraction']
@@ -67,7 +68,11 @@ def transient(c,esr,esl,delay,dc=.012,ripple_peak=.005):
         min_output_V=VN-excursion,max_output_V=VN+excursion,
         allowed_error_V=TRANSIENT_ERROR,
         tolerance_margin_V=TRANSIENT_ERROR-excursion,
-        conditional_model_pass=excursion<=TRANSIENT_ERROR)
+        legacy_parameter_envelope_pass=excursion<=TRANSIENT_ERROR,
+        conditional_model_pass=None if IS_CPL else excursion<=TRANSIENT_ERROR,
+        load_model='prescribed delayed current ramp, not CPL',
+        applicable_to_current_load_type=not IS_CPL,
+        settling_time_compliance='not evaluated')
 
 # Export actual delayed-ramp waveform for scrutiny (not just the algebraic bound).
 def ramp(t):return min(DI,max(0.,S*t))
@@ -119,6 +124,9 @@ result=dict(
     steady_state_output_range_V=[VLO,VHI],
     transient_output_range_V=[VN-TRANSIENT_ERROR,TRANSIENT_VHI],
     output_measurement_location=REQ['output_measurement_location'],
+    load_transient_qualification={'load_type':REQ.get('load_profile',{}).get('type'),
+      'settling_time_requirement_s':REQ.get('load_profile',{}).get('settling_time_s'),
+      'status':'NOT EVALUATED: legacy current-ramp model does not implement P/V load or voltage restoration'},
     nominal_current_A=P/VN,worst_current_A=IMAX,
     nominal_load_step_A=.8*P/VN,tolerance_load_step_A=DI,
     nominal_load_ramp_us=(.8*P/VN)/S*1e6,worst_load_ramp_us=STEP_TIME*1e6,
@@ -143,7 +151,7 @@ result=dict(
        'Reference and resistor corner is LTC3855-like only; not valid for TI without a distinct error budget.',
        'LTC3855 internal differential amplifier cannot directly sense 6.25V; separate verified sensing circuit required.',
        'No controller compensation, phase management, protection, aging or alternate-manufacturer design has been validated.',
-       'Transient current endpoints are conservatively expanded to 10-90% of P/Vout_min; user test endpoint/load-mode interpretation remains open.',
+       'Legacy transient current endpoints are conservatively expanded to 10-90% of P/Vout_min; current requirements are a 200-1800W CPL with 100us settling, which this surrogate does not evaluate.',
        '200x140mm is only a study shape; the requirement permits shape optimization within total volume.'
     ])
 (ROOT/'analysis/results.json').write_text(json.dumps(result,indent=2)+'\n')

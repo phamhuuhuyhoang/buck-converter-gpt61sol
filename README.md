@@ -4,14 +4,14 @@
 
 The requested final design is not complete. No electrically populated schematic, routed PCB, production BOM, Gerbers, or placement file is released. The KiCad files contain only an annotated architecture study and mechanical envelope, not an electrical implementation. This avoids implying that a failed/unverified design is manufacturable.
 
-## Current requirements (revision 0.6)
+## Current requirements (revision 0.7)
 
 See [docs/requirements.md](docs/requirements.md) for confirmed requirements, proposed acceptance details and open decisions. The machine-readable baseline is [docs/requirements.json](docs/requirements.json).
 
 - Input: shared DC bus powered by a bench supply with a 3 kW power limit, a 150 A current limit and a 12 in source-to-converter cable (user-specified assumptions). Nominal 22.5 V with 20.925–24.075 V steady operating range. Supply fault policy: shutdown after 10 us, three retries at 60 s intervals, then latch off until the bench supply is power cycled. Stored energy, interruption waveform, cable gauge/R/L and surge behavior remain open.
 - Output measured at board output terminals: 6.125–6.375 V in steady state (±2%); 6.0625–6.4375 V during specified load ramps (±3%). External cable/connector drop is excluded. Startup and fault behavior require separate limits.
 - Output power: 2,000 W continuous at 40 C ambient (confirmed). Rate the current path for 326.531 A to support 2 kW at minimum output voltage.
-- Load: nominal 32–288 A, up to 3.5 A/us in both directions assumed. Include tolerance-expanded current endpoints in analysis.
+- Load: constant power, 200–1800 W ramps (10–90% of rating), with ramp starts every second and settling to ±2% within 100 us after each ramp ends. A first-pass alternating up/down profile is proposed. At 6.25 V this is 32–288 A; actual current is P/V and the original 3.5 A/us limit must be checked. See docs/load_transient_profile.md.
 - Ambient: -10 to +40 C; natural convection, open air with vertical heatsink fins (user selected).
 - Density: >=42.25 W/in^3 at rated power; optimize footprint and height within 47.337 in³. The old 200 x 140 mm outline is not fixed. Include heatsink, terminals and enclosure in bounding-box volume; cables outside converter excluded provisionally.
 - Efficiency: >=90/94/96/91% at 10/20/50/100% rated output power (user selected Titanium-like curve). These are design acceptance targets, not an 80 PLUS certification claim for this 22.5 V DC input product.
@@ -32,4 +32,4 @@ Run `python3 analysis/calculate.py` from this directory. Standard-library Python
 
 G0 requirements -> G1 analytic feasibility -> G2 manufacturer-specific electrical design and dual-source qualification -> G3 compensation/transistor/thermal verification -> G4 schematic ERC and independent review -> G5 PCB routing and DRC -> G6 prototype qualification -> G7 fabrication/assembly release.
 
-Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; both existing transient envelopes fit the revised ±3% band conditionally; compliance still depends on unverified response, parasitics and capacitor bounds. Thermal performance and two manufacturer implementations remain unresolved. User explicitly required design confidence before component placement; consequently electrical placement is held.
+Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; the historical current-ramp envelopes fit the voltage-error allocation, but do not establish constant-power-load stability or 100 us settling. CPL transient compliance is not evaluated. Thermal performance and two manufacturer implementations remain unresolved. User explicitly required design confidence before component placement; consequently electrical placement is held.

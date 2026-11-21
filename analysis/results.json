@@ -1,6 +1,6 @@
 {
   "status": "HOLD: no pre-placement confidence signoff",
-  "requirements_revision": "0.6",
+  "requirements_revision": "0.7",
   "steady_state_output_range_V": [
     6.125,
     6.375
@@ -10,6 +10,11 @@
     6.4375
   ],
   "output_measurement_location": "converter board output terminals; external distribution excluded",
+  "load_transient_qualification": {
+    "load_type": "constant_power",
+    "settling_time_requirement_s": 0.0001,
+    "status": "NOT EVALUATED: legacy current-ramp model does not implement P/V load or voltage restoration"
+  },
   "nominal_current_A": 320.0,
   "worst_current_A": 326.53061224489795,
   "nominal_load_step_A": 256.0,
@@ -235,7 +240,11 @@
     "max_output_V": 6.395775510204082,
     "allowed_error_V": 0.1875,
     "tolerance_margin_V": 0.04172448979591836,
-    "conditional_model_pass": true
+    "legacy_parameter_envelope_pass": true,
+    "conditional_model_pass": null,
+    "load_model": "prescribed delayed current ramp, not CPL",
+    "applicable_to_current_load_type": false,
+    "settling_time_compliance": "not evaluated"
   },
   "revised_transient": {
     "C_effective_F": 0.12,
@@ -253,7 +262,11 @@
     "max_output_V": 6.360057823129251,
     "allowed_error_V": 0.1875,
     "tolerance_margin_V": 0.07744217687074831,
-    "conditional_model_pass": true
+    "legacy_parameter_envelope_pass": true,
+    "conditional_model_pass": null,
+    "load_model": "prescribed delayed current ramp, not CPL",
+    "applicable_to_current_load_type": false,
+    "settling_time_compliance": "not evaluated"
   },
   "thermal_requirements": [
     {
@@ -296,7 +309,7 @@
     "Reference and resistor corner is LTC3855-like only; not valid for TI without a distinct error budget.",
     "LTC3855 internal differential amplifier cannot directly sense 6.25V; separate verified sensing circuit required.",
     "No controller compensation, phase management, protection, aging or alternate-manufacturer design has been validated.",
-    "Transient current endpoints are conservatively expanded to 10-90% of P/Vout_min; user test endpoint/load-mode interpretation remains open.",
+    "Legacy transient current endpoints are conservatively expanded to 10-90% of P/Vout_min; current requirements are a 200-1800W CPL with 100us settling, which this surrogate does not evaluate.",
     "200x140mm is only a study shape; the requirement permits shape optimization within total volume."
   ]
 }

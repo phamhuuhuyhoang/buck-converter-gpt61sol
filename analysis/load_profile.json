@@ -1,0 +1,105 @@
+{
+  "requirements_revision": "0.7",
+  "load_type": "constant_power",
+  "power_endpoints_W": [
+    200,
+    1800
+  ],
+  "nominal_current_endpoints_A": [
+    32.0,
+    288.0
+  ],
+  "original_actual_current_slew_limit_A_per_us": 3.5,
+  "proposed_nominal_power_ramp_W_per_us": 21.875,
+  "nominal_ramp_duration_s": 7.314285714285714e-05,
+  "settling_time_from_ramp_end_s": 0.0001,
+  "ramp_start_interval_s": 1,
+  "proposed_full_cycle_s": 2,
+  "proposed_flat_dwell_s": 0.9999268571428571,
+  "proposed_symmetric_average_load_W": 1000.0,
+  "events": [
+    {
+      "direction": "up",
+      "start_s": 0,
+      "power_start_W": 200,
+      "power_end_W": 1800,
+      "nominal_ramp_end_s": 7.314285714285714e-05,
+      "settling_deadline_s": 0.00017314285714285714
+    },
+    {
+      "direction": "down",
+      "start_s": 1,
+      "power_start_W": 1800,
+      "power_end_W": 200,
+      "nominal_ramp_end_s": 1.0000731428571428,
+      "settling_deadline_s": 1.0001731428571428
+    }
+  ],
+  "CPL_load_corners": [
+    {
+      "power_W": 200,
+      "voltage_V": 6.0625,
+      "current_A": 32.98969072164948,
+      "incremental_resistance_ohm": -0.18376953125
+    },
+    {
+      "power_W": 200,
+      "voltage_V": 6.25,
+      "current_A": 32.0,
+      "incremental_resistance_ohm": -0.1953125
+    },
+    {
+      "power_W": 200,
+      "voltage_V": 6.4375,
+      "current_A": 31.067961165048544,
+      "incremental_resistance_ohm": -0.20720703125
+    },
+    {
+      "power_W": 1800,
+      "voltage_V": 6.0625,
+      "current_A": 296.9072164948454,
+      "incremental_resistance_ohm": -0.020418836805555556
+    },
+    {
+      "power_W": 1800,
+      "voltage_V": 6.25,
+      "current_A": 288.0,
+      "incremental_resistance_ohm": -0.021701388888888888
+    },
+    {
+      "power_W": 1800,
+      "voltage_V": 6.4375,
+      "current_A": 279.6116504854369,
+      "incremental_resistance_ohm": -0.023023003472222223
+    },
+    {
+      "power_W": 2000,
+      "voltage_V": 6.0625,
+      "current_A": 329.89690721649487,
+      "incremental_resistance_ohm": -0.018376953125
+    },
+    {
+      "power_W": 2000,
+      "voltage_V": 6.25,
+      "current_A": 320.0,
+      "incremental_resistance_ohm": -0.01953125
+    },
+    {
+      "power_W": 2000,
+      "voltage_V": 6.4375,
+      "current_A": 310.6796116504854,
+      "incremental_resistance_ohm": -0.020720703125
+    }
+  ],
+  "high_endpoint_current_A_at_transient_minimum_voltage": 296.9072164948454,
+  "power_command_current_slew_A_per_us_at_fixed_Vmin": 3.6082474226804124,
+  "actual_current_slew_equation": "dI/dt = (1/V)dP/dt - (P/V^2)dV/dt",
+  "qualification_status": "NOT EVALUATED: no converter dynamics, CPL bandwidth or current-slew limiter modeled; 100us settling is a requirement, not a result",
+  "notes": [
+    "Linear power ramp and alternating start-to-start interpretation are proposed test definitions.",
+    "Nominal-equivalent 3.5A/us does not guarantee actual 3.5A/us during voltage movement; keep and check the original current limit.",
+    "CPL applies within the valid output voltage range; startup/fault UVLO and load current ceiling remain to be modeled.",
+    "Full 2kW continuous thermal qualification remains required despite 1kW average in this symmetric dynamic profile.",
+    "CSV contains commanded power and an exact-nominal-voltage current reference, not simulated actual current or voltage."
+  ]
+}
