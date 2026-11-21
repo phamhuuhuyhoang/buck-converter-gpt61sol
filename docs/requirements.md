@@ -1,4 +1,4 @@
-# Converter requirements baseline — revision 0.4
+# Converter requirements baseline — revision 0.5
 
 Updated November 21, 2026. This document and `requirements.json` define the current requirements. Git retains the earlier, stricter combined ±2% interpretation. The current baseline separates steady-state regulation and transient excursion.
 
@@ -8,7 +8,7 @@ Updated November 21, 2026. This document and `requirements.json` define the curr
 
 | ID | Requirement | Current definition |
 |---|---|---|
-| R01 | Input source | Shared DC bus powered by a bench supply; **3 kW power limit**, **12 in source-to-converter cable** (user-specified design assumptions) |
+| R01 | Input source | Shared DC bus powered by a bench supply; **3 kW power limit**, **150 A current limit**, **12 in source-to-converter cable** (user-specified design assumptions) |
 | R02 | Steady input range | 22.5 V nominal ±7%: 20.925–24.075 V |
 | R03 | Nominal output | 6.25 V |
 | R04 | Regulation measurement point | Converter board output terminals; external distribution voltage drop excluded |
@@ -22,9 +22,10 @@ Updated November 21, 2026. This document and `requirements.json` define the curr
 | R12 | Assembly shape | Optimize footprint and height; **200 × 140 mm is not a requirement** |
 | R13 | Efficiency curve | At least 90%, 94%, 96%, 91% at 10%, 20%, 50%, 100% rated power respectively; engineering targets without a certification claim |
 | R14 | Sourcing | Two independent manufacturers for every BOM item; qualified implementation variants may be necessary |
+| R16 | Bench-supply fault sequence | Immediate shutdown, three automatic retries, then latch off if faults persist; quantitative timings remain open |
 | R15 | Design process | Calculations and worst-case analysis before electrical component placement; readable KiCad schematic and layout; fabrication and assembly deliverables; Git iteration tracking |
 
-Input-cable interpretation: provisionally treat 12 in as the source-to-board distance, with each positive and return lead 12 in long (24 in total copper path). Gauge, routing, contact resistance and inductance remain unspecified. The 3 kW limit applies to total supply output; other loads on the shared bus have not been allocated.
+Input-cable interpretation: provisionally treat 12 in as the source-to-board distance, with each positive and return lead 12 in long (24 in total copper path). Gauge, routing, contact resistance and inductance remain unspecified. The 3 kW and 150 A limits apply to total supply output; other loads on the shared bus have not been allocated.
 
 The ±3% transient band is an **absolute band around 6.25 V**, not an additional ±3% on top of steady-state error. For example, 6.10 V during a specified ramp is within the transient band but is outside the settled ±2% band. The allowable time before returning to the steady band remains to be set.
 
@@ -41,6 +42,7 @@ The ±3% transient band is an **absolute band around 6.25 V**, not an additional
 | Maximum complete assembly volume | 47.337 in³ / 775.719 cm³ | 2,000 W / 42.25 W/in³ |
 | Full-load input-current allowance at 91% efficiency, minimum input | About 105.0 A | 2,000 / (0.91 × 20.925); excludes inrush and faults |
 | Bench-supply power headroom at full output and 91% efficiency | 802.198 W before cable loss and other shared loads | 3,000 - 2,000/0.91; conditional on the supply providing the required current at this voltage |
+| Margin to specified 150 A current limit at maximum calculated normal input current | 44.968 A | 150 - 105.032 A; excludes inrush, other loads, limit tolerance and overshoot |
 | Full-load dissipated power at 91% efficiency | 197.802 W | Efficiency compliance alone does not demonstrate natural-convection feasibility |
 
 ## 3. Proposed acceptance definitions — not yet user-confirmed
@@ -63,9 +65,9 @@ No 5 mV ripple allowance, 5 us controller response, 120 mF capacitance, 60 micro
 | ID | Information needed | What it controls | How to close |
 |---|---|---|---|
 | O01a | Highest/lowest bus voltage versus duration, including load dump and hot-plug | Controller/FET/capacitor voltage ratings; surge clamp and UVLO | Upstream bus specification or measured envelope with test conditions |
-| O01b | Bench-supply current ceiling at the operating voltage, fault current and protective clearing time (3 kW power limit is specified) | Fuse/disconnect interruption rating, SOA, I²t and fault energy | Supply/protection specifications plus source/cable model |
+| O01b | Current-limit tolerance/overshoot, stored-energy fault current and protective clearing time (3 kW and 150 A are specified assumptions) | Fuse/disconnect interruption rating, SOA, I²t and fault energy | Quantitative shutdown timing and source/cable/capacitor model; 150 A is not a bound on stored-charge discharge pulses |
 | O01c | Source impedance, input cable gauge/routing/R/L and upstream/local bus capacitance (source-to-board length is specified as 12 in) | Input filter stability, ringing, hot-plug/inrush | Source model and wiring information; impedance measurement if necessary |
-| O01d | Reverse-energy policy and connection sequence | Reverse-current blocking and shutdown behavior | Define whether converter-to-bus energy flow is permitted and whether hot-plug is required |
+| O01d | Reverse-energy policy and connection sequence | Reverse-current blocking and shutdown behavior | Define reverse-energy/hot-plug policy and quantitative retry timing, latch reset and retry-counter reset |
 | O02a | Current-, resistance- or constant-power load; endpoint definition | Exact load-step conditions and dynamic stability | Load specification; confirm whether 32–288 A is the intended nominal test |
 | O02b | Settling time back into ±2%; transient repetition and high/low dwell | Loop design, output capacitance and repetitive thermal stress | Load timing specification; do not invent a settling-time pass criterion |
 | O02c | Minimum operating load, ripple-only limit and maximum attached capacitance | Light-load behavior, compensation and startup | Load-interface requirements |
@@ -76,7 +78,7 @@ No 5 mV ripple allowance, 5 us controller response, 120 mF capacitance, 60 micro
 | O05b | Service life, EMC target and environmental conditions beyond ambient | Capacitor life, temperature margins and qualification plan | Application requirements; no compliance standard is presumed |
 | O06 | Whether controller-specific circuit/PCB variants satisfy the two-manufacturer requirement | Realistic implementation of R14 | Agree the allowed alternate strategy before calling any BOM line dual sourced |
 
-The user has specified a 3 kW bench-powered bus and a 12 in source-to-converter cable. These bound available nominal power and connection length but do not define transient survival or prospective fault current. In particular, a 3 kW rating is not a guaranteed 133 A current limit, and charged supply/output capacitors can deliver short current pulses above steady power-limit behavior. Cable length alone does not establish R/L or ampacity. See `input_source_interface.md` for the conditional power budget and remaining limits. No surge voltage, TVS, input fuse, disconnect rating or inrush acceptance criterion is released until O01 is bounded.
+The user has specified a 3 kW / 150 A bench-powered bus, immediate shutdown with three retries then latch-off, and a 12 in source-to-converter cable. These specify the first-pass source limits and fault state sequence. They do not establish trip delay, current overshoot or capacitor-discharge current. Both power and current constraints apply; throughout the steady voltage range, 3 kW/V is lower than 150 A. Charged supply/output capacitors can deliver short fault pulses above the regulated current limit. Cable length alone does not establish R/L or ampacity. See `input_source_interface.md` for the conditional power budget and remaining limits. No surge voltage, TVS, input fuse, disconnect rating or inrush acceptance criterion is released until O01 is bounded.
 
 ## 5. Current analysis against this baseline
 
@@ -93,7 +95,7 @@ Efficiency estimates and their shortfalls are unchanged. Requirements clarificat
 
 ## 6. Step 1 exit criteria
 
-- Confirm R01–R15 are the intended product requirements.
+- Confirm R01–R16 are the intended product requirements.
 - Agree proposed acceptance definitions P01–P08, revising them where needed.
 - Close O01 before selecting input-protection voltage/energy ratings.
 - Close load timing, thermal limits, sequencing, fault behavior and alternate strategy before freezing the corresponding circuit.
