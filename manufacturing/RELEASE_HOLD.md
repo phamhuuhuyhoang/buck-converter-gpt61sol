@@ -1,0 +1,22 @@
+# Manufacturing release HOLD
+
+This directory contains **no manufacturable fabrication or assembly set**.
+
+The requested final manufacturing package is outstanding. The analytical feasibility gate has not passed. Sending the mechanical study to a board house would produce an unpopulated outline, not a buck converter.
+
+Do not order parts from `sourcing/candidates.csv`: it is an incomplete sourcing register, not a BOM or qualified AVL. Independent manufacturers are not established by naming two distributors. All populated parts, fitted mechanical items and alternate controller configurations need exact approved selections and qualification evidence.
+
+Before release, complete all gates described in `docs/design_review.md`, then issue:
+
+- Audited native electrical KiCad project and validated device libraries.
+- Routed board with approved stackup, material, copper weights, finish and mechanical drawings.
+- Copper/mask/paste/silkscreen/outline Gerbers plus PTH/NPTH drills and drill map.
+- IPC-D-356 netlist and validated fabricator panel/rail instructions if applicable.
+- Full manufacturer-qualified dual-source BOM/AVL and variant/DNP matrix.
+- Centroids with rotation convention checked against actual pads and assembly drawings.
+- Busbar, heatsink, insulator and fastener drawings; torque and TIM specifications.
+- Assembly/test instructions and firmware/configuration artifacts where required.
+- Reviewed ERC/DRC, extraction, worst-case circuit analysis and prototype qualification reports.
+- Revision manifest and SHA-256 checksums of released files.
+
+No ERC/DRC result on empty concept files is evidence of electrical design correctness. No measured thermal or efficiency results exist yet.

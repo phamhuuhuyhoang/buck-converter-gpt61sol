@@ -1,0 +1,19 @@
+Function,Manufacturer_A,Part_or_family_A,Manufacturer_B,Part_or_family_B,Qualification_status,Required_action
+Control architecture,Analog Devices,LTC3855,Texas Instruments,LM5143A-Q1,NOT interchangeable; independent circuit variants required,Design both complete controller implementations and clocking; qualify accuracy and stability
+Power MOSFET,Texas Instruments,CSD18540Q5B,Infineon,BSC010N04LS6,NOT equivalent voltage rating: 60V versus 40V; NOT an approved alternate,Select a 60V second manufacturer part; compare hot Rds at actual gate voltage and switching energy; audit footprint
+Phase inductor,Vishay,IHLP-6767GZ-51 family,Coilcraft,TBD,No pair qualified,Select exact 1uH orderable parts with Lmin>=0.56uH and safe hot peak current including OCP
+Output bulk capacitor,Panasonic,TBD,Nichicon,TBD,No orderable parts selected,Qualify effective C>=120mF aggregate and ESR<=60uohm total at cold hot and aged conditions
+Input bulk capacitor,Panasonic,TBD,Rubycon,TBD,No orderable parts selected,Derive capacitance damping surge and ripple requirements from input source model
+Ceramic capacitors,Murata,TBD,TDK,TBD,No orderable parts selected,Qualify exact values package dielectric voltage bias aging and ripple
+Precision feedback resistors,Vishay,TBD,Yageo,TBD,No orderable parts selected,Select 0.1% or better low TCR parts or matched network and calculate full accuracy budget
+Current shunts,Vishay,TBD,Isabellenhuette,TBD,No orderable parts selected,Qualify sense threshold current-limit window Kelvin package tolerance and TCR
+Bootstrap diodes,Nexperia,TBD,Diodes Incorporated,TBD,No orderable parts selected,Check driver bootstrap requirements reverse voltage recovery and leakage
+Auxiliary bias converter,Texas Instruments,TBD,Analog Devices,TBD,No architecture or parts selected,Resolve efficient gate bias startup and both manufacturer variants
+External sense amplifier,Texas Instruments,TBD,Analog Devices,TBD,Required if remote differential sensing used; no part selected,Qualify common mode input offset drift output range and fail-safe behavior
+Input disconnect and OVP,Texas Instruments,TBD,Analog Devices,TBD,No architecture or parts selected,Define surge fault energy and high-side-short disconnect before component selection
+Thermal sensor,TDK,TBD,Vishay,TBD,No orderable parts selected,Select two NTC manufacturers with qualified R-T curves and mechanical coupling
+Input fuse,Littelfuse,TBD,Eaton,TBD,No orderable parts selected,Specify prospective DC fault current I2t disconnect coordination and DC interrupt rating
+High current interconnect,TBD,TBD,TBD,TBD,No manufacturer selected,Design qualified busbars and contact system for 326.5A including resistance torque and thermal cycling
+Heatsink,TBD,TBD,TBD,TBD,No manufacturer selected,Choose two qualified natural-convection mechanical implementations inside complete volume budget
+PCB fabrication,TBD,Custom drawing revision TBD,TBD,Custom drawing revision TBD,No fabricators selected,Obtain two stackup and heavy-copper capability confirmations
+Mechanical and TIM,TBD,TBD,TBD,TBD,No parts selected,Complete fasteners insulation interface busbar and heatsink assembly designs with alternate manufacturers

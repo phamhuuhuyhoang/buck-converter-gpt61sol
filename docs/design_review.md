@@ -16,7 +16,7 @@ The user's explicit selections are natural convection, independent manufacturers
 
 Conservative assumptions: continuous 2 kW, ±2% includes static error and both-direction transients, slew at converter sense/load terminals, 40 C local inlet air without neighboring heat sources, and full output tolerance included in current-path sizing. These assumptions require confirmation if the intended interpretation differs.
 
-Unknowns: actual bounding dimensions and mounting orientation, sealed/open enclosure, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current limiting, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
+Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current limiting, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
 
 ## 3. Plan and evidence gates
 

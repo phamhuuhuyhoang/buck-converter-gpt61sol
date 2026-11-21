@@ -10,7 +10,7 @@ The requested final design is not complete. No electrically populated schematic,
 - Output: nominal 6.25 V, total permitted range 6.125–6.375 V. Conservatively apply this range to DC accuracy, ripple and load transients combined, at the load sense point.
 - Output power: 2,000 W continuous assumed. Rate the current path for 326.531 A to support 2 kW at minimum output voltage.
 - Load: nominal 32–288 A, up to 3.5 A/us in both directions assumed. Include tolerance-expanded current endpoints in analysis.
-- Ambient: -10 to +40 C; natural convection (user selected).
+- Ambient: -10 to +40 C; natural convection, open air with vertical heatsink fins (user selected).
 - Density: >=42.25 W/in^3 at rated power. Include heatsink, terminals and enclosure in bounding-box volume; cables outside converter excluded provisionally.
 - Efficiency: >=90/94/96/91% at 10/20/50/100% rated output power (user selected Titanium-like curve). These are design acceptance targets, not an 80 PLUS certification claim for this 22.5 V DC input product.
 - Every component must have two independent manufacturers (user selected). Distributor aliases do not qualify.

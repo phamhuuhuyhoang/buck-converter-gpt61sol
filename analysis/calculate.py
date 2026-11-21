@@ -138,3 +138,8 @@ result=dict(
 (ROOT/'analysis/results.json').write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps({k:result[k] for k in ['worst_current_A','max_volume_in3','max_assembly_height_mm','worst_peak_A','worst_ripple_pp_A','initial_transient','revised_transient']},indent=2))
 for row in eff:print('load',row['load_fraction'],'initial eta',round(row['initial']['efficiency']*100,2),'revised eta',round(row['revised']['efficiency']*100,2),'budget W',round(row['loss_budget_W'],2))
+
+summary=['# Illustrative loss envelopes\n','All values depend on unqualified engineering assumptions. These are not measured efficiencies.\n','| Load | Initial loss W | Initial eta % | Revised loss W | Revised eta % | Target % |\n|---|---:|---:|---:|---:|---:|']
+for x in eff:
+    summary.append(f"| {x['load_fraction']*100:.0f}% | {x['initial']['loss_W']:.3f} | {x['initial']['efficiency']*100:.3f} | {x['revised']['loss_W']:.3f} | {x['revised']['efficiency']*100:.3f} | {x['target']*100:.0f} |")
+(ROOT/'analysis/loss_summary.md').write_text('\n'.join(summary)+'\n')

@@ -1,15 +1,31 @@
 {
-  "input_V": [20.925, 22.5, 24.075],
+  "input_V": [
+    20.925,
+    22.5,
+    24.075
+  ],
   "output_nominal_V": 6.25,
   "output_tolerance_fraction": 0.02,
   "output_maximum_W": 2000,
   "load_slew_A_per_us": 3.5,
-  "load_fraction_endpoints": [0.1, 0.9],
-  "ambient_C": [-10, 40],
+  "load_fraction_endpoints": [
+    0.1,
+    0.9
+  ],
+  "ambient_C": [
+    -10,
+    40
+  ],
   "cooling": "natural convection",
   "density_W_per_in3": 42.25,
-  "efficiency_targets": {"0.1": 0.90, "0.2": 0.94, "0.5": 0.96, "1.0": 0.91},
+  "efficiency_targets": {
+    "0.1": 0.9,
+    "0.2": 0.94,
+    "0.5": 0.96,
+    "1.0": 0.91
+  },
   "sources": "two independent manufacturers per component",
   "output_tolerance_includes_transients": "conservative design assumption; not yet explicitly confirmed",
-  "release_state": "HOLD"
+  "release_state": "HOLD",
+  "installation": "open, unobstructed room air; vertical heatsink fins (user selected)"
 }
