@@ -1,0 +1,33 @@
+# 2 kW, 22.5 V to 6.25 V buck converter
+
+**Status: preliminary engineering; schematic-placement gate NOT passed. Not for fabrication or assembly.**
+
+The requested final design is not complete. No electrically populated schematic, routed PCB, production BOM, Gerbers, or placement file is released. The KiCad files contain only an annotated architecture study and mechanical envelope, not an electrical implementation. This avoids implying that a failed/unverified design is manufacturable.
+
+## Agreed requirements
+
+- Input: 20.925–24.075 V DC at converter terminals; nominal 22.5 V.
+- Output: nominal 6.25 V, total permitted range 6.125–6.375 V. Conservatively apply this range to DC accuracy, ripple and load transients combined, at the load sense point.
+- Output power: 2,000 W continuous assumed. Rate the current path for 326.531 A to support 2 kW at minimum output voltage.
+- Load: nominal 32–288 A, up to 3.5 A/us in both directions assumed. Include tolerance-expanded current endpoints in analysis.
+- Ambient: -10 to +40 C; natural convection (user selected).
+- Density: >=42.25 W/in^3 at rated power. Include heatsink, terminals and enclosure in bounding-box volume; cables outside converter excluded provisionally.
+- Efficiency: >=90/94/96/91% at 10/20/50/100% rated output power (user selected Titanium-like curve). These are design acceptance targets, not an 80 PLUS certification claim for this 22.5 V DC input product.
+- Every component must have two independent manufacturers (user selected). Distributor aliases do not qualify.
+- Git tracks requirements, calculation iterations, and results.
+
+## Read first
+
+1. `docs/design_review.md`: design plan, calculations, worst cases and gate decision.
+2. `analysis/results.json`, `analysis/corners.csv`: executable analysis outputs.
+3. `sourcing/candidates.csv`: manufacturer-level candidate register, NOT a purchasable BOM.
+4. `manufacturing/RELEASE_HOLD.md`: required production handoff and missing work.
+5. `kicad/`: readable architecture notes and 200 x 140 mm mechanical study only.
+
+Run `python3 analysis/calculate.py` from this directory. Standard-library Python only. The numerical sweep uses explicit engineering assumptions; it is not transistor-level SPICE, controller simulation, extracted-parasitic simulation, thermal FEA, or hardware validation.
+
+## Release gates
+
+G0 requirements -> G1 analytic feasibility -> G2 manufacturer-specific electrical design and dual-source qualification -> G3 compensation/transistor/thermal verification -> G4 schematic ERC and independent review -> G5 PCB routing and DRC -> G6 prototype qualification -> G7 fabrication/assembly release.
+
+Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; transient compliance depends on unverified response, parasitics and capacitor bounds. Thermal performance and two manufacturer implementations remain unresolved. User explicitly required design confidence before component placement; consequently electrical placement is held.
