@@ -1,12 +1,14 @@
 # Pre-placement design review and worst-case circuit analysis
 
-**Revision 0.2 — design gate HOLD — preliminary, not production approved**
+**Revision 0.3 — requirements rebaseline; design gate HOLD — preliminary, not production approved**
+
+Current requirements and unresolved interfaces are in [requirements.md](requirements.md). User clarification: ±2% applies to steady state only; the specified load ramps use an absolute ±3% band measured at board terminals. The source is a shared DC bus, 2 kW is continuous at 40°C, and assembly shape is free to optimize. The circuit assumptions below remain unverified.
 
 ## 1. Engineering decision
 
 An interleaved, non-isolated synchronous buck is an appropriate architecture. An eight-phase, nominal 300 kHz/phase, 1.0 uH/phase power stage is the initial study. It is NOT yet a confirmed solution. All eight phases must be available during either load-slew direction. The initial loss envelope misses three of the four selected efficiency targets; a revised component-performance envelope still misses the light-load and half-load targets. Neither iteration is approved for electrical placement.
 
-The revised transient envelope conditionally meets ±2%, with only about 15 mV remaining margin. Its effective capacitance, ESR, ESL, response time and DC error are **requirements to establish**, not properties demonstrated by a selected circuit. No claim of controller stability, natural-convection thermal compliance, or alternate-part compatibility follows from that result.
+Both existing transient envelopes conditionally meet the clarified ±3% transient band. The revised envelope has about 77 mV remaining margin. Its effective capacitance, ESR, ESL, response time and DC error are **requirements to establish**, not properties demonstrated by a selected circuit. No claim of controller stability, natural-convection thermal compliance, or alternate-part compatibility follows from that result.
 
 No physical impossibility has been established. A lower-loss optimized design with controlled phase shedding may work. The present evidence is insufficient to release it or populate an apparently finished schematic.
 
@@ -14,7 +16,7 @@ No physical impossibility has been established. A lower-loss optimized design wi
 
 The user's explicit selections are natural convection, independent manufacturers for all components, and a Titanium-like 90/94/96/91% curve at 10/20/50/100% load. The chosen curve corresponds to a published 230 V internal redundant Titanium table, used only as DC converter design targets. This is not certification of a 22.5 V DC-input product. Power factor requirements are not applied to the DC stage.
 
-Conservative assumptions: continuous 2 kW, ±2% includes static error and both-direction transients, slew at converter sense/load terminals, 40 C local inlet air without neighboring heat sources, and full output tolerance included in current-path sizing. These assumptions require confirmation if the intended interpretation differs.
+Confirmed clarifications: 2 kW continuous at 40°C; output measured at board terminals; ±2% steady-state band and ±3% transient band; shared input DC bus; assembly shape free to optimize. Proposed acceptance definitions still include both ramp directions, 40°C local ambient without neighboring heat sources, and full steady output tolerance in current-path sizing. See requirements.md for open items.
 
 Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current limiting, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
 
@@ -45,7 +47,7 @@ Ideal duty extremes = Vout/Vin = **0.25441–0.30466**. Actual duty must include
 
 Nominal 10–90% load step = **256 A**, taking **73.143 us** at 3.5 A/us. The tolerance-expanded constant-power load step is **261.224 A**, taking **74.636 us**. Both rising and falling ramps are analyzed conservatively.
 
-Vmax assembly = 2000/42.25 = **47.337 in³ = 775.719 cm³**. A 200 × 140 mm footprint leaves **27.704 mm maximum assembly height**, including PCB, heatsink, capacitors, terminals, mounting and enclosure protrusions. This outline is a study, not a user-approved mechanical form factor. The matching KiCad mechanical drawing reserves space but does not establish fit.
+Vmax assembly = 2000/42.25 = **47.337 in³ = 775.719 cm³**. A 200 × 140 mm footprint leaves **27.704 mm maximum assembly height**, including PCB, heatsink, capacitors, terminals, mounting and enclosure protrusions. This outline is a study; the user explicitly permits shape optimization, so this form factor is not a requirement. The matching KiCad mechanical drawing reserves space but does not establish fit.
 
 ## 5. Phase design and corners
 
@@ -104,8 +106,8 @@ The full deltaI ESR term is intentionally pessimistic for delayed ramps: instant
 | Capacitive error | 32.653 mV | 10.884 mV |
 | ESR bound | 26.122 mV | 15.673 mV |
 | ESL bound | 7 mV | 3.5 mV |
-| Total absolute error bound | **145.776 mV: FAIL** | **110.058 mV: conditional pass** |
-| Remaining ±125 mV margin | **-20.776 mV** | **14.942 mV** |
+| Total absolute error bound | **145.776 mV: conditional pass** | **110.058 mV: conditional pass** |
+| Remaining ±187.5 mV margin | **41.724 mV** | **77.442 mV** |
 
 Revised predicted envelope is **6.13994–6.36006 V**, conditional on every input bound. The selected capacitor bank must prove its *minimum effective* C after tolerance, temperature, DC bias, aging and assembly; rated/nameplate capacitance is not sufficient. For illustration, a 2200 uF bank with -20% tolerance alone needs at least 69 units to exceed 120 mF. A 10 V, high-ripple polymer part must fit within the complete mechanical envelope; parallel count, ESR distribution, mounting inductance and branch ripple must be verified for each manufacturer. This count is not a BOM selection.
 
@@ -159,7 +161,7 @@ Radiation and convection may help but are not credited without a mechanical mode
 - Independent output OVP and upstream disconnect are needed to address a high-side short; disabling PWM cannot interrupt a failed shorted FET. Design input fuse/disconnect against prospective source fault current.
 - Check shorted output, individual phase open/short, missing drive, broken remote sense, clock loss, thermal sensor faults, input brownout and input hot-plug.
 - Vgs overshoot/undershoot, bootstrap rail, driver dead time and switch-node negative spikes require extracted layout and oscilloscope verification.
-- 120 mF at 6.375 V stores **2.439 J**. Startup of that bank alone at a 20 ms linear ramp requires **37.5 A**, before the load. Inrush and soft-start must include load behavior.
+- 120 mF stores **2.486 J** at the clarified 6.4375 V transient upper bound. Startup of that bank alone at a 20 ms linear ramp requires **37.5 A**, before the load. Inrush and soft-start must include load behavior.
 - Verify capacitor fault-current sharing and disconnect/bleeder paths, input filter damping and source-converter interaction. At approximately 95% efficiency and minimum input, negative incremental input resistance magnitude is about Vin²/Pin ≈ 0.208 ohm at full power; use measured source impedance and Middlebrook-type interaction analysis rather than assuming a benign source.
 
 ## 11. Manufacturer sourcing and KiCad implementation strategy

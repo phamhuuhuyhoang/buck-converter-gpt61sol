@@ -1,5 +1,15 @@
 {
   "status": "HOLD: no pre-placement confidence signoff",
+  "requirements_revision": "0.3",
+  "steady_state_output_range_V": [
+    6.125,
+    6.375
+  ],
+  "transient_output_range_V": [
+    6.0625,
+    6.4375
+  ],
+  "output_measurement_location": "converter board output terminals; external distribution excluded",
   "nominal_current_A": 320.0,
   "worst_current_A": 326.53061224489795,
   "nominal_load_step_A": 256.0,
@@ -223,8 +233,9 @@
     "total_error_bound_V": 0.14577551020408164,
     "min_output_V": 6.104224489795918,
     "max_output_V": 6.395775510204082,
-    "tolerance_margin_V": -0.020775510204081638,
-    "conditional_model_pass": false
+    "allowed_error_V": 0.1875,
+    "tolerance_margin_V": 0.04172448979591836,
+    "conditional_model_pass": true
   },
   "revised_transient": {
     "C_effective_F": 0.12,
@@ -240,7 +251,8 @@
     "total_error_bound_V": 0.11005782312925169,
     "min_output_V": 6.139942176870749,
     "max_output_V": 6.360057823129251,
-    "tolerance_margin_V": 0.014942176870748308,
+    "allowed_error_V": 0.1875,
+    "tolerance_margin_V": 0.07744217687074831,
     "conditional_model_pass": true
   },
   "thermal_requirements": [
@@ -277,12 +289,14 @@
   ],
   "required_bus_resistance_for_10mV_drop_ohm": 3.0625e-05,
   "total_bus_loss_at_120uohm_W": 12.794668887963347,
-  "output_cap_energy_J": 2.4384375,
+  "output_cap_energy_J": 2.486484375,
   "approximate_output_startup_current_A_for_20ms": 37.5,
   "hypothesis_notes": [
     "Loss inputs include non-guaranteed assumed bounds. Efficiency is an illustrative all-phase-hot envelope, not validated worst case.",
     "Reference and resistor corner is LTC3855-like only; not valid for TI without a distinct error budget.",
     "LTC3855 internal differential amplifier cannot directly sense 6.25V; separate verified sensing circuit required.",
-    "No controller compensation, phase management, protection, aging or alternate-manufacturer design has been validated."
+    "No controller compensation, phase management, protection, aging or alternate-manufacturer design has been validated.",
+    "Transient current endpoints are conservatively expanded to 10-90% of P/Vout_min; user test endpoint/load-mode interpretation remains open.",
+    "200x140mm is only a study shape; the requirement permits shape optimization within total volume."
   ]
 }
