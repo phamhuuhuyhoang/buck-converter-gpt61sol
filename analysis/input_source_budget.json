@@ -1,5 +1,5 @@
 {
-  "requirements_revision": "0.6",
+  "requirements_revision": "0.7",
   "source_power_limit_W": 3000,
   "source_current_limit_A": 150,
   "supply_fault_policy": {

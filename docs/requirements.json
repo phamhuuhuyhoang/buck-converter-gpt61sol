@@ -28,7 +28,7 @@
   "output_tolerance_includes_transients": false,
   "release_state": "HOLD",
   "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
-  "revision": "0.6",
+  "revision": "0.7",
   "revision_date": "2026-11-21",
   "input_source": "shared DC bus powered by a bench power supply",
   "output_measurement_location": "converter board output terminals; external distribution excluded",
@@ -49,7 +49,12 @@
     "bench_supply.power_limit_W": "user-specified assumption: 3000 W",
     "input_cable.source_to_converter_length_in": "user-specified assumption: 12 in",
     "bench_supply.current_limit_A": "user-specified assumption: 150 A",
-    "bench_supply.fault_behavior": "user-specified assumption: 10 us shutdown, 3 retries spaced 60 s, then latch off; reset by bench-supply power cycle"
+    "bench_supply.fault_behavior": "user-specified assumption: 10 us shutdown, 3 retries spaced 60 s, then latch off; reset by bench-supply power cycle",
+    "load_profile.type": "confirmed: constant-power load",
+    "load_profile.settling_time_s": "confirmed: 100 us; after ramp end per the preceding question",
+    "load_profile.ramp_start_interval_s": "confirmed: ramps every second; alternating-direction/start-to-start interpretation documented",
+    "load_profile.power_endpoints_W": "derived: 10-90% of 2kW is 200-1800W",
+    "load_profile.nominal_power_ramp_W_per_s": "proposed nominal-equivalent waveform; actual I slew must be checked"
   },
   "open_decisions": [
     {
@@ -59,8 +64,8 @@
     },
     {
       "id": "O02",
-      "topic": "transient timing",
-      "needed": "settling time and load-step repetition/dwell; load type and endpoint current interpretation"
+      "topic": "load-interface modeling details",
+      "needed": "nominal-equivalent power-ramp versus actual-current slew interaction, CPL dynamic bandwidth, low-voltage/current-limit/startup behavior, minimum operating load, ripple-only limit and externally attached capacitance. Settling=100us, ramps every 1s, constant-power load and 200-1800W endpoints are now specified or derived."
     },
     {
       "id": "O03",
@@ -111,5 +116,21 @@
     "loop_resistance_ohm": null,
     "loop_inductance_H": null,
     "length_interpretation": "provisionally 12 in one-way for each positive and return lead; 24 in total copper path; confirm interpretation"
+  },
+  "load_profile": {
+    "type": "constant_power",
+    "power_endpoints_W": [
+      200,
+      1800
+    ],
+    "settling_time_s": 0.0001,
+    "settling_reference": "after each load ramp ends; enter and remain within the +/-2% steady-state band until the next ramp",
+    "ramp_start_interval_s": 1,
+    "repetition_interpretation": "first-pass: alternating 200-to-1800W and 1800-to-200W ramp starts one second apart; full up/down cycle two seconds",
+    "nominal_power_ramp_W_per_s": 21875000.0,
+    "power_ramp_status": "proposed construction of test waveform from 3.5A/us at nominal voltage; original actual-current slew requirement is retained and must be checked",
+    "actual_current_slew_limit_A_per_us": 3.5,
+    "ideal_load_equation": "Iload(t)=Pcmd(t)/Vout(t) within the specified voltage operating band",
+    "startup_and_fault_load_behavior": "open; do not extend ideal P/V to zero voltage without an explicit physical load model"
   }
 }

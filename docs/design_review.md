@@ -1,14 +1,14 @@
 # Pre-placement design review and worst-case circuit analysis
 
-**Revision 0.6 — requirements rebaseline; design gate HOLD — preliminary, not production approved**
+**Revision 0.7 — requirements rebaseline; design gate HOLD — preliminary, not production approved**
 
-Current requirements and unresolved interfaces are in [requirements.md](requirements.md). User clarification: ±2% applies to steady state only; the specified load ramps use an absolute ±3% band measured at board terminals. The source is a shared DC bus powered by a 3 kW / 150 A-limited bench supply through 12 in of cable, 2 kW is continuous at 40°C, and assembly shape is free to optimize. The circuit assumptions below remain unverified.
+Current requirements and unresolved interfaces are in [requirements.md](requirements.md). User clarification: ±2% applies to steady state only; the specified load ramps use an absolute ±3% band measured at board terminals. The source is a shared DC bus powered by a 3 kW / 150 A-limited bench supply through 12 in of cable, 2 kW is continuous at 40°C, and assembly shape is free to optimize. The load is now specified as constant power (200–1800 W), ramps every second, with settling to ±2% within 100 us after the ramp ends. The current-ramp calculations below are historical surrogate results and do not establish CPL stability or settling compliance. See load_transient_profile.md. The circuit assumptions below remain unverified.
 
 ## 1. Engineering decision
 
 An interleaved, non-isolated synchronous buck is an appropriate architecture. An eight-phase, nominal 300 kHz/phase, 1.0 uH/phase power stage is the initial study. It is NOT yet a confirmed solution. All eight phases must be available during either load-slew direction. The initial loss envelope misses three of the four selected efficiency targets; a revised component-performance envelope still misses the light-load and half-load targets. Neither iteration is approved for electrical placement.
 
-Both existing transient envelopes conditionally meet the clarified ±3% transient band. The revised envelope has about 77 mV remaining margin. Its effective capacitance, ESR, ESL, response time and DC error are **requirements to establish**, not properties demonstrated by a selected circuit. No claim of controller stability, natural-convection thermal compliance, or alternate-part compatibility follows from that result.
+Both historical prescribed-current-ramp envelopes fit the clarified ±3% error allocation. The revised surrogate has about 77 mV numerical margin, but neither surrogate establishes compliance for the newly specified constant-power load or 100 us settling. Its effective capacitance, ESR, ESL, response time and DC error are **requirements to establish**, not properties demonstrated by a selected circuit. No claim of controller stability, natural-convection thermal compliance, or alternate-part compatibility follows from that result.
 
 No physical impossibility has been established. A lower-loss optimized design with controlled phase shedding may work. The present evidence is insufficient to release it or populate an apparently finished schematic.
 
@@ -18,7 +18,7 @@ The user's explicit selections are natural convection, independent manufacturers
 
 Confirmed clarifications: 2 kW continuous at 40°C; output measured at board terminals; ±2% steady-state band and ±3% transient band; shared input DC bus supplied by a 3 kW / 150 A-limited bench supply through 12 in of cable; assembly shape free to optimize. Proposed acceptance definitions still include both ramp directions, 40°C local ambient without neighboring heat sources, and full steady output tolerance in current-path sizing. See requirements.md for open items.
 
-Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Known source assumptions: bench supply, 3 kW power limit, 150 A current limit, 12 in source-to-board cable; 10 us fault shutdown with three retries at 60 s intervals, then latch until bench-supply power cycle. These define first-pass settings and a fault sequence, but not current overshoot, the physical interruption waveform or stored-energy fault pulses. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current-limit tolerance and physical interruption waveform, operating lifetime, transient repetition, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
+Installation selected by the user: open, unobstructed room air with vertical heatsink fins. Known source assumptions: bench supply, 3 kW power limit, 150 A current limit, 12 in source-to-board cable; 10 us fault shutdown with three retries at 60 s intervals, then latch until bench-supply power cycle. These define first-pass settings and a fault sequence, but not current overshoot, the physical interruption waveform or stored-energy fault pulses. Unknowns: actual bounding dimensions, altitude, allowed case and touch temperatures, load cable inductance, sense-point distance, input impedance and cable inductance, upstream current-limit tolerance and physical interruption waveform, operating lifetime, physical CPL dynamics and low-voltage behavior, ambient ramp/condensation, shock/vibration, applicable EMC standard, and whether a load-down event may return energy upstream. Nominal DC input range alone does not bound surge voltage.
 
 ## 3. Plan and evidence gates
 
@@ -81,7 +81,7 @@ Allocate **±1.2% = ±75 mV** total static error provisionally. About 58 mV is a
 
 At 326.531 A, a 10 mV allowed connection drop permits only **30.625 microohms**. A total output path of 120 microohms dissipates **12.795 W** and drops **39.184 mV**. If regulated at the load, the sense arrangement can correct voltage drop but cannot eliminate that heating. Kelvin sense conductors must bypass power-current drops and have open-sense protection.
 
-## 7. Worst-case transient envelope
+## 7. Historical current-ramp envelope — CPL acceptance not evaluated
 
 For a finite ramp, an assumed delayed-load-following current response produces total capacitor charge deficit:
 
@@ -106,10 +106,10 @@ The full deltaI ESR term is intentionally pessimistic for delayed ramps: instant
 | Capacitive error | 32.653 mV | 10.884 mV |
 | ESR bound | 26.122 mV | 15.673 mV |
 | ESL bound | 7 mV | 3.5 mV |
-| Total absolute error bound | **145.776 mV: conditional pass** | **110.058 mV: conditional pass** |
+| Total absolute error bound | **145.776 mV: legacy allocation only** | **110.058 mV: legacy allocation only** |
 | Remaining ±187.5 mV margin | **41.724 mV** | **77.442 mV** |
 
-Revised predicted envelope is **6.13994–6.36006 V**, conditional on every input bound. The selected capacitor bank must prove its *minimum effective* C after tolerance, temperature, DC bias, aging and assembly; rated/nameplate capacitance is not sufficient. For illustration, a 2200 uF bank with -20% tolerance alone needs at least 69 units to exceed 120 mF. A 10 V, high-ripple polymer part must fit within the complete mechanical envelope; parallel count, ESR distribution, mounting inductance and branch ripple must be verified for each manufacturer. This count is not a BOM selection.
+The historical surrogate envelope is **6.13994–6.36006 V**, conditional on every input bound. This is not a constant-power-load prediction or a 100 us settling result. The selected capacitor bank must prove its *minimum effective* C after tolerance, temperature, DC bias, aging and assembly; rated/nameplate capacitance is not sufficient. For illustration, a 2200 uF bank with -20% tolerance alone needs at least 69 units to exceed 120 mF. A 10 V, high-ripple polymer part must fit within the complete mechanical envelope; parallel count, ESR distribution, mounting inductance and branch ripple must be verified for each manufacturer. This count is not a BOM selection.
 
 Transient sweep: 54 combinations of C, ESR, ESL and delay are exported. They quantify sensitivity, not yield/probability. Ground return and load connector inductance are included in the effective ESL requirement; placing a low-ESL capacitor far from the load does not meet it.
 
