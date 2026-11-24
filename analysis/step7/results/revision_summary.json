@@ -1,0 +1,27 @@
+{
+  "baseline_commit": "2f24ead",
+  "native_zones_before": 13,
+  "native_zones_after": 46,
+  "replaced_power_track_segments": 156,
+  "rounded_track_fillets": 18,
+  "track_fillet_radius_mm": [
+    0.3,
+    0.4
+  ],
+  "filleted_zones": 46,
+  "rounded_tip_relief_cutouts": 100,
+  "acute_copper_tips_before": 159,
+  "acute_copper_tips_after": 0,
+  "acute_angle_limit_deg": 45.01,
+  "minimum_audited_edge_mm": 0.05,
+  "unchanged_kelvin_tails": 16,
+  "kelvin_zone_overlap_violations": 0,
+  "power_copper_connectivity_checks": 38,
+  "power_copper_failed_checks": 0,
+  "added_plane_stitching_vias": 4,
+  "native_DRC_findings": 0,
+  "unconnected_items": 0,
+  "schematic_parity_findings": 0,
+  "pad_net_checks": 892,
+  "release": "HOLD: electrical/current/thermal/manufacturing qualification is unchanged"
+}

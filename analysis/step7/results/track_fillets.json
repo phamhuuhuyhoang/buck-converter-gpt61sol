@@ -1,0 +1,636 @@
+{
+  "native_DRC_required": true,
+  "fillets": [
+    {
+      "net": "PGND",
+      "layer": "F.Cu",
+      "node_mm": [
+        86.0489,
+        67.7761
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "6c8ed700-c734-4b9c-8a88-248f09e06df3",
+          "start_mm": [
+            86.0489,
+            67.7761
+          ],
+          "end_mm": [
+            88.7553,
+            67.7761
+          ]
+        },
+        {
+          "uuid": "d0e2b6f1-2ece-41c8-8c7f-b465ee6aff0f",
+          "start_mm": [
+            84.825,
+            69.0
+          ],
+          "end_mm": [
+            86.0489,
+            67.7761
+          ]
+        }
+      ],
+      "arc_uuid": "51d144f5-b97f-4bcf-af69-40c350c7fd5e"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        117.81,
+        115.31
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "0c8e4d04-ae01-43b9-9040-3c0675b9191b",
+          "start_mm": [
+            117.81,
+            115.31
+          ],
+          "end_mm": [
+            116.475,
+            115.31
+          ]
+        },
+        {
+          "uuid": "8cb0ea99-a29d-4e3d-a658-ca905d350e4f",
+          "start_mm": [
+            120.5,
+            118.0
+          ],
+          "end_mm": [
+            117.81,
+            115.31
+          ]
+        }
+      ],
+      "arc_uuid": "bd23e730-b842-42d9-a328-507fa17e96dc"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        43.25,
+        75.275
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 134.99999999999972,
+      "tracks": [
+        {
+          "uuid": "10d93315-762b-4824-8007-e6e7c680deb1",
+          "start_mm": [
+            43.25,
+            75.275
+          ],
+          "end_mm": [
+            42.525,
+            76.0
+          ]
+        },
+        {
+          "uuid": "25c5a4c7-553c-482f-8b63-cdbae57e602c",
+          "start_mm": [
+            43.25,
+            72.9
+          ],
+          "end_mm": [
+            43.25,
+            75.275
+          ]
+        }
+      ],
+      "arc_uuid": "b2cde3e7-3fe5-4278-9dab-390889378d00"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        96.7203,
+        63.1953
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0000000000005,
+      "tracks": [
+        {
+          "uuid": "268f2808-768f-4514-a052-24dafb804f05",
+          "start_mm": [
+            94.9115,
+            63.1953
+          ],
+          "end_mm": [
+            96.7203,
+            63.1953
+          ]
+        },
+        {
+          "uuid": "b2d3db2f-7855-41eb-bd6c-218f7ee95514",
+          "start_mm": [
+            96.7203,
+            63.1953
+          ],
+          "end_mm": [
+            97.525,
+            64.0
+          ]
+        }
+      ],
+      "arc_uuid": "f498cee2-be97-40ae-abc9-0d09fb8b5e5a"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        16.225,
+        59.0
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.00000000000003,
+      "tracks": [
+        {
+          "uuid": "28b6f3b2-56a1-43c3-804f-fb68fe2aef99",
+          "start_mm": [
+            17.225,
+            59.0
+          ],
+          "end_mm": [
+            16.225,
+            59.0
+          ]
+        },
+        {
+          "uuid": "c284f0e2-958b-46b1-8d07-e3347184276f",
+          "start_mm": [
+            16.225,
+            59.0
+          ],
+          "end_mm": [
+            13.225,
+            56.0
+          ]
+        }
+      ],
+      "arc_uuid": "8c69489f-1d16-44c6-8aa8-d726a8b149f8"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        153.25,
+        75.275
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "2a76d77c-94cd-4b40-8157-1d4cbaace175",
+          "start_mm": [
+            153.25,
+            75.275
+          ],
+          "end_mm": [
+            152.525,
+            76.0
+          ]
+        },
+        {
+          "uuid": "415e7dc5-aac2-46d2-b2ad-a9e827f44e95",
+          "start_mm": [
+            153.25,
+            72.9
+          ],
+          "end_mm": [
+            153.25,
+            75.275
+          ]
+        }
+      ],
+      "arc_uuid": "6fe5ee7a-b293-44bb-86fa-aea57bcfe228"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        28.125,
+        62.4
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 134.9999999999999,
+      "tracks": [
+        {
+          "uuid": "2c743a36-8be2-49d4-bb98-1c3c115b36e2",
+          "start_mm": [
+            28.125,
+            62.4
+          ],
+          "end_mm": [
+            26.0,
+            64.525
+          ]
+        },
+        {
+          "uuid": "f7262e7f-e4e9-48f0-88e2-c76733c71bee",
+          "start_mm": [
+            30.13,
+            62.4
+          ],
+          "end_mm": [
+            28.125,
+            62.4
+          ]
+        }
+      ],
+      "arc_uuid": "dcf50cc5-fef5-4d0f-8d56-0a5e3e8c186f"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        18.6775,
+        102.2175
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 134.99999999999994,
+      "tracks": [
+        {
+          "uuid": "466e4c2a-0e9f-4e4b-91ea-5b58cbdd6cde",
+          "start_mm": [
+            18.6775,
+            101.1555
+          ],
+          "end_mm": [
+            18.6775,
+            102.2175
+          ]
+        },
+        {
+          "uuid": "512422fd-d060-4a7b-b62b-925f1d2b3194",
+          "start_mm": [
+            18.6775,
+            102.2175
+          ],
+          "end_mm": [
+            20.46,
+            104.0
+          ]
+        }
+      ],
+      "arc_uuid": "02f5cf28-78d5-4b23-aeb2-21c6553add11"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        101.225,
+        111.0603
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "61c8f7aa-e431-4caa-b3b8-5d2c0bee8736",
+          "start_mm": [
+            101.225,
+            111.0603
+          ],
+          "end_mm": [
+            101.225,
+            110.0
+          ]
+        },
+        {
+          "uuid": "a8f56755-3f09-4b03-bfb9-162f671b808e",
+          "start_mm": [
+            100.0028,
+            112.2825
+          ],
+          "end_mm": [
+            101.225,
+            111.0603
+          ]
+        }
+      ],
+      "arc_uuid": "31bddb82-80db-424d-beb3-71d0cc1e1c58"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        83.7,
+        111.5
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "637ef4b9-3232-4612-94ce-0340c3c848af",
+          "start_mm": [
+            83.7,
+            111.5
+          ],
+          "end_mm": [
+            85.2,
+            110.0
+          ]
+        },
+        {
+          "uuid": "bbee1e31-5326-4e60-8d7b-0714b77f21f5",
+          "start_mm": [
+            83.7,
+            115.6
+          ],
+          "end_mm": [
+            83.7,
+            111.5
+          ]
+        }
+      ],
+      "arc_uuid": "aa323717-5f59-4417-9488-181aa9982f00"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        98.25,
+        75.275
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "70ba12de-22f6-48c0-9889-e7b363f80e6e",
+          "start_mm": [
+            98.25,
+            75.275
+          ],
+          "end_mm": [
+            98.25,
+            72.9
+          ]
+        },
+        {
+          "uuid": "e882e3af-1a34-4ca6-bf47-5bd8ab6072a1",
+          "start_mm": [
+            97.525,
+            76.0
+          ],
+          "end_mm": [
+            98.25,
+            75.275
+          ]
+        }
+      ],
+      "arc_uuid": "648d3dd1-a5d0-4cbf-920b-4f99b90df95e"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        52.9785,
+        70.5035
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "8bbfe3d3-9706-4ba8-a23b-6f0c585a9fed",
+          "start_mm": [
+            52.9785,
+            70.5035
+          ],
+          "end_mm": [
+            55.0128,
+            70.5035
+          ]
+        },
+        {
+          "uuid": "df74dd3f-111d-4214-8143-ece83f5c4b7f",
+          "start_mm": [
+            51.0,
+            68.525
+          ],
+          "end_mm": [
+            52.9785,
+            70.5035
+          ]
+        }
+      ],
+      "arc_uuid": "feb9ea85-35e8-4f5b-9c58-d15589a5ddd5"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        11.225,
+        54.0
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "8f956f84-9312-468c-9338-cd8f065bdee7",
+          "start_mm": [
+            13.225,
+            56.0
+          ],
+          "end_mm": [
+            11.225,
+            54.0
+          ]
+        },
+        {
+          "uuid": "acdb1902-0b21-4162-88dd-e3fe51ab2d39",
+          "start_mm": [
+            11.225,
+            54.0
+          ],
+          "end_mm": [
+            11.225,
+            51.0
+          ]
+        }
+      ],
+      "arc_uuid": "b71b01d4-be2b-4ed9-8866-28ca08ebb78a"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        107.8829,
+        70.4079
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.00000000000023,
+      "tracks": [
+        {
+          "uuid": "920660b1-acb9-4475-a7f2-b602b8ccedbf",
+          "start_mm": [
+            107.8829,
+            70.4079
+          ],
+          "end_mm": [
+            110.0128,
+            70.4079
+          ]
+        },
+        {
+          "uuid": "f038bae8-9268-48a9-83a8-a2abd0ae5554",
+          "start_mm": [
+            106.0,
+            68.525
+          ],
+          "end_mm": [
+            107.8829,
+            70.4079
+          ]
+        }
+      ],
+      "arc_uuid": "9afba930-c271-47ba-be9b-b45ee0ba0e10"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        85.225,
+        107.56
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 135.0,
+      "tracks": [
+        {
+          "uuid": "a2228b05-6341-48e3-b7dd-03e1e7f08748",
+          "start_mm": [
+            85.225,
+            110.0
+          ],
+          "end_mm": [
+            85.225,
+            107.56
+          ]
+        },
+        {
+          "uuid": "f6bfdc92-c2cc-4a79-9172-1fad77719fde",
+          "start_mm": [
+            85.225,
+            107.56
+          ],
+          "end_mm": [
+            83.475,
+            105.81
+          ]
+        }
+      ],
+      "arc_uuid": "8cf20500-f7b4-4498-b9ce-ad0b0f8d4979"
+    },
+    {
+      "net": "PGND",
+      "layer": "B.Cu",
+      "node_mm": [
+        16.2495,
+        67.7745
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 134.9999999999999,
+      "tracks": [
+        {
+          "uuid": "bb443a7d-a1e2-4668-926a-9d586acbfb04",
+          "start_mm": [
+            16.2495,
+            67.7745
+          ],
+          "end_mm": [
+            17.0,
+            68.525
+          ]
+        },
+        {
+          "uuid": "db663995-854a-4454-aa08-f23dc9b714a4",
+          "start_mm": [
+            14.5218,
+            67.7745
+          ],
+          "end_mm": [
+            16.2495,
+            67.7745
+          ]
+        }
+      ],
+      "arc_uuid": "0ba76100-ffc3-4f10-918a-102d25f99e6c"
+    },
+    {
+      "net": "VIN_PROTECTED",
+      "layer": "F.Cu",
+      "node_mm": [
+        147.0,
+        73.9
+      ],
+      "radius_mm": 0.3,
+      "included_angle_deg": 135.00000000000045,
+      "tracks": [
+        {
+          "uuid": "1d3ff4c2-1ce4-4eee-bbcc-ebb788351d46",
+          "start_mm": [
+            147.0,
+            73.9
+          ],
+          "end_mm": [
+            145.95,
+            73.9
+          ]
+        },
+        {
+          "uuid": "233e3430-433e-4f6f-8460-cdcb04921600",
+          "start_mm": [
+            147.9,
+            74.8
+          ],
+          "end_mm": [
+            147.0,
+            73.9
+          ]
+        }
+      ],
+      "arc_uuid": "d8d2c21a-bafe-4ede-a638-2b2228ea0676"
+    },
+    {
+      "net": "VIN_PROTECTED",
+      "layer": "F.Cu",
+      "node_mm": [
+        165.2,
+        66.7
+      ],
+      "radius_mm": 0.4,
+      "included_angle_deg": 134.99999999999966,
+      "tracks": [
+        {
+          "uuid": "22195c90-2751-43c7-96c9-6b98c5ba8491",
+          "start_mm": [
+            165.2,
+            66.7
+          ],
+          "end_mm": [
+            166.7,
+            66.7
+          ]
+        },
+        {
+          "uuid": "828c20e7-0cf3-44e1-af65-6059cb48395f",
+          "start_mm": [
+            164.0,
+            65.5
+          ],
+          "end_mm": [
+            165.2,
+            66.7
+          ]
+        }
+      ],
+      "arc_uuid": "eb199900-b0f6-4df2-9111-ed04a529e004"
+    }
+  ],
+  "scope": "unlocked F/B power-net degree-two corners; locked sense tails/pads/vias unchanged"
+}

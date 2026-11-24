@@ -16,6 +16,8 @@ The physical phase pairs are:
 
 Each controller is on the back between its two power stages. MOSFETs, inductors and power shunts are on the front. Opposing power-cell placement preserves electrical pin orientation by rotating the bottom-row components 180°. Output capacitance occupies both long edges; input ceramics sit near the MOSFET pairs. The small bias supply and clock/reset logic are on the back. The custom body models are maximum-envelope illustrations, not detailed manufacturer mechanical models. No heatsink, clamp, insulating sheet, busbar or rated terminal hardware is included in the 3D rendering.
 
+The current copper geometry is updated by the [power-pour and fillet revision](../step7/power_copper_revision.md). Its verification supplements this conditional electrical/WCA report.
+
 ## Current paths and sensing
 
 The initial copper proposal uses local switch islands, 3–4 mm power connections, source/drain via banks, two internal PGND planes, an internal input collector and an output collector around the top/bottom/right edges. These are review geometries, not a 326 A ampacity assertion. The PCB needs an independently designed collector/busbar and thermal solution; plain pours are not accepted as the final current path. Copper plating, finished copper thickness, current distribution and joint resistance need fabricator review and extraction.
@@ -81,7 +83,7 @@ KiCad 10.0.3 native results for this saved board:
 | Schematic | 283 electrical components, 5 sheets; zero ERC findings |
 | Physical parity | 892 pad/net checks pass; zero native schematic/PCB parity issues |
 | Functional connectivity | 357 controller/logic pin checks and six series-shunt checks pass |
-| PCB | 287 footprints; 3850 segments/vias; 13 zones; 33 microvias |
+| PCB | 287 footprints; 3716 segments/vias; 46 zones; 33 microvias |
 | Unconnected native DRC items | **0 open**; see `open_routes.csv` |
 | Other native DRC findings | **0**: none |
 | Shorts and copper-clearance findings | 0 shorts; 0 clearance errors |
@@ -89,6 +91,8 @@ KiCad 10.0.3 native results for this saved board:
 
 **Geometric routing checks pass; the layout is ready for engineering review.** Native DRC has no exclusions, findings or open connections. Electrical performance and manufacturing qualification remain held. No fabrication/assembly package is released.
 <!-- ACTUAL_REVIEW_STATUS_END -->
+
+
 
 
 

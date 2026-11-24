@@ -1,0 +1,1164 @@
+{
+  "baseline": "2f24ead",
+  "removed_tracks": [
+    {
+      "uuid": "3b097a9c-7364-42aa-bca9-b2b5cb582a47",
+      "net": "VOUT",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "6009cb48-551f-46a8-bce9-6dfe2ed42e36",
+      "net": "VOUT",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "722154dd-24c8-4638-bfc7-b273978701d8",
+      "net": "VOUT",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "a21925e9-e50b-4935-9d32-d83266ce1a13",
+      "net": "VOUT",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "ac533e2e-a91c-4d23-83d2-dead04bc2814",
+      "net": "VOUT",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "f37c0a30-81a9-49f1-a896-95f59ddac3c2",
+      "net": "VOUT",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "030dbef6-8e00-40f8-a2ac-f2f562cbade2",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "06224b94-aa87-434c-8365-690358dc8625",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "11382f39-60b9-4891-9139-97acd2bd1478",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "13dc0680-7875-4f25-8465-1f8bcb16768a",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "16985a2f-77e3-4390-952b-c33c79d09b05",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "20ef32d2-b9cc-4227-bd38-3be0bdeae572",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "342c0876-ecc9-48bb-99ea-5ce8ea1c1dc0",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "351b21a1-5682-49d6-b976-862b9430304b",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "35992b52-e4f3-4111-b491-8799818336f8",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "3e086d6f-67b2-4cbc-91aa-8b375080ba87",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "423d6c58-6142-4327-a9a3-a7770d4827cf",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "48657b0a-596d-48c7-83f3-30e19846b8ba",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "4a778837-f1cc-42a2-9915-e222bc3c5a15",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "4f9ef569-8621-4ad7-8bd7-f2da3937eef6",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "54120f2c-eea2-4faf-afe7-9727d012fb4a",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "55c4d893-13af-4d69-acf4-8a985dc62092",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "5e14a7f8-a909-4ed9-a82f-9ebb4594cc86",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "6181e9fc-e3a6-4669-b122-a5a1a6e77cfd",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "65b76159-77eb-4212-8535-a707e3a4a9d9",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "662307c6-296d-4738-9e9e-817b803655c9",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "6b68b6ba-95bc-4e2e-986c-87a17892c0ad",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "71b18eb4-1f72-439b-8752-38d3927b9dc6",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "721b7031-bf50-4d94-9bce-45be821c6f36",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "730d3ead-4ec3-4210-a8b9-e45cfa63c30e",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "73c33d1c-a796-4e0a-8242-b2d693613a21",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "7607392b-e13e-4c9e-afa4-3c4716f83af4",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "7da7bb38-7dc2-49ed-a56e-3f1232aca423",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "8218c03c-7e23-434f-b6ee-4e4f6f75967c",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "8944855d-6592-420d-bfad-263e4e3fe20e",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "8a1ba300-e341-40c0-bc9e-60bc1a9524c1",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "8c0137cd-3c6a-4c2c-9ded-ed0750140370",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "8c8a6372-bd9c-49c4-b1fb-c094e4142505",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "8e9b8aba-46e7-44f9-b693-074b150c39f6",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "925d2d15-38f7-48d0-8eec-ffa9f9d0cfce",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "9ff8053f-0d20-4c36-a892-073311653947",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "a118c520-0b1e-4bd1-ac67-ee1c613a1a59",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "a3d80b70-e4a0-47e7-be71-59e9368f9f5b",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "ad224cac-beff-4970-b0b5-2004073dce99",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "b611f271-fcb0-44a3-9511-ec5564f8a257",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "b9a76712-e7e1-4bdb-b505-ceef34ddd15f",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "bf11847a-f323-47b3-8fe1-a1b888d3e527",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "c3fbc919-0967-4981-b596-eea86dde47da",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "c5cb5745-b9f6-454a-a1c6-7fa7b01e9966",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "c899e717-b2a0-41a5-a900-ab1d35159a7d",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "d2059a37-4d54-4781-9c2b-ddb31eb735e2",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "d537d26a-1bbd-4a9d-a753-ec18d809a5ff",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "d6e188fa-60bd-4f84-90d5-fc2f361bd8c4",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "dad389fd-74f8-4188-aa1f-a1909b8f8de2",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "dbf52c1f-6b6e-4be8-864e-4e7cec700aa3",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "ddae030e-ef8a-4bdb-88ac-fccda122d6fc",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "de7440c9-51b2-4edb-a4cf-e3f09fda6e02",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "e27ed930-6b5d-4020-ac62-e10a4ead6bc5",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "ea7d2354-bb3c-4388-b08d-4e2432a57fa5",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "ed7ac5d3-6dde-4691-87be-be66ae992c3e",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "f18df45b-d289-4a8b-b587-29f70378a716",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "f7e35f74-2567-4aa7-a647-63b42c83c457",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "f8e18d44-da13-401e-bf8a-925b79a60843",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "f9004888-5e6b-4128-a37d-79fb6f784d8a",
+      "net": "PGND",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "f96c435e-79ed-455d-9676-2c27907ae36c",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "fb1701c1-5ae4-456c-8cfd-4f1f2f895c62",
+      "net": "PGND",
+      "width_mm": 0.65
+    },
+    {
+      "uuid": "0631de7e-38e6-40df-ac9e-7af5db65c15b",
+      "net": "SW6",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "7a771f6f-ca05-4ad9-bec6-848ef2fef0e5",
+      "net": "SW6",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "f08d1466-3597-4c3a-816d-818dbfc2a75c",
+      "net": "SW6",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "74718da9-72c5-4885-bce6-ed95c1d7bb32",
+      "net": "CS6_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "c5a31c30-0d80-4379-af7d-f018ce763728",
+      "net": "CS6_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "e6b90bfc-df21-4e23-bd0e-a991c3e58d4a",
+      "net": "CS6_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "005d8a57-f9b9-48ff-b0a4-16740a4df680",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "0569df2a-1c36-49d1-8d4a-b28f82b1c522",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "0b7a64d1-92f5-4036-8249-a5ac4b4d6c4c",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "0bf700c6-49c9-4cae-86da-9f43fdbb91d5",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "0ded684a-9a75-468a-af4d-5f563e0ea096",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "0f3850d8-8a6c-497a-8332-5679c958d67b",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "11f18938-f854-477a-87b0-eaa0382bb9c9",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "1847f031-cee1-4253-8484-bb0bea08eda8",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "1a9fb746-a269-49b9-85a3-717509cf3637",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "1b383d0b-aef5-4499-ba76-7a64a822aa29",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "1d14edb3-a393-4469-99b3-f868799d4f17",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "2473bad6-12ec-4bf2-a825-7dba2b7075ff",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "2af70148-bae2-443d-92dd-180b9c33a67b",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "3aa098fc-2b6e-47e7-a38a-f3be56a86360",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "3ce6e167-4d55-4530-8080-55458e5bdf62",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "4873c2de-b35d-477a-94a8-a8b66b4cfc38",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "4ba7c26c-2859-40b6-be1e-5ca6a7fe630e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "542fb2c7-9ab3-4929-99fe-46e3656eb077",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "60ca4c46-1fbe-4d19-b6af-9f82285dcad7",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "63f40ee4-4cc0-4684-b3df-206d121a1a60",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "6efc3b8b-d658-412e-96e0-d286b9a8887a",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "712303d5-d7f4-4df4-ae42-c3241f97d36e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "779068ed-9785-4975-9df0-ffc89b92294e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "78952b15-5334-47c4-b727-5e4784a0c1b6",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "8822c65d-7d07-46cb-a9ee-73880231be5e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "8a458109-03e6-4a71-b481-b653da016cc1",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "9029a605-ae36-4d05-bd90-b9359ec0d891",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "9c5e8d5d-a7f1-452a-b6b4-cfd471313fcb",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "9c8054f2-0b79-468b-9218-713d87311455",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "9d3841a2-7b47-4ca7-895e-2af928d401bc",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "9ec9e4dd-e072-4613-b074-b9a0ad74def6",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "a5009c09-e0d8-4dda-a79f-7a7f3e462d48",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "a5fd28da-59b9-4608-95da-4b702a47d98e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "a8aec96c-a2bb-46ab-8641-d90705df241e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "ac3c4ab6-08f1-4c5d-8999-6627510ccd2a",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "b5da8d77-6841-4f59-ad07-5cb762e7a6fb",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "b7d013db-4efe-42ce-8e7e-e00012a1cbd9",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "bceafdac-be32-47bd-98b9-c2cb9441dc8f",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "c78a6f85-0511-4fd1-a734-86591fa4b2f4",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "c989453a-050e-421a-84f4-841b0219296e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "ccc9bfc9-8d20-456a-9be2-26fc017f4149",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "ddf0a10e-9058-4cd3-b67c-a7536d427394",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "df42c498-48e2-4fa8-b99c-7aa0b2c13ef9",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "e347716c-b159-4f1e-a361-e8b17de35d86",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "e60ea76b-04e6-4a44-ad54-4addc066834e",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "ee4cb91d-b908-4c10-9f37-438e54d5749f",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "f2c16a59-9345-415c-938f-65cb14622cd7",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.8
+    },
+    {
+      "uuid": "fe10fbeb-0990-45d3-a22d-4366e30d9a84",
+      "net": "VIN_PROTECTED",
+      "width_mm": 0.6
+    },
+    {
+      "uuid": "6383c145-3a39-46fc-b1fb-63935c1abf11",
+      "net": "SW2",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "743ab398-717e-4f15-a6d9-ac88d1dacbbe",
+      "net": "SW2",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "a8c21629-1e44-466d-993d-3c44a1b19a08",
+      "net": "SW2",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "03f21238-9407-4cb3-8cb2-96e53a4f8630",
+      "net": "SW5",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "355da874-2683-475f-a848-0975fb980fac",
+      "net": "SW5",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "94daafc8-f188-489d-a768-75cbc151b612",
+      "net": "SW5",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "7780d20a-94e7-429a-99e1-8900ab15bb26",
+      "net": "Net-(RSA6-Pad2)",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "008e8a7f-685c-4394-84e4-597d206f29df",
+      "net": "SW3",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "6d12270a-5881-408b-9b01-77e2f5f1f3a2",
+      "net": "SW3",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "c72c9599-4077-4b1e-8c7b-550035e96dab",
+      "net": "SW3",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "67e01e9a-c90b-4fe5-84e3-373a863cb9e4",
+      "net": "CS4_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "689b3772-8bb2-4d57-95cf-9b2b619ebcab",
+      "net": "CS4_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "7d1b6b48-a05b-47a5-84b7-535843ce8b76",
+      "net": "CS4_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "b32f34ca-c9b5-4d96-92f2-b0f9feede205",
+      "net": "Net-(RSA4-Pad2)",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "6ccd51e9-2594-468b-847b-1bd8c054666f",
+      "net": "SW4",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "6f09e61e-9a42-4488-b3b0-ca7132922454",
+      "net": "SW4",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "f2c56ccb-9e19-4d07-9446-5f2d5a88d889",
+      "net": "SW4",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "3726429b-afd8-48a5-a39c-0f068406c527",
+      "net": "CS2_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "9294e6c9-a318-4f01-9f0a-a499dd065349",
+      "net": "CS2_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "a5341a5f-1206-439d-af82-94bad583a5df",
+      "net": "CS2_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "e1237d3b-e411-4731-bf19-ea42fbb8238f",
+      "net": "SW1",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "ed737e2e-e45d-43d6-bdb9-7c47349d439f",
+      "net": "SW1",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "ffc5aa2b-7ecc-4690-a486-cea2758f8223",
+      "net": "SW1",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "5cdd1d19-9695-46e6-a949-3a94952c956a",
+      "net": "CS3_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "a1bed8fc-a767-4e0c-8a5b-f82f387a24fc",
+      "net": "CS3_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "d4733d98-f144-4852-9a38-21d873024456",
+      "net": "CS3_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "0a67da54-6fe1-4a88-bc57-0755fca440fb",
+      "net": "CS1_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "ac5e6023-b377-4bd0-8980-70d94609509e",
+      "net": "CS1_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "e9bedc96-98d0-4366-ba48-707f0c05741e",
+      "net": "CS1_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "350d3161-c009-4853-81b0-48323150b36d",
+      "net": "Net-(RSA1-Pad2)",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "70b33d67-8743-4001-9444-f6cb9bbb31b6",
+      "net": "Net-(RSA3-Pad2)",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "afc05958-cb97-45ad-86b9-e42d5fbd446f",
+      "net": "Net-(RSA2-Pad2)",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "be1183c0-b55c-4ecf-86a4-b9cb61c6407b",
+      "net": "Net-(RSA5-Pad2)",
+      "width_mm": 4.0
+    },
+    {
+      "uuid": "7f282299-0b78-47dd-b085-f419c2125ff6",
+      "net": "CS5_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "a6f418f7-f4da-4f23-a5c4-5c0a29fb087c",
+      "net": "CS5_KELVIN",
+      "width_mm": 3.0
+    },
+    {
+      "uuid": "c84bb246-350d-4ca5-9c19-5fa8b7de7d04",
+      "net": "CS5_KELVIN",
+      "width_mm": 3.0
+    }
+  ],
+  "created_zones": [
+    {
+      "name": "PWR_R1 protected input collector",
+      "net": "VIN_PROTECTED",
+      "layer": "F.Cu",
+      "radius_mm": 1.5,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 output and input return collector",
+      "net": "PGND",
+      "layer": "B.Cu",
+      "radius_mm": 1.5,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 1 switch plate",
+      "net": "SW1",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 1 inductor to shunt",
+      "net": "CS1_KELVIN",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 1 series shunt bridge",
+      "net": "Net-(RSA1-Pad2)",
+      "layer": "F.Cu",
+      "radius_mm": 0.7,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 1 output collector tab",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 1 low-side A source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 1 low-side B source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 1 input MLCC return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 input bulk 1 plane extension",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 2 switch plate",
+      "net": "SW2",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 2 inductor to shunt",
+      "net": "CS2_KELVIN",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 2 series shunt bridge",
+      "net": "Net-(RSA2-Pad2)",
+      "layer": "F.Cu",
+      "radius_mm": 0.7,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 2 output collector tab",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 2 low-side A source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 2 low-side B source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 2 input MLCC return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 input bulk 2 plane extension",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 3 switch plate",
+      "net": "SW3",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 3 inductor to shunt",
+      "net": "CS3_KELVIN",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 3 series shunt bridge",
+      "net": "Net-(RSA3-Pad2)",
+      "layer": "F.Cu",
+      "radius_mm": 0.7,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 3 output collector tab",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 3 low-side A source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 3 low-side B source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 3 input MLCC return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 input bulk 3 plane extension",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 4 switch plate",
+      "net": "SW4",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 4 inductor to shunt",
+      "net": "CS4_KELVIN",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 4 series shunt bridge",
+      "net": "Net-(RSA4-Pad2)",
+      "layer": "F.Cu",
+      "radius_mm": 0.7,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 4 output collector tab",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 4 low-side A source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 4 low-side B source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 4 input MLCC return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 input bulk 4 plane extension",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 5 switch plate",
+      "net": "SW5",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 5 inductor to shunt",
+      "net": "CS5_KELVIN",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 5 series shunt bridge",
+      "net": "Net-(RSA5-Pad2)",
+      "layer": "F.Cu",
+      "radius_mm": 0.7,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 5 output collector tab",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 5 low-side A source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 5 low-side B source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 5 input MLCC return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 input bulk 5 plane extension",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 6 switch plate",
+      "net": "SW6",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 6 inductor to shunt",
+      "net": "CS6_KELVIN",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 6 series shunt bridge",
+      "net": "Net-(RSA6-Pad2)",
+      "layer": "F.Cu",
+      "radius_mm": 0.7,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 phase 6 output collector tab",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 0.8,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 phase 6 low-side A source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 6 low-side B source return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.5,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 phase 6 input MLCC return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.5
+    },
+    {
+      "name": "PWR_R1 input bulk 6 plane extension",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "radius_mm": 0.6,
+      "minimum_copper_mm": 0.6
+    },
+    {
+      "name": "PWR_R1 upper output collector with shunt tabs",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 1.0,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 lower output collector with shunt tabs",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "radius_mm": 1.0,
+      "minimum_copper_mm": 0.8
+    },
+    {
+      "name": "PWR_R1 input plane with bulk extensions",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "radius_mm": 1.0,
+      "minimum_copper_mm": 0.6
+    }
+  ],
+  "full_pad_connections": true,
+  "floating_islands_removed": true,
+  "corners": "native fillet smoothing; 0.5 to 1.5 mm radii",
+  "native_DRC_required": true,
+  "current_and_thermal_qualification": "OPEN",
+  "native_zones_after_primary_generator": 45
+}

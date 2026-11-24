@@ -8,6 +8,8 @@ The extended 80–190 mF CPL proxy still fails all 64 reserved transient/settlin
 
 The selected stage's earlier conditional half-load estimate is 47.261 W loss / 95.487% efficiency, before a completed bulk-bank/collector/layout loss revision. The 96% target remains open. Passing ERC or geometric DRC cannot establish efficiency, stability or hardware safety.
 
+The latest [power-copper revision](docs/step7/power_copper_revision.md) replaces 156 power-track segments with rounded polygon pours, adds 18 track fillets and removes the audited acute copper tips while preserving the Kelvin boundaries.
+
 ## Current requirements (revision 0.7)
 
 See [docs/requirements.md](docs/requirements.md) for confirmed requirements, proposed acceptance details and open decisions. The machine-readable baseline is [docs/requirements.json](docs/requirements.json).

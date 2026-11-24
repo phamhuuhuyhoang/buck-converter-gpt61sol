@@ -46,9 +46,11 @@ Open `buck_integrated.kicad_pro` in KiCad 10. The five-sheet schematic has 283 e
 
 Current checks: zero ERC findings, 892 physical pad/net checks pass, zero native schematic/PCB parity issues. {routing_sentence} See `drc.json`, `review_checks.json` and `open_routes.csv`. There are no DRC exclusions intended to hide these findings.
 
+- [Copper-pour and fillet revision](../../docs/step7/power_copper_revision.md).
 - [Layout review and conditional worst-case analysis](../../docs/step6/layout_review.md).
 - [Five-sheet schematic PDF](buck_integrated.pdf).
 - [Top copper/placement](layout_top.pdf), [mirrored bottom copper/placement](layout_bottom.pdf), [eight copper layers](layout_copper_layers.pdf).
+- [Top power-copper detail](power_copper_top.pdf).
 - [3D maximum-envelope illustration](placement_3d.png), excluding heatsink, busbars and terminal hardware.
 - [Review BOM](review_bom.csv): per-reference footprint and sourcing gaps; zero qualified independent-manufacturer pairs. Not a procurement BOM.
 - [Package audit](package_audit.csv): source drawings, custom-pattern deviations and open checks.

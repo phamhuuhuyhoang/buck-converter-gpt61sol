@@ -42,3 +42,7 @@ Main bulk/input isolation/clamps, autonomous fault shutdown/watchdog, terminals,
 Compensation still fails the conditional CPL settling screen. Gate-bias margin, VIN/VCCX sequencing, input isolation/clamping and autonomous faults, current collectors, natural-convection cooling, density, hot limits and manufacturer alternates remain unresolved. There are no released Gerbers, drills, procurement BOM or assembler placement files. Do not energize this draft.
 
 The November 24, 2026 native routing review has zero DRC findings, open connections and schematic/PCB parity issues, without exclusions. This closes the geometric connectivity review only; all electrical, sourcing and manufacturing release holds above remain.
+
+## Rounded power-copper revision
+
+The November 24 power-pour revision has 46 solid, filleted zones, 18 rounded track corners and four additional 0.30 mm stitching drills. Native DRC and the filled-copper/Kelvin checks pass. Solid pad connections, via plating/current sharing, copper current capacity, parasitics and assembly heating still require qualification; the electrical and manufacturing release holds remain unchanged. See `docs/step7/power_copper_revision.md`.
