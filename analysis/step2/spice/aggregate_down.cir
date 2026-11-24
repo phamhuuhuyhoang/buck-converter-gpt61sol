@@ -1,0 +1,34 @@
+Aggregate current-loop CPL cross-check (down); NOT a switching power-stage model
+* Signal voltages cur/int/cmd represent amperes, pcmd represents watts.
+* UNVERIFIED DECK: connector could not access repository; local simulator failed.
+* No input source, switching ripple, parasitics, current sharing or vendor macro-model.
+.param KP=2500 KI=30Meg RATIO=10.416666666667
+Vref ref 0 6.25
+Vpower pcmd 0 PWL(0 1800 200u 1800 273.142857142857u 200 1m 200)
+Berror err 0 V=V(ref)-V(out)
+Rlead err filt 1
+Clead filt 0 7.639437268411u IC=0
+Blead lead 0 V={RATIO*V(err)+(1-RATIO)*V(filt)}
+Bint 0 int I={if(V(fcmd)>420,min(0,KI*V(lead)),if(V(fcmd)<0,max(0,KI*V(lead)),KI*V(lead)))}
+Cint int 0 1 IC=288.0
+Rleak int 0 1T
+Braw rcmd 0 V={V(int)+KP*V(lead)}
+Rcomp rcmd fcmd 1
+Ccomp fcmd 0 63.66197723676u IC=288.0
+Bcmd cmd 0 V={limit(V(fcmd),0,420)}
+Rlag cmd lag 1
+Clag lag 0 2u IC=288.0
+Rinner lag cur 1
+Cinner cur 0 6.366197723676u IC=288.0
+Bstage 0 out I=V(cur)
+Resr out cap 250u
+Cout cap 0 100m IC=6.25
+Bload out 0 I=V(pcmd)/V(out)
+.ic V(out)=6.25 V(cap)=6.25 V(cur)=288.0 V(lag)=288.0 V(int)=288.0 V(filt)=0 V(fcmd)=288.0
+.options plotwinsize=0 reltol=1e-7 abstol=1n vntol=1n
+.save V(out) V(cur) V(pcmd) V(int) V(cmd)
+.tran 0 1m 0 100n uic
+.meas tran vmin MIN V(out) FROM 200u TO 1m
+.meas tran vmax MAX V(out) FROM 200u TO 1m
+.meas tran vend FIND V(out) AT=1m
+.end

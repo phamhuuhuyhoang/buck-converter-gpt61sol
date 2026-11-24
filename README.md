@@ -18,6 +18,10 @@ See [docs/requirements.md](docs/requirements.md) for confirmed requirements, pro
 - Every component must have two independent manufacturers (user selected). Distributor aliases do not qualify.
 - Git tracks requirements, calculation iterations, and results.
 
+## First optimization and control study
+
+See [power-stage optimization](docs/power_stage_optimization.md) and [control modeling / conditional worst-case analysis](docs/control_modeling.md). The sweep retains 3,600 candidates; no conservative efficiency case passes all four targets. The bounded aggregate CPL model has 729 stable linear corners and 128 transient voltage passes, but 11 settling failures with the existing ±1.2% static-error allocation (maximum about 126 µs). A tighter ±1.0% allocation passes a separate sensitivity study and remains a component qualification target. Actual controller, input-bus, hot protection and thermal verification remain open.
+
 ## Read first
 
 1. `docs/design_review.md`: design plan, calculations, worst cases and gate decision.
@@ -32,4 +36,4 @@ Run `python3 analysis/calculate.py` from this directory. Standard-library Python
 
 G0 requirements -> G1 analytic feasibility -> G2 manufacturer-specific electrical design and dual-source qualification -> G3 compensation/transistor/thermal verification -> G4 schematic ERC and independent review -> G5 PCB routing and DRC -> G6 prototype qualification -> G7 fabrication/assembly release.
 
-Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; the historical current-ramp envelopes fit the voltage-error allocation, but do not establish constant-power-load stability or 100 us settling. CPL transient compliance is not evaluated. Thermal performance and two manufacturer implementations remain unresolved. User explicitly required design confidence before component placement; consequently electrical placement is held.
+Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; the historical current-ramp envelopes fit the voltage-error allocation, but do not establish constant-power-load stability or 100 us settling. CPL compliance is not established: the aggregate-model study identifies corner settling failures; controller-specific verification remains open. Thermal performance and two manufacturer implementations remain unresolved. User explicitly required design confidence before component placement; consequently electrical placement is held.

@@ -1,0 +1,4 @@
+# Versions used for this study (Python 3.14). optimize.py uses only the standard library.
+numpy==2.5.2
+scipy==1.18.1
+matplotlib==3.11.1

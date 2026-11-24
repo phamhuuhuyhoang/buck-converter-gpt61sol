@@ -1,0 +1,21 @@
+{
+  "phases": 8,
+  "fs": 300000.0,
+  "L": 1.3e-06,
+  "C": 0.1,
+  "esr": 0.00025,
+  "vin": 22.5,
+  "vref": 6.25,
+  "inner_Hz": 25000.0,
+  "lag_s": 2e-06,
+  "Kp": 2500.0,
+  "Ki": 30000000.0,
+  "feedback_lead_zero_Hz": 2000.0,
+  "compensator_pole_Hz": 2500.0,
+  "feedback_lead_pole_ratio": 10.416666666666668,
+  "current_limit": 420.0,
+  "phase_R": 0.004,
+  "load_mode": "ideal_cpl",
+  "load_tracking_tau_s": 2.5e-07,
+  "reserve_V": 0.015
+}

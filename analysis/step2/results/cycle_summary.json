@@ -1,0 +1,32 @@
+[
+  {
+    "mode": "ideal_cpl",
+    "duration_s": 2.002,
+    "solver": "Radau",
+    "ramp_starts_s": [
+      0.0002,
+      1.0002,
+      2.0002
+    ],
+    "min_V": 6.191433831291214,
+    "max_V": 6.307956484004087,
+    "final_V": 6.249999999669687,
+    "Radau_RK45_max_V_difference": 6.755074899444935e-08,
+    "function_evaluations": 658153
+  },
+  {
+    "mode": "slew_limited_cpl",
+    "duration_s": 2.002,
+    "solver": "Radau",
+    "ramp_starts_s": [
+      0.0002,
+      1.0002,
+      2.0002
+    ],
+    "min_V": 6.191714047407661,
+    "max_V": 6.307760237407222,
+    "final_V": 6.249999999667509,
+    "Radau_RK45_max_V_difference": 5.120713480799566e-06,
+    "function_evaluations": 351759
+  }
+]

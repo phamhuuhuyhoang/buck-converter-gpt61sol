@@ -4,6 +4,10 @@
 
 Current requirements and unresolved interfaces are in [requirements.md](requirements.md). User clarification: ±2% applies to steady state only; the specified load ramps use an absolute ±3% band measured at board terminals. The source is a shared DC bus powered by a 3 kW / 150 A-limited bench supply through 12 in of cable, 2 kW is continuous at 40°C, and assembly shape is free to optimize. The load is now specified as constant power (200–1800 W), ramps every second, with settling to ±2% within 100 us after the ramp ends. The current-ramp calculations below are historical surrogate results and do not establish CPL stability or settling compliance. See load_transient_profile.md. The circuit assumptions below remain unverified.
 
+## Current first-pass optimization and control results
+
+The component-anchored sweep and aggregate CPL model are now documented in [power-stage optimization](power_stage_optimization.md) and [control modeling](control_modeling.md). These supersede the historical surrogate calculations below for current design decisions. No conservative loss case passes every efficiency target. With bounded compensator bandwidth, the 100 mF aggregate model passes all 128 transient-voltage cases but fails settling in 11 cases; the slowest is about 126 µs. A separate tighter-accuracy sensitivity is promising but unqualified. Actual controller and SPICE cross-checks remain incomplete. Placement stays HOLD.
+
 ## 1. Engineering decision
 
 An interleaved, non-isolated synchronous buck is an appropriate architecture. An eight-phase, nominal 300 kHz/phase, 1.0 uH/phase power stage is the initial study. It is NOT yet a confirmed solution. All eight phases must be available during either load-slew direction. The initial loss envelope misses three of the four selected efficiency targets; a revised component-performance envelope still misses the light-load and half-load targets. Neither iteration is approved for electrical placement.
