@@ -17,5 +17,7 @@
     "conditional_efficiency_all_targets": false,
     "full_sink_stack_fits_density": false
   },
-  "limitations": "No executed KiCad checks or usable vendor-controller simulation in this iteration; no SPICE waveform inferred from analytic calculations."
+  "limitations": "Reconnected vendor-controller diagnostics and KiCad architecture parse/export checks completed; these are not full-stage, actual-FET, complete-corner, thermal or electrical ERC/DRC qualification. Node module functions executed, not the standalone CLI filesystem entry points.",
+  "restored_node_module_import": "Node REPL successfully imported both ESM modules after guarding absent process global; regenerated loss and budget objects match committed JSON exactly",
+  "current_reconnection_report": "docs/step3/reconnected_validation.md"
 }

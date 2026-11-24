@@ -18,16 +18,15 @@ See [docs/requirements.md](docs/requirements.md) for confirmed requirements, pro
 - Every component must have two independent manufacturers (user selected). Distributor aliases do not qualify.
 - Git tracks requirements, calculation iterations, and results.
 
-## Current iteration3: requested steps1–5
+## Current iteration3: restored execution and controller diagnostics
 
-See [iteration3 review](docs/step3/design_iteration.md), [preliminary worst-case circuit analysis](docs/step3/worst_case_analysis.md) and [calculation scripts/results](analysis/step3/README.md).
+See [reconnected validation](docs/step3/reconnected_validation.md), [design review](docs/step3/design_iteration.md) and [worst-case analysis](docs/step3/worst_case_analysis.md).
 
-- Expanded screen:4608 magnetic-screened survivors; no all-target conservative efficiency pass. Best-ranked half-load efficiency95.54%; full-load loss116.75W. Frequency, current limit and dual-manufacturer implementation remain blockers.
-- Provisional hot accuracy approximately±1.50%, so the±1% settling allocation is not closed.
-- New vendor-controller diagnostic:60s timeout, then transport loss during rerun. No usable new controller result.
-- Input network:7 unstable cases among81 hypothetical RLC/CPL corners; a parallelRC damper proposal needs full verification.
-- Thermal/density:the proposed opposite-side heatsink stack fails the old200×140mm envelope; natural-convection compliance remains unproven.
-- KiCad electrical placement remains held. The Mac disconnected during this iteration; scripts, reports and reconstructed diagnostic deck were preserved directly through GitHub. Reconcile uncommitted local step3 files after reconnecting.
+The Mac connection is restored. Six LTspice runs completed: startup smoke, nominal ideal-CPL up/down, a combined stress point, and nominal slew-limited up/down. Nominal slew-limited diagnostics settle in about90.3/92.9us with an additional1.5% static reserve; the ideal-CPL stress point takes145.5us. These are two-phase ideal-switch diagnostics with provisional values, not full2kW or all-corner qualification. The prior60s controller timeout was too short; the original deck completes in63.2s with a300s limit.
+
+KiCad10.0.3 exported new [revision0.3 native review files and PDFs](kicad/iteration3_review/README.md). They preserve the older open files and contain architecture annotations only. Placement remains held: all-target conservative efficiency, actual manufacturer variants, complete control/protection corners, source energy/damping, natural-convection fit and the qualified dual-manufacturer BOM remain open.
+
+Expanded loss-screen results remain4608 survivors and zero all-target conservative passes; best-ranked half-load efficiency95.54% and full-load loss116.75W. The provisional hot DC accuracy budget remains approximately1.50%. See the reports for the different component values and scopes of the loss/protection/control proposals.
 
 ## First optimization and control study
 

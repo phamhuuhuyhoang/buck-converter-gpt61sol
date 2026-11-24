@@ -1,0 +1,12 @@
+{
+  "preserved_original_local_step3": "/Users/hoangpham/Documents/KiCad/scratch/recovery_snapshots/step3_20261123_172736",
+  "identical_pre_merge_tree": "b3e655d7e4636db9c7108a906d352cdb08c88b80",
+  "github_checkpoint": "1e79bce59b7771be78b6473a33b185ae890070c6",
+  "restored_sources": [
+    "reoptimize.py",
+    "build_controller_probe.py"
+  ],
+  "original_probe_body_matches_checkpoint_except_comments": true,
+  "validated_checkpoint_probe_sha256": "f6ebbb301fe69f7466466b9bcbed36b9c7c0b21a00d4cc947f6221d608389f48",
+  "reconciliation_status": "Local working tree includes remote checkpoint via non-forced merges; local Python sources retained; unrelated KiCad autosaves untouched"
+}

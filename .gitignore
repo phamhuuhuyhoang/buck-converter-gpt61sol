@@ -10,3 +10,12 @@ analysis/step2/spice/.ltspice-mcp/
 analysis/step2/spice/**/.ltspice-mcp/
 analysis/step2/spice/*.db
 analysis/step2/spice/*.net
+
+# Regenerable step3 simulator internals and full CSV exports.
+analysis/step3/spice/**/.ltspice-mcp/
+analysis/step3/spice/.ltspice-mcp/
+analysis/step3/spice/*.raw
+analysis/step3/spice/*.log
+analysis/step3/spice/*.db
+analysis/step3/results/waveforms/
+analysis/step3/results/loss_sweep.csv

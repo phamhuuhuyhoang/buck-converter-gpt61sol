@@ -1,0 +1,581 @@
+{
+  "startup": {
+    "job_id": "sim_1795483681_a013544c",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 6.423904,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483681_a013544c.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483681_a013544c.log",
+    "signals": [
+      "time",
+      "V(bg1)",
+      "V(fb)",
+      "V(ith)",
+      "V(out)",
+      "V(ss)",
+      "V(sw1)",
+      "V(tg1)",
+      "V(vin)",
+      "I(L1)",
+      "I(L2)",
+      "L1:flux",
+      "L2:flux"
+    ],
+    "warnings": [],
+    "observations": [],
+    "measurements": {
+      "vend": {
+        "values": [
+          0.320269495249
+        ],
+        "at": 0.0001
+      },
+      "ss_end": {
+        "values": [
+          0.043318066746
+        ],
+        "at": 0.0001
+      },
+      "imax": {
+        "values": [
+          59.710269928
+        ],
+        "range_from": 0,
+        "range_to": 0.0001
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 9.999999999999999e-05
+    },
+    "point_count": 25122
+  },
+  "up": {
+    "job_id": "sim_1795483709_3444b8ce",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 63.17239,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483709_3444b8ce.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483709_3444b8ce.log",
+    "signals": [
+      "time",
+      "V(bg1)",
+      "V(fb)",
+      "V(ith)",
+      "V(out)",
+      "V(ss)",
+      "V(sw1)",
+      "V(tg1)",
+      "V(vin)",
+      "I(L1)",
+      "I(L2)",
+      "L1:flux",
+      "L2:flux"
+    ],
+    "warnings": [],
+    "observations": [
+      {
+        "code": "value_scan_skipped",
+        "kind": "coverage",
+        "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+        "evidence": {
+          "point_count": 2253084
+        }
+      }
+    ],
+    "measurements": {
+      "vpre": {
+        "values": [
+          6.25063100099
+        ],
+        "range_from": 0.0038,
+        "range_to": 0.00399
+      },
+      "vmin": {
+        "values": [
+          6.1966137886
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vmax": {
+        "values": [
+          6.25598192215
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vfinal": {
+        "values": [
+          6.25007117524
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i1": {
+        "values": [
+          36.0119677443
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i2": {
+        "values": [
+          35.9873422726
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.006
+    },
+    "point_count": 2253084
+  },
+  "down": {
+    "job_id": "sim_1795483869_f4c9e759",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 63.991756,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483869_f4c9e759.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483869_f4c9e759.log",
+    "signals": [
+      "time",
+      "V(bg1)",
+      "V(fb)",
+      "V(ith)",
+      "V(out)",
+      "V(ss)",
+      "V(sw1)",
+      "V(tg1)",
+      "V(vin)",
+      "I(L1)",
+      "I(L2)",
+      "L1:flux",
+      "L2:flux"
+    ],
+    "warnings": [],
+    "observations": [
+      {
+        "code": "value_scan_skipped",
+        "kind": "coverage",
+        "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+        "evidence": {
+          "point_count": 2247626
+        }
+      }
+    ],
+    "measurements": {
+      "vpre": {
+        "values": [
+          6.2500676815
+        ],
+        "range_from": 0.0038,
+        "range_to": 0.00399
+      },
+      "vmin": {
+        "values": [
+          6.24486970901
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vmax": {
+        "values": [
+          6.30348110199
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vfinal": {
+        "values": [
+          6.25063099174
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i1": {
+        "values": [
+          3.99923401884
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i2": {
+        "values": [
+          4.00002331063
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.006
+    },
+    "point_count": 2247626
+  },
+  "up_stress": {
+    "job_id": "sim_1795483959_f9b4811e",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 59.346413,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483959_f9b4811e.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795483959_f9b4811e.log",
+    "signals": [
+      "time",
+      "V(bg1)",
+      "V(fb)",
+      "V(ith)",
+      "V(out)",
+      "V(ss)",
+      "V(sw1)",
+      "V(tg1)",
+      "V(vin)",
+      "I(L1)",
+      "I(L2)",
+      "L1:flux",
+      "L2:flux"
+    ],
+    "warnings": [],
+    "observations": [
+      {
+        "code": "value_scan_skipped",
+        "kind": "coverage",
+        "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+        "evidence": {
+          "point_count": 2029353
+        }
+      }
+    ],
+    "measurements": {
+      "vpre": {
+        "values": [
+          6.25053527779
+        ],
+        "range_from": 0.0038,
+        "range_to": 0.00399
+      },
+      "vmin": {
+        "values": [
+          6.17545366287
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vmax": {
+        "values": [
+          6.27152824402
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vfinal": {
+        "values": [
+          6.24994962574
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i1": {
+        "values": [
+          35.9935830805
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i2": {
+        "values": [
+          36.0073358203
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.006
+    },
+    "point_count": 2029353
+  },
+  "up_scans": [
+    {
+      "signal": "V(out)",
+      "analysis_type": "transient",
+      "min": -6.671558594462113e-07,
+      "max": 6.3437042236328125,
+      "mean": 5.586270318752202,
+      "rms": 5.795149858711081,
+      "std": 1.5418643944093244,
+      "abs_mean": 5.586270319189385,
+      "peak_to_peak": 6.343704890788672,
+      "point_count": 2253084,
+      "t_start_used": 0,
+      "t_end_used": 0.006,
+      "duration": 0.006
+    },
+    {
+      "signal": "I(L1)",
+      "analysis_type": "transient",
+      "min": -9.207589149475098,
+      "max": 74.8584976196289,
+      "mean": 27.076875761094698,
+      "rms": 36.38804683058805,
+      "std": 24.309108399184687,
+      "abs_mean": 27.389633396864962,
+      "peak_to_peak": 84.066086769104,
+      "point_count": 2253084,
+      "t_start_used": 0,
+      "t_end_used": 0.006,
+      "duration": 0.006
+    },
+    {
+      "signal": "I(L2)",
+      "analysis_type": "transient",
+      "min": -9.206868171691895,
+      "max": 74.87349700927734,
+      "mean": 27.07160408226661,
+      "rms": 36.381593704495025,
+      "std": 24.305320670420247,
+      "abs_mean": 27.383935781650603,
+      "peak_to_peak": 84.08036518096924,
+      "point_count": 2253084,
+      "t_start_used": 0,
+      "t_end_used": 0.006,
+      "duration": 0.006
+    }
+  ],
+  "up_slew": {
+    "job_id": "sim_1795484054_e0b51c8d",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 68.541093,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795484054_e0b51c8d.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795484054_e0b51c8d.log",
+    "signals": [
+      "time",
+      "V(bg1)",
+      "V(fb)",
+      "V(ith)",
+      "V(loadstate)",
+      "V(out)",
+      "V(ss)",
+      "V(sw1)",
+      "V(tg1)",
+      "V(vin)",
+      "I(Bload)",
+      "I(L1)",
+      "I(L2)",
+      "L1:flux",
+      "L2:flux"
+    ],
+    "warnings": [],
+    "observations": [
+      {
+        "code": "value_scan_skipped",
+        "kind": "coverage",
+        "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+        "evidence": {
+          "point_count": 2255626
+        }
+      }
+    ],
+    "measurements": {
+      "vpre": {
+        "values": [
+          6.25063159395
+        ],
+        "range_from": 0.0038,
+        "range_to": 0.00399
+      },
+      "vmin": {
+        "values": [
+          6.19689464569
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vmax": {
+        "values": [
+          6.25596952438
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vfinal": {
+        "values": [
+          6.25007040455
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i1": {
+        "values": [
+          36.0108568771
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i2": {
+        "values": [
+          35.9880365617
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.006
+    },
+    "point_count": 2255626
+  },
+  "down_slew": {
+    "job_id": "sim_1795484165_0fd221dd",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 67.710556,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795484165_0fd221dd.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795484165_0fd221dd.log",
+    "signals": [
+      "time",
+      "V(bg1)",
+      "V(fb)",
+      "V(ith)",
+      "V(loadstate)",
+      "V(out)",
+      "V(ss)",
+      "V(sw1)",
+      "V(tg1)",
+      "V(vin)",
+      "I(Bload)",
+      "I(L1)",
+      "I(L2)",
+      "L1:flux",
+      "L2:flux"
+    ],
+    "warnings": [],
+    "observations": [
+      {
+        "code": "value_scan_skipped",
+        "kind": "coverage",
+        "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+        "evidence": {
+          "point_count": 2249951
+        }
+      }
+    ],
+    "measurements": {
+      "vpre": {
+        "values": [
+          6.25007082795
+        ],
+        "range_from": 0.0038,
+        "range_to": 0.00399
+      },
+      "vmin": {
+        "values": [
+          6.24486541748
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vmax": {
+        "values": [
+          6.30349874496
+        ],
+        "range_from": 0.004,
+        "range_to": 0.005
+      },
+      "vfinal": {
+        "values": [
+          6.25063120757
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i1": {
+        "values": [
+          3.99853108827
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      },
+      "i2": {
+        "values": [
+          4.00063449828
+        ],
+        "range_from": 0.0055,
+        "range_to": 0.006
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.006
+    },
+    "point_count": 2249951
+  },
+  "measured_switch_timing": {
+    "period": 3.333266004714421e-06,
+    "frequency": 300006.05969809945,
+    "jitter_rms": 3.8639969187525846e-09,
+    "duty_cycle_pct": 28.2661647400684,
+    "pulse_width_high": 9.421852676582748e-07,
+    "pulse_width_low": 2.3910807370561458e-06,
+    "num_rising_edges": 60,
+    "num_falling_edges": 60,
+    "num_periods_measured": 59,
+    "threshold_used": 11.25,
+    "warnings": [],
+    "signal": "V(sw1)"
+  },
+  "plot_slew": {
+    "path": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step3/plots/sim_1795484054_e0b51c8d_transient_run0_20261123T173827_033175.html",
+    "analysis_type": "transient",
+    "signals": [
+      "V(out)",
+      "I(Bload)"
+    ],
+    "n_steps": 1,
+    "steps_plotted": 1,
+    "panels": 1,
+    "series_count": 2,
+    "points_per_series": [
+      10000,
+      10000
+    ],
+    "max_points": 10000,
+    "downsampled": true,
+    "window_used": [
+      0.003800001066286,
+      0.004999999999500001
+    ],
+    "delivery": "ui",
+    "opened": false,
+    "opener": null,
+    "observations": [
+      {
+        "code": "plot_written",
+        "kind": "coverage",
+        "detail": "Wrote an interactive transient plot: 1 panel(s), 2 series (1 of 1 step(s))."
+      },
+      {
+        "code": "downsampled",
+        "kind": "coverage",
+        "detail": "At least one series exceeded 10000 points and was reduced by min/max-preserving decimation (spikes preserved; sub-bucket detail not shown). Pass a larger max_points or narrow [t_start, t_end] for more."
+      },
+      {
+        "code": "widget_delivered",
+        "kind": "coverage",
+        "detail": "Client advertises MCP Apps (ui://) support; the chart spec rides in this result's _meta for the host to render in-chat (not shown to the model; local open skipped). The full-fidelity HTML was still written to the returned path."
+      }
+    ]
+  }
+}

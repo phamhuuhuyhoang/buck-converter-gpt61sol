@@ -1,0 +1,12 @@
+{
+  "analysis/step3/spice/ltc3855_up_slew.cir": "ada0520aa9b23d47154d8cd1cefaaa684078df772bdf79631b4b2d7701baccf0",
+  "analysis/step3/spice/ltc3855_up_stress.cir": "2fc563e33e887c3eb8d896858fb53fc075766d468e207a4b9bae1150088905f4",
+  "analysis/step3/spice/ltc3855_startup_100us.cir": "421aa9100a8c5e0433e3fb4a1ff95b7783ca444c07ee8285a1f7fc177039cd00",
+  "analysis/step3/spice/ltc3855_down.cir": "f7606175debeb753dc207eca46fabff3b08ce3e193b8ff6a615f8c5d3abf540b",
+  "analysis/step3/spice/ltc3855_probe.cir": "f6ebbb301fe69f7466466b9bcbed36b9c7c0b21a00d4cc947f6221d608389f48",
+  "analysis/step3/spice/ltc3855_down_slew.cir": "dbbdad2c6250df99bf04b5d0cfd6e380aec23a40f397000379c367ad8ceac98f",
+  "analysis/step3/results/controller_run_status.json": "6420a6425a9411a911a727f756b86002fa57953da56aec0f894a5ddda7d93442",
+  "analysis/step3/results/controller_transient_metrics.json": "2c6f9ab3b23387c663ddd6eeedcccf5d4e667944fe92546840674aea14d52873",
+  "analysis/step3/results/controller_reconnected_runs.json": "f3fb6b775f52b04bbb088bfb776278b9ffafe8672f679170c029cc75fb07eb43",
+  "analysis/step3/results/controller_model_provenance.json": "6061443d4dd583d69675727d27c449c0d1f4b5dbbe17ee0360b9ceee334d1ea3"
+}

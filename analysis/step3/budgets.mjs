@@ -42,7 +42,7 @@ function calculateBudgets() {
  };
 }
 export { calculateBudgets };
-if (process.argv[1] && import.meta.url === (await import('node:url')).pathToFileURL(process.argv[1]).href) {
+if (typeof process !== "undefined" && process.argv[1] && import.meta.url === (await import('node:url')).pathToFileURL(process.argv[1]).href) {
  const fs=await import('node:fs/promises');const url=await import('node:url'); const path=await import('node:path');
  const root=path.dirname(url.fileURLToPath(import.meta.url)); await fs.mkdir(path.join(root,'results'),{recursive:true});
  await fs.writeFile(path.join(root,'results/worst_case_budgets.json'),JSON.stringify(calculateBudgets(),null,2)+'\n');

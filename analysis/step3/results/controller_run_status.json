@@ -10,9 +10,10 @@
   "rerun": {
     "timeout_requested_s": 300,
     "status": "transport_closed_environment_unavailable",
-    "usable_measurements": false
+    "usable_measurements": false,
+    "superseded_by": "sim_1795483709_3444b8ce"
   },
-  "saved_deck": "Reconstructed equivalent text from observed deck after disconnect, not byte-hash matched to unavailable Mac. Compensation15k/4.7n/100p is provisional.",
+  "saved_deck": "Revalidated; electrical statements match preserved local original excluding comments",
   "model": "Installed official LTspice LTC3855.sub, encrypted, not redistributed. Macro hash was written locally but unavailable after disconnect; no hash invented.",
   "open_checks": [
     "settling and phase margin",
@@ -22,5 +23,7 @@
     "individual gate-drive loading",
     "switching parasitics and VDS envelope",
     "restart/startup CPL behavior"
-  ]
+  ],
+  "current_status": "Connection restored; startup smoke plus five6ms controller diagnostics completed; see controller_reconnected_runs.json and controller_transient_metrics.json",
+  "original_timeout_diagnosis": "Corrected original deck completed in63.17239s with300s limit;60s limit was insufficient on this machine"
 }

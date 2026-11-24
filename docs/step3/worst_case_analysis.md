@@ -1,6 +1,6 @@
 # Preliminary worst-case circuit analysis — iteration3
 
-**Conditional engineering screen; no hardware qualification.** Numeric outputs and assumptions are in analysis/step3/results/worst_case_budgets.json and inputs.json. These calculations augment, rather than replace, the aggregate-control corner analysis in docs/control_modeling.md.
+**Conditional engineering screen; no hardware qualification.** Follow-up vendor-controller results and updated native KiCad review artifacts are in [reconnected validation](reconnected_validation.md); they do not supersede the unclosed component/thermal/fault bounds below. Numeric outputs and assumptions are in analysis/step3/results/worst_case_budgets.json and inputs.json. These calculations augment, rather than replace, the aggregate-control corner analysis in docs/control_modeling.md.
 
 ## Scope and parameter hierarchy
 

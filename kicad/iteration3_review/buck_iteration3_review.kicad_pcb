@@ -1,0 +1,753 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(4 "In1.Cu" signal)
+		(6 "In2.Cu" signal)
+		(8 "In3.Cu" signal)
+		(10 "In4.Cu" signal)
+		(12 "In5.Cu" signal)
+		(14 "In6.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(gr_line
+		(start 35 48)
+		(end 62 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6bba1219-23be-4e6c-baaf-7b6bf834bb9b")
+	)
+	(gr_line
+		(start 35 146)
+		(end 35 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "62bcbfbe-0de1-4426-8308-09ce73b26f3c")
+	)
+	(gr_line
+		(start 62 48)
+		(end 62 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "961d41c4-9ec0-4f9a-b135-3c8ebc926c17")
+	)
+	(gr_line
+		(start 62 146)
+		(end 35 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "41cbfd64-1a71-4cc6-ac3d-40f5ec949141")
+	)
+	(gr_line
+		(start 68 48)
+		(end 102 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "c78e3842-842d-4328-ab7d-cff96cf99505")
+	)
+	(gr_line
+		(start 68 70)
+		(end 68 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "f0041dab-5919-4589-9061-19b38d87480c")
+	)
+	(gr_line
+		(start 68 73)
+		(end 102 73)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "b63964cf-85d6-46dc-8b2d-683a33c6dd73")
+	)
+	(gr_line
+		(start 68 95)
+		(end 68 73)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "f5bbd204-23b1-418f-b459-3a1b96c372c6")
+	)
+	(gr_line
+		(start 68 98)
+		(end 102 98)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "047bf035-0599-4783-a369-2874f49159bb")
+	)
+	(gr_line
+		(start 68 120)
+		(end 68 98)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "54ff5c28-a2d3-48ce-b2a3-4e3b07220ddb")
+	)
+	(gr_line
+		(start 68 123)
+		(end 102 123)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "0f6779b1-b3c1-4a57-9fa2-e34163d0734d")
+	)
+	(gr_line
+		(start 68 146)
+		(end 68 123)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e617bf75-fd3b-4fc7-aa30-ec4945c37d13")
+	)
+	(gr_line
+		(start 102 48)
+		(end 102 70)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "0e8383f1-4a40-4cec-a030-f2dc7c49fea4")
+	)
+	(gr_line
+		(start 102 70)
+		(end 68 70)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "22e675cd-683b-4cfb-9081-051e92064203")
+	)
+	(gr_line
+		(start 102 73)
+		(end 102 95)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "63f63883-1918-491b-9877-46c5fd798c4f")
+	)
+	(gr_line
+		(start 102 95)
+		(end 68 95)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "49d33df4-4085-4f15-8ee7-5ad04d38c133")
+	)
+	(gr_line
+		(start 102 98)
+		(end 102 120)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "0aedcb90-11f0-4dd8-b626-484a5b1fc7fb")
+	)
+	(gr_line
+		(start 102 120)
+		(end 68 120)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "d9e5855f-c1b8-4285-83d3-566cd56a25f7")
+	)
+	(gr_line
+		(start 102 123)
+		(end 102 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "8c1158d6-035f-433b-8048-6964dd14c285")
+	)
+	(gr_line
+		(start 102 146)
+		(end 68 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "1e75a7ff-b10b-4e0a-837f-c236bb81e431")
+	)
+	(gr_line
+		(start 108 48)
+		(end 142 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "62085385-d08f-43cf-8493-b17247fd5d10")
+	)
+	(gr_line
+		(start 108 70)
+		(end 108 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "11a5ccb4-920a-4d4a-aa14-47f8dbf890ce")
+	)
+	(gr_line
+		(start 108 73)
+		(end 142 73)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5089be99-6e0c-4250-afbf-9db6bdf7c266")
+	)
+	(gr_line
+		(start 108 95)
+		(end 108 73)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "7eec512d-f9b4-45c9-b8f0-66d138c6602e")
+	)
+	(gr_line
+		(start 108 98)
+		(end 142 98)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e586f1f3-b8ef-4f65-9b60-d5bc6f6ed783")
+	)
+	(gr_line
+		(start 108 120)
+		(end 108 98)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "014fb163-b7e4-44b9-8ac5-6e596ff7ae4b")
+	)
+	(gr_line
+		(start 108 123)
+		(end 142 123)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "de879e54-03f0-44c5-8eb8-fb1be88bd39c")
+	)
+	(gr_line
+		(start 108 146)
+		(end 108 123)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "dafb6c8b-6da0-4afa-8d96-9bf2688401a1")
+	)
+	(gr_line
+		(start 142 48)
+		(end 142 70)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "030a28aa-ee6d-4ec8-866d-51df8e10d0e8")
+	)
+	(gr_line
+		(start 142 70)
+		(end 108 70)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "68a47dc2-3427-4cfb-b39f-1de320e60138")
+	)
+	(gr_line
+		(start 142 73)
+		(end 142 95)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "249b70fa-576f-4582-b134-000d7d92abd1")
+	)
+	(gr_line
+		(start 142 95)
+		(end 108 95)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "a23d2faa-d50f-4b56-b4d9-c9f6480a1e0d")
+	)
+	(gr_line
+		(start 142 98)
+		(end 142 120)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "2b030c54-0926-4762-ba76-69b2be0df813")
+	)
+	(gr_line
+		(start 142 120)
+		(end 108 120)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "27c6c3ba-d46c-4968-8241-c80a87066ee3")
+	)
+	(gr_line
+		(start 142 123)
+		(end 142 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "18ad663b-c6fd-4d8f-95ba-f60a7ecb931a")
+	)
+	(gr_line
+		(start 142 146)
+		(end 108 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5d04fec7-f8d7-4ff3-a022-c24219812050")
+	)
+	(gr_line
+		(start 148 48)
+		(end 181 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e4d13372-5ac7-4a25-a030-e275d45610f5")
+	)
+	(gr_line
+		(start 148 146)
+		(end 148 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "9c5d9359-e2fd-4541-90a0-f836aedb5077")
+	)
+	(gr_line
+		(start 181 48)
+		(end 181 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "605e0895-1170-4c1b-aa16-988df8446991")
+	)
+	(gr_line
+		(start 181 146)
+		(end 148 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "7ef8675d-aeae-49e7-b076-c783b918213f")
+	)
+	(gr_line
+		(start 187 48)
+		(end 225 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e25a3125-ea59-42ea-bd1a-5ebb08a51d2e")
+	)
+	(gr_line
+		(start 187 146)
+		(end 187 48)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "d67bc2ad-8051-45b9-b150-73f8dd8ffd9b")
+	)
+	(gr_line
+		(start 225 48)
+		(end 225 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "c06d190f-d494-4136-99bd-4a4dcb30a9d0")
+	)
+	(gr_line
+		(start 225 146)
+		(end 187 146)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "51066b42-759e-4693-abdb-552f61216d54")
+	)
+	(gr_line
+		(start 30 30)
+		(end 230 30)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b156d3e4-c0b9-4ff6-8e5b-be4a7b1490b3")
+	)
+	(gr_line
+		(start 30 170)
+		(end 30 30)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3eaee0b1-2283-4782-b8ca-e5566fcdfb8b")
+	)
+	(gr_line
+		(start 230 30)
+		(end 230 170)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "24f4a6a2-aebd-45c1-b523-277bba832b24")
+	)
+	(gr_line
+		(start 230 170)
+		(end 30 170)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "dcc8b982-af15-49fb-af4c-8ff4f34784fe")
+	)
+	(gr_text "Heatsink stack, natural cooling and every manufacturer variant remain unqualified."
+		(at 130 159 0)
+		(layer "Dwgs.User")
+		(uuid "c8e9a352-9af3-4317-8f96-d6e99a74b76d")
+		(effects
+			(font
+				(size 1.05 1.05)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "INPUT\n~105 A\n\nISOLATION\nDAMPING\nENERGY\nOPEN"
+		(at 48.5 97 0)
+		(layer "Dwgs.User")
+		(uuid "3c3e0076-877f-4141-a7db-3f64eddeabb6")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 1"
+		(at 85 59 0)
+		(layer "Dwgs.User")
+		(uuid "3ea62a40-0c46-4226-b353-02ee09eb607c")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 3"
+		(at 85 84 0)
+		(layer "Dwgs.User")
+		(uuid "6b97a053-ffef-497c-99cb-884a90354286")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 5"
+		(at 85 109 0)
+		(layer "Dwgs.User")
+		(uuid "1337bc70-62fa-452e-bef6-1a73b24e5fb4")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 7"
+		(at 85 134.5 0)
+		(layer "Dwgs.User")
+		(uuid "2bea8df1-2a21-4334-b7df-27bf321121af")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 2"
+		(at 125 59 0)
+		(layer "Dwgs.User")
+		(uuid "cf26d235-8a79-4c52-8c1e-fe2dbb2d13fb")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 4"
+		(at 125 84 0)
+		(layer "Dwgs.User")
+		(uuid "8fdddc94-c7c3-4508-b98d-ae7d29c9c70c")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 6"
+		(at 125 109 0)
+		(layer "Dwgs.User")
+		(uuid "d13d327e-1835-4c1c-a954-e1f18e868c4c")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "PHASE 8"
+		(at 125 134.5 0)
+		(layer "Dwgs.User")
+		(uuid "e64e4e7d-2bda-496a-9d9b-6818ba1de7c4")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "OUTPUT C\n100 mF nom\n80...120 mF\neffective\n\nESR\n100...600\nuohm\n\nFIT OPEN"
+		(at 164.5 97 0)
+		(layer "Dwgs.User")
+		(uuid "0c0a49b1-7308-40b7-aeab-838be7721aaa")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "OUTPUT BUS\n326.53 A\n\nKELVIN\nSENSE\n\nCONTACTS\nTHERMAL\nOPEN"
+		(at 206 97 0)
+		(layer "Dwgs.User")
+		(uuid "4854ed39-0f51-4eec-9160-23b7ce9f9f8b")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "Illustrative 8-phase plan; no packages, electrical copper or fit proof."
+		(at 130 153 0)
+		(layer "Dwgs.User")
+		(uuid "2f4dc252-6ba0-48ca-b8fa-0410f1abb418")
+		(effects
+			(font
+				(size 1.15 1.15)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "200 x 140 mm; whole assembly height <=27.704 mm"
+		(at 130 42 0)
+		(layer "Dwgs.User")
+		(uuid "117675eb-64ed-425f-a9d0-7714914fbcf7")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "NOT FOR FABRICATION / ASSEMBLY"
+		(at 130 165 0)
+		(layer "Dwgs.User")
+		(uuid "9862e804-2588-413f-99d2-459c179374b4")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "ITERATION 3 - ARCHITECTURE RESERVATIONS ONLY - HOLD"
+		(at 130 36 0)
+		(layer "Dwgs.User")
+		(uuid "28b6e12e-1955-43b8-97f5-dbc2c23e4736")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.16)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

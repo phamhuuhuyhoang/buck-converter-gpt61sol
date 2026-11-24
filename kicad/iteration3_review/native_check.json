@@ -1,0 +1,20 @@
+{
+  "kicad_version": "10.0.3",
+  "copper_layers": 8,
+  "footprint_count": 0,
+  "track_count": 0,
+  "status": "Architecture-only file parse check; no electrical ERC/DRC acceptance",
+  "CLI_exports_succeeded": [
+    "schematic PDF",
+    "board PDF",
+    "board SVG"
+  ],
+  "visual_checks": [
+    "schematic PDF rendered to PNG and inspected",
+    "board PDF rendered to PNG and inspected"
+  ],
+  "warnings": [
+    "fontconfig configuration not loaded during schematic PDF export",
+    "standalone pcbnew wxApp initialization diagnostic; process succeeded"
+  ]
+}

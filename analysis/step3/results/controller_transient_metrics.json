@@ -1,0 +1,216 @@
+{
+  "scope": "Two-phase ideal-switch vendor-controller diagnostics; finite exported3.8..5ms window. Static reserves are conservative additive sensitivity, not calibrated manufacturer corners. No full2kW qualification. No guaranteed behavior beyond the checked windows.",
+  "runs": {
+    "up": {
+      "source_csv": "sim_1795483709_3444b8ce_transient_run0_20261123T173051_207636.csv",
+      "direction": "up",
+      "exported_samples": 455609,
+      "window_s": [
+        0.003800001066286,
+        0.004999999999500001
+      ],
+      "all_exported_samples_finite": true,
+      "vmin_V": 6.196613788604736,
+      "vmax_V": 6.255981922149658,
+      "phase_peak_A_in_window": 46.36191940307617,
+      "phase_min_A_in_window": -2.321002960205078,
+      "settling_us_by_additional_static_reserve": {
+        "0": {
+          "dynamic_headroom_V": 0.125,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.01": {
+          "dynamic_headroom_V": 0.0625,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.012": {
+          "dynamic_headroom_V": 0.05,
+          "settling_us_upper_sample": 30.317055363692987,
+          "pass_100us": true
+        },
+        "0.015": {
+          "dynamic_headroom_V": 0.03125000000000001,
+          "settling_us_upper_sample": 90.31202338939237,
+          "pass_100us": true
+        }
+      },
+      "transient_3pct_with_additional_1p5pct_static": true,
+      "ideal_CPL_target_full_equivalent_max_sampled_slew_A_per_us": 93.99888623286525,
+      "actual_slew_requirement_qualified": false
+    },
+    "down": {
+      "source_csv": "sim_1795483869_f4c9e759_transient_run0_20261123T173259_598040.csv",
+      "direction": "down",
+      "exported_samples": 450249,
+      "window_s": [
+        0.003800001066286,
+        0.004999999999500001
+      ],
+      "all_exported_samples_finite": true,
+      "vmin_V": 6.244869709014893,
+      "vmax_V": 6.303481101989746,
+      "phase_peak_A_in_window": 42.38218688964844,
+      "phase_min_A_in_window": -6.119100570678711,
+      "settling_us_by_additional_static_reserve": {
+        "0": {
+          "dynamic_headroom_V": 0.125,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.01": {
+          "dynamic_headroom_V": 0.0625,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.012": {
+          "dynamic_headroom_V": 0.05,
+          "settling_us_upper_sample": 32.837797157233425,
+          "pass_100us": true
+        },
+        "0.015": {
+          "dynamic_headroom_V": 0.03125000000000001,
+          "settling_us_upper_sample": 92.85807647105553,
+          "pass_100us": true
+        }
+      },
+      "transient_3pct_with_additional_1p5pct_static": true,
+      "ideal_CPL_target_full_equivalent_max_sampled_slew_A_per_us": 31.256918478143096,
+      "actual_slew_requirement_qualified": false
+    },
+    "up_stress": {
+      "source_csv": "sim_1795483959_f9b4811e_transient_run0_20261123T173431_351081.csv",
+      "direction": "up",
+      "exported_samples": 415252,
+      "window_s": [
+        0.0038000000003039994,
+        0.004999970823600228
+      ],
+      "all_exported_samples_finite": true,
+      "vmin_V": 6.1754536628723145,
+      "vmax_V": 6.271528244018555,
+      "phase_peak_A_in_window": 51.250640869140625,
+      "phase_min_A_in_window": -8.905355453491211,
+      "settling_us_by_additional_static_reserve": {
+        "0": {
+          "dynamic_headroom_V": 0.125,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.01": {
+          "dynamic_headroom_V": 0.0625,
+          "settling_us_upper_sample": 34.36556649981902,
+          "pass_100us": true
+        },
+        "0.012": {
+          "dynamic_headroom_V": 0.05,
+          "settling_us_upper_sample": 71.40342491570618,
+          "pass_100us": true
+        },
+        "0.015": {
+          "dynamic_headroom_V": 0.03125000000000001,
+          "settling_us_upper_sample": 145.4767743275043,
+          "pass_100us": false
+        }
+      },
+      "transient_3pct_with_additional_1p5pct_static": true,
+      "ideal_CPL_target_full_equivalent_max_sampled_slew_A_per_us": 191.3674014958926,
+      "actual_slew_requirement_qualified": false
+    },
+    "up_slew": {
+      "source_csv": "sim_1795484054_e0b51c8d_transient_run0_20261123T173605_487105.csv",
+      "direction": "up",
+      "exported_samples": 456098,
+      "window_s": [
+        0.003800001066286,
+        0.004999999999500001
+      ],
+      "all_exported_samples_finite": true,
+      "vmin_V": 6.196894645690918,
+      "vmax_V": 6.255969524383545,
+      "phase_peak_A_in_window": 46.353145599365234,
+      "phase_min_A_in_window": -2.314845085144043,
+      "settling_us_by_additional_static_reserve": {
+        "0": {
+          "dynamic_headroom_V": 0.125,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.01": {
+          "dynamic_headroom_V": 0.0625,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.012": {
+          "dynamic_headroom_V": 0.05,
+          "settling_us_upper_sample": 30.312323134482067,
+          "pass_100us": true
+        },
+        "0.015": {
+          "dynamic_headroom_V": 0.03125000000000001,
+          "settling_us_upper_sample": 90.32315823332381,
+          "pass_100us": true
+        }
+      },
+      "transient_3pct_with_additional_1p5pct_static": true,
+      "ideal_CPL_target_full_equivalent_max_sampled_slew_A_per_us": 125.08101564876078,
+      "actual_slew_requirement_qualified": false,
+      "slew_limited_load_model": {
+        "full_equivalent_derivative_limit_A_per_us": 3.5,
+        "tracking_time_constant_s": 1e-07,
+        "max100ns_secant_slew_A_per_us": 3.5002353489591997,
+        "numerical_secant_screen_pass_3p51": true,
+        "actual_power_W_at_window_end": 449.9227656645962,
+        "qualification": "Enforced model derivative only; not hardware load verification. Settling referenced conservatively to power-command ramp end."
+      }
+    },
+    "down_slew": {
+      "source_csv": "sim_1795484165_0fd221dd_transient_run0_20261123T173821_262760.csv",
+      "direction": "down",
+      "exported_samples": 450781,
+      "window_s": [
+        0.003800001066286,
+        0.004999999999500001
+      ],
+      "all_exported_samples_finite": true,
+      "vmin_V": 6.244865417480469,
+      "vmax_V": 6.3034987449646,
+      "phase_peak_A_in_window": 42.383888244628906,
+      "phase_min_A_in_window": -6.120733261108398,
+      "settling_us_by_additional_static_reserve": {
+        "0": {
+          "dynamic_headroom_V": 0.125,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.01": {
+          "dynamic_headroom_V": 0.0625,
+          "settling_us_upper_sample": 0.0,
+          "pass_100us": true
+        },
+        "0.012": {
+          "dynamic_headroom_V": 0.05,
+          "settling_us_upper_sample": 32.840937720923606,
+          "pass_100us": true
+        },
+        "0.015": {
+          "dynamic_headroom_V": 0.03125000000000001,
+          "settling_us_upper_sample": 92.86712044523013,
+          "pass_100us": true
+        }
+      },
+      "transient_3pct_with_additional_1p5pct_static": true,
+      "ideal_CPL_target_full_equivalent_max_sampled_slew_A_per_us": 49.30420341929629,
+      "actual_slew_requirement_qualified": false,
+      "slew_limited_load_model": {
+        "full_equivalent_derivative_limit_A_per_us": 3.5,
+        "tracking_time_constant_s": 1e-07,
+        "max100ns_secant_slew_A_per_us": 3.500600438816354,
+        "numerical_secant_screen_pass_3p51": true,
+        "actual_power_W_at_window_end": 49.99159600636085,
+        "qualification": "Enforced model derivative only; not hardware load verification. Settling referenced conservatively to power-command ramp end."
+      }
+    }
+  }
+}

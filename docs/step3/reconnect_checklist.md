@@ -1,5 +1,7 @@
 # Resume after Mac connection returns
 
+**Reconnection completed.** Equivalent histories were verified and merged without force; original local files were preserved. Calculation modules matched checkpoint results, six diagnostic runs completed, and new KiCad review files exported. See [current validation](reconnected_validation.md). The checklist below records the original recovery procedure; unresolved design qualification remains applicable.
+
 1. Read Git status before changing anything. The local HEAD last observed was8bf544a3e99fd098f557fcf137d0b3c81c6286bd; its tree matched remote7c5046812d203d6c6782e0f5b7d3eec41f797b61. New GitHub commits after that point have not been reconciled locally. Preserve local-only analysis/step3/reoptimize.py, build_controller_probe.py, their inputs/results and unrelated KiCad history/lock files. Compare rather than overwrite them.
 2. Fetch the current GitHub main using normal Git synchronization. Preserve distinct commit histories; do not force-push or claim trees match without comparing hashes.
 3. Run Node scripts and compare the regenerated outputs with the committed results. Crosscheck the full loss list against the earlier local Python script. Audit the magnetic dimension axes; current package estimates are provisional.

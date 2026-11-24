@@ -1,0 +1,64 @@
+LTC3855 2-phase 6.25V downward-load controller probe; ideal-switch stage, no MOSFET loss verification
+* Derived from revalidated local probe. Vendor macro not redistributed.
+* Quarter-scale slice of8phase2kW system; provisional startup load; unqualified compensation.
+.param VIN=22.5 RCOMP=15k CCOMP=4.7n CPAR=100p
+Vinput vin 0 {VIN}
+Vaux aux 0 5
+Vrun run 0 5
+Vitemp itemp 0 .2
+Vclock clock 0 PULSE(0 5 0 10n 10n 1.646666667u 3.333333333u)
+Rfreq freq 0 150k
+Civcc ivcc 0 4.7u
+Css ss 0 5n
+Rtop out fb 94.17k
+Rbottom fb 0 10k
+Rcomp ith z {RCOMP}
+Ccomp z 0 {CCOMP}
+Cpar ith 0 {CPAR}
+Rnc nc 0 1G
+Rpg1 ivcc pg1 100k
+Rpg2 ivcc pg2 100k
+Rdiff diffout 0 1G
+Rclk clkout 0 1G
+Xcontrol ss ith fb 0 fb ith ss cs2 out 0 0 diffout run 0 0 pg1 pg2 nc sw2 tg2 bst2 0 bg2 aux ivcc vin bg1 0 bst1 tg1 sw1 clkout 0 clock freq itemp itemp run cs1 out LTC3855
+.lib LTC3855.sub
+.model PWR SW(Ron=2m Roff=100Meg Vt=2.5 Vh=.1)
+.model BODY D(Is=1n Rs=1m N=1.2 Cjo=500p Tt=20n BV=60)
+.model BOOT D(Is=1n Rs=.1 N=1.1 Cjo=10p BV=60)
+Dboot1 ivcc bst1 BOOT
+Cboot1 bst1 sw1 220n
+SH1 vin sw1 tg1 sw1 PWR
+SL1 sw1 0 bg1 0 PWR
+DH1 sw1 vin BODY
+DL1 0 sw1 BODY
+CGH1 tg1 sw1 5n
+CGL1 bg1 0 10n
+L1 sw1 cs1 1.2u Rser=.00024
+Rsense1 cs1 out .00038
+Dboot2 ivcc bst2 BOOT
+Cboot2 bst2 sw2 220n
+SH2 vin sw2 tg2 sw2 PWR
+SL2 sw2 0 bg2 0 PWR
+DH2 sw2 vin BODY
+DL2 0 sw2 BODY
+CGH2 tg2 sw2 5n
+CGL2 bg2 0 10n
+L2 sw2 cs2 1.2u Rser=.00024
+Rsense2 cs2 out .00038
+Cout out 0 25m Rser=1m
+Vpower power 0 PWL(0 450 4m 450 4.073142857m 50 6m 50)
+* Normalized load-current state:1V represents1A; quarter-system slope limit0.875A/us.
+Cloadstate loadstate 0 1 IC=0
+Rloadref loadstate 0 1T
+Btrack 0 loadstate I=limit((if(time<3m,max(0,V(out)/.78125),if(V(out)>5,V(power)/max(V(out),.5),0))-V(loadstate))/100n,-875k,875k)
+Bload out 0 I=V(loadstate)
+.options plotwinsize=0 reltol=.0003 abstol=1n vntol=1u
+.save I(Bload) V(loadstate) V(out) V(ith) V(fb) V(ss) V(tg1) V(bg1) V(sw1) I(L1) I(L2) V(vin)
+.tran 0 6m 0 80n startup
+.meas tran vpre AVG V(out) FROM 3.8m TO 3.99m
+.meas tran vmin MIN V(out) FROM 4m TO 5m
+.meas tran vmax MAX V(out) FROM 4m TO 5m
+.meas tran vfinal AVG V(out) FROM 5.5m TO 6m
+.meas tran i1 AVG I(L1) FROM 5.5m TO 6m
+.meas tran i2 AVG I(L2) FROM 5.5m TO 6m
+.end

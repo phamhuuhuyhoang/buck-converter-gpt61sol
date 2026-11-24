@@ -40,11 +40,11 @@ The bench supply's shutdown/retry policy does not replace local fault isolation.
 
 ## 3. Actual controller modeling
 
-Located the installed official encrypted LTC3855 macro and built a two-phase500W diagnostic slice with ideal switches, quarter-scale output capacitance and provisional compensation. Corrected a39/40-port mismatch by including packageNC18. The corrected deck passed topology validation, then timed out at60s. During a300s rerun the Mac environment disconnected and the tool transport closed. **No usable vendor-controller response or stability result was obtained.**
+**Connection restored and diagnostic runs completed.** See [reconnected validation](reconnected_validation.md) for actual measurements, model scope and remaining gaps. The original corrected6ms LTC3855 probe completed in63.17s with a300s timeout; the earlier60s limit was insufficient. Startup smoke, nominal ideal-CPL up/down, a combined stress point and nominal slew-limited up/down runs completed.
 
-The saved circuit is analysis/step3/spice/ltc3855_probe.cir. Its text was reconstructed from the observed local deck after the disconnect and must be revalidated after reconnecting. It uses a provisional resistor-load startup followed by CPL only above5V; that behavior is not a confirmed load requirement. It is not a full eight-phase sharing/clocking test or a transistor-loss model.
+The two-phase ideal-switch slice gives nominal slew-limited settling sensitivities of about90.3/92.9us with an additional1.5% static reserve. The combined ideal-CPL stress point takes145.5us, so full settling confidence remains open. The diagnostic's1.2uH/0.38mohm/low current-limit setting and gate-capacitor loads do not establish the separate protection/efficiency proposals or actual FET dynamics. No full eight-phase/TI/phase-margin or all-corner qualification is claimed.
 
-The successful step2 aggregate averaged-model runs and graphical ASC crosschecks remain valid within their stated scope. They do not validate this vendor controller. Do not substitute aggregate actuator poles for manufacturer dynamics. Next execution should first establish startup and steady state on a shorter probe, then add the load ramp, extract ITH-to-current response, and tune compensation for all actual component/controller corners.
+The official encrypted model is referenced from the installed library, not redistributed. The reconstructed checkpoint deck was revalidated; its electrical statements match the preserved original local deck exactly after excluding comments. Successful step2 aggregate averaged runs retain their original scope.
 
 ## 4. Source interaction, thermal and density
 
@@ -58,7 +58,7 @@ Even granting the whole200×140mm footprint to an optimistic14-fin sink gives ab
 
 ## 5. KiCad implementation gate
 
-The request to populate KiCad follows the calculation/confidence gate. That gate failed. Existing native files remain architecture-only. The Mac disconnection additionally prevents opening KiCad, updating drawings, checking ERC/DRC or exporting previews in this iteration. No production schematic, PCB routing, Gerbers or assembly data were generated.
+The request to populate KiCad follows the calculation/confidence gate. That gate failed. Existing native files remain architecture-only. After reconnection, KiCad10.0.3 parsed and exported separate revision0.3 architecture and board-envelope review files. They were visually inspected. No electrical components or copper were placed; native file checks are not ERC/DRC acceptance. No production schematic, PCB routing, Gerbers or assembly data were generated.
 
 Concrete placement blockers:
 1. All-target conservative efficiency and independent manufacturer variants.
@@ -69,4 +69,4 @@ Concrete placement blockers:
 6. A complete component/capacitor/heatsink/terminal fit and natural-convection model.
 7. Exact dual-manufacturer qualified items for every BOM position.
 
-This iteration preserves executable calculations, results, the controller probe, candidate register and this gate review in GitHub. It does not change requirements or request relaxed limits. When the Mac returns, reconcile its uncommitted step3 Python files with these preserved JavaScript calculations before resuming simulations or changing KiCad. Preserve unrelated KiCad autosaves and lock files.
+This iteration preserves executable calculations, results, the controller probe, candidate register and this gate review in GitHub. It does not change requirements or request relaxed limits. The restored local histories and Python sources have now been reconciled with the GitHub checkpoint, and calculation-module results crosschecked. Unrelated KiCad autosaves and lock files were preserved. See the follow-up validation for remaining work.

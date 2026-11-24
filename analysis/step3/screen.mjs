@@ -36,7 +36,7 @@ function screen(cfg){
  return {summary,shortlist:rows.slice(0,100)};
 }
 export { screen };
-if (process.argv[1] && import.meta.url === (await import('node:url')).pathToFileURL(process.argv[1]).href) {
+if (typeof process !== "undefined" && process.argv[1] && import.meta.url === (await import('node:url')).pathToFileURL(process.argv[1]).href) {
  const fs=await import('node:fs/promises'); const path=await import('node:path');
  const root=path.dirname((await import('node:url')).fileURLToPath(import.meta.url));
  const cfg=JSON.parse(await fs.readFile(path.join(root,'inputs.json'),'utf8'));
