@@ -1,0 +1,20 @@
+{
+  "new_exit_sites_mm": {
+    "CSF1_trace_end_only": [
+      40.1,
+      69.25
+    ],
+    "HOL4": [
+      102.8,
+      71.25
+    ]
+  },
+  "status": "Applied local corridor proposal. CSF1 through-via test failed native DRC and was removed; the In6 trace remains. Final native DRC is authoritative.",
+  "targeted_original_AUX5_fence_segments": [
+    "209afa8a-5732-4e8c-a7f3-b0f37ffbf107",
+    "651ba011-3fa7-40a0-9815-17428ab3db17",
+    "d5ba558c-d1b7-49fb-933d-59ec97862cd0",
+    "dcdf5004-c483-49e8-b501-41a906cd1435",
+    "e5ea240b-fafb-47e2-bc58-a40a9a5adb2b"
+  ]
+}

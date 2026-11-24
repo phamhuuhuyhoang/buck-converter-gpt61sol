@@ -12,20 +12,19 @@
   "schematic_sheets": 5,
   "ERC_violations": 0,
   "copper_layers": 8,
-  "segments_and_vias": 3743,
+  "segments_and_vias": 3850,
   "zones": 13,
-  "microvias": 36,
+  "microvias": 33,
   "microvia_layer_pairs": {
-    "14-2": 35,
-    "0-4": 1
+    "14-2": 33
   },
   "track_length_mm_by_width": {
     "0.25": 79.92368170344582,
     "4.0": 64.80000000000001,
-    "0.2": 4856.441776442964,
+    "0.2": 4856.32637110518,
     "0.8": 67.20001200000002,
     "0.65": 115.37233965620376,
-    "0.15": 702.4082029920851,
+    "0.15": 743.1435818309244,
     "3.0": 275.901228312798,
     "0.6": 79.68599999999999
   },
@@ -43,10 +42,10 @@
       "vias": 0
     },
     "LOL1": {
-      "length_mm": 35.31301867038997,
+      "length_mm": 44.63469614769644,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
-      "vias": 3
+      "vias": 5
     },
     "GL1A": {
       "length_mm": 10.482436240520757,
@@ -103,9 +102,9 @@
       "vias": 0
     },
     "HOL4": {
-      "length_mm": 0,
-      "min_width_mm": 99,
-      "max_width_mm": 0,
+      "length_mm": 5.210660171779821,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
       "vias": 3
     },
     "GH4": {
@@ -283,7 +282,7 @@
       "vias": 3
     },
     "TG1": {
-      "length_mm": 43.60991831035104,
+      "length_mm": 40.57854746045256,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 4
@@ -319,11 +318,9 @@
       "vias": 1
     }
   },
-  "DRC_violations_by_type": {
-    "via_dangling": 6,
-    "track_dangling": 1
-  },
-  "DRC_unconnected_items": 4,
+  "DRC_exclusions_count": 0,
+  "DRC_violations_by_type": {},
+  "DRC_unconnected_items": 0,
   "DRC_schematic_parity_count": 0,
   "release": "HOLD",
   "qualification": "No gate-loop/current/thermal/transient/source/EMI or manufacturing qualification is implied by geometric/parity checks."

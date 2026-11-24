@@ -1,10 +1,10 @@
 # Six-phase PCB review project
 
-**Partially routed review draft. Not for fabrication, assembly or energizing.**
+**Routed engineering review draft. Not for fabrication, assembly or energizing.**
 
 Open `buck_integrated.kicad_pro` in KiCad 10. The five-sheet schematic has 283 electrical items, all represented on the 200 × 140 mm eight-layer board. Four mounting holes are additional non-BOM features. Custom footprints and simplified maximum-envelope models are local; standard footprints/models use installed KiCad 10 libraries.
 
-Current checks: zero ERC findings, 892 physical pad/net checks pass, zero native schematic/PCB parity issues. Routing remains incomplete: **4 unconnected items** and **7 other DRC findings**. See `drc.json`, `review_checks.json` and `open_routes.csv`. There are no DRC exclusions intended to hide these findings.
+Current checks: zero ERC findings, 892 physical pad/net checks pass, zero native schematic/PCB parity issues. Routed connectivity and native geometric DRC pass with zero findings. See `drc.json`, `review_checks.json` and `open_routes.csv`. There are no DRC exclusions intended to hide these findings.
 
 - [Layout review and conditional worst-case analysis](../../docs/step6/layout_review.md).
 - [Five-sheet schematic PDF](buck_integrated.pdf).
@@ -13,8 +13,8 @@ Current checks: zero ERC findings, 892 physical pad/net checks pass, zero native
 - [Review BOM](review_bom.csv): per-reference footprint and sourcing gaps; zero qualified independent-manufacturer pairs. Not a procurement BOM.
 - [Package audit](package_audit.csv): source drawings, custom-pattern deviations and open checks.
 
-`create_schematic.py`, `create_footprints.py` and `create_layout.py` generate the initial design; **they do not recreate the final routed checkpoint**. The versioned native board is authoritative for subsequent routing edits. `repair_routes.py` proposes local geometry from the current native DRC; every run requires fresh KiCad DRC. Do not regenerate initial placement over the routed board. Use KiCad's bundled Python for `pcbnew` scripts. `export_review.mjs` records the native review-export CLI commands for a Node environment.
+`create_schematic.py`, `create_footprints.py` and `create_layout.py` generate the initial design; **they do not recreate the final routed checkpoint**. The versioned native board is authoritative for subsequent routing edits. `route_components.py` joins actual connected copper components; `split_cleanup_junctions.py` and `prune_leaf_chains.py` clean orphan tails while protecting junctions. `repair_routes.py` proposes local geometry from the current native DRC; every run requires fresh KiCad DRC. Do not regenerate initial placement over the routed board. Use KiCad's bundled Python for `pcbnew` scripts. `export_review.mjs` records the native review-export CLI commands for a Node environment.
 
-The proposed filled/capped laser microvias on B.Cu/In6.Cu and F.Cu/In1.Cu require an approved sequential-build HDI stackup. The 6 mm round inductor holes are an unapproved deviation. Gate paths include narrow connectivity traces; geometric clearance is not gate-drive qualification.
+The proposed filled/capped laser microvias on B.Cu/In6.Cu require an approved sequential-build HDI stackup. The 6 mm round inductor holes are an unapproved deviation. Gate paths include narrow connectivity traces; geometric clearance is not gate-drive qualification.
 
 Compensation/CPL response, gate bias, VIN/VCCX sequencing, source isolation/clamps and autonomous faults, hot-current capability, thermal/density, current collectors, terminal hardware and manufacturer alternates remain open. See the review report before energizing; this draft must not be energized.

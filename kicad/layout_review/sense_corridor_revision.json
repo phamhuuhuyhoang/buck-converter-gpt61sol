@@ -1,0 +1,10 @@
+{
+  "removed": [
+    {
+      "uuid": "509203c7-4fa0-4e09-a1dc-156827236971",
+      "net": "LOL1",
+      "reason": "In6 gate-return fence above CSF1 microvia; reroute after sense escape"
+    }
+  ],
+  "native_DRC_required": true
+}

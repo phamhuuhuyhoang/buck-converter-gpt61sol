@@ -1,0 +1,34 @@
+{
+  "removed": [
+    {
+      "uuid": "29867454-ccdd-465f-a5c2-d2bc5da85cfd",
+      "net": "LOL1"
+    },
+    {
+      "uuid": "c4282aaf-58eb-4f88-b892-598fc1c58d05",
+      "net": "LOL1"
+    },
+    {
+      "uuid": "fbbae166-f06b-4f84-a313-fe03ccbd5c04",
+      "net": "LOL1"
+    },
+    {
+      "uuid": "75ffc264-6d4e-4a5d-8d28-47ca427316eb",
+      "net": "LOL1"
+    },
+    {
+      "uuid": "6e309bad-c914-416b-828a-0b11d7f0c1f3",
+      "net": "LOL1"
+    },
+    {
+      "uuid": "efdeb370-6c60-4ba4-82c3-66de7f6c85a4",
+      "net": "LOL1"
+    },
+    {
+      "uuid": "d1b7e887-bcb4-4677-9836-ed23659c9e22",
+      "net": "LOL1"
+    }
+  ],
+  "preserved_neighbor_connectivity_and_pad_via_anchors": true,
+  "native_DRC_required": true
+}

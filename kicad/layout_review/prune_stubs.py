@@ -1,5 +1,5 @@
 """Remove native-DRC reported orphan stubs; preserve microvia escape sites for unfinished nets.
-Run native DRC and physical parity again after applying. No DRC exclusions are added.
+Split tracks at junctions before use: a dangling end does not make a whole T-connected track dispensable. Prefer prune_leaf_chains.py for chains; rerun native DRC and revert any removal that creates gaps. No DRC exclusions are added.
 """
 from pathlib import Path
 import pcbnew as p,json

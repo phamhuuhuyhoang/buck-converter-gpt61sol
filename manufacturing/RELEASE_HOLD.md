@@ -2,7 +2,7 @@
 
 This directory contains **no manufacturable fabrication or assembly set**.
 
-The requested final manufacturing package is outstanding. The analytical feasibility gate has not passed. The latest project is a populated and partially routed electrical PCB review draft. Review PDFs are not fabrication or assembly instructions.
+The requested final manufacturing package is outstanding. The analytical feasibility gate has not passed. The latest project is a populated and routed electrical PCB review draft. Review PDFs are not fabrication or assembly instructions.
 
 Do not order parts from `sourcing/candidates.csv`: it is an incomplete sourcing register, not a BOM or qualified AVL. Independent manufacturers are not established by naming two distributors. All populated parts, fitted mechanical items and alternate controller configurations need exact approved selections and qualification evidence.
 
@@ -37,6 +37,8 @@ Main bulk/input isolation/clamps, autonomous fault shutdown/watchdog, terminals,
 
 ## Current layout review, November 23, 2026
 
-`kicad/layout_review` contains 283 electrical components, 287 footprints, eight-layer copper proposals, review plots, a sourcing-gap BOM and native verification evidence. See `docs/step6/layout_review.md` and `kicad/layout_review/review_checks.json` for the current routing status. The proposed B.Cu-to-In6.Cu and F.Cu-to-In1.Cu microvia process needs an approved HDI stackup and filled/capped via-in-pad fabrication. The 6 mm round inductor holes are a deliberate deviation requiring vendor/fabricator approval.
+`kicad/layout_review` contains 283 electrical components, 287 footprints, eight-layer copper proposals, review plots, a sourcing-gap BOM and native verification evidence. See `docs/step6/layout_review.md` and `kicad/layout_review/review_checks.json` for the current routing status. The proposed B.Cu-to-In6.Cu microvia process needs an approved HDI stackup and filled/capped via-in-pad fabrication. The 6 mm round inductor holes are a deliberate deviation requiring vendor/fabricator approval.
 
 Compensation still fails the conditional CPL settling screen. Gate-bias margin, VIN/VCCX sequencing, input isolation/clamping and autonomous faults, current collectors, natural-convection cooling, density, hot limits and manufacturer alternates remain unresolved. There are no released Gerbers, drills, procurement BOM or assembler placement files. Do not energize this draft.
+
+The November 24, 2026 native routing review has zero DRC findings, open connections and schematic/PCB parity issues, without exclusions. This closes the geometric connectivity review only; all electrical, sourcing and manufacturing release holds above remain.

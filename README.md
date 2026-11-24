@@ -1,8 +1,8 @@
 # 2 kW, 22.5 V to 6.25 V buck converter
 
-**Status: eight-layer layout review draft. Not for fabrication, assembly or energizing.**
+**Status: routed eight-layer layout ready for engineering review. Not for fabrication, assembly or energizing.**
 
-The latest [native KiCad review project](kicad/layout_review/README.md) contains 283 electrical components on five sheets, 287 physical footprints including four non-BOM mounting holes, and a 200 × 140 mm eight-layer PCB. Read the [layout review and conditional worst-case analysis](docs/step6/layout_review.md) and actual saved ERC/DRC evidence before interpreting the routing. The review BOM records sourcing gaps; it has zero qualified dual-manufacturer pairs.
+The latest [native KiCad review project](kicad/layout_review/README.md) contains 283 electrical components on five sheets, 287 physical footprints including four non-BOM mounting holes, and a 200 × 140 mm eight-layer PCB. Native KiCad DRC reports zero findings, open connections or schematic/PCB parity issues, without exclusions. Read the [layout review and conditional worst-case analysis](docs/step6/layout_review.md) and actual saved ERC/DRC evidence before interpreting the routing. The review BOM records sourcing gaps; it has zero qualified dual-manufacturer pairs.
 
 The extended 80–190 mF CPL proxy still fails all 64 reserved transient/settling cases, with approximately 483–743 us settling after the sampled actual-power endpoint. The current compensation is provisional. Bootstrap gate-drive margin and VIN/VCCX sequencing are unqualified. Protection, collector/busbar ampacity, thermal/density and manufacturing qualification remain open. The review uses a proposed HDI microvia escape process requiring vendor approval.
 

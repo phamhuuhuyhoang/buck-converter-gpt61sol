@@ -1,6 +1,6 @@
 # Six-phase PCB layout review
 
-Review session: November 23, 2026, America/Los_Angeles. Requirements revision 0.7 remains unchanged. This is an engineering review draft; it is not a fabrication, assembly, or energization release.
+Review session: November 24, 2026, America/Los_Angeles. Requirements revision 0.7 remains unchanged. This is an engineering review draft; it is not a fabrication, assembly, or energization release.
 
 ## Review scope
 
@@ -46,7 +46,7 @@ Eight custom footprint types are supplied with documented logical pin numbers. O
 - The two-terminal Bourns shunt pattern and Kelvin take-off location need confirmation against the manufacturer's sense-point geometry; whole-terminal TCR and copper/contact errors remain in the accuracy budget.
 - The 47 µH auxiliary inductor's 6 × 6 mm footprint is an explicit provisional envelope with no approved exact part. M5 collectors are custom PCB landing-pad features, not qualified connectors.
 
-**HDI review proposal:** controller escapes now include 0.30 mm copper / 0.10 mm drill laser microvias between B.Cu and adjacent In6.Cu, plus a F.Cu-to-In1.Cu HOL4 land escape. This requires a sequential-build stackup, filled/capped via-in-pad processing and explicit fabricator/assembler approval. It is not a standard through-hole eight-layer fabrication specification. Routing these escapes does not qualify gate-loop inductance or manufacturability.
+**HDI review proposal:** controller escapes now include 0.30 mm copper / 0.10 mm drill laser microvias between B.Cu and adjacent In6.Cu. This requires a sequential-build stackup, filled/capped via-in-pad processing and explicit fabricator/assembler approval. It is not a standard through-hole eight-layer fabrication specification. Routing these escapes does not qualify gate-loop inductance or manufacturability.
 
 Tentative stackup for discussion: 70 µm outer copper, 35 µm inner copper, total 2.0 mm board thickness. A symmetric dielectric proposal is 0.10/0.20/0.20/0.65/0.20/0.20/0.10 mm between the eight copper layers. These dimensions sum to 2.0 mm before mask/finish allowances. No fabricator-approved stackup, finished plating, material system or impedance construction has been established.
 
@@ -81,14 +81,16 @@ KiCad 10.0.3 native results for this saved board:
 | Schematic | 283 electrical components, 5 sheets; zero ERC findings |
 | Physical parity | 892 pad/net checks pass; zero native schematic/PCB parity issues |
 | Functional connectivity | 357 controller/logic pin checks and six series-shunt checks pass |
-| PCB | 287 footprints; 3743 segments/vias; 13 zones; 36 microvias |
-| Unconnected native DRC items | **4 open**; see `open_routes.csv` |
-| Other native DRC findings | **7**: 6 via_dangling, 1 track_dangling |
+| PCB | 287 footprints; 3850 segments/vias; 13 zones; 33 microvias |
+| Unconnected native DRC items | **0 open**; see `open_routes.csv` |
+| Other native DRC findings | **0**: none |
 | Shorts and copper-clearance findings | 0 shorts; 0 clearance errors |
 | Narrowest routed gate-family segment | 0.150 mm; electrical loop/drive suitability unqualified |
 
-**Placement and routing draft for review; routing completion is not accepted.** Open routes and dangling items are retained visibly, without DRC exclusions. Review the controller escape and local placement before further routing. The saved native DRC JSON is authoritative; passing metadata checks does not close these routing failures. No fabrication/assembly package is released.
+**Geometric routing checks pass; the layout is ready for engineering review.** Native DRC has no exclusions, findings or open connections. Electrical performance and manufacturing qualification remain held. No fabrication/assembly package is released.
 <!-- ACTUAL_REVIEW_STATUS_END -->
+
+
 
 ## Verification evidence and review decision
 

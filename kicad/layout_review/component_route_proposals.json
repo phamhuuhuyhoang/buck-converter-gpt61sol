@@ -1,0 +1,15 @@
+{
+  "native_DRC_required": true,
+  "rows": [
+    {
+      "net": "CSF1",
+      "proposed": true,
+      "visited": 1488
+    },
+    {
+      "net": "LOL1",
+      "proposed": true,
+      "visited": 306013
+    }
+  ]
+}
