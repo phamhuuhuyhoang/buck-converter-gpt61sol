@@ -1,0 +1,150 @@
+{
+  "native_DRC_required": true,
+  "rows": [
+    {
+      "net": "CSF1",
+      "proposed": true,
+      "visited": 622
+    },
+    {
+      "net": "CSF1",
+      "proposed": true,
+      "visited": 540
+    },
+    {
+      "net": "VOUTSNS1",
+      "proposed": true,
+      "visited": 2654
+    },
+    {
+      "net": "CSF2",
+      "proposed": true,
+      "visited": 487
+    },
+    {
+      "net": "CSF2",
+      "proposed": true,
+      "visited": 157
+    },
+    {
+      "net": "VOUTSNS2",
+      "proposed": true,
+      "visited": 5092
+    },
+    {
+      "net": "FB6",
+      "proposed": true,
+      "visited": 14203
+    },
+    {
+      "net": "FB6",
+      "proposed": true,
+      "visited": 51
+    },
+    {
+      "net": "RT1",
+      "proposed": true,
+      "visited": 645
+    },
+    {
+      "net": "SS_SHARED",
+      "proposed": true,
+      "visited": 8383
+    },
+    {
+      "net": "SS_SHARED",
+      "proposed": true,
+      "visited": 69439
+    },
+    {
+      "net": "COMP_SHARED",
+      "proposed": true,
+      "visited": 16237
+    },
+    {
+      "net": "COMP_SHARED",
+      "proposed": true,
+      "visited": 4921
+    },
+    {
+      "net": "COMP_SHARED",
+      "proposed": true,
+      "visited": 61
+    },
+    {
+      "net": "COMP_Z",
+      "proposed": true,
+      "visited": 89
+    },
+    {
+      "net": "VDDA1",
+      "proposed": true,
+      "visited": 4146
+    },
+    {
+      "net": "VDDA1",
+      "proposed": true,
+      "visited": 8073
+    },
+    {
+      "net": "VDDA1",
+      "proposed": true,
+      "visited": 2245
+    },
+    {
+      "net": "RES1",
+      "proposed": true,
+      "visited": 86
+    },
+    {
+      "net": "AUX5",
+      "proposed": true,
+      "visited": 9828
+    },
+    {
+      "net": "ENABLE6",
+      "proposed": true,
+      "visited": 41977
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 4754
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 7284
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 85
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 91
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 20727
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 101
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 71
+    },
+    {
+      "net": "AGND",
+      "proposed": true,
+      "visited": 291
+    }
+  ]
+}

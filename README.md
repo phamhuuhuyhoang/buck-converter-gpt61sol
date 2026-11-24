@@ -1,6 +1,6 @@
 # 2 kW, 22.5 V to 6.25 V buck converter
 
-**Status: routed eight-layer layout ready for engineering review. Not for fabrication, assembly or energizing.**
+**Status: full-board routing checkpoint preserved; datasheet layout audit requires rework. A two-phase controller-cell revision is in progress. Not for fabrication, assembly or energizing.**
 
 The latest [native KiCad review project](kicad/layout_review/README.md) contains 283 electrical components on five sheets, 287 physical footprints including four non-BOM mounting holes, and a 200 × 140 mm eight-layer PCB. Native KiCad DRC reports zero findings, open connections or schematic/PCB parity issues, without exclusions. Read the [layout review and conditional worst-case analysis](docs/step6/layout_review.md) and actual saved ERC/DRC evidence before interpreting the routing. The review BOM records sourcing gaps; it has zero qualified dual-manufacturer pairs.
 
@@ -10,7 +10,7 @@ The selected stage's earlier conditional half-load estimate is 47.261 W loss / 9
 
 The latest [power-copper revision](docs/step7/power_copper_revision.md) replaces 156 power-track segments with rounded polygon pours, adds 18 track fillets and removes the audited acute copper tips while preserving the Kelvin boundaries.
 
-## Current requirements (revision 0.7)
+## Current requirements (revision 0.8)
 
 See [docs/requirements.md](docs/requirements.md) for confirmed requirements, proposed acceptance details and open decisions. The machine-readable baseline is [docs/requirements.json](docs/requirements.json).
 
@@ -53,3 +53,8 @@ Run `python3 analysis/calculate.py` from this directory. Standard-library Python
 G0 requirements -> G1 analytic feasibility -> G2 manufacturer-specific electrical design and dual-source qualification -> G3 compensation/transistor/thermal verification -> G4 schematic ERC and independent review -> G5 PCB routing and DRC -> G6 prototype qualification -> G7 fabrication/assembly release.
 
 Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; the historical current-ramp envelopes fit the voltage-error allocation, but do not establish constant-power-load stability or 100 us settling. CPL compliance is not established: the aggregate-model study identifies corner settling failures; controller-specific verification remains open. Thermal performance and two manufacturer implementations remain unresolved. The user subsequently reviewed these limitations and authorized development of the selected power-stage electrical schematic. This does not relax requirements or authorize manufacturing; incomplete qualification is recorded in docs/step4/selected_design.md.
+
+
+## Datasheet layout rework — November 24, 2026
+
+Efficiency optimization is deferred by user direction. The [layout audit and cell study](docs/step9/layout_rework.md) now prioritize electrical structure, gate/return loops, local grounding, sensing and bypass placement. Zero DRC on the old full board did not establish TI layout compliance. The isolated [controller-cell trial](kicad/controller_cell_review/README.md) is not yet accepted for replication or fabrication.

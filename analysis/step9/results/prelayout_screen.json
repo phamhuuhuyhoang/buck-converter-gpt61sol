@@ -1,0 +1,48 @@
+{
+  "basis": "Datasheet SNVSCC1 section12 plus engineering screening assumptions. Values are layout targets, not measured performance.",
+  "qfn_pitch_mm": 0.5,
+  "qfn_lead_copper_width_mm": 0.25,
+  "different_net_clearance_mm": 0.15,
+  "maximum_parallel_equal_track_width_at_pin_pitch_mm": 0.35,
+  "gate_trunk_target_mm": 0.65,
+  "pin_escape_width_mm": 0.2,
+  "why_escape_required": "0.65mm trunks cannot run in parallel on0.5mm pin pitch with0.15mm spacing; short diverging necks are an explicit geometric exception requiring layout review.",
+  "new_via_land_drill_mm": [
+    0.8,
+    0.3
+  ],
+  "new_via_nominal_annulus_mm": 0.25,
+  "thermal_via_land_drill_mm": [
+    0.6,
+    0.3
+  ],
+  "board_mm": 2,
+  "new_via_thickness_to_drill_ratio": 6.666666666666667,
+  "thermal_corner_EP_clearance_mm": 0.12426406871192858,
+  "gate_copper_screen": {
+    "copper_temperature_C": 100,
+    "assumed_copper_thickness_um": 70,
+    "trunk_example_length_mm": 10,
+    "trunk_resistance_ohm": 0.004980276043956045,
+    "neck_example_length_mm": 3.6,
+    "neck_resistance_ohm": 0.005826922971428571,
+    "example_total_peak_drop_at4p25A_V": 0.045930595815384626,
+    "qualification": "DC/pulsed conductor drop screen only; not a gate-drive dynamic model or continuous ampacity rating."
+  },
+  "ideal_paired_strip_example": {
+    "assumed_spacing_mm": 0.1,
+    "length_mm": 10,
+    "width_mm": 0.65,
+    "L_H": 1.9332877868244887e-09,
+    "di_dt_A_per_s": 425000000.0,
+    "induced_V": 0.8216473094004076,
+    "qualification": "Ideal close broadside strips h<<w, ignores fringing/vias/device/branch loops. Actual route returns are NOT proven to have this geometry; this is a sensitivity example only."
+  },
+  "required_followup": [
+    "trace gate/return pairs and extract actual loop inductance",
+    "verify bootstrap and VCC bias across temperatures and sequencing",
+    "check local AGND/PGND connection and differential shared-control sensitivity",
+    "verify power commutation loop, collector ampacity and thermal paths",
+    "verify control response and local protection before energizing"
+  ]
+}

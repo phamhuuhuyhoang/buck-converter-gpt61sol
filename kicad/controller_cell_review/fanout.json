@@ -1,0 +1,162 @@
+[
+  {
+    "pin": 8,
+    "net": "HOL2",
+    "end": [
+      35.7,
+      28.75
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 9,
+    "net": "TG2",
+    "end": [
+      35.7,
+      29.75
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 10,
+    "net": "SW2",
+    "end": [
+      35.7,
+      30.75
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 11,
+    "net": "BOOST2",
+    "end": [
+      36.4,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 12,
+    "net": "LOL2",
+    "end": [
+      37.2,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 13,
+    "net": "BG2",
+    "end": [
+      38.0,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 14,
+    "net": "PGND",
+    "end": [
+      38.8,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 15,
+    "net": "VCC1",
+    "end": [
+      39.6,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 16,
+    "net": "VCC1",
+    "end": [
+      40.4,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 17,
+    "net": "PGND",
+    "end": [
+      41.2,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 18,
+    "net": "BG1",
+    "end": [
+      42.0,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 19,
+    "net": "LOL1",
+    "end": [
+      42.8,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 20,
+    "net": "BOOST1",
+    "end": [
+      43.6,
+      33.1
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 21,
+    "net": "SW1",
+    "end": [
+      44.3,
+      30.75
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 22,
+    "net": "TG1",
+    "end": [
+      44.3,
+      29.75
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  },
+  {
+    "pin": 23,
+    "net": "HOL1",
+    "end": [
+      44.3,
+      28.75
+    ],
+    "neck_width_mm": 0.2,
+    "trunk_width_mm": 0.65
+  }
+]

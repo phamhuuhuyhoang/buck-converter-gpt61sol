@@ -46,3 +46,8 @@ The November 24, 2026 native routing review has zero DRC findings, open connecti
 ## Rounded power-copper revision
 
 The November 24 power-pour revision has 46 solid, filleted zones, 18 rounded track corners and four additional 0.30 mm stitching drills. Native DRC and the filled-copper/Kelvin checks pass. Solid pad connections, via plating/current sharing, copper current capacity, parasitics and assembly heating still require qualification; the electrical and manufacturing release holds remain unchanged. See `docs/step7/power_copper_revision.md`.
+
+
+## Datasheet layout audit — November 24, 2026
+
+The full-board `1cab5e5` checkpoint fails engineering layout acceptance despite its zero native DRC: gate-family copper is below the recommended trunk width and the analog star is remote from the controllers. Rework is being evaluated in `kicad/controller_cell_review`. Do not replicate or fabricate that isolated trial until its own acceptance report passes. Efficiency-driven optimization is deferred by the user; electrical, transient, protection and thermal limits remain active. See `docs/step9/layout_rework.md`.

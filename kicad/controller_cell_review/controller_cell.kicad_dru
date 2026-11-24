@@ -1,0 +1,8 @@
+(version 1)
+
+(rule "Conventional through vias only"
+  (constraint disallow micro_via blind_via buried_via))
+
+(rule "Via lands outside component pads"
+  (condition "A.Type == 'Via' && B.Type == 'Pad'")
+  (constraint physical_clearance (min 0.10mm)))

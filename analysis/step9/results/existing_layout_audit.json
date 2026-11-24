@@ -1,0 +1,6745 @@
+{
+  "baseline_commit": "1cab5e5",
+  "board_sha256": "b33a63de4fd1505e35694be2dd339c86537a9476d0d38b272339bd2ed704c40d",
+  "geometry_only": true,
+  "gate_family_total_length_mm": 836.5038697827366,
+  "gate_family_length_below_0p65mm_mm": 836.5038697827366,
+  "fraction_below_0p65mm": 1.0,
+  "local_geometry": [
+    {
+      "controller": "U1",
+      "AGND_pin_to_RAG1_mm": 141.07683190375377,
+      "phase1_bootstrap_pad_spans_mm": {
+        "HB_to_cap1": 10.889932277108068,
+        "SW_to_cap2": 14.004039595773788
+      },
+      "phase2_bootstrap_pad_spans_mm": {
+        "HB_to_cap1": 9.826017758990668,
+        "SW_to_cap2": 13.379578655548164
+      }
+    },
+    {
+      "controller": "U2",
+      "AGND_pin_to_RAG1_mm": 87.86451217641853,
+      "phase3_bootstrap_pad_spans_mm": {
+        "HB_to_cap1": 10.889932277108073,
+        "SW_to_cap2": 14.004039595773788
+      },
+      "phase4_bootstrap_pad_spans_mm": {
+        "HB_to_cap1": 9.826017758990675,
+        "SW_to_cap2": 13.379578655548164
+      }
+    },
+    {
+      "controller": "U3",
+      "AGND_pin_to_RAG1_mm": 39.84560828999853,
+      "phase5_bootstrap_pad_spans_mm": {
+        "HB_to_cap1": 10.889932277108073,
+        "SW_to_cap2": 14.004039595773788
+      },
+      "phase6_bootstrap_pad_spans_mm": {
+        "HB_to_cap1": 9.826017758990675,
+        "SW_to_cap2": 13.379578655548164
+      }
+    }
+  ],
+  "gate_segments": [
+    {
+      "net": "TG3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "08518e94-cb2b-4b7d-8687-c6340aae079b"
+    },
+    {
+      "net": "TG3",
+      "width_mm": 0.15,
+      "length_mm": 4.9,
+      "uuid": "3bd79bfb-464b-4d24-b2d7-448fec9fec03"
+    },
+    {
+      "net": "TG3",
+      "width_mm": 0.15,
+      "length_mm": 2.2627416997969525,
+      "uuid": "3fb79634-e568-4f48-b8e7-7336440596ef"
+    },
+    {
+      "net": "TG3",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "ec0efa5a-ce77-48e8-b38b-92995766e67c"
+    },
+    {
+      "net": "TG3",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "c3f3d914-6831-4243-b990-634859dfddad"
+    },
+    {
+      "net": "TG3",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "edd7e3c3-dc4c-49f1-b910-489fd005ac41"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "092588d2-c687-4004-9694-fb6a3a606b0c"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0c1cd632-5bdf-4f97-9e97-1d38c3039408"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "0d2c32e2-4a2c-485f-a318-28d9ee4580d7"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.9,
+      "uuid": "1348e435-e459-477d-832b-6c596cd4446b"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "138ec965-ee85-489a-bba3-e3a3b2248aed"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "15f91122-f6da-406b-af1c-31d71f155c62"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "2573433e-8b2b-4f75-8a4d-aa2653bcafaf"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "25b6721a-0664-4c6c-837c-b169d161488b"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "27f748b4-77ef-49a4-9f3e-e71d65dc7bbc"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.023717082451262847,
+      "uuid": "29cca2e5-cca1-48d6-9524-1329702e567e"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "2a1b2e22-d246-40fe-b1a0-d1ba928cde7d"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "30ee42d5-c686-4120-93dd-34315644fb9e"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.9,
+      "uuid": "3111649d-5c7f-4caf-93b3-41899df520f5"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "37ce17b9-37a8-4d39-ae41-1da604380772"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "38bba653-8891-4e5f-9d35-f3d7ff576ef2"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "3995cfbf-5175-4172-8f50-a2595040a201"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "3be25c6a-60ac-46a6-83c1-ef592c670422"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "3f62f3fc-3da9-47cf-a704-e5d9f9c49c8c"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "47368eb7-3013-49e9-a3de-c5a0514a9d34"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4822048c-53f9-4ce7-a5e8-4597efa73f99"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "4bfb2f3f-5544-46ec-b5c3-a7ec5dd84a8a"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4f8d012f-ed83-4bc5-bc69-f872b3e5f940"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 1.8831489585266483,
+      "uuid": "51967fc2-2d10-47a3-b9e4-650e1d732c00"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "51d372b0-af4b-476c-afbe-3feb0c04cea0"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "5883fd23-28dc-4aaa-89f7-cae883a8b3dd"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "5d8e5283-b8d8-43d7-8617-2c629b02a208"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "5f700f84-0e0f-4379-b68a-29143caeaf3c"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.06324460452086011,
+      "uuid": "62b81a91-645d-424f-b0e6-e8927bb5ffce"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.007905694150420948,
+      "uuid": "6618a779-b167-476c-8a78-506fe9a03ed0"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "673e5610-eb20-4ce1-8b21-81617c9b74a7"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "6b4bbb11-938a-4944-8750-1acdd6c6da36"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "737d7351-d565-4881-9b3e-812f9fecc6fc"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "79fd2e1d-8cf6-4052-b32b-e74399575afb"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7b8cac77-c08e-4bd1-a8d7-7cdedf851443"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "7cbb15d8-a684-46a5-8399-aa58ddd31100"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7f257586-2582-4440-b2c8-9e6642d68f6d"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "8a95fa06-b977-4aff-ad60-c402cc62b788"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 1.0606601717798214,
+      "uuid": "8c186946-c666-466b-b6ba-dbc5b8470024"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "931e0576-63d2-4c57-8661-b0d3eddc33e2"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "93c91daa-6dc9-43e4-962a-03544002db8c"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "94b256b9-42d6-4da2-820d-0dd96b4bf298"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "9664f118-cec5-4c5b-9521-e8f221bb3f0f"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "96a00330-e9e1-4c12-b96e-99640cfa3942"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9b5bac68-15b9-4ac9-b3bb-0ede696a1a03"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "acaa0cd5-c318-4739-94ff-4749ea4bd1e5"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "b32a745a-3387-4c1f-870b-6a5914b67143"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b58f47b7-c258-4c14-8ae3-66c940147215"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "b78316dd-6a48-4324-9b88-5cdbb67fa3d1"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b94365d6-ec47-4fe9-934b-8b3a50c2cdda"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.39528470752104744,
+      "uuid": "b9691130-4a01-4729-bb39-0bfc1b192c20"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.007906642840042794,
+      "uuid": "bc1a0e3d-eeff-4054-86b7-f59a33455f85"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 2.4,
+      "uuid": "c5999f28-2764-40d6-88a9-3465f4f34dbf"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "c7ce7b46-992a-414c-b554-b9cfb86c0879"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 2.2627416997969525,
+      "uuid": "d211b10f-f631-4038-9b52-6a7fbfc5b5eb"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d2865fe0-7737-47d9-8f64-b39c34971304"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "d34ec1b3-07cd-485f-bca0-1bb5080de604"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e2534016-dfe6-4f00-8c45-399231e0526d"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e3da6732-413f-4039-aa89-d5a0709268ba"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e5b8ae9b-d7ae-424c-918b-f9dec2905a70"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "eb160858-2773-4363-bc7e-72a6d9f6c40d"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "ebd1d235-11a6-489b-83d3-3ed7f9c87b1a"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "edb555e8-d681-4566-baf6-b9d86074f79c"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "efa04115-cc81-471b-92a1-dac3ee4bf59f"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "f58efdfa-43db-4400-8afb-75a645ee2038"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "f9faccfc-c552-4b29-ab4b-8022f68b3068"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "fd44c0b3-2bd5-42c4-98fe-f6d96d2fab29"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "fe4b3012-b833-4dc1-a052-d15c97adb719"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.8485281374238571,
+      "uuid": "205939ef-3478-479b-9688-dcc800f845e5"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 5.75,
+      "uuid": "405d47b4-8829-41b9-959a-d4779809bee6"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "63fb9dcc-0071-403c-b4b9-bed201ad4be6"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "65fb6bbf-3d7f-4752-ac17-8188af19fc84"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "a43d75cd-3d86-439d-91e7-973483bbee59"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "ae8897c5-c9a8-4c4d-9eaf-837c1c6127e8"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 0.9192388155425119,
+      "uuid": "bfcfe2d4-bcda-4e5b-9dbc-66b14d8cac0a"
+    },
+    {
+      "net": "GH3",
+      "width_mm": 0.15,
+      "length_mm": 1.9,
+      "uuid": "e0ed3499-9b90-4021-a9d4-930211e7247d"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 3.6769552621700474,
+      "uuid": "28ff8ce1-1b7b-4775-900c-01bdac8f28ff"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.02590829982843336,
+      "uuid": "4080bf55-d468-4081-b445-bfaeccc37e25"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.2,
+      "length_mm": 1.0068,
+      "uuid": "4f640d4e-36fe-41fc-a696-2f461640b2eb"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.8485281374238571,
+      "uuid": "595d370d-4d9f-4c9a-a788-3c36acccd537"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.2,
+      "length_mm": 6.4932,
+      "uuid": "e735f938-91e2-468d-b47e-c1cdc9a8c6ba"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.4,
+      "uuid": "eb9113d2-d39b-4e63-ac3e-bc364e6616ef"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "ad87a18d-3f8e-4519-a8ee-f1163f9f2701"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "c8249246-081f-49ac-9b90-5fcfd970ba32"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "38f72714-a59e-46de-8e5e-fce05c9a8f62"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "3dfe8274-c87c-4f54-887e-1f37897aa778"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "48a6aaee-7fd2-47ea-99e2-3a6014ed38eb"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.8485281374238571,
+      "uuid": "50e71647-44e5-4a7a-bb40-0727b521a706"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.3,
+      "uuid": "5c03e4d0-cb22-4c05-b806-56bb78aa077b"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.0,
+      "uuid": "6b2d2a92-7f76-4a6a-859e-73be65eeb5aa"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "73f6217c-32df-462d-a08b-4b686a25f0a8"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7bbfa130-a634-4f5b-b9db-a40d243ca026"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "853a379e-a19e-4ff2-b7e1-9146905e05c7"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9566dbd0-9145-478f-8383-f336645f8435"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.5208311228404028,
+      "uuid": "9927bf81-c78e-43db-ad84-2a0952eaf6cf"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "994079ce-f065-46ea-ba41-ab8ab0d37a96"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "9e585d70-acbd-4dfc-a310-200fa0084bb6"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "ac7672e5-f35a-4c10-9ebd-5f741c216ded"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "acb94f99-1ec9-42c0-aaa8-c208fb3b1bdb"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "adc1155d-ba81-4cec-94b8-b1283f54023d"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "af1f16d4-b494-414b-819d-cbc759a78d5b"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "b7a4eb8e-e50a-4e34-8a5e-efb477f210c6"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.4,
+      "uuid": "cae46fc9-ea3a-4ea2-885f-bb316f657117"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "d4662be2-0ac2-443a-8bfe-42e0234fdb12"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.033763,
+      "uuid": "d6287d1a-74d6-4a06-b8b0-1c90a30c6383"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "e3052004-5d1e-46a5-ac20-03bfec10739e"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "e6b4b2f8-f0ef-4e7d-a127-5a027bba3243"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "02accd01-8202-40a6-b635-7c2171ab5c39"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "0411015e-a52b-4fb5-bfa6-dbc7bcc01b7a"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0694ddc8-3b03-4314-91ec-370ef5f32e06"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0b33d0f6-bbb2-4e3a-a83f-6ad10cd0bab5"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0efdebcb-cfcb-4d1e-8887-ac8af15bf2c5"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "10276b61-eced-4fc1-89fe-da428ba9dc01"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "161ede7e-a026-44a7-a476-54c50613f225"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "27054856-3a48-4afd-8fb9-78d4c8534f05"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "3c554490-bb3d-430f-b43e-966431e9c193"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "44364898-16cd-4b94-922c-280f02e720c3"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "4f921a41-e675-4e65-be87-ce2dc2c6d882"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "556daca0-15e6-4ba6-b59f-df98c2cf938b"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "5dfffdf6-2537-4657-aa63-3d85c815a85b"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "6d7e2258-9a8c-4daf-ba40-47ef1a9122a2"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "71318720-878b-4a2e-97dd-fb422322f6e2"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "73de751d-ee3b-4e47-bfa8-c86e79e65dee"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7643042c-dc1b-446d-b454-03ebc756ede9"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "79471069-cdbe-4814-abd5-54743d0c5a31"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "83cef150-0446-48f7-8cbe-e7ab33c8553f"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "865a98be-1ab1-4067-809a-82799f58c45b"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "8db1c734-3b00-4805-813d-cc4a92f9d274"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.760904,
+      "uuid": "8e032670-fe9c-4361-a676-f82a7d2509c7"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "9f8b24fe-6140-4e32-aeb7-94c2f0b0254e"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 2.121320343559643,
+      "uuid": "a772f465-cd11-4a21-ade9-41555adb6e72"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.7,
+      "uuid": "a84f0607-8929-4de1-af08-6516fa2e11e8"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "b2699c6b-33f5-4c2e-80d1-a99edb856c64"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.9091883092036785,
+      "uuid": "c054dc1a-2d77-4d25-a991-c34fb934a47b"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "c3ed5b99-57e3-4660-a48a-c428b4f962f9"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "d400dd30-a153-46b8-a294-1e580c4965fd"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.9192388155425119,
+      "uuid": "d87671c8-30fa-42a8-bca4-d7eddd251343"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.4949747468305833,
+      "uuid": "e2e27aeb-4588-42a7-af05-7d0cf15361e9"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "e5ea052f-9d71-4414-a1ac-82fd75480ddb"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 2.95,
+      "uuid": "e62b2744-6c42-4bb0-809a-d2d617faac5a"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 6.363961030678928,
+      "uuid": "ee4eb458-b89a-40d7-b801-dab2597905fd"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 2.050609665440988,
+      "uuid": "f2327989-1894-4ab8-b261-cd71a208f24e"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.5,
+      "uuid": "f6d1304b-d277-4f12-8353-949fa0158f66"
+    },
+    {
+      "net": "LOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "fb7e20a1-a9e4-4f9b-ae0a-10bd9aeffe3f"
+    },
+    {
+      "net": "GL1A",
+      "width_mm": 0.2,
+      "length_mm": 0.7754,
+      "uuid": "16c8a0b9-2e93-4b86-af6b-9e02c88bd7c3"
+    },
+    {
+      "net": "GL1A",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "2e12afb1-d49d-4be9-a5a1-7ef932f1588f"
+    },
+    {
+      "net": "GL1A",
+      "width_mm": 0.2,
+      "length_mm": 0.9246,
+      "uuid": "3786515d-71a5-4ba2-9635-0bc2336d3ca7"
+    },
+    {
+      "net": "GL1A",
+      "width_mm": 0.2,
+      "length_mm": 0.5746,
+      "uuid": "485cf17b-8897-4378-ac4d-7f1ed73417f0"
+    },
+    {
+      "net": "GL1A",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "4c39d2d4-7bdd-4d58-8653-e51f4fc8e83a"
+    },
+    {
+      "net": "GL1A",
+      "width_mm": 0.2,
+      "length_mm": 3.4300335741797046,
+      "uuid": "53b4d7dd-08d7-4869-b361-6e95d0eec81e"
+    },
+    {
+      "net": "GL1A",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "71f24709-7db5-499d-b00c-24f37c326966"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0507bc4a-05f0-429a-a069-ff9bb1f399ee"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "07b23adb-f758-4dc2-95fc-52a314097fb0"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "08b0a94a-a14e-440c-bf25-d1dfa052fcf1"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "0bc24329-8377-48bf-9c09-616b362f0b53"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.9,
+      "uuid": "10a3c672-29a4-48d4-af11-9f63657d968f"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 1.0,
+      "uuid": "1264223e-317d-4dbb-8fec-02f913ec0a7e"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "13f1384a-9ef3-4858-adc4-410aa06779a4"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "16793d31-e39b-4995-90a9-59bcd19697ff"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1b8e530c-4711-4515-9d5a-e1e7ba86bada"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "237d4334-c9d9-4477-8c78-c8d375706798"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 2.3,
+      "uuid": "27de9ba6-69f8-4f35-bf91-8977889662a3"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 1.1,
+      "uuid": "286d2659-fa49-412d-9783-ac55d6a91155"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "28a9e35b-a091-47c8-857e-92fade1e1567"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "357a08ba-c100-4005-bee3-efb875adc2c6"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 1.976423537605237,
+      "uuid": "37f0938f-4e5d-44b5-bef5-44dba1a282d3"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3a00bd82-c89d-4d41-b68b-ce4176799b9e"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3e678277-8ef6-4fa1-b37f-81c1b9b1d45f"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 1.8831489585266483,
+      "uuid": "466dee64-8333-4bac-ab2f-127d82edaa51"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "49353724-6bbd-49ea-aec7-8d84dfb7e201"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "4b578ad6-9ddb-4644-86f7-e8c14274d555"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "4cf23f40-f26d-4a3c-a8cb-4b22a4300abf"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "4f165983-6ace-4624-8222-7bfe2aaab564"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "50b74339-af40-46c8-ba0e-9cb67220c8a9"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "57422f11-2f12-4cf2-8bd8-c33a7275e798"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.55,
+      "uuid": "5917c54c-6b71-4d12-8bc9-398ddba7acab"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "5c3ee359-d5f5-4d58-ad87-45ab4f415158"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "5e83dbee-9970-40ce-a311-cbb202544097"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "66559b01-c878-44ec-8b02-903a01256447"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "6cb6f0e6-bc84-47e4-b06c-ec28c512e79a"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "6eb59ed0-6d90-4414-ac16-0e84ab91cab7"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.375,
+      "uuid": "73aa2e12-3197-44b4-a4e5-e51d70e5e8cb"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "7596bfb6-9282-4fe3-9213-0b1ca2de6fc2"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7686e60e-8f9f-4440-8a5a-236117535d8e"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "7cc57808-851b-4313-8f28-2647299a1f90"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7ccc4196-3bfa-4c3d-8ace-3bfbcf0bfa9f"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "7d4e70ad-60db-4647-8c92-d607ab3d28c9"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "7f714d1d-1e96-4272-be5b-4ff274cbb59c"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 1.6263455967290594,
+      "uuid": "81a5942d-32d6-4c4e-9a48-f5d3684dd3f1"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "85bb7e00-42ec-4516-9e39-9d8bb402d81c"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "86376359-583e-47b8-ad68-d34a9b7f2a2b"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "87076d3e-22f8-4896-9ed6-01bc6f99c392"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "90a307a1-f207-48dd-afde-19a75fb01fdc"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "94a33381-fea6-463c-9f50-b7f5b497a8e7"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "98bd6341-05da-405a-9350-657f7ad44459"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "9a0f2f89-562b-405d-b7f4-bd5da306c687"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9fbfbd25-fe87-43c0-bc09-a46eb5c45e42"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.325,
+      "uuid": "a2c64920-0733-4972-b06c-5d78d021d6ea"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "ac0756f5-3995-4940-aa93-b8bacc495a1b"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "acc1569d-bdc1-4f59-91c1-0e9e20b196d9"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 2.4,
+      "uuid": "acdf72ea-a2aa-4903-ab43-dde66dc4fd35"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "b151a01f-332d-4326-9c88-27b775b9a23e"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b2df479b-7805-4451-9ab1-3a13ec56712f"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.9,
+      "uuid": "b3c43b19-8bca-42a7-a9a1-6ecaad02a09e"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "b49f7b6e-c344-406e-9678-8417b7d2023c"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b4b49c76-2ace-4df2-b492-2ee9fbb7fb74"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b9cdae02-70ea-49e1-abef-17b9876de53e"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "bbf02e18-10ba-4fa0-b9e9-268acfde1c58"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "be5ff111-b153-4636-a597-23ce61b2c39c"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.097837,
+      "uuid": "bf8b2a10-1071-424f-933d-c8fc04f9fe14"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "bfe07b34-95ad-4bd4-aea6-c46e24e595ab"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "c88ff246-dd7c-4535-8e86-a3fef4f14ad6"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "d0cedf4d-9d03-44fb-aa35-3d3123ee0741"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "d13803e0-9792-463d-9298-ffbce1ca9b7b"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "d2d2cc42-b5e1-4814-acc4-420a0b722897"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "d5a55e21-cfb5-491e-b568-40ec9a8b9040"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d93cc969-3fb4-4186-8b06-220e0c328989"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 2.2627416997969525,
+      "uuid": "dcf6f8dd-16de-4b48-a5a8-9b7dc70c5b61"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "dd18459f-9163-4d7c-a6e9-8e3fc629bf38"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "df2f2e1b-9994-4a32-8ee4-540d557a6449"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "e27f9d1f-898d-45cb-a1aa-41d2f586cfc2"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "e3f0938c-1102-4328-9b07-faeae2554a03"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e7ed0d7d-d4b8-4169-b196-4d38dae18d86"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 3.0,
+      "uuid": "e9711476-748c-49f8-bcbd-5dc83acb440b"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ecb4758a-817c-402c-8bcb-7f57c5c976b3"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "f5b9e505-d3bf-4166-9158-e0d738dd9f84"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "faeb5707-f798-45d5-ab30-b6fd3d685ba0"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "fb6ac428-671f-4ef0-9772-0a343280528e"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "fb7b41ec-2d36-4665-9504-7797d16d8413"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "fdab3730-9792-4c8a-b0e7-752e5ace4a22"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "0373a56c-8292-43fc-b438-40ec32cbc089"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0715a0c2-6d8a-4c91-a145-6ba3ed7809c5"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "11c53f2f-462d-436a-9d67-da91e01c365f"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "32076301-c1fa-444a-b4ff-e4157497735d"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3519e92a-4b33-4a08-8bf3-ebc59fb85325"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "47f83b2e-5a2f-48b0-acd0-39f2867a6304"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "64ca1593-4618-474a-ab1a-2a875bfa7f34"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "cb259d9a-300a-41e3-99fd-ae5d5d16a4e5"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "d1df1f18-ddb7-4a90-a0a9-2dc9299148be"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "ddd0221e-693b-47a2-b0c4-21472a501d67"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "efffaab6-dc03-4336-a402-5298ef910a32"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f575b53e-71d2-4a6c-9e56-01cfe3c2582b"
+    },
+    {
+      "net": "GH5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "ffbde06e-dfca-442d-92bc-2d1aa0dcb259"
+    },
+    {
+      "net": "GL5B",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "12c59c47-0789-4b90-a949-41b7aa90f319"
+    },
+    {
+      "net": "GL5B",
+      "width_mm": 0.2,
+      "length_mm": 0.8251,
+      "uuid": "436f7da0-07a1-4ba5-b561-7a1e6b770d24"
+    },
+    {
+      "net": "GL5B",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "71a47644-5c89-42d1-b9d0-021b575d5e0c"
+    },
+    {
+      "net": "GL5B",
+      "width_mm": 0.2,
+      "length_mm": 3.5003199882296476,
+      "uuid": "cd98a166-67c6-4f79-9ac2-5a8ce5600025"
+    },
+    {
+      "net": "GL5B",
+      "width_mm": 0.2,
+      "length_mm": 0.8749,
+      "uuid": "d2420fdb-d84e-4134-a50e-f15e289e4f77"
+    },
+    {
+      "net": "GL5B",
+      "width_mm": 0.2,
+      "length_mm": 0.5249,
+      "uuid": "e2fd9a5b-3b0c-415a-bae1-40caf3f50417"
+    },
+    {
+      "net": "GL5B",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "f2200cc1-b402-4d28-892d-e2b1fada91a8"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 5.091168824543143,
+      "uuid": "51eb47e3-b5b8-438f-be00-0e44ef6430f1"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 0.025,
+      "uuid": "97bb7ccb-29c5-4cca-aa3f-30a83d706c0e"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 0.9823,
+      "uuid": "ad266733-dcb6-402f-9174-16605edf143f"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 6.5177,
+      "uuid": "fcab09d0-079a-463c-a951-5558da19b9d5"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "00dc0f30-a504-4ca4-b43c-99673170f6e0"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 0.8,
+      "uuid": "02a49d87-f361-43bd-a3b4-7cdf5013dccf"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 1.8,
+      "uuid": "03fea08b-76d0-4989-bd69-16ab6e74c613"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "36ac5b43-9cce-4730-ba44-34912aa13337"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "40c67430-dbc6-4e57-8bc9-69bc77f82d64"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 0.1,
+      "uuid": "44733f99-b565-43de-bb0d-1cf56da37c04"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "53dcabfa-6db9-4f30-9ea5-536161c812b3"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 1.2,
+      "uuid": "5de4ad67-0687-4930-8005-e0d896e05315"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "644cfc6f-f48d-4ad8-9349-44565525e265"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 0.14142135623730953,
+      "uuid": "6ea62e60-bb32-4ad9-84b7-8d043ae2c508"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 3.3941125496954285,
+      "uuid": "71ddbbb0-8587-4eea-95ec-2fad481fcd36"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 4.949747468305833,
+      "uuid": "8fea86bf-fa6d-415d-a82c-a8011aacb533"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "933e86dc-3124-4189-9b99-0dac33d33df3"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "9dead1a5-29a6-4ad8-8513-61f6b0dc6414"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 0.3,
+      "uuid": "accaffc9-4491-47b5-ad33-d83f1f90d24a"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 1.65,
+      "uuid": "b6ebc304-cc1d-4a93-960c-53a242b9789e"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 1.2727922061357857,
+      "uuid": "cedbc9fc-26e1-4c63-af38-73c9c233b872"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 1.1313708498984762,
+      "uuid": "e375b83e-721e-432f-b81e-a5e61dc8657d"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e6184dcc-fd77-4401-bd13-d4825be20cb5"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f4bbe036-4fe2-44ce-8fd1-7578643f074e"
+    },
+    {
+      "net": "LOL5",
+      "width_mm": 0.2,
+      "length_mm": 2.5455844122715714,
+      "uuid": "fe777de9-918f-4e59-8cd1-63cba18b92f7"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.2,
+      "length_mm": 4.8239,
+      "uuid": "154dbfed-9ec3-47ea-af9e-9c6c22815719"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.2,
+      "length_mm": 2.6761,
+      "uuid": "b605b2a1-e51b-47f9-8161-68127255748f"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.2,
+      "length_mm": 0.0016,
+      "uuid": "f89f7675-e648-44a9-8a8b-31397294fa02"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "866892ad-e857-470e-b298-5c489ef0ee8f"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "deb72814-546b-45e8-9658-a11f73b29afe"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "2b6c094d-cd5d-448b-86a4-ab61cd038b62"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "422164a7-cbdf-4d20-8dbb-ee9ff40fee1c"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 1.15,
+      "uuid": "49df126c-03bd-4fe6-ad03-ff4711388fef"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "70221673-6e29-4f68-b244-acdb830c01f3"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "83f00a34-5e4a-478f-a0ca-f531e93159d2"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "8d36dd70-0446-43dc-9ec8-39718ec5eae8"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.2,
+      "length_mm": 7.277499,
+      "uuid": "941cbb67-4f0b-4dad-a310-8a5f56edbd5c"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "a4a8476a-bacf-4a80-9f04-c4cf859afa8e"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "a7bd62fe-c38a-4b32-b0ef-1e3db6bee7ae"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "aa8041b6-a1ee-4b96-ab32-483ef56b773c"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.2,
+      "length_mm": 4.182819453430904,
+      "uuid": "c7cd5009-e402-4329-8be5-55be3be04556"
+    },
+    {
+      "net": "BG2",
+      "width_mm": 0.15,
+      "length_mm": 2.4748737341529163,
+      "uuid": "e58dd0ef-ccaa-4db8-a61c-95b941637ad5"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "0368c13f-5353-42a9-ab7d-add792736794"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 1.5676,
+      "uuid": "0f2364e1-4b7b-4882-81dd-6399e0f97186"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 1.0,
+      "uuid": "3afc70fc-f085-4c40-a4f3-3efaf2856614"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 1.1064806912007097,
+      "uuid": "7c3850bc-f5c5-417c-ada3-db982c5d4a23"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "84097dda-debf-4160-84bf-bd595f3a6a4f"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 2.2176,
+      "uuid": "90edb68a-7cc8-4ac1-ac3b-ca564cc0f381"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 1.1064806912007097,
+      "uuid": "9ba7d19e-24aa-4e49-a567-fd8906bae219"
+    },
+    {
+      "net": "GL2B",
+      "width_mm": 0.2,
+      "length_mm": 0.8676,
+      "uuid": "d8646b91-d99f-41dc-b85c-b997c7c5d7d6"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 7.5,
+      "uuid": "3fd482b1-431e-4baf-8628-94ef534392d1"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 0.7224,
+      "uuid": "65a8c8c8-79af-4352-814a-d5c53d647a76"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 0.7063996744053611,
+      "uuid": "d8401000-6ce1-4185-92cc-a89aab8dd800"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "c5f3f7b2-2c70-49eb-8125-b5f6ee0f4d47"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "c6914d78-7f0f-4942-8975-bbfc79fcc777"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 1.3861,
+      "uuid": "1aed0468-1cb6-4fc8-badc-c7767d642029"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1feb7fb1-4ef2-44c6-a206-e725d2848e97"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "241061be-ccfc-484d-aa4e-c58533c75f19"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "2d4e92b1-9b44-4180-8736-5071f0bd3a33"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 1.6263455967290594,
+      "uuid": "30076a05-2aeb-479c-8c2f-4f83455a25b5"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "3744b9c2-0654-43b7-baad-4d4d79686335"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3883fcdd-9540-4500-8b16-3b4e89ecc146"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 1.5,
+      "uuid": "4752b774-dbf9-4ddc-9be3-be0539a80028"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "49d80b8e-71f3-4ba9-99ed-22d0993e21da"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 1.3799457535432327,
+      "uuid": "4c197543-a257-4aed-b38d-6ba6768fae78"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "50c5dca6-6a25-42a7-8342-ff008d5a01de"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 1.15,
+      "uuid": "55168086-bd2d-4831-947f-b134812e5ddf"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 4.4342666248208396,
+      "uuid": "6064d924-6137-4195-bca3-d2a2db58ccfe"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.6363961030678928,
+      "uuid": "627279c5-cefa-4091-a216-7dddcd033398"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "6878658a-c7ad-41df-9507-91d40ff6b97a"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "6bb13c52-b70a-4ffb-bee6-196b4dcc6ba9"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "6c9aea94-2f7d-4a6e-ba8e-ae91ed9839ec"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "77caca74-eefb-45b3-84fa-ce43550ca6bf"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "78ab0d1a-b9e0-4c5e-95d3-654706bb9828"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9a14b21c-9e74-44af-9ce4-3b48cf582e48"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "a0ff97b9-6b11-49b3-8ae7-f677c98b9eeb"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "aa110a4c-abd2-4264-b040-507979991125"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 2.6121231603812256,
+      "uuid": "bde1e629-7a31-466f-9c60-ea2916bd895c"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "c27b4dd0-c84f-44e5-953e-c98c30b5de2a"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "c6077a0a-8f1a-4c51-b29c-9a22815e3c1d"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "d2ab1718-9be2-4fa5-9017-c1194ba1c199"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 1.0606601717798214,
+      "uuid": "dffc09c7-5d2b-4ffc-89cd-f943152cf16c"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "e4b6cd5a-0546-411f-966a-209bff64a331"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "e84af557-b470-4236-a99b-e6a61d400605"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 0.5080067248078514,
+      "uuid": "eb8cc024-3461-4c11-9768-efa742838a9c"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.2,
+      "length_mm": 2.0175,
+      "uuid": "f38f2e2f-883a-4168-90a1-32a762dd3fec"
+    },
+    {
+      "net": "BG5",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "fa559693-3e1f-494d-9eac-d6205138e787"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 0.9246,
+      "uuid": "6066f3c5-b5ea-4cf9-a32d-b296402d58a9"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "8db8213a-aeba-42d0-9bbc-0b1f561b6cc0"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "b5788306-d59b-4647-b804-f62146632df6"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 0.5746,
+      "uuid": "cd9d8a29-7e1c-457a-a20f-715e0b225f3f"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 2.1257044056029994,
+      "uuid": "ce15312c-fd22-4f23-ac00-58d4a59be4e6"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 3.4300335741797046,
+      "uuid": "f931822a-8515-4ed2-bd4c-a1652abaec48"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 0.9223,
+      "uuid": "fcba19b7-3149-40ac-abaa-f2f4182b5dea"
+    },
+    {
+      "net": "GL5A",
+      "width_mm": 0.2,
+      "length_mm": 0.1469,
+      "uuid": "ffd56e4c-4c21-4ac4-b019-99e653376bac"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.75,
+      "uuid": "1863f0c3-b0fd-420c-9e36-36234200acfa"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "19e7f9c6-522a-46fb-8b8a-e821c5503d39"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 2.95,
+      "uuid": "3cafdcce-a8f2-47be-a713-af969bf1bae8"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "42525bb8-9ba2-46dc-8b1c-1773a35d8e3f"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "46e76e1d-bcbc-4c07-99c4-b8936165a0f7"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "734a4374-4baf-4bcb-bc86-fd1e0f141beb"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7e816d56-6ff2-49b5-8cf2-a426ab2b47e1"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "85d99ab6-14f8-411b-b741-2e7ef835b048"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.01389040560962854,
+      "uuid": "8d51e2c8-a3c6-4265-b537-cba210c8d719"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "9c59fc09-9378-47a7-9986-0b66ee45ef75"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 1.8884517468021258,
+      "uuid": "9ed0c283-00e4-4820-9290-72d8c254946d"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "a3addb2f-8995-449a-acfe-4e2be796b3a5"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "acbcfd43-70a0-46eb-8cd3-c067479726a7"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "acf2b3b2-c4f0-4c4c-9e48-a38d9abd4c29"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 1.1,
+      "uuid": "ae9320ef-d86a-4c0b-a342-5cacf89563dd"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "bf74bd7e-8f75-47e1-aced-ccb7500e84a6"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.0176769624370252,
+      "uuid": "ca1e5907-81a0-4b06-ae0c-74c5f803ef24"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "cb7e2956-dd35-48c0-a2e4-9bffc6f66443"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 1.625,
+      "uuid": "d6742065-6b70-4474-a842-aacc9038e9c0"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e5ec20d7-1cc8-4009-91f3-96e8c9bfb312"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f4f7c4ff-92bd-4254-b995-a42dd0677067"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f9af4e84-a34b-45fe-8ba8-898bae24b21c"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "f9e504f7-6c80-4a1f-97d7-4b54fcd620b6"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "fa6dcee0-9542-4de2-b1a9-1d7d9fafcec0"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "1b25b39b-d576-4aea-82bd-ce61ea989124"
+    },
+    {
+      "net": "HOL4",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "9d8565ad-a54d-496a-b522-5fee2839114e"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "019c4c5c-cf3d-4513-8e4d-811d1d432159"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "01bb7dd4-2a79-47b4-8fe3-b03449313cb0"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "03055ab0-3196-4a74-b81e-54df205b084d"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "0ff88dca-63a2-49d7-9d09-6b077a8f26e7"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1d14e4d0-62ac-4f6c-9db2-3ae2a31d4313"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1f920710-333a-442a-b890-43adb7672a3a"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "22e24004-6b28-4bd2-bf7b-8a5b298a63f2"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "235eac4f-ed10-43f9-91de-2350cccb22ff"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "246e32a4-5b24-425a-b18c-621ccff58b90"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "389bcfbd-9726-4dcb-b5b1-17507b967adc"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.4848609985397877,
+      "uuid": "3c82d00e-6581-4fe2-ab62-4e86dbe5641f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.85,
+      "uuid": "3db3bb7b-a8a8-409a-8ee2-799686fe9e47"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "42c78cc1-75a0-47f0-b0ed-9596aa332491"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4b86cef5-9392-4bd8-bde9-6cb9bf04f991"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "58935135-30d8-4851-985d-0751239c51b3"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 2.4,
+      "uuid": "5a2a2adc-5f84-4359-ba2d-982cea91503f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 2.2627416997969525,
+      "uuid": "5c47b2ae-c4c8-4d22-82ed-d86568038bdf"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "682f8912-af1b-4d70-aee9-312be3a7851b"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.6027130715464863,
+      "uuid": "7247f7ad-5c98-4ecf-a53b-5b7bfc12f1ec"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "77f9ff2d-533e-4886-bcf4-dc3753b9cb78"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "784dc7be-f038-46c6-9984-689f9b1f7486"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "7b9c45c4-fcac-42bf-9ac7-f52a02be4916"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7be6999f-3db6-4b1b-9103-4a1723eba50b"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7f31d3e6-9879-41a9-b74e-97ad8f5d0495"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "804c7236-dd6b-4dbd-bce4-ee205470e4b0"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 1.8831489585266483,
+      "uuid": "8b1f7535-cd8f-412c-8d7e-19519c483b14"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "8d5b778d-f8f0-4c62-960b-fe97afa55a2f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "966deb5d-4c31-4986-871b-a6cab83a0c24"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "98db436c-60e5-4799-a2db-434598721959"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9a723acc-100d-462d-a33a-68a99a37da6f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "9a825a6c-58e7-4612-9158-3868c36f8ebe"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9bb0fb61-a1b5-4bd7-b2df-aea1778659b9"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "a3266d0f-2fa8-435b-a206-c3d5af52d843"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "a5e5f7c0-6735-4404-a690-17fc1b6c6303"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "a997507a-5928-4833-9890-13376069c917"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "b8a44ffd-5a03-4925-a139-38f94f68f4da"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b9e4cbf1-8d54-4277-b909-052610099b8d"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "cd116356-bec5-482a-87a9-8565b726c096"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "ceb0afad-f584-402e-918c-886dde8130c1"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "d800ff1e-f846-48b6-875e-ae465e22ae4a"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 1.976423537605237,
+      "uuid": "dbfe3e3d-4c97-4956-9d95-fb024296429b"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "de5f9f3e-bf21-4b47-8bde-bf8a059134d3"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "e227fc50-8869-4de6-b1f6-2cdd923c2f08"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "e44fb484-8136-4ea8-a799-6f643343a306"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "ec7e86d6-dfa6-4205-acc3-c47b728c15e2"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "ecc9415a-96e8-40e5-9f29-c08a1d6373ce"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "eeb2cc05-a7d7-4522-b180-5cd9200de99d"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "efebfcd0-051c-432d-9d5f-b007d810683f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "f04edf74-93ac-4db4-bc1a-df4ad8879ed7"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "f0b0a0f3-0b4d-4272-ba12-698ed27b7f9d"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "fee713a4-7913-4b94-a04f-bd620977c07d"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "0b548e52-c9b3-410c-b629-3782667b566a"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "0b9df0b4-b67f-466a-8384-d1c6d849e042"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "0cba042b-31fb-42d5-ad79-0a0a4dda1ea5"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 2.55,
+      "uuid": "1215ccc9-c614-4423-8a6f-1ad72a24b7e8"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "14b18934-9b1d-4a92-aafb-0aac6bab50fe"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.25,
+      "uuid": "18f06d07-4c23-4cf4-a4e9-21b024de6706"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "1cb031a4-64b8-4610-ac7a-14259a74e198"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1fdb1c4a-669b-4558-b80b-0fb823bd4f42"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "26fa6452-6be5-4787-92e1-feee0c96adda"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "28887114-1f28-4053-921f-c0c45a36f56a"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "2dc6fca7-a485-4d5c-a2bf-1a8312773c9f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 1.65,
+      "uuid": "2ddc7681-647e-43e0-accf-6e6091261ea4"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "30f635e1-b147-46a9-8e38-52aa54c810a5"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "3129915c-f116-4dfd-965d-df85d2835616"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "3888f3d7-469c-4043-95e6-84f30144a6bb"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "41a1d7dd-fdf5-4e1e-9df0-e6cf327a7a00"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "466df1ad-7316-4d83-9c49-95ec24d44240"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "472afed9-70f2-4186-8611-4767e6140966"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "4733c053-e290-4c28-b905-62c554aaef8e"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4c3fcad8-9610-490d-a8fb-76dd95f761b7"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4e668650-3f9a-4f5c-808d-1209c3d40e98"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4fefd4f1-c4dd-421f-8eff-a42514241823"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "5cfb8d4d-0da9-418d-8494-ada347fce93b"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "5de154cb-807c-476f-af7e-67c7fd0251dd"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "5e389a44-25c8-45a9-9a2e-b54942b4c476"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "5face648-79ed-4486-a783-d8fbad128e20"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "644dd471-51ec-4a85-b2fa-3a180676cc17"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "6c2301b7-851b-4919-a112-c934548de0df"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7937c740-9c2e-4f23-8d49-4f657c98cb6d"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7cd58484-453a-40e6-a64f-2f52e682e1fd"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.6363961030678928,
+      "uuid": "8d32f5aa-3d25-4626-82b4-9b151a906006"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "9165bbb4-4f29-47e2-91d7-83e1e77b647b"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "a180824c-c187-4563-bc3b-b3256d07d5ae"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "a2ca5060-5ee2-4018-8af2-25f434f72e1d"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "a6f76f3c-04a8-437d-896c-ad64a922a300"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "a7c41bfe-b560-4e9b-b88c-1fcf9575a843"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ac70fbdb-442e-410d-bbcd-27273ef480ee"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "af4c0859-1f0e-4af4-94b3-a6207cc5d3ce"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b14e7390-72cd-4ecd-bcbf-fee370f16549"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "c096b2b2-3afa-4d2a-9309-09dd10e52584"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "c4191977-60b2-46e3-8362-baad94549143"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "c56a4b9c-6a09-460c-b1e4-b562643d20eb"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "c86dc6ba-9bd8-4ec4-b3af-3e0624895ea5"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "d13b78cb-72f6-4c7d-b6d1-508c3481a04a"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "d76c5330-fc6c-4d62-8255-616080102795"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "dc378694-d9b0-45ec-b622-0b6dd335a93c"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "e503f44c-6198-43bd-a3de-06bfb017ac49"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e5c5f611-fe9e-4ff4-8df4-4cc7adb7113f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ecc40964-a9ee-4b56-9c78-8bec139ea2c6"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "eccd5a3b-c1b1-4e99-a181-14b7dd06777c"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ee23ff0c-f8a6-4130-8664-103b537fdd3e"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "eed375a2-e21d-43f2-a0c2-382e962ac489"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f4a33ea3-4210-4fc2-9478-f313eb5b0813"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f4b88684-0eb6-483a-8447-2523d2402419"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "f50671a2-397d-4297-a953-d499668eca41"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "f5a52d29-0447-46f3-abaa-bd760996d109"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f63eee3a-ccb0-41cb-8d36-60596a45547c"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "f6be5db4-ceb3-43a5-b929-2b6ab0cb1ee0"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "38addda6-4dc2-4ff4-85a9-ba843b08ae4f"
+    },
+    {
+      "net": "GH4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "61ce5053-d3cb-484e-b096-3fe4d9c23b33"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "2036490c-4799-430b-a9d7-1c313f6ebd82"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.025,
+      "uuid": "8c37f578-c37f-4b37-bc88-b720c71d2ea9"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.5,
+      "uuid": "9593d564-5d8e-4132-8020-3a90e4508c83"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.2,
+      "length_mm": 7.5,
+      "uuid": "d6355faa-fd4a-4ac5-a055-13d90ba32a62"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "3501ac00-ebd2-4e6c-9ba5-33a53b4b99a4"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "e80e7e63-48ca-460b-9c08-3bfd5197ef84"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "1d70e942-2ab9-49c1-9bb8-f56606a04ae6"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "2c697384-0f92-4ca5-bba5-4f7b76393713"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 7.3,
+      "uuid": "43df6c24-ce04-4c3e-9fb8-9fe49264e830"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "50b5ea78-194b-41b4-b31a-5cc3802c10a1"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 2.343793,
+      "uuid": "6202d5b8-9b19-4ce4-a820-0c2a1378e2fa"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "6d2e5d1e-fe59-447a-81d0-7d38e52fa957"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "786249a2-fbe6-45ae-bd88-fcacd205bf90"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "79421ae6-0bf1-4ad1-926c-76f5a630cc18"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7c72f2fa-4d7a-41a9-a018-9139b65a9ad5"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "9becb2b6-2c19-49c8-87ac-98ee2967f1dc"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "a12c0e61-d058-4840-a74f-a450ee341c83"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "a6bebf58-cbcd-43bd-84cd-6721dac45608"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "b99fd3a6-ff02-4b1c-a068-eac82c2db8c2"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "d477b280-2148-4015-8626-2bc3af506275"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.55,
+      "uuid": "d7b9caf6-fc94-4e2a-9e12-04fa8d88ca8c"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 1.15,
+      "uuid": "df0a8408-26d9-4df9-8f5c-1bcf88ed7fb9"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 2.3334523779156067,
+      "uuid": "e099a169-45da-4368-87b0-80640825eea4"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "ef3aaf61-70a9-488a-b955-43ac43e90ebb"
+    },
+    {
+      "net": "BG4",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "f1e14853-72f2-4a90-a214-c7d8de81ab46"
+    },
+    {
+      "net": "GL4A",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "2b0c4b24-dfaa-4c81-a3a9-2f202d4f251d"
+    },
+    {
+      "net": "GL4A",
+      "width_mm": 0.2,
+      "length_mm": 0.5746,
+      "uuid": "76336c04-111a-431d-afc5-96993d3b069a"
+    },
+    {
+      "net": "GL4A",
+      "width_mm": 0.2,
+      "length_mm": 3.4300335741797046,
+      "uuid": "775a7552-45ea-4407-8a90-bc580ec9c3d5"
+    },
+    {
+      "net": "GL4A",
+      "width_mm": 0.2,
+      "length_mm": 0.7754,
+      "uuid": "919fa852-09a4-45b7-a1eb-306981868175"
+    },
+    {
+      "net": "GL4A",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "a328a337-a7d9-4a8d-9721-e1ec86a1ea77"
+    },
+    {
+      "net": "GL4A",
+      "width_mm": 0.2,
+      "length_mm": 0.9246,
+      "uuid": "bdd89dce-4537-4429-9dab-7a5c3af038e5"
+    },
+    {
+      "net": "GL4A",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "cb6463e3-d2f4-4f23-8191-b0408d349769"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 1.8884517468021258,
+      "uuid": "d2e353e4-a547-4d3f-b4e4-5885692c0a8e"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "c9f38326-c2be-4394-828f-686085320261"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "fae9f198-44bb-4047-940a-87d666fd58a5"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "2b53a465-d24d-4f18-9c4f-0169aba79517"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "443e5aad-d06d-4127-a61c-cf8ac3dc1ba1"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "4ecd0af7-6701-47cc-9c96-0021009cee79"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "666cd164-3018-443a-815a-9c1d62fcb936"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.6363961030678928,
+      "uuid": "725b1f6d-4436-4959-a831-6ee2d16eed20"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 4.242640687119286,
+      "uuid": "764abd56-f4f4-41bc-b503-955b34b24b83"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 1.25,
+      "uuid": "a0295153-8a07-4516-b5bd-73ae288a0c60"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "a3bbcbb6-5787-439f-94ec-88065fa4f2f4"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "b077266b-3453-44cb-a6c6-380ed7ff3fa9"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "b1c51843-5359-4e05-b5f9-6e7fd3d67682"
+    },
+    {
+      "net": "HOL5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "c6acfe3c-ccb4-4295-a67d-1ae72011bf39"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 7.5,
+      "uuid": "4277cc01-5670-4c4d-84e7-dd5f06626340"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 1.1313708498984762,
+      "uuid": "5c374c52-329d-4074-8f08-8eedb897583f"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 2.4,
+      "uuid": "6e6799b8-7d12-4e56-b1f7-65337ada501e"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "9a46dd39-555b-4b02-9b5a-9920411349f5"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "9ad0dbae-f840-4f6c-89f1-c6e0e911ba5e"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "e825923a-9253-44b9-86c6-8898f0cf54b9"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "046d2038-2697-446b-bf6a-2bd2f8be91c8"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.4,
+      "uuid": "45528a30-cbd8-47b1-a055-6b88ffb24b90"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 13.15,
+      "uuid": "46d2b388-3af2-4c3b-8167-95f3dadb8395"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4c87ec8d-7dc9-41c8-a6d1-e41134cb50b0"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "5019fcf3-4f05-405e-aee6-fbc4ef7a3e88"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "8eb78706-d238-42c6-9dfb-f49533885778"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "b1e325b8-9492-4ff8-bee5-e586255231b1"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "c2ddde95-4aea-4d69-bc0e-6269a71578e8"
+    },
+    {
+      "net": "LOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "f71dad5a-733e-4000-a9fc-ddab9209f27d"
+    },
+    {
+      "net": "GL6B",
+      "width_mm": 0.2,
+      "length_mm": 0.5249,
+      "uuid": "1d21367a-3ddf-4741-bd82-bc01e3f0732e"
+    },
+    {
+      "net": "GL6B",
+      "width_mm": 0.2,
+      "length_mm": 3.5003199882296476,
+      "uuid": "22dbfc65-37a5-4297-842c-0fe5dba1d48f"
+    },
+    {
+      "net": "GL6B",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "4b053b6d-299f-48a0-a641-e301c5fb9152"
+    },
+    {
+      "net": "GL6B",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "5e2445fd-a7b1-4ae2-8bcf-fed24e77ea7b"
+    },
+    {
+      "net": "GL6B",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "7f552361-cbb7-4a68-9c49-3282f638cd03"
+    },
+    {
+      "net": "GL6B",
+      "width_mm": 0.2,
+      "length_mm": 0.8749,
+      "uuid": "a123f9c3-d18f-4868-a563-07de8ef91e57"
+    },
+    {
+      "net": "GL6B",
+      "width_mm": 0.2,
+      "length_mm": 0.8251,
+      "uuid": "f9f6deb2-58eb-42b9-a8db-bb54971e0ab9"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 2.625,
+      "uuid": "06fb2513-b56f-4962-a953-35db15d40212"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 1.125,
+      "uuid": "213dd0e5-7b50-4193-b7de-5f2c46ee386f"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.31274253373182226,
+      "uuid": "9d0d40e3-1334-4658-9052-03ca35ce56ea"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 3.0,
+      "uuid": "aa57ff65-937f-4500-b9a1-cf710283376a"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "a05d9090-78e2-4a76-bd56-61934c3062fe"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "ccdfd9be-307d-426b-a1a6-93f8e7b0106e"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "03402549-6d2f-4cf7-a74b-d56210b3769b"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "0750fcf2-79e4-4fe8-b08d-200e455552fc"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 1.2,
+      "uuid": "0c6ce551-d87d-4695-908d-b958aa1508e0"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 1.6,
+      "uuid": "1a8d6271-a3c4-4a6c-8eeb-9a0301e9cb44"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "215b570b-290b-4f5f-8ec3-7f42f0f1c0e4"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "2297ce92-e2ec-4682-aa05-282e50082e11"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "38efe78c-220f-467d-be80-863a25568e40"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "46e649b9-ee97-46e9-8965-b306d794549b"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "66077053-a6a0-43de-8265-598ebcab950c"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "89b0debb-284b-4941-b1c2-512395f788f8"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "b0e062a9-cf53-4362-a3bd-92c43cac1569"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b3883997-1ebf-4b89-b923-d9ee7a9fe6a9"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "c2986a1a-1744-44c9-b3af-e62298ef45b3"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "d9280d1d-1c2c-4f5d-a7e5-cc4de501a00d"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "e9b5e0eb-477e-4bcd-b943-6b87b2cd0564"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "f113bee5-7bf1-4911-838d-82361daefb2f"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "f231a822-1694-4988-a4d5-be613f7324e3"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "992c85f6-5a0f-4e3e-a154-4ef8a936fc54"
+    },
+    {
+      "net": "TG4",
+      "width_mm": 0.15,
+      "length_mm": 0.01767766952966369,
+      "uuid": "d41f1cb0-5835-4c52-bfe0-ce6a08500d0a"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "14b99435-6c06-4903-bc8f-90eb17d608bf"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 1.976423537605237,
+      "uuid": "33cff71b-dd50-40d0-93ba-1d6a68c51795"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 1.5,
+      "uuid": "432982fc-489a-4f95-a402-33e6aa46756b"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 1.05,
+      "uuid": "5de72272-f8a9-4ecd-8b13-3d2f0263a661"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7fbfd5a8-f433-4d60-843c-d92ed48e68d7"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "83db5893-4fdd-48a1-b151-6ee2af89888f"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 1.8831489585266483,
+      "uuid": "b90cfbfa-7566-4daa-be49-2c7ff01cf8e5"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "cfe60146-0dca-4322-8dae-7ad5e0c402ef"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.35,
+      "uuid": "d1ec8e19-03bf-4f7d-9e98-de43dca5f64f"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.8485281374238571,
+      "uuid": "f2c0e254-ce80-4bac-addf-0ecbd6e826c1"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 1.45,
+      "uuid": "fff61fd7-7363-45b6-a6de-609a0b6bd4af"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.25,
+      "uuid": "258497ca-d094-47db-a4c8-6dd71fa37c8d"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3af167bf-b86b-425c-b521-1be9b3536463"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "3f3b557a-923c-47ce-997e-1bbe0b7de1ef"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 2.050609665440988,
+      "uuid": "552b5514-fe4f-4d44-b325-f937972fb16e"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.25,
+      "uuid": "660bb08f-d0f6-49a3-a2a8-1184793307fc"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 1.1313708498984762,
+      "uuid": "75954a4c-3147-4dbe-9bd3-0aaedb3479af"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "89b51e50-aaea-4826-a5e3-6d4217807e63"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "9479ae9c-3bfd-4f26-8099-bb75b62565b4"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d32d2c7c-3c71-41b1-93a2-0928aada8e6a"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "07217cbb-ec52-4407-9163-2e6a65671e6d"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "34237e4b-8067-4aa9-ab41-abe0bba9101a"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "3aecac8f-c5d1-4d1f-9aa2-72b9e4871fa2"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "526a454c-2583-4a56-851f-a3131757069c"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "57b2a5d6-8916-4732-8225-8f5de6da96a2"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "6a02ec74-395b-4a00-996c-bf58f20209fd"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "73a3ab70-53f5-4dce-9854-95b6322c39e7"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "e5e320ed-23e5-4fc3-886c-7a8253ea0652"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0adfe287-f02f-4117-8730-f18053a26b7b"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "0e440a74-a037-47cf-af36-8667840f29ad"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "156ee6cd-6370-4268-a5fe-88443b46c05f"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "16580467-b378-41df-a2e0-e90da539c8ee"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "34f7cbf2-45f9-4acf-8ff7-2b6b7de77fd6"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "3f10757c-7b79-498a-87a1-940895c263cf"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 3.0405591591021546,
+      "uuid": "43abc221-a6c0-405b-ad11-73ac83dc0201"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "45e6f5b4-c709-4c51-bcea-dff26fc882e9"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "47125626-9fca-4554-afa4-49983c1a16ae"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "4a9f6769-f033-43ae-8ea0-f31ce7338f30"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "4e652a74-c27a-4038-8fa2-291abeb1a68a"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 2.1,
+      "uuid": "50791822-63f0-47f3-988b-606454ebc51e"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.7778174593052024,
+      "uuid": "69818c12-014a-478c-8dcd-8716b61896b7"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "6f46a023-a130-41cd-8441-d9a029d096c0"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7971217f-1f54-42cf-87a4-d92cf74a728b"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "97e90ff8-ef93-4412-ab1d-af9540171f83"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "9aeef4ae-1d90-4d38-b3b3-62a2db87f0b5"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 2.1920310216782974,
+      "uuid": "9dbeda5e-dfe1-4f36-a225-34d9c78b34ba"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "a24c4bf1-d596-4f51-9a3e-ecb2dc572ea4"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "b6b3db76-6b55-4598-8a1f-b1ad03f580fb"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d086883e-0b74-4674-876a-6e6fcb67507d"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e6bf2128-b9da-4ce4-b4fc-b2438474a8d8"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "f0a22667-630f-463f-ae73-be4662493a4f"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f85a235f-8cfd-44df-b3b1-add1a782652e"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "f95d2bf8-851f-4d71-bca1-6088d1329fff"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0718c25c-5b5b-4983-86e9-7d23cbf18c45"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "258ae8c3-00a8-4ae2-90a3-3625f92ac74f"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "50cfafd6-aa7f-4fa1-ac99-aff47f31e1de"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "5ff2583b-6fe0-4174-8124-290633aa8a7f"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "67074eaa-d8b1-4593-aafb-9da7645a1709"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.6,
+      "uuid": "6a543311-df2d-4a85-b52a-a087b15aad74"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "715b8ad6-f289-4f9d-bcb2-9d2e238390b1"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "76df447e-d679-4c57-82aa-6b28ff85fe29"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.7778174593052024,
+      "uuid": "79448e4e-fc7f-4cbd-a427-f7f8af698a81"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 2.1920310216782974,
+      "uuid": "8556deca-c3f2-4174-aeaf-0ee48f30a61d"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.95,
+      "uuid": "c04d5580-0a4e-407a-a3e4-65fecd674f11"
+    },
+    {
+      "net": "GH2",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "fd09f88c-fa76-42d4-8622-e3016fdc11b9"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 1.8884517468021258,
+      "uuid": "43a4edee-4b3a-4329-8981-737d11781bd6"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "92aa8c52-bfb3-4e07-af05-22d9e8fd8335"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "f02faafc-0c70-483d-82e7-2c64de9bd889"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "03a61a4c-a071-4cbc-ba2c-bcb860f3c68f"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "20c705c7-14ae-4462-bf7a-3aa25aefa044"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3c2d8c98-e3f6-4f64-ac86-538923757b96"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "4b3c3eb1-c055-4666-8996-33e8d529df72"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "58b8bd26-15a1-476f-99cb-4c582a109cb4"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "82481ff3-e454-4f73-84bb-056b862c318c"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "873f259b-962f-438d-a6c1-2692d1383811"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 2.3,
+      "uuid": "8ba2d2c2-1f03-4091-a295-24a8260b4565"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "94658518-4791-4f9c-a278-17a5825f4149"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 1.25,
+      "uuid": "98c87969-7b9b-4d59-b6bd-0fb70c7443c4"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "a6eeda3d-f502-4c96-a88d-723ceb0b5b94"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "a80e7d56-8188-49e0-ace4-d1844d4f2151"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b3527732-d028-4e70-b777-3cacaa14ccf4"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b53632f1-ae7b-4267-94fc-cd4394dec452"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ba87dcc6-ff8f-4e4d-a200-f634e7a78955"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "c7d7169b-22a7-404c-aa22-4c9c2043806e"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "ca0823ca-77ab-4de2-8c23-46a8f7102a94"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "e3ee51ea-370f-4a1b-917b-3a238dbd172f"
+    },
+    {
+      "net": "HOL6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "f6c98852-2f9e-4670-a085-0c41ffba2a2f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "13cce876-7fca-4e34-aabf-c77ab29d3011"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "167b12a3-6692-423f-b743-a67ddcec823e"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "27fbb7f1-530a-4ce7-97bd-ae1db82c17af"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "2c7e6682-5aa6-486c-973d-f9101504edc7"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "2d3a2321-8b34-4f83-85e8-edf100456ae4"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "2e3353ee-b004-4a4f-b3d4-636c1ce7e166"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.5,
+      "uuid": "456d6ede-44c3-4c6a-b5da-2f09065a359e"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.8485281374238571,
+      "uuid": "48b8d652-f6a7-419c-b706-3ed2bf71bc5f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "4ce5baf9-9809-4106-a0d7-1e8f1be03dc6"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "4f627d8b-4e21-4585-b3b3-84e6ddc8d70b"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.6363961030678928,
+      "uuid": "4f7ccb02-b617-49cb-aa39-f11150fec9cc"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "51d2a17f-cff2-4d3f-8867-9c6923be0e53"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.6363961030678928,
+      "uuid": "5f0c57a5-6031-41f3-a2e0-7469e01cfee5"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "82021561-e17f-47a0-b1f6-f1f94cd309f2"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "8273d4ed-6098-496d-94d1-e1ff9b1ea739"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "8285e974-3d5b-4e52-ac06-910f468a9f7c"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "8408e071-3a9a-4c06-b34b-811898afe63e"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "8929ea93-1a58-4e6d-a050-1899347b6025"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 1.8831489585266483,
+      "uuid": "8c8108db-9664-4f90-b305-bfd91a569ffe"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 2.15,
+      "uuid": "8cb73a11-42d2-4122-bb4b-85a4c8b638cf"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 1.5,
+      "uuid": "8de1634d-f469-4b95-9523-7127dc389ded"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 1.976423537605237,
+      "uuid": "922ecb51-6732-4846-b704-6d6e3d08951d"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "a6df27fc-0b97-4585-80a6-65bef413269a"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "b74c0f36-2f9e-433a-ab38-8098c1f12643"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.35,
+      "uuid": "bfce85df-17d7-47c7-abab-2630b86c63d8"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "c0791c5e-e208-4c4c-98c5-0ac6503b05ca"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "cfdb90ca-2b23-443b-a4ce-76285725716f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d2131200-e6af-4e2b-b031-a72bf78a3365"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 1.2020815280171309,
+      "uuid": "d8212358-bdaa-480f-9d62-f2600610ce8f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 2.2627416997969525,
+      "uuid": "3a311ded-11cd-43bb-b201-3405d5889ff4"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 2.5,
+      "uuid": "d14e9c07-5403-4e75-a157-1db9c55b6abf"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "10cd8e89-1b0f-4079-a6f8-ce72c83ee20a"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1292b93c-31a7-46da-9ba5-c3d33b1d3334"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "3c849960-ab58-4c10-a3b6-dca3e5f23528"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "3db31494-7c52-4ad6-b03f-0e9f5892fd62"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "45bb52a3-bde8-4d38-abd7-9155521845ef"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "472c2b5b-bded-4ba5-9582-11107a550076"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "6345f39a-0627-4e80-86e9-b3f8b07126eb"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "886365f5-f61c-4ee3-bfc0-d28a4c33f53c"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "8fc7a87a-d9c3-478b-8be5-9da47cbf8c12"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ae62dcc9-2e32-424b-b129-e125c6871090"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 1.1,
+      "uuid": "11e23661-c1a0-48dd-b61b-d219403fff6f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "17a4d2b7-8b77-4d57-873d-dbf59fdea76a"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "196b992e-9697-4ab7-96f8-0042f8548fbf"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "208b0df0-c6a7-4de1-91ed-6c75eea32a95"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "26783faf-8508-4a3a-aea7-7880695f8d6f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "3c7d574d-0154-45a2-a315-45008890a1fd"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "41cab5b5-91ba-400f-a727-bb1fd1dfe9b2"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "447d6c1a-66c0-4005-a439-694c0ab2dbd3"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.7778174593052024,
+      "uuid": "4b3f2903-51ec-4fdc-b512-800de314e35d"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "551baf1a-b6f2-4600-8d47-7cdf7598609d"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "5536e809-5523-489d-8af0-6a8b3c696a8d"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "5cee5a23-c38e-4e84-b1df-7ab0f2d0e43c"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "608d52a8-f8be-4daa-bcbc-364e2938c036"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "6706506c-01cf-4dde-9ee6-704d85d0b2a8"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "67aa3bd7-e05d-4297-b70c-b7650959267c"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "6912431e-9916-4b80-afd8-0ce5a759bbec"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "6bf64a7b-2901-4473-8d10-fdf47d8cc06f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "727b1395-ba37-4c8e-b76c-cd4cf6c4bdb7"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7ceefcea-7631-4a54-a9f1-e9080e4bd383"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "8286d5e8-3cf0-4cbb-87fc-d540073b4062"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "85c8f89f-0f02-45ec-8cfd-81b428345d7e"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "92ae74dc-9e2a-4586-bbce-966df3280a8f"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "988ee144-7223-41b9-8258-3df46900bd98"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9fc37416-77d4-4557-8343-c656ef685c5d"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "b71f02fc-3142-409f-93e2-99f0fab30c7c"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "be813bcc-3653-4780-af14-5d397cbb19cf"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "c7aa84e3-5f0a-4360-b95f-5ae43ef14caa"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "d243f1a6-a8fc-47bd-a093-8a0e93e2ea2a"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d99e69cb-472a-4b43-bf18-fc898615d850"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "da7334b9-efb2-448c-b79c-134d44d1e2ae"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.9899494936611666,
+      "uuid": "e183f457-2aac-4241-855b-6ec28488d5a1"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.5,
+      "uuid": "e1965628-50fc-4693-a343-cb7a93f1964a"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "e29c005e-7873-480b-a525-a7cf4ce89df0"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ead9a489-aa8d-4dba-90ef-9fc80d4c0f32"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "ed2c2855-da8e-4525-8dfb-c90c1b8bfe8c"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ee15a7a7-ebe4-454a-b0ad-423ed551e55a"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "f211ce0a-2391-4730-b39e-1b25f3ca2d86"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 1.4142135623730951,
+      "uuid": "f67c3dcf-bad5-413e-8cfb-e750453b4a73"
+    },
+    {
+      "net": "GH6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f73f9540-59be-497c-b2ed-25232859672e"
+    },
+    {
+      "net": "GL2A",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "1630999d-b80f-4ffd-96f9-531d941c3711"
+    },
+    {
+      "net": "GL2A",
+      "width_mm": 0.2,
+      "length_mm": 0.9246,
+      "uuid": "33a6fb53-fd00-4487-bbc9-62d104dc12a6"
+    },
+    {
+      "net": "GL2A",
+      "width_mm": 0.2,
+      "length_mm": 3.4300335741797046,
+      "uuid": "4ff4b7e1-3bca-4266-99cc-02c0426f719a"
+    },
+    {
+      "net": "GL2A",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "b5dbdb66-9915-4087-a75b-b8bf2eedf604"
+    },
+    {
+      "net": "GL2A",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "bbf1eab4-8126-47ba-9586-d21a91f68969"
+    },
+    {
+      "net": "GL2A",
+      "width_mm": 0.2,
+      "length_mm": 0.5746,
+      "uuid": "c5a1ad08-df72-45a5-a94b-e308fd81e99e"
+    },
+    {
+      "net": "GL2A",
+      "width_mm": 0.2,
+      "length_mm": 0.7754,
+      "uuid": "f940ee00-a299-4dac-be15-be65a6ae6381"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.2,
+      "length_mm": 2.1347,
+      "uuid": "05e82512-25b7-491c-8edd-850cb41168d3"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.2,
+      "length_mm": 5.3653,
+      "uuid": "c15fb73e-399b-45aa-8e7a-c4b436347026"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "1ce336b3-7e68-44fd-ad38-dfc29e4aaae5"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "57643efd-c442-4e83-95e3-a29525741c5a"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "09cf78c5-a371-4c8b-8cef-9fa30cac339d"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "16f715e2-ab0e-4c0f-99f5-a28dd256e98c"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.2,
+      "length_mm": 14.51325496098246,
+      "uuid": "1ed4cf70-15b7-4581-a1a2-2cd355e0ad0f"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "48c03576-48dd-427e-8054-b2e2589c7c02"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "494e1209-c714-4750-b7f9-ab84fdc40e73"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "52a59b8a-fd4b-46e7-9601-8387cb0e4491"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "54077598-19eb-404c-bb4a-84089c9864c4"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "6b26c497-4e1d-4979-8acf-e04f3f8c1204"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "6c4b28ac-6fa9-46aa-9c44-ab2b417ffbc8"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "772a1639-c252-4a62-9b77-90b922c2bd0f"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "b1176070-fa8d-4357-aca8-38b9662164d4"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.2,
+      "length_mm": 0.8943,
+      "uuid": "b37ffe31-7007-4c6e-b5b9-c1945dd02ee0"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "c15121bc-6f4e-489b-bc15-1a87d793f303"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "cbb35cda-4378-4ba1-89bc-370a12859242"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 1.85,
+      "uuid": "cdc90467-1da6-4eba-90a6-06c7e12c1f12"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.7778174593052024,
+      "uuid": "e3f86324-6b4e-45d6-bc81-92e750e90aae"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e41e6271-e6ef-4c2a-a556-739a73fb0695"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "f126c21a-09ce-4479-97f5-878d017f3e46"
+    },
+    {
+      "net": "BG1",
+      "width_mm": 0.15,
+      "length_mm": 1.9,
+      "uuid": "f4b0d3cb-f376-4d19-93a4-d9be82cb14a4"
+    },
+    {
+      "net": "GL1B",
+      "width_mm": 0.2,
+      "length_mm": 1.1064806912007097,
+      "uuid": "25f9c8d7-c96c-4c7a-867a-3368290f5050"
+    },
+    {
+      "net": "GL1B",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "3849b2d9-2f57-42d0-a839-deaf48deffc0"
+    },
+    {
+      "net": "GL1B",
+      "width_mm": 0.2,
+      "length_mm": 0.8676,
+      "uuid": "9947d348-39ce-462c-b49b-9b5cdbe87ef6"
+    },
+    {
+      "net": "GL1B",
+      "width_mm": 0.2,
+      "length_mm": 2.5676,
+      "uuid": "994aaf06-8257-4ef2-846a-83a90b5b0acd"
+    },
+    {
+      "net": "GL1B",
+      "width_mm": 0.2,
+      "length_mm": 2.2176,
+      "uuid": "dab36770-0847-40d2-987f-bdb23a8f6b6f"
+    },
+    {
+      "net": "GL1B",
+      "width_mm": 0.2,
+      "length_mm": 1.1064806912007097,
+      "uuid": "dc9ce1fb-d00b-49a3-9866-81e95968ac80"
+    },
+    {
+      "net": "GL1B",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "fcb7fbaa-89f6-4716-b1d9-dfc97098e439"
+    },
+    {
+      "net": "GL6A",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "23b645c8-9ef1-447b-9869-958b5c8cb972"
+    },
+    {
+      "net": "GL6A",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "393826f3-b4d2-4e7a-81c1-00dda52c2719"
+    },
+    {
+      "net": "GL6A",
+      "width_mm": 0.2,
+      "length_mm": 0.9246,
+      "uuid": "a29ce1a2-c033-482a-845e-73459557d533"
+    },
+    {
+      "net": "GL6A",
+      "width_mm": 0.2,
+      "length_mm": 3.4300335741797046,
+      "uuid": "b6f2553c-6518-4d54-9246-2eae26170125"
+    },
+    {
+      "net": "GL6A",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "e2bdaa30-d676-4b64-9640-f8155414d69e"
+    },
+    {
+      "net": "GL6A",
+      "width_mm": 0.2,
+      "length_mm": 0.7754,
+      "uuid": "e469667e-7bc3-4b6b-9155-545c90d1a5d9"
+    },
+    {
+      "net": "GL6A",
+      "width_mm": 0.2,
+      "length_mm": 0.5746,
+      "uuid": "ecca5186-eabb-4e56-915b-8fa2cdff4230"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "089e2639-1b72-4ddd-9b7c-158d9c9fb4c1"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "17fee830-4200-46d9-afa9-29a33a0b1c74"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "25035b2e-6a8d-4270-be01-3901c8fa5905"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "3c77b2fe-0f3a-4e42-a01d-304ff35c4128"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3c9ecf45-03f8-48b5-85ab-cae689678f66"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "404efa85-d558-413a-8725-d38809dff98b"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.8884517468021258,
+      "uuid": "50b3fb60-b016-4c04-813c-2e56250090e8"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "677dde11-cdbd-4f47-ae13-37e08ef7c6a3"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 2.25,
+      "uuid": "94dc3a9d-63c3-4d58-8730-3dfd35289377"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "9e02497e-2411-442a-ac56-b18fbaefad33"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "bc6b7d3d-f449-4d2a-9d08-139fab527fab"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "d01d3fef-f1e2-4fb5-86bc-cd066aa44ee6"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "e28aebd1-c050-42cd-9fef-e19adb0b8364"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "e9b6d6aa-e1e1-4f91-aa07-96d9461739ca"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.75,
+      "uuid": "f0a9cc0c-c8bf-476e-875e-9ee3cd136620"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 2.4748737341529163,
+      "uuid": "f327b2f3-7c83-44de-9e94-72d0d0ce7bcb"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "1f157c3e-6e61-4e0f-801f-1b05870eaea8"
+    },
+    {
+      "net": "HOL1",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "92210a6f-8cf1-4f5b-85fe-676867063a27"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "04fe8663-a197-40ed-bdf5-5e0efbc5098e"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "0b425398-bfa6-4a1d-9e92-cc466b80d8d9"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0ceb29a5-d637-44b4-a68e-17ee41720b50"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 1.0,
+      "uuid": "17757bec-5aaa-482f-af35-39d610f0f320"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1ccd2392-8f44-4ceb-a3e8-53c9b5f2ef04"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "20c4e39a-0335-4146-aa77-64fa2dcdb394"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 1.976423537605237,
+      "uuid": "2988355b-b9aa-4067-a041-c9f70db81b40"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "37a5680f-59f5-428f-9c6a-1930d9f463f3"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "43f89366-3b97-471e-b06d-40064d729445"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.8485281374238571,
+      "uuid": "450fb426-9a4e-4d88-9ffb-d538f45a62ab"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4e27924f-0e1d-41cc-86ff-36fd798d510d"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "545b4b01-94f3-461f-b4cc-ee04d5c71263"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "560f0b9e-0c7c-4c83-bc14-121977eeffa0"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "583594f5-6a20-40a2-9572-b0b1f88642f2"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 2.121320343559643,
+      "uuid": "66e4011d-467a-4022-8257-9366f0c7ac35"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "6886729c-7390-4b1e-acf4-fef93710dcb7"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "6d380536-dd1a-4a05-9eec-d3c33582f8bf"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "72097dc6-54dd-49d5-96e6-967a9c183082"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "79bbf286-8a28-4a30-b790-a054b1857ef8"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7bb59586-5416-4682-8d5f-c8c6281135be"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "7de88fb8-948c-49a9-9b83-dac9aa8a7337"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "951bc2b7-391d-45bc-994a-481e54e97fec"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "96b6c43c-bdb3-4067-988c-b90163774bc5"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.5,
+      "uuid": "ae545239-ec79-4f0b-b1b4-c7176a153bdf"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 1.8831489585266483,
+      "uuid": "b87a56a3-95bb-4de7-ba6c-e8b9ed2fa3eb"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 2.8,
+      "uuid": "c3e0ef4a-06ad-4a1e-849c-6c8fd54f96c3"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "c6289f5a-cb2d-408d-9792-71cd1c356573"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "c685be83-9157-4097-be2f-89ccc5cda49a"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.9192388155425119,
+      "uuid": "d454d9ed-3176-4754-984c-312519971b48"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "dbea812f-be4f-46f5-9109-328a395f1002"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "debc0663-0d1b-4508-9e80-367f0dc72add"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "dfff43ad-b2a7-4c3f-8df4-0564f64ca614"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e2e0fe36-e0ab-4736-89e8-c6f15a12ae01"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "e9c0de29-dc74-44c1-a42d-497fc9a96de4"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.4848609985397877,
+      "uuid": "f9e4c383-ac8e-4308-8910-e61ef5c8be64"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.6027130715464863,
+      "uuid": "ff84649b-ed3a-4132-b63b-6b869fec57b0"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 2.3334523779156067,
+      "uuid": "ffe1793e-d191-4fee-807e-33b08807edcd"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "07167ae8-370c-498b-a393-84c4a92cbb12"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "159c5440-c32e-4a07-81bb-5d6cf185221d"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "1916600c-3b3f-443e-a251-08cb553b2228"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4b0a3b5c-d3bb-4f92-98f9-7952b6f24452"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "5a0bae3b-f8db-4494-9014-990929cd7def"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "72d90425-3905-432d-a9d0-9663e56c4527"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "a2077768-24b2-4ff6-8e5e-533d8f295ea5"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "c33a117b-336f-45ae-be61-73bb02788151"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "cb3f6b8b-3dd6-4de4-a6a4-bff602d72bde"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "de64e435-bbc5-4cc6-bd9a-a08c4cf6e91f"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "3b55ff5b-2e7d-4545-b2ca-2d7e55f7a773"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 5.8,
+      "uuid": "583bfc37-27f5-4a29-b681-38dd86b81c75"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.8485281374238571,
+      "uuid": "f1dde927-ae6d-40a5-a946-25769828a3fe"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "0310e85d-b2be-4ba4-b0d3-677f0865d35d"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "1fdcc570-3319-4143-b10c-abb63c12dca5"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "2e5c264d-95d3-42b9-a737-7ae3b7608fae"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "4c032e54-418c-48e1-8717-623486bac718"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "6051f681-4557-44ea-8e77-fc36fa089cbd"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "671a5045-f4a1-4e5f-978c-9b04eb964594"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "7fc36081-c874-43a2-86a1-0456f3cd72a5"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "81cba6b7-7501-49f0-9d47-3f92528c5e68"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "b045572c-a669-4d46-83c1-d01970c6e350"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "ba7dea86-51bc-448d-a593-253ba4e1854d"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "cc4a17b0-ae29-4c09-bb98-6bbe8cfa53f4"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "ec9cd19c-3ce3-4448-a915-6e692ce2ab38"
+    },
+    {
+      "net": "GH1",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "f778d98c-9c4b-42ce-aed7-227e52cda01e"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.14142135623730953,
+      "uuid": "33f44379-583e-420f-a5e3-952706a2b05e"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.3,
+      "uuid": "7bc65c14-60b7-4de9-80b2-447dae98ecf1"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.42426406871192857,
+      "uuid": "872d1828-7e49-4f71-a8af-8a4f4700f9a6"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 7.5,
+      "uuid": "8d972902-a481-4bf4-af09-872c9a1d2c0a"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.025,
+      "uuid": "98f3c4ce-130b-47c3-90b0-f64eb66a8555"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.3,
+      "uuid": "d83a640f-4504-4d73-9839-b94efe9bb3ce"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 6.646803743153547,
+      "uuid": "42e406be-e52e-46c7-aff4-53041e83b5c6"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 1.2,
+      "uuid": "5b109d02-32a3-4817-b89c-d2d9e6ffc8fc"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.14142135623730953,
+      "uuid": "68c49d06-6272-46a5-b036-05aa34f3e376"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "88286f1e-fe2b-4b78-bb8c-c9dc9d5d0025"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "8a49b963-4305-4cdf-8e34-cdb4cda8142a"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 4.101219330881976,
+      "uuid": "905ad654-8c10-4d24-9bcd-f1e574e82649"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.2,
+      "uuid": "91bb1871-136b-420a-a22e-dbc6e5b9e187"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.1,
+      "uuid": "941739d5-246e-4add-827d-9d341f7f1a1a"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 2.2627416997969525,
+      "uuid": "94729a5e-d72e-46b2-8729-734cfff76335"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "a6ded877-be81-4098-a62e-540b51abaea6"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 1.9,
+      "uuid": "ae9d65e9-44a4-4ba9-be24-82594e521700"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.2,
+      "uuid": "c4374a55-7552-4c8d-8346-bfd67c2a8306"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "c5ba0893-0cb5-4c8d-a98a-66434153bbd3"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "d578b0be-eaf6-41b4-8407-4f9e7cf830c0"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "d908b743-61d1-44f6-ab71-1ecda1ff202c"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.65,
+      "uuid": "e2c1b586-cb42-47e9-a8ab-d9a82ef441f3"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 0.14142135623730953,
+      "uuid": "e9b8d96f-0906-44f3-9a54-5bbc88829ed9"
+    },
+    {
+      "net": "BG3",
+      "width_mm": 0.2,
+      "length_mm": 2.687005768508881,
+      "uuid": "ec30bed9-7695-4225-8490-ba76efda71b1"
+    },
+    {
+      "net": "GL3A",
+      "width_mm": 0.2,
+      "length_mm": 0.7754,
+      "uuid": "63181695-c22a-44f2-8fd2-d479c54c9c8d"
+    },
+    {
+      "net": "GL3A",
+      "width_mm": 0.2,
+      "length_mm": 0.5746,
+      "uuid": "745294d7-4f45-4f13-9e3c-d9856db5a431"
+    },
+    {
+      "net": "GL3A",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "a08d845e-9d3e-4c3d-955e-887052022b84"
+    },
+    {
+      "net": "GL3A",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "c9f95a8e-352d-477d-9852-f166da6f03c7"
+    },
+    {
+      "net": "GL3A",
+      "width_mm": 0.2,
+      "length_mm": 3.4300335741797046,
+      "uuid": "d130457d-cb69-4f3e-9b00-908415b009fd"
+    },
+    {
+      "net": "GL3A",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "f351ad39-2b1e-474b-becf-7ced16363aac"
+    },
+    {
+      "net": "GL3A",
+      "width_mm": 0.2,
+      "length_mm": 0.9246,
+      "uuid": "fcbe0fee-87fd-45cf-b225-77f182946ed7"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.1511,
+      "uuid": "416f6619-c1d6-48fe-a2f1-12b9cb7e1614"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 1.6621,
+      "uuid": "66e84f39-7b3b-4932-805f-d0e298361092"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.46782184643301983,
+      "uuid": "78ece25b-ea0d-46de-bb20-f8f58731f63c"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 0.03309259735953042,
+      "uuid": "8e192d0a-e3c2-4502-ac9d-b35104019dbc"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 1.838406921766778,
+      "uuid": "91149891-0d2d-4d3a-8727-a8ea1541f25d"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 0.00282842712474619,
+      "uuid": "ad24b9a0-1064-4e81-b40c-ce7c8f7b22b6"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.5233,
+      "uuid": "bc98d932-60c3-4245-bd93-87b91a7cc58d"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 1.3420886706920674,
+      "uuid": "c19fb786-cd7f-4ac5-9094-3c107e962826"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 1.2584,
+      "uuid": "c8484ad2-88a7-41bf-aa26-c65a3e705609"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 1.6969148534914769,
+      "uuid": "e3490d6b-28f8-47e4-a90c-4435dc823ade"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 1.9543017218433802,
+      "uuid": "e874255c-097d-47c5-952b-2b7a1659c1b1"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "9477dd0e-1e1e-4339-abe7-99e5e53b2f62"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "d8f85cc8-7b91-4e73-aae2-a5a1a13f3017"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "18a15c10-594d-4522-9ead-126549f99164"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "19b877d9-e4f9-4e24-858d-d25fa9187c76"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.35,
+      "uuid": "1a53eb5c-4582-41fd-b27d-ea12c462fe5e"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "26a79e34-1ee5-4e5f-aeab-92d913d91186"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "2fdebb1f-bb35-4a5d-b524-122f654d1346"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 10.013737,
+      "uuid": "328eaa75-aa3f-4036-9288-1318f2008b94"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "34eb0838-537f-40de-9b3a-45083e5b3a66"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "3715bb8d-69f5-480c-b9d8-74da0a6c8fc0"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "47afea6b-3cfb-4a65-bcfe-2487c1b5fbbb"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "512cb3a9-1dae-441f-82ff-db3335017f3c"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "53ff5b72-4319-4e9e-b270-0865b840ffc0"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "54eb4194-1ebd-4a51-bf4f-49288a9f1305"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "58245405-0feb-4a65-b024-b36d943a169d"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "627d90b4-f44a-4ec4-baae-a001e023671b"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "66453a20-7332-4f77-85a9-e7a2c938af6e"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "668dcd58-6d55-4ef6-adab-7d2119770f6b"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "6923ac52-0ae4-449e-8c7f-6b4feb50d56b"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "6e43182f-df1b-4bfe-990c-0a6ec3761ab1"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "889184d6-0088-4ef6-b33e-4621965dda41"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "94f43a64-c6ee-42a2-9100-13d9e94bc365"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "99281807-d65b-49f2-b506-2512ecf02089"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "9ad1ddc5-4278-465d-a019-44a67a85f8dd"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "9ed39db1-36a9-4dc5-b7d0-416c90c4b531"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "9f0e4166-0826-4ab9-b9fa-7c98ab2ecc97"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.2,
+      "length_mm": 0.466973318295596,
+      "uuid": "b2650702-4c0d-4589-b308-5dcda2850792"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "b26b46ef-8b35-4c5c-93c4-ad9630b104f5"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "b8e4e174-8333-46f7-9c56-c6b30d70496b"
+    },
+    {
+      "net": "BG6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "c2261029-0e3d-4de1-bf30-0440a7ba94f0"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 1.8884517468021258,
+      "uuid": "f3d5a03f-5c03-4f16-b1e2-04945d6e953b"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "73b6fb76-e854-47d4-b5b7-87af900143f9"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "bd34e8ea-cfbb-407d-9ec4-cff4c827ad01"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "03776bff-f625-4354-a2cd-b5785837ed5f"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "10e63d72-df5c-4bca-a1ef-799892de5b91"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "24b1d951-b45c-48b8-a91d-d6ee2c6c424e"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.6363961030678928,
+      "uuid": "2efcb000-799c-4dea-ac7d-c4d860937b07"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 1.25,
+      "uuid": "4c74cd91-139e-47de-9d81-4262ab3df070"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 4.242640687119286,
+      "uuid": "6fe15267-1152-4706-9022-580a3dc25b17"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "a6180aa3-6cdc-47d3-a989-72178427db38"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "b1a0a865-da78-4a47-b08e-cc1202c5b946"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "c772f7c1-cd14-40a5-b919-50c60b8066fb"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "f491aa11-3e2e-470f-b681-cd19ce4bc422"
+    },
+    {
+      "net": "HOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "fcf80a38-2573-4b40-ac2e-21b2d16ad8e7"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.2,
+      "length_mm": 0.9957,
+      "uuid": "2a0e0171-b463-464b-bb99-b5ffecae2411"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.2,
+      "length_mm": 6.5043,
+      "uuid": "5f53a774-0189-4469-8e00-eaf74b1852d8"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "0b16d211-75de-4c36-9096-440b438f7b2e"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "8da68595-2b8e-44ba-af73-364f885832a1"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "0295cd8e-7ddc-47f7-8a87-1bedbdeef118"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.2,
+      "length_mm": 1.028964,
+      "uuid": "0c520bfd-bacf-49e6-864d-fa48cb4cd1d5"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.75,
+      "uuid": "0cebe402-d52a-4b4b-940e-a4ac3ab11ddd"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "1ee636ef-cfea-455e-acac-2d5e8ad2279d"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "26177ac8-f764-4dbc-b77e-4cea0c758c92"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "3b49c3bf-9441-42af-be1e-aa87f2d9a3ae"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.2,
+      "length_mm": 0.0987,
+      "uuid": "6156f0e1-db16-4971-a2ec-d42d0fc1c83d"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.2,
+      "length_mm": 20.584019821696636,
+      "uuid": "9478d222-7f29-4d32-ad59-f5b5a40270fb"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "b06446df-99f1-46b5-b729-ffd26068f3a3"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "ca64b086-ff8f-4d8e-9452-31db6a121887"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f1a93347-d679-49ee-89f1-aa8d2097810e"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "2e8a7da8-e36f-46e4-8cd5-f4c9da1fe88f"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "4c6e244e-3770-47d2-b09d-28bdfef95a6f"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 1.2,
+      "uuid": "88cc75b6-0a2f-4a77-9d9b-36342c7b525c"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "9aab0362-4fb1-40f9-8d6b-91f096658499"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "a39a4cc0-27c8-4e4a-9bc3-5d4655df33d5"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "bee10436-551e-47f9-a51f-5b1d6e7143e0"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d54bc952-1528-475e-8070-fdefa2f6f267"
+    },
+    {
+      "net": "LOL3",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "ea466978-0fd8-4a10-919d-89fcbdb52307"
+    },
+    {
+      "net": "GL3B",
+      "width_mm": 0.2,
+      "length_mm": 3.5003199882296476,
+      "uuid": "29c2e819-e596-4844-984d-5244011fddd3"
+    },
+    {
+      "net": "GL3B",
+      "width_mm": 0.2,
+      "length_mm": 0.8251,
+      "uuid": "2df4cb6c-7970-462a-8f45-a0a8f3d7efe0"
+    },
+    {
+      "net": "GL3B",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "34a82679-2cac-40b0-94bb-05d9639c80ea"
+    },
+    {
+      "net": "GL3B",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "699ec08e-6589-4a51-bfb9-1b3ab6f39701"
+    },
+    {
+      "net": "GL3B",
+      "width_mm": 0.2,
+      "length_mm": 0.8749,
+      "uuid": "a08038f8-c1de-415d-a0bc-56ef4d2044a2"
+    },
+    {
+      "net": "GL3B",
+      "width_mm": 0.2,
+      "length_mm": 0.5249,
+      "uuid": "b7e4fdb9-c0ed-4933-984b-3af10ec2773f"
+    },
+    {
+      "net": "GL3B",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "ebaa7288-8333-47bd-9a7d-84309268db7c"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.2,
+      "length_mm": 2.6761,
+      "uuid": "6299f80c-5b5a-4342-9508-a96e210ac195"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.2,
+      "length_mm": 4.8239,
+      "uuid": "dc44d180-5aa7-4819-9848-712568218a02"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "822c340f-9685-4b7a-a5ff-409b65d95a95"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "d669d3a8-4081-411f-a137-eb9d2c094111"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "12ef9046-7de0-4df2-89bd-d5af1c36dedc"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "1d838efd-5dc0-43e6-b8d7-058e671a0c10"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.2,
+      "length_mm": 14.846072,
+      "uuid": "6cf98a8a-cec9-49ee-8bfe-934147132dc2"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "a78354a4-2d90-45ba-98cc-a6389d53e8f5"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.35,
+      "uuid": "b6d7f56a-dc47-42fd-bdb0-c0ca91985f9f"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "c819f5ea-f460-41be-89ea-b6f711690ed7"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.2,
+      "length_mm": 2.5311594339353656,
+      "uuid": "c951e04e-bf36-4f4d-8cdc-f569872db3cf"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "c9ee6e1e-4b70-4be1-8ed3-7ddb0f3f4f04"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "d6176d9e-c52c-426b-8520-d5b0703d7566"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "e3f25666-46b1-4711-9862-d77065f6c115"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "e5ff193b-e292-4b28-b5c4-6130101fe0ca"
+    },
+    {
+      "net": "LOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.4949747468305833,
+      "uuid": "fa804455-06f8-44c5-b804-10ed9eafb2db"
+    },
+    {
+      "net": "GL4B",
+      "width_mm": 0.2,
+      "length_mm": 0.8749,
+      "uuid": "164e5670-ec55-46dd-9225-f12aa746f961"
+    },
+    {
+      "net": "GL4B",
+      "width_mm": 0.2,
+      "length_mm": 2.31,
+      "uuid": "182dcdb8-8223-40c8-a518-0d035c836e56"
+    },
+    {
+      "net": "GL4B",
+      "width_mm": 0.2,
+      "length_mm": 3.5003199882296476,
+      "uuid": "294d0cf2-001b-43e1-a560-b67dabe91e87"
+    },
+    {
+      "net": "GL4B",
+      "width_mm": 0.2,
+      "length_mm": 0.5249,
+      "uuid": "71e83db5-e7d0-48fd-9119-01131f47d1e9"
+    },
+    {
+      "net": "GL4B",
+      "width_mm": 0.2,
+      "length_mm": 2.3334523779156067,
+      "uuid": "9db8fdd9-998d-4b49-bb75-51a2b8e3d3f8"
+    },
+    {
+      "net": "GL4B",
+      "width_mm": 0.2,
+      "length_mm": 0.8251,
+      "uuid": "cac47764-3981-446d-9e40-3b42280d0097"
+    },
+    {
+      "net": "GL4B",
+      "width_mm": 0.2,
+      "length_mm": 0.13435028842544405,
+      "uuid": "ed9e2047-bee6-4bc0-82ed-884634935618"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.2,
+      "length_mm": 0.5986366009525312,
+      "uuid": "2c658caf-868f-47b9-a2d6-f1e86b4af05e"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.2,
+      "length_mm": 0.5778,
+      "uuid": "60bc3da2-ad46-4563-b3c7-58d33fbd4ba0"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.2,
+      "length_mm": 0.9856,
+      "uuid": "ef76d052-8fa7-410f-9a84-046b0b5b6dc9"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "69952f41-8c38-447b-982d-7dbfc74c137b"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "fda55b0a-21f1-4f4f-9ef7-0b5747c9be21"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.2,
+      "length_mm": 0.5986366009525312,
+      "uuid": "90157c86-83c6-4559-8245-a9979483ca44"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.2,
+      "length_mm": 5.09,
+      "uuid": "b882a022-62e7-4f60-836a-24650337ae98"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.2,
+      "length_mm": 1.729300344069821,
+      "uuid": "0723c4ba-507f-481d-a52a-8694fd752932"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0d27efe2-b4b2-49ab-8e0b-7e781ca734e9"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.2,
+      "length_mm": 14.024709,
+      "uuid": "3bf766d3-8d00-4cef-9341-6bcb608ed07a"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "3f459042-14f9-4805-8db7-40e575666eec"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "59e2123d-5334-4faa-b682-cb444beeb502"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "8ba76704-b08d-48fa-87e1-ff5ff98ee68e"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "90022d73-b178-4da0-ba80-182079eac9c5"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "ae9e6044-1c36-47d9-a841-def1262fa908"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "b036fa7f-40fe-45d4-b94f-498b30dc2922"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 1.5,
+      "uuid": "c461d3a3-c64a-462e-a086-e71f37529fc2"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "defd1f36-9737-4557-8c85-7a43e950a7c0"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.7071067811865476,
+      "uuid": "e62707c6-f707-49d0-9fdd-6e406045b3b7"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "f0a90730-b006-4719-8e55-d855ace5a05f"
+    },
+    {
+      "net": "LOL4",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f44f27ad-762b-4cb9-9f12-bf48721f5ffa"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 1.125,
+      "uuid": "57305448-9e19-4589-bd7c-c7f1d3053554"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 3.0,
+      "uuid": "96e532c9-3355-44f8-9ff9-085ac00cd049"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 0.31274392870366,
+      "uuid": "ed8ff285-e959-48f8-92bf-0f1bc39a8293"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 2.625,
+      "uuid": "fad500ec-b440-44b1-9c1c-274708574f4e"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "63e1e877-b65a-4f50-b213-84d9e1abeff2"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "8afd353e-2ef0-4f38-93b2-26f4faaac88a"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "34ce1ed8-f115-4472-93af-ca7e3c4ca464"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 3.535533905932738,
+      "uuid": "534b60b4-01cc-45ee-b086-679b137a2563"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 2.3334523779156067,
+      "uuid": "99738e14-477b-4421-913e-f46e3057f6c4"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 0.45,
+      "uuid": "9a9bb61d-1811-49d0-be3d-c9505f36b5da"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "af24fbd7-7204-461f-92d4-f868a678e4e2"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "ced4c097-afda-44ba-9cb0-fd8d209e97c5"
+    },
+    {
+      "net": "TG1",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "cf3a2494-3178-43ff-a05b-864c81ebe8bb"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 1.125,
+      "uuid": "1034cf66-53a0-4462-aa86-b8a8262f1efc"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.31274392870366,
+      "uuid": "239323bc-da04-468d-8556-032f606bc52c"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 2.625,
+      "uuid": "57c184fc-0530-45f4-9a0c-4b3d201ad918"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 3.0,
+      "uuid": "a0cba8ce-4d5f-4833-a64a-4eba7b92b7c1"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "6a162106-c066-434a-8db9-d3f53d3e5ab0"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "99aaede2-af23-4573-bde9-9de1a4396698"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 2.8284271247461903,
+      "uuid": "005ca518-81ae-46c7-bccc-d218e6e41dd6"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "0a2df495-fd36-4551-b848-f07a1f27f42b"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 2.9698484809835,
+      "uuid": "0d8387e2-124c-4347-aa96-193ebf5e686a"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "1bb1b3d8-37a3-40cb-be4f-bcd8f26824f3"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "4f6a8ae3-5e6c-4913-951d-44c8a208efc8"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "7b11c979-e55d-4c62-8642-2a3e5231ba05"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "93e1b87d-c900-430d-a770-895187b10150"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.4,
+      "uuid": "e5ef279c-fe67-4486-9a36-87bac4003534"
+    },
+    {
+      "net": "TG5",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "edffe2e5-440b-4de5-9315-fba1f07af088"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "29b8e733-7f72-4e5f-8bb8-f66cd464c286"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "544513b1-1474-4c3c-af8d-e1a4ccccda17"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "68d095b2-f950-4337-ada8-7bccc9c7b64f"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.25,
+      "uuid": "aa436660-ae3e-4031-bb10-f60d0cb774d2"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "aed2b25a-d2af-4e61-b979-bcd6818c9d97"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "b49c4c74-f3e2-4061-9c80-34b8fd6c0bf8"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.31274253373182226,
+      "uuid": "b70a4461-20f9-4926-ad6a-77045c580708"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.020344499256555813,
+      "uuid": "d77cf5d7-9e0a-4a47-a766-474c88870472"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.3535533905932738,
+      "uuid": "ddad8636-f039-444b-aa61-969ec8744dc2"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 1.3,
+      "uuid": "e2455bc9-65c4-487d-a18b-fe463ded08d9"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.2,
+      "uuid": "f72e838a-b8e5-4f7f-9b1d-d6bdbb4808f4"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "b07674d2-be43-4425-9553-83c7a9a6030a"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "f72547ce-0e91-469d-a0f0-78bf62d7a833"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.42426406871192857,
+      "uuid": "07dbeb2f-5d6a-4286-a503-5630502d399e"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "08245573-8026-4c39-a3a4-1b76f23503bf"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "088e775a-d2b1-44a9-8660-0d04d72fa509"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 1.4,
+      "uuid": "12d64e39-23c0-4431-8b93-56e8d21dfa0d"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "12df0ca8-0b36-44d6-ac63-d54e87b6c1ea"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "16973dc9-302e-410a-815a-b467b2ccfdd1"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 2.65,
+      "uuid": "1fbb875a-a5bf-47ee-854d-7e257ac72b5b"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "2df1954c-a729-4fd7-a8dd-1b963ccf4304"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "3ea08dcc-6ef0-4cf1-a43c-795c73a2098f"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "578f63a4-0aa8-42d9-90ac-5740aaf28291"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.9192388155425119,
+      "uuid": "73b60569-df8e-46f1-adf9-25d6c3719384"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.8,
+      "uuid": "893d143a-e164-4399-8052-2672cec0bec2"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "e49e5afc-6bc5-4f80-85b9-e52f66df4451"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 0.21213203435596428,
+      "uuid": "ed2b9176-1936-4e45-933a-7c294b7f399b"
+    },
+    {
+      "net": "TG6",
+      "width_mm": 0.15,
+      "length_mm": 1.0606601717798214,
+      "uuid": "fd8bb40f-02c5-4de6-be2d-eaa8515d4fff"
+    },
+    {
+      "net": "TG2",
+      "width_mm": 0.15,
+      "length_mm": 0.017922247208427854,
+      "uuid": "0e67227b-7fda-4445-91a5-e7f558d8e148"
+    },
+    {
+      "net": "TG2",
+      "width_mm": 0.15,
+      "length_mm": 0.8,
+      "uuid": "3bcc129a-4db6-4fc8-bf26-89071bc70994"
+    },
+    {
+      "net": "TG2",
+      "width_mm": 0.15,
+      "length_mm": 0.0024222520512944146,
+      "uuid": "5be64ce9-b726-442d-9d6c-44e11c30f21e"
+    },
+    {
+      "net": "TG2",
+      "width_mm": 0.15,
+      "length_mm": 1.6970562748477143,
+      "uuid": "9e556ba1-55c0-480b-a076-1ab56aa34580"
+    },
+    {
+      "net": "TG2",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "57cfaf34-938f-411d-b03a-1ef4a5c89c91"
+    },
+    {
+      "net": "TG2",
+      "width_mm": 0.15,
+      "length_mm": 1.7902513789968155,
+      "uuid": "5a28f1b2-c663-459f-9a61-1082e150f1f6"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 1.8884517468021258,
+      "uuid": "ddf27a8c-99ef-419c-abe2-e408464afc20"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.65,
+      "uuid": "075067c4-11b7-417b-bf82-8ab379713070"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 1.6324827717314507,
+      "uuid": "2ef14422-b32c-4ce6-abe5-a0db232edb6d"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "102acad7-63ab-44b9-ae08-a51b8f31a4a4"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "4af5a199-5fc3-4e3b-995b-2e59428ac760"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "65181d17-ca89-462f-863e-2b6f17b64a31"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "6ff20a0b-f96d-4cdd-95d4-686cbdd902fe"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "8610ebea-2379-4aa0-933e-7b1b79e40163"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 1.25,
+      "uuid": "87ea0c51-4dfd-4464-981c-3e08727c502c"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "9b1bd106-cb9b-46d7-9379-76936b7d4ac8"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "a4017ad9-ef2f-4754-bd88-546fe9c47f74"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 2.3,
+      "uuid": "c183c715-c0c0-47cd-aabd-42205ca48353"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "uuid": "d1ff1eb2-54d5-4460-b823-aa74985279ad"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.5656854249492381,
+      "uuid": "d37a6227-84ab-4012-b80b-47474e406e48"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "d3a9809c-3db7-4f32-ac04-3ff87eb8ff7b"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.28284271247461906,
+      "uuid": "e3216c10-36ff-4f3a-a9c6-b47477f6a009"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "e9521262-31dc-4200-a525-734a2f6811dc"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f394717a-bda2-46c5-9789-be0a622286ab"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.05,
+      "uuid": "f3fc84ec-6f89-4e5b-a9ce-9480304239bc"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.1,
+      "uuid": "fad462b4-5d40-407f-89e7-3c41ce617ad2"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.14142135623730953,
+      "uuid": "fb806de1-3828-45f1-bade-c30f465bfc36"
+    },
+    {
+      "net": "HOL2",
+      "width_mm": 0.15,
+      "length_mm": 0.15,
+      "uuid": "fe4af2c5-84f2-49d5-8e30-e1ac031f0e46"
+    }
+  ],
+  "verdict": "FAIL engineering layout acceptance: narrow gate trunks and remote analog-ground star. Native DRC pass is not datasheet layout compliance."
+}

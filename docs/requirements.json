@@ -28,8 +28,8 @@
   "output_tolerance_includes_transients": false,
   "release_state": "HOLD",
   "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
-  "revision": "0.7",
-  "revision_date": "2026-11-21",
+  "revision": "0.8",
+  "revision_date": "2026-11-24",
   "input_source": "shared DC bus powered by a bench power supply",
   "output_measurement_location": "converter board output terminals; external distribution excluded",
   "output_transient_tolerance_fraction": 0.03,
@@ -54,7 +54,8 @@
     "load_profile.settling_time_s": "confirmed: 100 us; after ramp end per the preceding question",
     "load_profile.ramp_start_interval_s": "confirmed: ramps every second; alternating-direction/start-to-start interpretation documented",
     "load_profile.power_endpoints_W": "derived: 10-90% of 2kW is 200-1800W",
-    "load_profile.nominal_power_ramp_W_per_s": "proposed nominal-equivalent waveform; actual I slew must be checked"
+    "load_profile.nominal_power_ramp_W_per_s": "proposed nominal-equivalent waveform; actual I slew must be checked",
+    "efficiency_optimization": "User: continue design; do not worry about optimizing efficiency"
   },
   "open_decisions": [
     {
@@ -132,5 +133,12 @@
     "actual_current_slew_limit_A_per_us": 3.5,
     "ideal_load_equation": "Iload(t)=Pcmd(t)/Vout(t) within the specified voltage operating band",
     "startup_and_fault_load_behavior": "open; do not extend ideal P/V to zero voltage without an explicit physical load model"
-  }
+  },
+  "development_priorities": [
+    "electrical correctness and datasheet layout structure",
+    "control/transient performance and fault protection",
+    "thermal/current/mechanical verification",
+    "qualified sourcing and production handoff"
+  ],
+  "efficiency_optimization_status": "Deferred by user on 2026-11-24; no efficiency-driven topology/component search in this iteration. Previous targets retained as reference; no compliance claim."
 }

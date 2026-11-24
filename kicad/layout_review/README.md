@@ -2,6 +2,8 @@
 
 **Routed engineering review draft. Not for fabrication, assembly or energizing.**
 
+**Subsequent datasheet audit requires layout rework.** This preserves the full-board geometric checkpoint; it is not accepted as TI-compliant placement/routing. See [the audit and controller-cell trial](../../docs/step9/layout_rework.md).
+
 Open `buck_integrated.kicad_pro` in KiCad 10. The five-sheet schematic has 283 electrical items, all represented on the 200 × 140 mm eight-layer board. Four mounting holes are additional non-BOM features. Custom footprints and simplified maximum-envelope models are local; standard footprints/models use installed KiCad 10 libraries.
 
 Current checks: zero ERC findings, 892 physical pad/net checks pass, zero native schematic/PCB parity issues. Routed connectivity and native geometric DRC pass with zero findings. See `drc.json`, `review_checks.json` and `open_routes.csv`. There are no DRC exclusions intended to hide these findings.

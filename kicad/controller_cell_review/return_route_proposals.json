@@ -1,0 +1,165 @@
+{
+  "native_DRC_required": true,
+  "rows": [
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 81
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 81
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 81
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 1586
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 763
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 8512
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 50733
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 4823
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 193
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 1283
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 66
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 5293
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 8479
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 191
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 41
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 1524
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 4221
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 81
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 81
+    },
+    {
+      "net": "PGND",
+      "proposed": true,
+      "visited": 81
+    },
+    {
+      "net": "VCC1",
+      "proposed": true,
+      "visited": 25637
+    },
+    {
+      "net": "VCC1",
+      "proposed": true,
+      "visited": 34
+    },
+    {
+      "net": "VCC1",
+      "proposed": true,
+      "visited": 58760
+    },
+    {
+      "net": "VCC1",
+      "proposed": true,
+      "visited": 14
+    },
+    {
+      "net": "VCC1",
+      "proposed": true,
+      "visited": 16185
+    },
+    {
+      "net": "SW1",
+      "proposed": true,
+      "visited": 122
+    },
+    {
+      "net": "SW1",
+      "proposed": true,
+      "visited": 370
+    },
+    {
+      "net": "SW1",
+      "proposed": true,
+      "visited": 57089
+    },
+    {
+      "net": "SW1",
+      "proposed": true,
+      "visited": 1227
+    },
+    {
+      "net": "SW2",
+      "proposed": true,
+      "visited": 1875
+    },
+    {
+      "net": "SW2",
+      "proposed": true,
+      "visited": 2190
+    },
+    {
+      "net": "SW2",
+      "proposed": true,
+      "visited": 153
+    }
+  ]
+}

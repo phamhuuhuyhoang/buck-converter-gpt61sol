@@ -109,3 +109,8 @@ Step 2 topology/loss comparisons can proceed using explicitly labeled assumption
 ## 7. Load-transient clarification
 
 The load is constant power, from 200 W to 1800 W. At nominal voltage a 3.5 A/us equivalent ramp gives 21.875 W/us and 73.143 us duration. These are nominal waveform conversions, not a statement that actual CPL current slew remains 3.5 A/us during a voltage excursion. Preserve and check the original current-slew constraint. The proposed waveform and exact acceptance clocks are in [load_transient_profile.md](load_transient_profile.md).
+
+
+## Development priority update — November 24, 2026
+
+User directed continued design without efficiency optimization. Prioritize datasheet layout, electrical correctness, transient response, protection and thermal/current verification. Earlier efficiency targets remain reference values; defer efficiency-driven optimization and report losses for thermal sizing. This instruction does not waive thermal limits, current capacity, output regulation, transient timing or the no-HDI/no-via-in-pad constraint. Machine baseline revision 0.8.
