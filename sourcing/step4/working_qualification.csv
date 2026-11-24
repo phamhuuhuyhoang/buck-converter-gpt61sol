@@ -1,0 +1,9 @@
+function,reference_group,manufacturer_A,candidate_A,manufacturer_B,candidate_B,qualification_status
+High-side MOSFET,QH1..6,Texas Instruments,CSD18540Q5B,Infineon,BSC027N06LS5,Alternate gate/dynamic/package/SOA qualification OPEN
+Low-side MOSFET,QLA1..6 QLB1..6,Texas Instruments,CSD18510Q5B,Infineon,BSC010N04LS6,40V overshoot and alternate recovery/land pattern OPEN
+Inductor,L1..6,Wurth Elektronik,74437625200122,Coilcraft,AGM2222-192ME design variant,Different inductance/footprint; hot qualification OPEN
+Sense resistor,RSA1..6 RSB1..6,Bourns,CSS2H-3920R-L300F,Vishay,WSLP3921 0.3mohm exact code TBD,Alternate and Kelvin/thermal/life qualification OPEN
+Gate/pulldown resistors,RGH RGL RHPD RLPD groups,Vishay,Value/family selection pending,Yageo,Value/family selection pending,Exact case grade pulse tolerance codes OPEN
+Bootstrap/local capacitors,CBOOT1..6 CIN1..6,Murata,Exact codes TBD,TDK,Exact codes TBD,Ceff voltage temperature ripple and fit OPEN
+Bootstrap diode,DBOOT1..6,Nexperia,Exact100V code TBD,Diodes Incorporated,Exact100V code TBD,Drop pulse charge reverse behavior and package OPEN
+Preferred controller path,Not placed,Texas Instruments,LM5143QRHARQ1,Analog Devices,LTC3890 alternative design,ADI bias and accuracy fail/unclosed; TI control/clocking OPEN

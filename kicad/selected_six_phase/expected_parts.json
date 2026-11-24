@@ -1,0 +1,7 @@
+{
+  "count": 90,
+  "FETs": 18,
+  "inductors": 6,
+  "shunts": 12,
+  "status": "Power-stage sheet only, controller/bulk/bias/protection incomplete"
+}

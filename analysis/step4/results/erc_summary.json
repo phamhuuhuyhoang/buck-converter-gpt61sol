@@ -1,0 +1,7 @@
+{
+  "errors": 0,
+  "warnings": 6,
+  "warning_type": "isolated_pin_label",
+  "interpretation": "SixTG gate-driver interface labels await the controller sheet; BG and all other interfaces also remain unfinished. Not full circuit acceptance.",
+  "earlier_fixed_findings": "Invalid reference suffixes, off-grid endpoints and project symbol-library registration were corrected."
+}

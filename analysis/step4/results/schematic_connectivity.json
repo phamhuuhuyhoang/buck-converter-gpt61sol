@@ -1,0 +1,7 @@
+{
+  "components": 90,
+  "explicit_pin_net_assertions": 228,
+  "six_series_shunt_chain_assertions": 6,
+  "passed": true,
+  "scope": "Exported electrical connectivity only; no controller, package, component stress, ERC acceptance or full design qualification"
+}

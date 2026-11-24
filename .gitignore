@@ -19,3 +19,11 @@ analysis/step3/spice/*.log
 analysis/step3/spice/*.db
 analysis/step3/results/waveforms/
 analysis/step3/results/loss_sweep.csv
+
+# Selected-stage regenerable simulator outputs.
+analysis/step4/spice/**/.ltspice-mcp/
+analysis/step4/spice/.ltspice-mcp/
+analysis/step4/results/waveforms/
+analysis/step4/results/clock_waveforms/
+analysis/step4/spice/*.raw
+analysis/step4/spice/*.log

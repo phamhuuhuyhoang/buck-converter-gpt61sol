@@ -1,0 +1,124 @@
+{
+  "job_id": "sim_1795485490_639cc4e8",
+  "status": "completed",
+  "sim_type": "Transient Analysis",
+  "duration": 185.608681,
+  "step_count": 1,
+  "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795485490_639cc4e8.raw",
+  "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795485490_639cc4e8.log",
+  "signals": [
+    "time",
+    "V(ith)",
+    "V(out)",
+    "V(ss)",
+    "V(sw1)",
+    "V(sw2)",
+    "V(sw3)",
+    "V(sw4)",
+    "V(sw5)",
+    "V(sw6)",
+    "V(sync1)",
+    "V(sync2)",
+    "I(Bload)",
+    "I(L1)",
+    "I(L2)",
+    "I(L3)",
+    "I(L4)",
+    "I(L5)",
+    "I(L6)",
+    "L1:flux",
+    "L2:flux",
+    "L3:flux",
+    "L4:flux",
+    "L5:flux",
+    "L6:flux"
+  ],
+  "warnings": [],
+  "observations": [
+    {
+      "code": "value_scan_skipped",
+      "kind": "coverage",
+      "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+      "evidence": {
+        "point_count": 2475047
+      }
+    }
+  ],
+  "measurements": {
+    "vpre": {
+      "values": [
+        6.24897850698
+      ],
+      "range_from": 0.0038,
+      "range_to": 0.00399
+    },
+    "vmin": {
+      "values": [
+        6.23400449753
+      ],
+      "range_from": 0.004,
+      "range_to": 0.005
+    },
+    "vmax": {
+      "values": [
+        6.24908876419
+      ],
+      "range_from": 0.004,
+      "range_to": 0.005
+    },
+    "vfinal": {
+      "values": [
+        6.24834001878
+      ],
+      "range_from": 0.0055,
+      "range_to": 0.006
+    },
+    "i1": {
+      "values": [
+        47.9569797093
+      ],
+      "range_from": 0.0055,
+      "range_to": 0.006
+    },
+    "i2": {
+      "values": [
+        48.0124415908
+      ],
+      "range_from": 0.0055,
+      "range_to": 0.006
+    },
+    "i3": {
+      "values": [
+        48.0485341838
+      ],
+      "range_from": 0.0055,
+      "range_to": 0.006
+    },
+    "i4": {
+      "values": [
+        47.9932968612
+      ],
+      "range_from": 0.0055,
+      "range_to": 0.006
+    },
+    "i5": {
+      "values": [
+        48.092262691
+      ],
+      "range_from": 0.0055,
+      "range_to": 0.006
+    },
+    "i6": {
+      "values": [
+        47.9771666022
+      ],
+      "range_from": 0.0055,
+      "range_to": 0.006
+    }
+  },
+  "range": {
+    "time_start": 0,
+    "time_end": 0.006
+  },
+  "point_count": 2475047
+}

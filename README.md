@@ -1,8 +1,10 @@
 # 2 kW, 22.5 V to 6.25 V buck converter
 
-**Status: preliminary engineering; schematic-placement gate NOT passed. Not for fabrication or assembly.**
+**Status: selected six-phase electrical draft under development. Not for fabrication or assembly.**
 
-The requested final design is not complete. No electrically populated schematic, routed PCB, production BOM, Gerbers, or placement file is released. The KiCad files contain only an annotated architecture study and mechanical envelope, not an electrical implementation. This avoids implying that a failed/unverified design is manufacturable.
+The user reviewed the conditional reports and authorized proceeding with the best-ranked six-phase125kHz stage. The first [populated electrical power-stage draft](kicad/selected_six_phase/README.md) now contains90symbols and verified exported connectivity. Controller/bias/clock/bulk/fault circuits and footprint selection remain incomplete; there is no routed PCB or manufacturing release. See [the selected-design review](docs/step4/selected_design.md).
+
+The revised0.6mohm sense network gives a conditional half-load estimate of47.261W loss,95.487% efficiency. The96% target remains open. TI LM5143A-Q1 is the preferred controller path after the LTC3890 internal-bias screen failed with the conservative paired-MOSFET gate load; the successful six-phase ADI functional simulation is not a qualification of either implementation.
 
 ## Current requirements (revision 0.7)
 
@@ -46,4 +48,4 @@ Run `python3 analysis/calculate.py` from this directory. Standard-library Python
 
 G0 requirements -> G1 analytic feasibility -> G2 manufacturer-specific electrical design and dual-source qualification -> G3 compensation/transistor/thermal verification -> G4 schematic ERC and independent review -> G5 PCB routing and DRC -> G6 prototype qualification -> G7 fabrication/assembly release.
 
-Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; the historical current-ramp envelopes fit the voltage-error allocation, but do not establish constant-power-load stability or 100 us settling. CPL compliance is not established: the aggregate-model study identifies corner settling failures; controller-specific verification remains open. Thermal performance and two manufacturer implementations remain unresolved. User explicitly required design confidence before component placement; consequently electrical placement is held.
+Current position: **G1 incomplete**. The first conservative design misses the 50% efficiency target; the historical current-ramp envelopes fit the voltage-error allocation, but do not establish constant-power-load stability or 100 us settling. CPL compliance is not established: the aggregate-model study identifies corner settling failures; controller-specific verification remains open. Thermal performance and two manufacturer implementations remain unresolved. The user subsequently reviewed these limitations and authorized development of the selected power-stage electrical schematic. This does not relax requirements or authorize manufacturing; incomplete qualification is recorded in docs/step4/selected_design.md.

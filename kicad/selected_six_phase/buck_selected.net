@@ -1,0 +1,3046 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/kicad/selected_six_phase/buck_selected.kicad_sch</source>
+    <date>2026-11-23T18:10:41</date>
+    <tool>Eeschema 10.0.3</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Selected 6-phase buck power stage</title>
+        <company/>
+        <rev>0.4 DRAFT</rev>
+        <date/>
+        <source>buck_selected.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="CBOOT1">
+      <value>220n/25V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f2610d4-45ea-4843-931c-62f3089d5da3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CBOOT2">
+      <value>220n/25V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68e71729-9ba3-41b8-8cbf-2b959ab11a97</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CBOOT3">
+      <value>220n/25V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37ba75b3-51b3-499b-89b9-d0832d3fcc9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CBOOT4">
+      <value>220n/25V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>646dcb60-436a-44ae-8f37-d0aa571bd626</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CBOOT5">
+      <value>220n/25V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>55ef7a09-d087-423a-877b-0c03d6686995</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CBOOT6">
+      <value>220n/25V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd4cf855-4fab-480e-a5e6-8e1aec5587e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN1">
+      <value>4.7u/50V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76c381e8-085c-4801-bd13-a248c105019a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN2">
+      <value>4.7u/50V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d91197d2-7a1f-4463-b41d-fead7a9794d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN3">
+      <value>4.7u/50V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f967d238-db3d-4dd2-8807-cdbe589c411c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN4">
+      <value>4.7u/50V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>315815d4-8f96-4066-9b51-d737eb57331a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN5">
+      <value>4.7u/50V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30557b6f-0e2b-42fa-8c34-7d300d3c056a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CIN6">
+      <value>4.7u/50V PROV</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="C" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61887caf-3ab2-4bd5-a267-3824498ee415</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DBOOT1">
+      <value>100V bootstrap TBD</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="D" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>680b654c-8795-4462-8ee7-9432dc3f53bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DBOOT2">
+      <value>100V bootstrap TBD</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="D" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b35e692-b468-4491-9600-6671d6dcae8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DBOOT3">
+      <value>100V bootstrap TBD</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="D" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb965b7c-82d5-41f1-bc88-3e00f0fb1c4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DBOOT4">
+      <value>100V bootstrap TBD</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="D" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ad1d031-686c-4cae-a5cb-384255a55927</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DBOOT5">
+      <value>100V bootstrap TBD</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="D" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62df320e-2939-4094-b217-dfe05fd5ee41</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DBOOT6">
+      <value>100V bootstrap TBD</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="D" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0b9bc24-796a-4b92-b709-cc3a26a6a614</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>1.2uH</value>
+      <fields>
+        <field name="Manufacturer">Wurth Elektronik</field>
+        <field name="MPN">74437625200122</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="L" description=""/>
+      <property name="Manufacturer" value="Wurth Elektronik"/>
+      <property name="MPN" value="74437625200122"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>92431be7-5e26-4f4c-9fe6-f278be5398d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L2">
+      <value>1.2uH</value>
+      <fields>
+        <field name="Manufacturer">Wurth Elektronik</field>
+        <field name="MPN">74437625200122</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="L" description=""/>
+      <property name="Manufacturer" value="Wurth Elektronik"/>
+      <property name="MPN" value="74437625200122"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0cd9d7a6-16c5-43ea-81e3-607fadeb184f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L3">
+      <value>1.2uH</value>
+      <fields>
+        <field name="Manufacturer">Wurth Elektronik</field>
+        <field name="MPN">74437625200122</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="L" description=""/>
+      <property name="Manufacturer" value="Wurth Elektronik"/>
+      <property name="MPN" value="74437625200122"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f94ed4cb-3820-4ea9-bd54-043412bb8b8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L4">
+      <value>1.2uH</value>
+      <fields>
+        <field name="Manufacturer">Wurth Elektronik</field>
+        <field name="MPN">74437625200122</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="L" description=""/>
+      <property name="Manufacturer" value="Wurth Elektronik"/>
+      <property name="MPN" value="74437625200122"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83c84d54-3c4b-4fd6-af65-7232987d464e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L5">
+      <value>1.2uH</value>
+      <fields>
+        <field name="Manufacturer">Wurth Elektronik</field>
+        <field name="MPN">74437625200122</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="L" description=""/>
+      <property name="Manufacturer" value="Wurth Elektronik"/>
+      <property name="MPN" value="74437625200122"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d407eb04-ebf8-4565-9c45-a1df29314c99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L6">
+      <value>1.2uH</value>
+      <fields>
+        <field name="Manufacturer">Wurth Elektronik</field>
+        <field name="MPN">74437625200122</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="L" description=""/>
+      <property name="Manufacturer" value="Wurth Elektronik"/>
+      <property name="MPN" value="74437625200122"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>acd9fefb-6215-4aba-b02b-e914405d2bc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QH1">
+      <value>CSD18540Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18540Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18540Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4548df8-2c1b-4179-82ea-968a5165bf2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QH2">
+      <value>CSD18540Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18540Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18540Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2768616a-f95e-47f2-90e0-ad28d03fd701</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QH3">
+      <value>CSD18540Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18540Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18540Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>348c950c-be87-4ab0-b1db-ef6c4c924712</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QH4">
+      <value>CSD18540Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18540Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18540Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>841ffe32-504a-4d9e-a5be-001d804e08c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QH5">
+      <value>CSD18540Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18540Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18540Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d8a5c6a-8eec-4e29-a76f-66c31b886cae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QH6">
+      <value>CSD18540Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18540Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18540Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbf95ec5-58f0-4278-b5b8-f829915c2b94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLA1">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86763249-88b1-436c-8b52-c55adddaf678</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLA2">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcf036f1-3edf-4687-8c9a-b932c98782cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLA3">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>91c575b2-83e7-4903-a1ce-7f4ebb011f2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLA4">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6661e3d1-e82e-460b-877d-fe24bce5abf3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLA5">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c5c4345-b59e-4826-8c09-6760c9be7d99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLA6">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89e46810-4588-4daa-baac-f436bdf2b030</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLB1">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93c2bd50-9a80-439c-b478-ec677a1722d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLB2">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e9b242a-d55c-46d1-96ed-6b6e9a45eadb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLB3">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1c496e6-c557-4b10-ae1c-163a891a95e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLB4">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ad61115-8e9d-4f23-86d1-9259759c66d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLB5">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f888779-c3e8-43cb-8c04-1a09e6391365</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="QLB6">
+      <value>CSD18510Q5B</value>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">CSD18510Q5B</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="NMOS_8" description=""/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="CSD18510Q5B"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aabc5575-d0a9-4478-bab0-27439c8d1a85</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGH1">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2645d397-cbeb-4400-8aa6-2d5c1260b20c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGH2">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9da8d47d-70a4-485d-9514-04f8de77f23a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGH3">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d5fee6b-a77d-43ef-b016-30511a2585ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGH4">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2bb74a0-a67d-44b7-a451-deee9ca6532f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGH5">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96e621b9-2c38-4ea6-ab6f-5ae545b319b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGH6">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a87b6b58-e2ea-4246-92d1-f021fe5b9550</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLA1">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b6c8039-0d96-46f7-ada6-20eaaa5f442a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLA2">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ddc613b-7b2a-4af6-8052-a33a9eb2905a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLA3">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcb5425d-ffe0-4bb2-b01e-9d226fb3022f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLA4">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3261b7f7-96fa-4210-8de8-d132db5a2e98</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLA5">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b1404bd-90d9-42da-9736-3c5afa6d5c78</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLA6">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8de536a-e119-438a-81b5-6bd38d7637d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLB1">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d3d0e5a2-a811-4c50-a870-3954c03e23c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLB2">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec83ac7c-4e02-443c-b477-3e0b83fe5611</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLB3">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e658668e-38d5-4432-afe6-0c1885971499</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLB4">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b37046c2-665c-4c8e-b7bb-56510c5c6613</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLB5">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44c489be-95d3-4baa-b9ec-9f04abbe81fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RGLB6">
+      <value>1R provisional</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d0f2b35-359c-4325-8114-911183216a32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RHPD1">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>892a8612-7461-4cdb-a39a-1fd290d74d35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RHPD2">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edcb0dd0-f7cb-40b5-bb1d-52fe8f528d7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RHPD3">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca4c7bef-1027-4787-9093-ae0c7d061034</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RHPD4">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e623aca-5581-4316-b81a-edbc9133e23a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RHPD5">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>751d9296-f2e6-4418-9634-112abad65ed6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RHPD6">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72ee4ab3-1c43-49d9-a05a-64c8be56b715</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDA1">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e5e91d2-bad4-486b-8a25-f3c729d1fe72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDA2">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>131eb630-bd0d-4b81-8935-8581496b9bab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDA3">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>238ff9b3-5f38-4688-8113-10aafd155232</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDA4">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b38cd50c-3bd0-4112-a4a2-068d0fc1bc21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDA5">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>febddb30-ae86-4885-835f-bd5cb4c4b72a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDA6">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>01af0e4d-1002-456f-80d3-ce0b066a6869</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDB1">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30efee63-338e-4b10-8d57-e3b54df2978b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDB2">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fca7b0e-2a8a-4d77-be83-ffeb5617e388</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDB3">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cda2d94b-3e1a-4723-8143-4e32567cbcc0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDB4">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7f2af99-6e0c-4684-b60a-884e4a45cf30</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDB5">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3b9af5f-d848-4ca7-8ffe-812a452ceb2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RLPDB6">
+      <value>100k</value>
+      <fields>
+        <field name="Manufacturer"/>
+        <field name="MPN"/>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value=""/>
+      <property name="MPN" value=""/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5e91ab7-b8f0-4a6f-b057-ef074201a407</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSA1">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>43c30255-abc7-4a0f-9a26-2aaf13cfed25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSA2">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b4e265c-c414-4530-a182-3b5954aefb0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSA3">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af8dbc94-e738-46e9-a77a-01ac543e6663</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSA4">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ef2c7a5c-ee48-4b10-8c3d-83170732b0a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSA5">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81313ead-4bdd-44f5-b2dd-1b4ff6688a23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSA6">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0509d1ce-37ee-4aaa-8164-c5f57b33d3d2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSB1">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea004e25-0838-48f7-89c6-24b11907fffd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSB2">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b3d805bf-e766-479f-a92f-5d40761109f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSB3">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bad6901c-bd69-45d4-8ba8-c045e91bb345</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSB4">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7760b224-c336-40a1-b7bc-771ac61213fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSB5">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>490de507-87b4-4372-9ed2-b7feb28514c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RSB6">
+      <value>0.3mR</value>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">CSS2H-3920R-L300F</field>
+        <field name="Qualification">ENGINEERING DRAFT - NOT QUALIFIED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Selected" part="R" description=""/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="CSS2H-3920R-L300F"/>
+      <property name="Qualification" value="ENGINEERING DRAFT - NOT QUALIFIED"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="buck_selected.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b47c255-c29d-4416-a9dc-7fdc979e0bd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Selected" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Selected" part="D">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Selected" part="L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Selected" part="NMOS_8">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">NMOS_8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="S" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+        <pin num="4" name="G" type="input"/>
+        <pin num="5" name="D" type="passive"/>
+        <pin num="6" name="D" type="passive"/>
+        <pin num="7" name="D" type="passive"/>
+        <pin num="8" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Selected" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="BG1" class="Default">
+      <node ref="RGLA1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RGLB1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="BG2" class="Default">
+      <node ref="RGLA2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RGLB2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="BG3" class="Default">
+      <node ref="RGLA3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RGLB3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="BG4" class="Default">
+      <node ref="RGLA4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RGLB4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="BG5" class="Default">
+      <node ref="RGLA5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RGLB5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="BG6" class="Default">
+      <node ref="RGLA6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RGLB6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="7" name="BOOST1" class="Default">
+      <node ref="CBOOT1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="DBOOT1" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="8" name="BOOST2" class="Default">
+      <node ref="CBOOT2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="DBOOT2" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="9" name="BOOST3" class="Default">
+      <node ref="CBOOT3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="DBOOT3" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="10" name="BOOST4" class="Default">
+      <node ref="CBOOT4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="DBOOT4" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="11" name="BOOST5" class="Default">
+      <node ref="CBOOT5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="DBOOT5" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="12" name="BOOST6" class="Default">
+      <node ref="CBOOT6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="DBOOT6" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="13" name="CS1_KELVIN" class="Default">
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSA1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="CS2_KELVIN" class="Default">
+      <node ref="L2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSA2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="15" name="CS3_KELVIN" class="Default">
+      <node ref="L3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSA3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="16" name="CS4_KELVIN" class="Default">
+      <node ref="L4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSA4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="17" name="CS5_KELVIN" class="Default">
+      <node ref="L5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSA5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="CS6_KELVIN" class="Default">
+      <node ref="L6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSA6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="DRV5" class="Default">
+      <node ref="DBOOT1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="DBOOT2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="DBOOT3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="DBOOT4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="DBOOT5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="DBOOT6" pin="2" pinfunction="A_2" pintype="passive"/>
+    </net>
+    <net code="20" name="GH1" class="Default">
+      <node ref="QH1" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGH1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RHPD1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="21" name="GH2" class="Default">
+      <node ref="QH2" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGH2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RHPD2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="22" name="GH3" class="Default">
+      <node ref="QH3" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGH3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RHPD3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="GH4" class="Default">
+      <node ref="QH4" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGH4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RHPD4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="24" name="GH5" class="Default">
+      <node ref="QH5" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGH5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RHPD5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="25" name="GH6" class="Default">
+      <node ref="QH6" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGH6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RHPD6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="26" name="GL1A" class="Default">
+      <node ref="QLA1" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLA1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="27" name="GL1B" class="Default">
+      <node ref="QLB1" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLB1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="28" name="GL2A" class="Default">
+      <node ref="QLA2" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLA2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="29" name="GL2B" class="Default">
+      <node ref="QLB2" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLB2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="30" name="GL3A" class="Default">
+      <node ref="QLA3" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLA3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="31" name="GL3B" class="Default">
+      <node ref="QLB3" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLB3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="32" name="GL4A" class="Default">
+      <node ref="QLA4" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLA4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="33" name="GL4B" class="Default">
+      <node ref="QLB4" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLB4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="34" name="GL5A" class="Default">
+      <node ref="QLA5" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLA5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="35" name="GL5B" class="Default">
+      <node ref="QLB5" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLB5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="36" name="GL6A" class="Default">
+      <node ref="QLA6" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLA6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="37" name="GL6B" class="Default">
+      <node ref="QLB6" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="RGLB6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(RSA1-Pad2)" class="Default">
+      <node ref="RSA1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(RSA2-Pad2)" class="Default">
+      <node ref="RSA2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(RSA3-Pad2)" class="Default">
+      <node ref="RSA3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(RSA4-Pad2)" class="Default">
+      <node ref="RSA4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(RSA5-Pad2)" class="Default">
+      <node ref="RSA5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(RSA6-Pad2)" class="Default">
+      <node ref="RSA6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="44" name="PGND" class="Default">
+      <node ref="CIN1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CIN2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CIN3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CIN4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CIN5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="CIN6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="QLA1" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLA1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLA1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA2" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLA2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLA2" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA3" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLA3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLA3" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA4" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLA4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLA4" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA5" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLA5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLA5" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA6" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLA6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLA6" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLB1" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLB1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLB1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLB2" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLB2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLB2" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLB3" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLB3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLB3" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLB4" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLB4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLB4" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLB5" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLB5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLB5" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLB6" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QLB6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QLB6" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="RLPDA1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDA6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RLPDB6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="45" name="SW1" class="Default">
+      <node ref="CBOOT1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="QH1" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QH1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QH1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA1" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLA1" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLA1" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLA1" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QLB1" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLB1" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLB1" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLB1" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="RHPD1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="46" name="SW2" class="Default">
+      <node ref="CBOOT2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="QH2" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QH2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QH2" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA2" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLA2" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLA2" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLA2" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QLB2" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLB2" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLB2" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLB2" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="RHPD2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="47" name="SW3" class="Default">
+      <node ref="CBOOT3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="QH3" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QH3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QH3" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA3" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLA3" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLA3" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLA3" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QLB3" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLB3" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLB3" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLB3" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="RHPD3" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="48" name="SW4" class="Default">
+      <node ref="CBOOT4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="QH4" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QH4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QH4" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA4" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLA4" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLA4" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLA4" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QLB4" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLB4" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLB4" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLB4" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="RHPD4" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="49" name="SW5" class="Default">
+      <node ref="CBOOT5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="QH5" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QH5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QH5" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA5" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLA5" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLA5" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLA5" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QLB5" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLB5" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLB5" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLB5" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="RHPD5" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="50" name="SW6" class="Default">
+      <node ref="CBOOT6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="QH6" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="QH6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="QH6" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="QLA6" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLA6" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLA6" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLA6" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QLB6" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QLB6" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QLB6" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QLB6" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="RHPD6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="51" name="TG1" class="Default">
+      <node ref="RGH1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="52" name="TG2" class="Default">
+      <node ref="RGH2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="53" name="TG3" class="Default">
+      <node ref="RGH3" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="54" name="TG4" class="Default">
+      <node ref="RGH4" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="55" name="TG5" class="Default">
+      <node ref="RGH5" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="56" name="TG6" class="Default">
+      <node ref="RGH6" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="57" name="VIN_PROTECTED" class="Default">
+      <node ref="CIN1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CIN2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CIN3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CIN4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CIN5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="CIN6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="QH1" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QH1" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QH1" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QH1" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QH2" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QH2" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QH2" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QH2" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QH3" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QH3" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QH3" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QH3" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QH4" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QH4" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QH4" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QH4" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QH5" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QH5" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QH5" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QH5" pin="8" pinfunction="D_8" pintype="passive"/>
+      <node ref="QH6" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="QH6" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="QH6" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="QH6" pin="8" pinfunction="D_8" pintype="passive"/>
+    </net>
+    <net code="58" name="VOUT" class="Default">
+      <node ref="RSB1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="RSB6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+  </nets>
+</export>

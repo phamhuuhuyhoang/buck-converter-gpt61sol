@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Selected") (type "KiCad") (uri "${KIPRJMOD}/Selected.kicad_sym") (options "") (descr "Selected power-stage draft symbols"))
+)

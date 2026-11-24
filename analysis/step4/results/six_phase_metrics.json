@@ -1,0 +1,24 @@
+{
+  "finite_export_window": true,
+  "window_s": [
+    0.0038,
+    0.005
+  ],
+  "output_min_V": 6.234004497528076,
+  "output_max_V": 6.249088764190674,
+  "settling_us_by_additional_static_fraction": {
+    "0.01": 0,
+    "0.015": 0,
+    "0.018": 23.11968920636065
+  },
+  "switch_frequency_Hz": 124998.19578813697,
+  "measured_switch_phases_deg": {
+    "1": 0,
+    "2": 179.97352878827354,
+    "3": 60.49009465180436,
+    "4": 240.5259088747639,
+    "5": 121.04658547626876,
+    "6": 301.0966754497622
+  },
+  "scope": "Nominal ideal-switch functional macro only. ADI bias-current screen fails; does not qualify physical drive or TI implementation."
+}

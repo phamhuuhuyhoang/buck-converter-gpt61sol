@@ -1,0 +1,55 @@
+{
+  "status": "Logic-level clock proposal only; no qualified oscillator/logic/POR BOM or timing verification",
+  "source_Hz": 6000000,
+  "divide_before_Johnson": 8,
+  "Johnson_states": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "output_clock_Hz": 125000,
+  "clock_phase_degrees": [
+    0,
+    60,
+    120
+  ],
+  "dual_controller_opposite_channels_degrees": [
+    180,
+    240,
+    300
+  ],
+  "power_on_reset_required": "All3flip-flops000; illegal010/101states form a separate2cycle and must be excluded by reset",
+  "physical_constraints": [
+    "Clock levels and edge rate must meet TI DEMB/SYNC requirements",
+    "XO and divider outputs require exact two-manufacturer candidates",
+    "Register outputs avoid combinational decode glitches",
+    "No spread spectrum or independent free-running clocks during interleaved operation"
+  ]
+}

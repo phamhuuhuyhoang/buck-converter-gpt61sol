@@ -1,0 +1,117 @@
+Selected six-phase125kHz LTC3890 functional diagnostic; ideal switches, not loss/SOA proof
+* Three real dual-controller macros; common ITH/FB/SS; clock chain0/60/120 degrees.
+* ILIM floating75mV; Rsense0.6mohm. Load slope limited to3.5A/us at full output.
+.param VIN=22.5 RCOMP=15k CCOMP=4.7n CPAR=100p
+Vinput vin 0 {VIN}
+Vaux aux 0 5
+Vrun run 0 5
+Vmaster sync0 0 PULSE(0 5 0 10n 10n 3.98u 8u)
+Rtop out fb 6.8125k
+Rbottom fb 0 1k
+Rcomp ith z {RCOMP}
+Ccomp z 0 {CCOMP}
+Cpar ith 0 {CPAR}
+Css ss 0 15n
+.lib LTC3890.sub
+.model PWR SW(Ron=2m Roff=100Meg Vt=2.5 Vh=.1)
+.model BODY D(Is=1n Rs=1m N=1.2 Cjo=500p Tt=20n BV=60)
+.model BOOT D(Is=1n Rs=.1 N=1.1 Cjo=10p BV=60)
+XU1 out freq0 0 sync1 sync0 0 run run out cs2 fb ith ss pg2 tg2 sw2 bst2 bg2 ivcc0 aux 0 vin bg1 bst1 sw1 tg1 pg1 ilim0 ss ith fb cs1 LTC3890
+Rfreq0 freq0 0 27.4k
+Civcc0 ivcc0 0 4.7u
+Rilim0 ilim0 0 1T
+Rpg1 aux pg1 100k
+Dboot1 ivcc0 bst1 BOOT
+Cboot1 bst1 sw1 220n
+SH1 vin sw1 tg1 sw1 PWR
+SL1 sw1 0 bg1 0 PWR
+DH1 sw1 vin BODY
+DL1 0 sw1 BODY
+CGH1 tg1 sw1 6.24n
+CGL1 bg1 0 36n
+L1 sw1 cs1 1.2u Rser=.00023554
+Rsense1 cs1 out .0006
+Rpg2 aux pg2 100k
+Dboot2 ivcc0 bst2 BOOT
+Cboot2 bst2 sw2 220n
+SH2 vin sw2 tg2 sw2 PWR
+SL2 sw2 0 bg2 0 PWR
+DH2 sw2 vin BODY
+DL2 0 sw2 BODY
+CGH2 tg2 sw2 6.24n
+CGL2 bg2 0 36n
+L2 sw2 cs2 1.2u Rser=.00023554
+Rsense2 cs2 out .0006
+XU2 out freq1 0 sync2 sync1 0 run run out cs4 fb ith ss pg4 tg4 sw4 bst4 bg4 ivcc1 aux 0 vin bg3 bst3 sw3 tg3 pg3 ilim1 ss ith fb cs3 LTC3890
+Rfreq1 freq1 0 27.4k
+Civcc1 ivcc1 0 4.7u
+Rilim1 ilim1 0 1T
+Rpg3 aux pg3 100k
+Dboot3 ivcc1 bst3 BOOT
+Cboot3 bst3 sw3 220n
+SH3 vin sw3 tg3 sw3 PWR
+SL3 sw3 0 bg3 0 PWR
+DH3 sw3 vin BODY
+DL3 0 sw3 BODY
+CGH3 tg3 sw3 6.24n
+CGL3 bg3 0 36n
+L3 sw3 cs3 1.2u Rser=.00023554
+Rsense3 cs3 out .0006
+Rpg4 aux pg4 100k
+Dboot4 ivcc1 bst4 BOOT
+Cboot4 bst4 sw4 220n
+SH4 vin sw4 tg4 sw4 PWR
+SL4 sw4 0 bg4 0 PWR
+DH4 sw4 vin BODY
+DL4 0 sw4 BODY
+CGH4 tg4 sw4 6.24n
+CGL4 bg4 0 36n
+L4 sw4 cs4 1.2u Rser=.00023554
+Rsense4 cs4 out .0006
+XU3 out freq2 0 sync3 sync2 0 run run out cs6 fb ith ss pg6 tg6 sw6 bst6 bg6 ivcc2 aux 0 vin bg5 bst5 sw5 tg5 pg5 ilim2 ss ith fb cs5 LTC3890
+Rfreq2 freq2 0 27.4k
+Civcc2 ivcc2 0 4.7u
+Rilim2 ilim2 0 1T
+Rpg5 aux pg5 100k
+Dboot5 ivcc2 bst5 BOOT
+Cboot5 bst5 sw5 220n
+SH5 vin sw5 tg5 sw5 PWR
+SL5 sw5 0 bg5 0 PWR
+DH5 sw5 vin BODY
+DL5 0 sw5 BODY
+CGH5 tg5 sw5 6.24n
+CGL5 bg5 0 36n
+L5 sw5 cs5 1.2u Rser=.00023554
+Rsense5 cs5 out .0006
+Rpg6 aux pg6 100k
+Dboot6 ivcc2 bst6 BOOT
+Cboot6 bst6 sw6 220n
+SH6 vin sw6 tg6 sw6 PWR
+SL6 sw6 0 bg6 0 PWR
+DH6 sw6 vin BODY
+DL6 0 sw6 BODY
+CGH6 tg6 sw6 6.24n
+CGL6 bg6 0 36n
+L6 sw6 cs6 1.2u Rser=.00023554
+Rsense6 cs6 out .0006
+Rsyncend sync3 0 1G
+Cout out 0 100m Rser=250u
+Vpower power 0 PWL(0 200 4m 200 4.073142857m 1800 6m 1800)
+Cloadstate loadstate 0 1u IC=0
+Rloadref loadstate 0 1T
+Btrack 0 loadstate I=1u*limit((if(time<3m,max(0,V(out)/.1953125),if(V(out)>5,V(power)/max(V(out),.5),0))-V(loadstate))/100n,-3.5Meg,3.5Meg)
+Bload out 0 I=V(loadstate)
+.options plotwinsize=0 reltol=.0003 abstol=1n vntol=1u
+.save V(out) V(ith) V(ss) V(sync1) V(sync2) V(sw1) V(sw2) V(sw3) V(sw4) V(sw5) V(sw6) I(Bload) I(L1) I(L2) I(L3) I(L4) I(L5) I(L6)
+.tran 0 6m 0 100n startup
+.meas tran vpre AVG V(out) FROM 3.8m TO 3.99m
+.meas tran vmin MIN V(out) FROM 4m TO 5m
+.meas tran vmax MAX V(out) FROM 4m TO 5m
+.meas tran vfinal AVG V(out) FROM 5.5m TO 6m
+.meas tran i1 AVG I(L1) FROM 5.5m TO 6m
+.meas tran i2 AVG I(L2) FROM 5.5m TO 6m
+.meas tran i3 AVG I(L3) FROM 5.5m TO 6m
+.meas tran i4 AVG I(L4) FROM 5.5m TO 6m
+.meas tran i5 AVG I(L5) FROM 5.5m TO 6m
+.meas tran i6 AVG I(L6) FROM 5.5m TO 6m
+.end

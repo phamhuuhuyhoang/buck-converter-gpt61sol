@@ -24,3 +24,7 @@ No ERC/DRC result on empty concept files is evidence of electrical design correc
 ## Iteration3 gate review
 
 See [the current pre-placement review](../docs/step3/design_iteration.md) and [conditional worst-case analysis](../docs/step3/worst_case_analysis.md). All-target conservative loss, static-error/settling compatibility, hot protection, actual controller response, source damping, natural-convection packaging and complete dual-manufacturer qualification remain open. The Mac execution environment has reconnected. New KiCad architecture-review native files were parsed and exported, and vendor-controller diagnostics completed; this does not establish electrical/production acceptance. Existing architecture drawings may retain older numerical proposals and are not authoritative over the reviewed requirements/calculations.
+
+## Selected-design development
+
+The user authorized proceeding after reviewing the conditional studies. A populated six-phase power-stage schematic now exists in kicad/selected_six_phase, but its controller, bias, clock, bulk-capacitor and fault-isolation circuits are unfinished and footprints are unassigned. The working-parts CSV is not a qualified purchasable BOM. Selection does not establish96% half-load efficiency or a manufacturing release. See docs/step4/selected_design.md.

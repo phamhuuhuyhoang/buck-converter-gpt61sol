@@ -1,0 +1,127 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-23T18:11:00",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8900f10c-4200-407c-bb92-721ba8039bc0",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'TG1'",
+                            "pos": {
+                                "x": 0.2032,
+                                "y": 0.6731
+                            },
+                            "uuid": "a6508159-4edb-4951-b0a5-f3ac15b52634"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'TG4'",
+                            "pos": {
+                                "x": 0.2032,
+                                "y": 1.6891
+                            },
+                            "uuid": "5e4bae58-9b71-4adf-8200-ce0d49a0e622"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'TG2'",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 0.6731
+                            },
+                            "uuid": "bdfbb19e-cd0b-481f-acbd-eacd00d55959"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'TG5'",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 1.6891
+                            },
+                            "uuid": "299aa2ea-2614-4863-bed8-08de1b0b76e3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'TG3'",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 0.6731
+                            },
+                            "uuid": "8ba444f9-7c5d-4aaf-9b98-ef94ed59a0bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'TG6'",
+                            "pos": {
+                                "x": 2.794,
+                                "y": 1.6891
+                            },
+                            "uuid": "6a874e63-54f4-453f-b822-2837fcb4fe4b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        }
+    ],
+    "source": "buck_selected.kicad_sch"
+}
