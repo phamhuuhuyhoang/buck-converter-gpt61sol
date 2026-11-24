@@ -8,7 +8,7 @@ for j,v in enumerate(d['unconnected_items'],1):
  a,z=v['items'][:2];net=a['description'].split('[')[1].split(']')[0]
  rows.append({'issue':f'ROUTE-{j:02d}','net':net,'from':a['description'],'from_x_mm':a['pos']['x'],'from_y_mm':a['pos']['y'],'to':z['description'],'to_x_mm':z['pos']['x'],'to_y_mm':z['pos']['y'],'status':'OPEN: local placement/escape/routing revision required'})
 with(R/'open_routes.csv').open('w',newline='')as f:
- w=csv.DictWriter(f,fieldnames=['issue','net','from','from_x_mm','from_y_mm','to','to_x_mm','to_y_mm','status']);w.writeheader();w.writerows(rows)
+ w=csv.DictWriter(f,lineterminator='\n',fieldnames=['issue','net','from','from_x_mm','from_y_mm','to','to_x_mm','to_y_mm','status']);w.writeheader();w.writerows(rows)
 viol=x['DRC_violations_by_type'];g=x['gate_route_metrics'];mn=min(v['min_width_mm']for v in g.values()if v['length_mm']>0)
 status=f'''<!-- ACTUAL_REVIEW_STATUS_START -->
 ## Saved verification checkpoint
