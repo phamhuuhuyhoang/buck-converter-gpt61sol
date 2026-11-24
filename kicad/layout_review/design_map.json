@@ -1,0 +1,551 @@
+{
+  "root_uuid": "56df7b56-7ef1-480b-8809-adc8043b24ed",
+  "sheet_count": 5,
+  "component_count": 283,
+  "children": [
+    {
+      "file": "controllers",
+      "page": 2,
+      "title": "TI primary and two secondary controllers",
+      "uuid": "063c29a8-0891-429e-adaf-8ac64970173a",
+      "sheet_uuid": "f3bd8b37-a10e-4fba-a920-eb411f8ff3de"
+    },
+    {
+      "file": "clock_reset",
+      "page": 3,
+      "title": "Clock generation and enable interlock",
+      "uuid": "e3790ae0-49b0-4d61-8b97-5bbb9f078937",
+      "sheet_uuid": "017599d0-24ca-4baf-abb9-3691f6d085de"
+    },
+    {
+      "file": "aux_bias",
+      "page": 4,
+      "title": "Auxiliary bias and logic supply",
+      "uuid": "f0e4ea37-3c92-4cfe-be45-bb8034d3481e",
+      "sheet_uuid": "e2eb4f13-2f9c-47d9-9b6f-3a769a710e17"
+    },
+    {
+      "file": "bulk_interfaces",
+      "page": 5,
+      "title": "Bulk capacitors and prototype power interfaces",
+      "uuid": "36faf9cb-956a-4410-9705-78493b3b57aa",
+      "sheet_uuid": "b880cee7-2d2e-4b30-9f7f-439f7e7cdf56"
+    }
+  ],
+  "chip_pin_maps": {
+    "LM5143A_Q1": {
+      "25": {
+        "name": "VIN",
+        "type": "power_in"
+      },
+      "6": {
+        "name": "VCCX",
+        "type": "power_in"
+      },
+      "15": {
+        "name": "VCC_A",
+        "type": "power_out"
+      },
+      "16": {
+        "name": "VCC_B",
+        "type": "passive"
+      },
+      "36": {
+        "name": "VDDA",
+        "type": "power_out"
+      },
+      "35": {
+        "name": "AGND",
+        "type": "power_in"
+      },
+      "17": {
+        "name": "PGND1",
+        "type": "power_in"
+      },
+      "14": {
+        "name": "PGND2",
+        "type": "power_in"
+      },
+      "41": {
+        "name": "EP",
+        "type": "passive"
+      },
+      "31": {
+        "name": "EN1",
+        "type": "input"
+      },
+      "40": {
+        "name": "EN2",
+        "type": "input"
+      },
+      "33": {
+        "name": "DEMB/SYNC",
+        "type": "input"
+      },
+      "34": {
+        "name": "MODE",
+        "type": "input"
+      },
+      "38": {
+        "name": "DITH",
+        "type": "input"
+      },
+      "37": {
+        "name": "RT",
+        "type": "input"
+      },
+      "32": {
+        "name": "RES",
+        "type": "passive"
+      },
+      "30": {
+        "name": "SS1",
+        "type": "passive"
+      },
+      "1": {
+        "name": "SS2",
+        "type": "passive"
+      },
+      "28": {
+        "name": "FB1",
+        "type": "input"
+      },
+      "3": {
+        "name": "FB2",
+        "type": "input"
+      },
+      "29": {
+        "name": "COMP1",
+        "type": "passive"
+      },
+      "2": {
+        "name": "COMP2",
+        "type": "passive"
+      },
+      "27": {
+        "name": "CS1",
+        "type": "input"
+      },
+      "26": {
+        "name": "VOUT1",
+        "type": "input"
+      },
+      "22": {
+        "name": "HO1",
+        "type": "output"
+      },
+      "23": {
+        "name": "HOL1",
+        "type": "output"
+      },
+      "20": {
+        "name": "HB1",
+        "type": "passive"
+      },
+      "21": {
+        "name": "SW1",
+        "type": "passive"
+      },
+      "18": {
+        "name": "LO1",
+        "type": "output"
+      },
+      "19": {
+        "name": "LOL1",
+        "type": "output"
+      },
+      "24": {
+        "name": "PG1",
+        "type": "open_collector"
+      },
+      "4": {
+        "name": "CS2",
+        "type": "input"
+      },
+      "5": {
+        "name": "VOUT2",
+        "type": "input"
+      },
+      "9": {
+        "name": "HO2",
+        "type": "output"
+      },
+      "8": {
+        "name": "HOL2",
+        "type": "output"
+      },
+      "11": {
+        "name": "HB2",
+        "type": "passive"
+      },
+      "10": {
+        "name": "SW2",
+        "type": "passive"
+      },
+      "13": {
+        "name": "LO2",
+        "type": "output"
+      },
+      "12": {
+        "name": "LOL2",
+        "type": "output"
+      },
+      "7": {
+        "name": "PG2",
+        "type": "open_collector"
+      },
+      "39": {
+        "name": "SYNCOUT",
+        "type": "output"
+      }
+    },
+    "HC393": {
+      "1": {
+        "name": "CLK1",
+        "type": "input"
+      },
+      "2": {
+        "name": "MR1",
+        "type": "input"
+      },
+      "13": {
+        "name": "CLK2",
+        "type": "input"
+      },
+      "12": {
+        "name": "MR2",
+        "type": "input"
+      },
+      "14": {
+        "name": "VCC",
+        "type": "power_in"
+      },
+      "7": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "3": {
+        "name": "QA1",
+        "type": "output"
+      },
+      "4": {
+        "name": "QB1",
+        "type": "output"
+      },
+      "5": {
+        "name": "QC1",
+        "type": "output"
+      },
+      "6": {
+        "name": "QD1",
+        "type": "output"
+      },
+      "11": {
+        "name": "QA2",
+        "type": "output"
+      },
+      "10": {
+        "name": "QB2",
+        "type": "output"
+      },
+      "9": {
+        "name": "QC2",
+        "type": "output"
+      },
+      "8": {
+        "name": "QD2",
+        "type": "output"
+      }
+    },
+    "LVC74": {
+      "1": {
+        "name": "CLR1_N",
+        "type": "input"
+      },
+      "2": {
+        "name": "D1",
+        "type": "input"
+      },
+      "3": {
+        "name": "CLK1",
+        "type": "input"
+      },
+      "4": {
+        "name": "PRE1_N",
+        "type": "input"
+      },
+      "13": {
+        "name": "CLR2_N",
+        "type": "input"
+      },
+      "12": {
+        "name": "D2",
+        "type": "input"
+      },
+      "11": {
+        "name": "CLK2",
+        "type": "input"
+      },
+      "10": {
+        "name": "PRE2_N",
+        "type": "input"
+      },
+      "14": {
+        "name": "VCC",
+        "type": "power_in"
+      },
+      "7": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "5": {
+        "name": "Q1",
+        "type": "output"
+      },
+      "6": {
+        "name": "Q1_N",
+        "type": "output"
+      },
+      "9": {
+        "name": "Q2",
+        "type": "output"
+      },
+      "8": {
+        "name": "Q2_N",
+        "type": "output"
+      }
+    },
+    "INV1G04": {
+      "2": {
+        "name": "A",
+        "type": "input"
+      },
+      "5": {
+        "name": "VCC",
+        "type": "power_in"
+      },
+      "3": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "4": {
+        "name": "Y",
+        "type": "output"
+      },
+      "1": {
+        "name": "NC",
+        "type": "no_connect"
+      }
+    },
+    "HC11": {
+      "1": {
+        "name": "1A",
+        "type": "input"
+      },
+      "2": {
+        "name": "1B",
+        "type": "input"
+      },
+      "13": {
+        "name": "1C",
+        "type": "input"
+      },
+      "3": {
+        "name": "2A",
+        "type": "input"
+      },
+      "4": {
+        "name": "2B",
+        "type": "input"
+      },
+      "5": {
+        "name": "2C",
+        "type": "input"
+      },
+      "9": {
+        "name": "3A",
+        "type": "input"
+      },
+      "10": {
+        "name": "3B",
+        "type": "input"
+      },
+      "11": {
+        "name": "3C",
+        "type": "input"
+      },
+      "14": {
+        "name": "VCC",
+        "type": "power_in"
+      },
+      "7": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "12": {
+        "name": "1Y",
+        "type": "output"
+      },
+      "6": {
+        "name": "2Y",
+        "type": "output"
+      },
+      "8": {
+        "name": "3Y",
+        "type": "output"
+      }
+    },
+    "TPS3808": {
+      "6": {
+        "name": "VDD",
+        "type": "power_in"
+      },
+      "5": {
+        "name": "SENSE",
+        "type": "input"
+      },
+      "3": {
+        "name": "MR_N",
+        "type": "input"
+      },
+      "2": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "1": {
+        "name": "RESET_N",
+        "type": "open_collector"
+      },
+      "4": {
+        "name": "CT",
+        "type": "passive"
+      }
+    },
+    "XO4": {
+      "4": {
+        "name": "VDD",
+        "type": "power_in"
+      },
+      "1": {
+        "name": "OE",
+        "type": "input"
+      },
+      "2": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "3": {
+        "name": "OUT",
+        "type": "output"
+      }
+    },
+    "HEADER10": {
+      "1": {
+        "name": "PIN1",
+        "type": "passive"
+      },
+      "2": {
+        "name": "PIN2",
+        "type": "passive"
+      },
+      "3": {
+        "name": "PIN3",
+        "type": "passive"
+      },
+      "4": {
+        "name": "PIN4",
+        "type": "passive"
+      },
+      "5": {
+        "name": "PIN5",
+        "type": "passive"
+      },
+      "6": {
+        "name": "PIN6",
+        "type": "passive"
+      },
+      "7": {
+        "name": "PIN7",
+        "type": "passive"
+      },
+      "8": {
+        "name": "PIN8",
+        "type": "passive"
+      },
+      "9": {
+        "name": "PIN9",
+        "type": "passive"
+      },
+      "10": {
+        "name": "PIN10",
+        "type": "passive"
+      }
+    },
+    "LMR36506": {
+      "4": {
+        "name": "VIN",
+        "type": "power_in"
+      },
+      "3": {
+        "name": "EN",
+        "type": "input"
+      },
+      "1": {
+        "name": "RT",
+        "type": "input"
+      },
+      "9": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "5": {
+        "name": "SW",
+        "type": "output"
+      },
+      "6": {
+        "name": "BOOT",
+        "type": "passive"
+      },
+      "7": {
+        "name": "VCC",
+        "type": "power_out"
+      },
+      "8": {
+        "name": "FB",
+        "type": "input"
+      },
+      "2": {
+        "name": "PGOOD",
+        "type": "open_collector"
+      }
+    },
+    "TPS7A20": {
+      "1": {
+        "name": "IN",
+        "type": "power_in"
+      },
+      "3": {
+        "name": "EN",
+        "type": "input"
+      },
+      "2": {
+        "name": "GND",
+        "type": "power_in"
+      },
+      "5": {
+        "name": "OUT",
+        "type": "power_out"
+      },
+      "4": {
+        "name": "NC",
+        "type": "no_connect"
+      }
+    },
+    "PORT1": {
+      "1": {
+        "name": "POWER",
+        "type": "passive"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "count": 283,
+  "FETs": 18,
+  "power_inductors": 6,
+  "shunts": 12,
+  "controller_ICs": 3,
+  "sheets": 5,
+  "status": "Integrated electrical draft; all footprints blank; bulk/fault circuits unfinished; transient qualification failed"
+}

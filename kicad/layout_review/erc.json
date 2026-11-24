@@ -1,0 +1,57 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-23T20:53:04",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed",
+            "violations": []
+        },
+        {
+            "path": "/TI primary and two secondary controllers/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de",
+            "violations": []
+        },
+        {
+            "path": "/Clock generation and enable interlock/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary bias and logic supply/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17",
+            "violations": []
+        },
+        {
+            "path": "/Bulk capacitors and prototype power interfaces/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56",
+            "violations": []
+        }
+    ],
+    "source": "buck_integrated.kicad_sch"
+}

@@ -1,0 +1,284 @@
+reference,value,review_footprint,manufacturer_A,MPN_A,primary_status,candidate_manufacturer_B,candidate_MPN_B,alternate_status,procurement_release
+QH1,CSD18540Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18540Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGH1,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RHPD1,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLA1,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLA1,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDA1,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLB1,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLB1,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDB1,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFH1,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLA1,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLB1,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+L1,1.2uH,Review:WE_HCFT_2520_74437625200122,Wurth Elektronik,74437625200122,UNQUALIFIED EXACT PRIMARY,Coilcraft,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSA1,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSB1,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN1,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CBOOT1,4.7u/25V Ceff>=2u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+DBOOT1,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Diodes Incorporated,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QH2,CSD18540Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18540Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGH2,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RHPD2,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLA2,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLA2,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDA2,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLB2,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLB2,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDB2,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFH2,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLA2,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLB2,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+L2,1.2uH,Review:WE_HCFT_2520_74437625200122,Wurth Elektronik,74437625200122,UNQUALIFIED EXACT PRIMARY,Coilcraft,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSA2,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSB2,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN2,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CBOOT2,4.7u/25V Ceff>=2u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+DBOOT2,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Diodes Incorporated,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QH3,CSD18540Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18540Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGH3,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RHPD3,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLA3,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLA3,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDA3,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLB3,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLB3,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDB3,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFH3,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLA3,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLB3,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+L3,1.2uH,Review:WE_HCFT_2520_74437625200122,Wurth Elektronik,74437625200122,UNQUALIFIED EXACT PRIMARY,Coilcraft,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSA3,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSB3,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN3,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CBOOT3,4.7u/25V Ceff>=2u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+DBOOT3,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Diodes Incorporated,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QH4,CSD18540Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18540Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGH4,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RHPD4,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLA4,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLA4,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDA4,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLB4,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLB4,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDB4,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFH4,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLA4,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLB4,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+L4,1.2uH,Review:WE_HCFT_2520_74437625200122,Wurth Elektronik,74437625200122,UNQUALIFIED EXACT PRIMARY,Coilcraft,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSA4,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSB4,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN4,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CBOOT4,4.7u/25V Ceff>=2u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+DBOOT4,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Diodes Incorporated,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QH5,CSD18540Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18540Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGH5,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RHPD5,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLA5,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLA5,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDA5,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLB5,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLB5,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDB5,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFH5,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLA5,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLB5,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+L5,1.2uH,Review:WE_HCFT_2520_74437625200122,Wurth Elektronik,74437625200122,UNQUALIFIED EXACT PRIMARY,Coilcraft,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSA5,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSB5,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN5,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CBOOT5,4.7u/25V Ceff>=2u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+DBOOT5,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Diodes Incorporated,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QH6,CSD18540Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18540Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGH6,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RHPD6,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLA6,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLA6,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDA6,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+QLB6,CSD18510Q5B,Review:TI_Q5B_5x6,Texas Instruments,CSD18510Q5B,UNQUALIFIED EXACT PRIMARY,Infineon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGLB6,1R provisional,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RLPDB6,100k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFH6,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLA6,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RGOFFLB6,0.47R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+L6,1.2uH,Review:WE_HCFT_2520_74437625200122,Wurth Elektronik,74437625200122,UNQUALIFIED EXACT PRIMARY,Coilcraft,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSA6,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RSB6,0.3mR,Review:CSS2H_3920_Kelvin,Bourns,CSS2H-3920R-L300F,UNQUALIFIED EXACT PRIMARY,Vishay,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN6,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CBOOT6,4.7u/25V Ceff>=2u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+DBOOT6,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Diodes Incorporated,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U1,LM5143A-Q1,Review:TI_RHA0040N,Texas Instruments,LM5143QRHARQ1,UNQUALIFIED EXACT PRIMARY,Analog Devices,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RRT1,178k PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CRES1,10n PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVDDA1,470n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCA1,10u Ceff>=5u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCB1,10u Ceff>=5u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCX1,10u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVIN1,100n/50V,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RCS1,10R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CCS1,1n C0G PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RPG1,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RCS2,10R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CCS2,1n C0G PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RPG2,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U2,LM5143A-Q1,Review:TI_RHA0040N,Texas Instruments,LM5143QRHARQ1,UNQUALIFIED EXACT PRIMARY,Analog Devices,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RRT2,178k PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CRES2,10n PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVDDA2,470n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCA2,10u Ceff>=5u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCB2,10u Ceff>=5u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCX2,10u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVIN2,100n/50V,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RCS3,10R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CCS3,1n C0G PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RPG3,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RCS4,10R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CCS4,1n C0G PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RPG4,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U3,LM5143A-Q1,Review:TI_RHA0040N,Texas Instruments,LM5143QRHARQ1,UNQUALIFIED EXACT PRIMARY,Analog Devices,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RRT3,178k PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CRES3,10n PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVDDA3,470n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCA3,10u Ceff>=5u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCB3,10u Ceff>=5u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVCCX3,10u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CVIN3,100n/50V,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RCS5,10R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CCS5,1n C0G PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RPG5,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RCS6,10R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CCS6,1n C0G PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RPG6,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RFBT1,9.417k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RFBB1,1k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RCOMP1,15k PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CCOMP1,22n PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CHF1,470p PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CSS1,2.2u PROV,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+X1,6MHz XO 3.3V PROV,Oscillator:Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm,Abracon,"ASV family,6MHz ordering TBD",EXACT PRIMARY MISSING / PROVISIONAL,SiTime,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U10,SN74HC393D,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Texas Instruments,SN74HC393D,UNQUALIFIED EXACT PRIMARY,Nexperia,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U15,SN74LVC1G04DBVR,Package_TO_SOT_SMD:SOT-23-5,Texas Instruments,SN74LVC1G04DBVR,UNQUALIFIED EXACT PRIMARY,Nexperia,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U11,SN74LVC74AD RESET SYNC,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Texas Instruments,SN74LVC74AD,UNQUALIFIED EXACT PRIMARY,Nexperia,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U12,SN74LVC74AD JOHNSON A/B,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Texas Instruments,SN74LVC74AD,UNQUALIFIED EXACT PRIMARY,Nexperia,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U13,SN74LVC74AD C/STARTED,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Texas Instruments,SN74LVC74AD,UNQUALIFIED EXACT PRIMARY,Nexperia,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U14,TPS3808G33DBVR,Package_TO_SOT_SMD:SOT-23-6,Texas Instruments,TPS3808G33DBVR,UNQUALIFIED EXACT PRIMARY,Analog Devices,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RPOR1,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CPOR1,10n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U16,SN74HC11D ENABLE AND,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Texas Instruments,SN74HC11D,UNQUALIFIED EXACT PRIMARY,Nexperia,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JCTRL1,3.3V TEST / MONITOR ONLY,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,Samtec candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Harwin,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RRUN1,1k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RRUNPD1,47k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RFAULT1,1k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RFAULTPD1,47k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RENPD1,4.7k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECX1,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECU10,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECU11,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECU12,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECU13,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECU14,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECU15,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CDECU16,100n,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U20,LMR36506RFRPER FPWM,Review:TI_RPE0009B,Texas Instruments,LMR36506RFRPER,UNQUALIFIED EXACT PRIMARY,Analog Devices,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CAUXIN1,4.7u/50V,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CAUXHF1,100n/50V,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CAUXVCC1,1u/10V,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RAUXRT1,39.2k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CAUXBOOT1,100n/16V,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+LAUX1,47u Isat>=1A PROV,Review:Aux_L_6x6_PROVISIONAL,TBD,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Wurth Elektronik,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CAUXOUT1,22u Ceff>=10u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CAUXOUT2,22u Ceff>=10u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RAUXTOP1,41.5k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RAUXBOT1,10k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RAUXPG1,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+U21,TPS7A2033PDBVR,Package_TO_SOT_SMD:SOT-23-5,Texas Instruments,TPS7A2033PDBVR,UNQUALIFIED EXACT PRIMARY,Analog Devices,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CLDOIN1,2.2u Ceff>=1u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CLDOOUT1,2.2u Ceff>=1u,Capacitor_SMD:C_1206_3216Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RAG1,0R KELVIN STAR,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT1,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT2,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT3,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT4,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT5,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT6,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT7,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT8,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT9,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT10,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT11,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT12,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT13,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT14,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT15,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT16,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT17,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT18,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT19,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT20,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT21,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT22,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT23,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT24,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT25,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT26,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT27,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT28,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT29,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT30,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT31,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT32,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT33,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT34,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT35,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT36,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT37,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT38,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT39,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT40,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT41,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT42,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT43,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT44,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT45,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT46,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT47,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+COUT48,2700u/16V +1,Review:CP_D10_P5_H21p5,Nippon Chemi-Con,APSG160ELL272MJ20S,UNQUALIFIED EXACT PRIMARY,Panasonic,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIBULK1,220u/50V +1 PROV,Review:CP_D10_P5_H21p5,Nichicon,UHW1H221MPD,UNQUALIFIED EXACT PRIMARY,Rubycon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIBULK2,220u/50V +1 PROV,Review:CP_D10_P5_H21p5,Nichicon,UHW1H221MPD,UNQUALIFIED EXACT PRIMARY,Rubycon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIBULK3,220u/50V +1 PROV,Review:CP_D10_P5_H21p5,Nichicon,UHW1H221MPD,UNQUALIFIED EXACT PRIMARY,Rubycon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIBULK4,220u/50V +1 PROV,Review:CP_D10_P5_H21p5,Nichicon,UHW1H221MPD,UNQUALIFIED EXACT PRIMARY,Rubycon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIBULK5,220u/50V +1 PROV,Review:CP_D10_P5_H21p5,Nichicon,UHW1H221MPD,UNQUALIFIED EXACT PRIMARY,Rubycon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIBULK6,220u/50V +1 PROV,Review:CP_D10_P5_H21p5,Nichicon,UHW1H221MPD,UNQUALIFIED EXACT PRIMARY,Rubycon,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JIN1,M5 Cu collector,Review:Collector_M5,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JIN2,M5 Cu collector,Review:Collector_M5,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JOUTP1,M5 Cu collector,Review:Collector_M5,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JOUTN1,M5 Cu collector,Review:Collector_M5,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JOUTP2,M5 Cu collector,Review:Collector_M5,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JOUTN2,M5 Cu collector,Review:Collector_M5,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JAUX1,AUX ONLY,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+JAUX2,AUX ONLY,TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm,PCB landing-pad feature,CUSTOM - NOT QUALIFIED,UNQUALIFIED EXACT PRIMARY,Actual connector/hardware manufacturers TBD,NOT SELECTED,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN101,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN102,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN103,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN104,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN105,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN106,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN107,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN108,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN109,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN110,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN111,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN112,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN113,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN114,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN115,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN116,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN117,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+CIN118,10u/50V Ceff>=4u,Capacitor_SMD:C_1210_3225Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RVS1,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RVS2,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RVS3,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RVS4,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RVS5,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RVS6,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RFBV1,0R TERMINAL TAP,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD

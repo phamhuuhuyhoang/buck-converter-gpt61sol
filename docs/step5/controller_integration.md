@@ -4,6 +4,8 @@ Revision 0.5 draft, 2026-11-24. Requirements remain revision 0.7. **Development 
 
 Open [the schematic PDF](../../kicad/integrated_six_phase/buck_integrated.pdf) or [the native project](../../kicad/integrated_six_phase/buck_integrated.kicad_pro). The earlier 90-component power-stage draft is preserved separately.
 
+**Correction in step 6:** the 11 ms soft-start estimate below incorrectly summed six charging sources. Only primary SS1 charges the common capacitor in this configuration; the corrected nominal is 62.9 ms. See [the current layout review and WCA](../step6/layout_review.md). Historical results below are retained for traceability.
+
 ## Implemented circuit
 
 Three TI LM5143A-Q1 dual controllers form the preferred implementation (MPN LM5143QRHARQ1). The primary has MODE tied to VDDA, FB2 grounded, and FB1 connected to the output divider. Both secondaries have MODE, FB1 and FB2 tied to their own VDDA. The five secondary error amplifiers are disabled; all six COMP and SS pins share common networks. External clocks at 0/60/120 degrees provide intended phase pairs 0/180, 60/240 and 120/300 degrees. SYNCOUT pins are intentionally unused. Each RT resistor is provisionally 178 kohm; RT also affects slope compensation and needs corner verification with synchronization.

@@ -1,0 +1,6 @@
+{
+  "electrical_schematic_items": 283,
+  "approved_independent_manufacturer_pairs": 0,
+  "purchasable_qualified_BOM": false,
+  "note": "ManufacturerB entries are gap-tracking candidates, not approved alternates. Exact primary values/MPNs also remain missing for many lines; connector landingpads are PCBfeatures, actual fitted powerhardware not selected."
+}
