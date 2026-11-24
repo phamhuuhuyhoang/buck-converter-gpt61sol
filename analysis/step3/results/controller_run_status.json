@@ -1,0 +1,26 @@
+{
+  "scope": "Two-phase500W slice; real encrypted vendor controller and ideal-switch power stage. Not full8phase2kW or TI implementation.",
+  "initial_port_error": "39nodes supplied; corrected to40 including packageNC18",
+  "corrected_validation_issue_count": 0,
+  "first_corrected_run": {
+    "job_id": "sim_1795482622_7de232df",
+    "status": "timeout",
+    "duration_s": 60.003255
+  },
+  "rerun": {
+    "timeout_requested_s": 300,
+    "status": "transport_closed_environment_unavailable",
+    "usable_measurements": false
+  },
+  "saved_deck": "Reconstructed equivalent text from observed deck after disconnect, not byte-hash matched to unavailable Mac. Compensation15k/4.7n/100p is provisional.",
+  "model": "Installed official LTspice LTC3855.sub, encrypted, not redistributed. Macro hash was written locally but unavailable after disconnect; no hash invented.",
+  "open_checks": [
+    "settling and phase margin",
+    "full8phase synchronization and sharing",
+    "peak-current limiter and fault response",
+    "TI alternate model",
+    "individual gate-drive loading",
+    "switching parasitics and VDS envelope",
+    "restart/startup CPL behavior"
+  ]
+}

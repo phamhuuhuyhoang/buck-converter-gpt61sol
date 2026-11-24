@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-23",
+  "engine": "JavaScript functions execution after Mac disconnected; Node filesystem entry points not executed",
+  "crosscheck": {
+    "reference": "Python sweep executed on Mac before disconnect",
+    "expected_survivors": 4608,
+    "actual_survivors": 4608,
+    "expected_best_half_loss_W": 46.689971424185806,
+    "actual_best_half_loss_W": 46.689971424185806,
+    "absolute_difference_W": 0
+  },
+  "checks": {
+    "finite_budget_outputs": true,
+    "input_RLC_Routh_stable_count": 74,
+    "input_RLC_Routh_unstable_count": 7,
+    "accuracy_1pct_allocation": false,
+    "conditional_efficiency_all_targets": false,
+    "full_sink_stack_fits_density": false
+  },
+  "limitations": "No executed KiCad checks or usable vendor-controller simulation in this iteration; no SPICE waveform inferred from analytic calculations."
+}

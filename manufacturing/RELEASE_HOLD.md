@@ -20,3 +20,7 @@ Before release, complete all gates described in `docs/design_review.md`, then is
 - Revision manifest and SHA-256 checksums of released files.
 
 No ERC/DRC result on empty concept files is evidence of electrical design correctness. No measured thermal or efficiency results exist yet.
+
+## Iteration3 gate review
+
+See [the current pre-placement review](../docs/step3/design_iteration.md) and [conditional worst-case analysis](../docs/step3/worst_case_analysis.md). All-target conservative loss, static-error/settling compatibility, hot protection, actual controller response, source damping, natural-convection packaging and complete dual-manufacturer qualification remain open. The Mac execution environment disconnected; no KiCad/production export checks were performed in this iteration. Existing architecture drawings may retain older numerical proposals and are not authoritative over the reviewed requirements/calculations.
