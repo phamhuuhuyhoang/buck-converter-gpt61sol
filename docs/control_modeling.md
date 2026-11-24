@@ -17,7 +17,7 @@ The eight-phase, 300 kHz/phase, 1.3 µH study uses a **100 mF nominal effective 
 | Largest absolute voltage error, reserve included | 163.13 mV | 24.37 mV remaining inside ±187.5 mV |
 | Continuous one-second-spaced profile | Three ramps over 2.002 s, both load models | Nominal state recovers between ramps; no thermal or supply dynamics |
 | Conditional ±1.0% static allocation | 64/64 ideal-CPL corners pass; slow limited-CPL checks also pass | Requires a newly qualified accuracy budget; the original failures remain failures |
-| Independent SPICE result | **Unavailable** | Netlists prepared, execution not validated; no SPICE result is claimed |
+| Independent SPICE result | **Nominal averaged transients verified** | LTspice and Python extrema agree within 1 µV; device/controller verification remains open |
 
 Nominal ideal-CPL ramp results are 6.191434 V minimum on ramp-up and 6.307956 V maximum on ramp-down. The 15 mV reserve is additional to these averaged voltages. Both are already inside the reserved ±2% band after their ramps, so their reported post-ramp settling time is zero; this does not mean zero voltage deviation or instantaneous recovery to 6.25 V.
 
@@ -97,7 +97,7 @@ Hypothetical loop R = 0.2/1/5 mΩ, L = 0.25/1/2 µH, Cin = 2/10/20 mF and three 
 - Peak-error and worst-settling time-step refinements retain the same pass/fail conclusions. Settling timestamps have sampling resolution; sub-microsecond numerical precision is not hardware timing accuracy.
 - Continuous-state Radau simulations span three ramps starting one second apart. Comparing the initial ramp to independently integrated RK45 gives less than 6 µV maximum difference, including the rate-limited model. This cross-check is within the same mathematical model.
 - Twenty-four selected loss-accounting cases sum consistently with nonnegative terms. This verifies bookkeeping, not the validity of assumed losses.
-- LTspice connector validation rejected repository paths because its configured directory is `/Users/hoangpham/Documents/LTspice`. A local batch fallback exited 134 without a result log. Prepared `.cir` decks are marked unverified. **No SPICE comparison, vendor-controller verification or transistor switching result has passed.**
+- After correcting the connector allowed paths and restarting ChatGPT, the RC smoke test and both nominal averaged-model transient decks passed with no reported warnings or observations. The independent check exposed unintended loading between the testbench actuator RC stages; a unity buffer corrected it. LTspice voltage extrema agree with Python within 1 µV. Results and job identifiers are in `analysis/step2/results/spice_crosscheck.json`. The initial direct batch launch had failed during application startup; this does not recur through the restarted connector. **Vendor-controller, corner-SPICE and transistor switching verification remain open.**
 
 From the repository root, install `analysis/step2/requirements-model.txt` in a Python environment, then run:
 

@@ -6,7 +6,7 @@ Current requirements and unresolved interfaces are in [requirements.md](requirem
 
 ## Current first-pass optimization and control results
 
-The component-anchored sweep and aggregate CPL model are now documented in [power-stage optimization](power_stage_optimization.md) and [control modeling](control_modeling.md). These supersede the historical surrogate calculations below for current design decisions. No conservative loss case passes every efficiency target. With bounded compensator bandwidth, the 100 mF aggregate model passes all 128 transient-voltage cases but fails settling in 11 cases; the slowest is about 126 µs. A separate tighter-accuracy sensitivity is promising but unqualified. Actual controller and SPICE cross-checks remain incomplete. Placement stays HOLD.
+The component-anchored sweep and aggregate CPL model are now documented in [power-stage optimization](power_stage_optimization.md) and [control modeling](control_modeling.md). These supersede the historical surrogate calculations below for current design decisions. No conservative loss case passes every efficiency target. With bounded compensator bandwidth, the 100 mF aggregate model passes all 128 transient-voltage cases but fails settling in 11 cases; the slowest is about 126 µs. A separate tighter-accuracy sensitivity is promising but unqualified. Nominal averaged transient SPICE cross-checks now agree with Python within 1 µV; actual controller and device-level verification remain incomplete. Placement stays HOLD.
 
 ## 1. Engineering decision
 

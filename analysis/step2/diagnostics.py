@@ -35,6 +35,9 @@ result={'loss_accounting_cases':len(accounting),'loss_accounting_max_error_W':ma
  'combined_peak_scope':'Combines maximum aggregate current with worst ripple/sharing endpoints; not a simultaneous corner, hot OCP qualification or phase-current simulation.',
  'spice_crosscheck':{'status':'NOT_RUN','connector':'Repository paths rejected: server allows only /Users/hoangpham/Documents/LTspice','local_batch_fallback':'LTspice batch process exited 134 without a simulation log. No numerical SPICE result is claimed.','netlists':'spice/aggregate_up.cir and aggregate_down.cir; averaged surrogates, not device-level simulations'},
  'package_versions':{'numpy':np.__version__,'scipy':scipy.__version__,'matplotlib':matplotlib.__version__}}
+if (R/'results/spice_crosscheck.json').exists():
+    cross=json.loads((R/'results/spice_crosscheck.json').read_text())
+    result['spice_crosscheck']={'status':cross['status'],'details':'spice_crosscheck.json','scope':cross['scope']}
 (R/'results/verification.json').write_text(json.dumps(result,indent=2)+'\n')
 # Bode from the analytic Python model; not from SPICE data.
 f=np.logspace(1,6,1500);w=2*np.pi*f

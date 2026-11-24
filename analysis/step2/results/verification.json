@@ -55,10 +55,10 @@
   "combined_phase_peak_screen_A": 60.83574437851933,
   "combined_peak_scope": "Combines maximum aggregate current with worst ripple/sharing endpoints; not a simultaneous corner, hot OCP qualification or phase-current simulation.",
   "spice_crosscheck": {
-    "status": "NOT_RUN",
-    "connector": "Repository paths rejected: server allows only /Users/hoangpham/Documents/LTspice",
-    "local_batch_fallback": "LTspice batch process exited 134 without a simulation log. No numerical SPICE result is claimed.",
-    "netlists": "spice/aggregate_up.cir and aggregate_down.cir; averaged surrogates, not device-level simulations"
+    "status": "COMPLETED_NOMINAL_AVERAGED_TRANSIENTS",
+    "details": "spice_crosscheck.json",
+    "maximum_extremum_difference_V": 2.2122655440881545e-07,
+    "scope": "Nominal ideal-CPL averaged-model transient cross-check only; no vendor controller or switching-device verification."
   },
   "package_versions": {
     "numpy": "2.5.2",
