@@ -1,0 +1,350 @@
+{
+  "model_scope": "aggregate current-loop surrogate, PI plus feedback lead; ideal stiff input; operating band only",
+  "case": {
+    "phases": 8,
+    "fs": 300000.0,
+    "L": 1.3e-06,
+    "C": 0.1,
+    "esr": 0.00025,
+    "vin": 22.5,
+    "vref": 6.25,
+    "inner_Hz": 25000.0,
+    "lag_s": 2e-06,
+    "Kp": 2500.0,
+    "Ki": 30000000.0,
+    "feedback_lead_zero_Hz": 2000.0,
+    "compensator_pole_Hz": 2500.0,
+    "feedback_lead_pole_ratio": 10.416666666666668,
+    "current_limit": 420.0,
+    "phase_R": 0.004,
+    "load_mode": "ideal_cpl",
+    "load_tracking_tau_s": 2.5e-07,
+    "reserve_V": 0.015
+  },
+  "linear_corner_count": 729,
+  "linear_unstable_count": 0,
+  "maximum_crossover_corner": {
+    "C_F": 0.08,
+    "ESR_ohm": 0.0006,
+    "inner_Hz": 40000.0,
+    "lag_s": 5e-07,
+    "vref_V": 6.175,
+    "power_W": 2000,
+    "stable": true,
+    "max_pole_real_per_s": -9946.277961094052,
+    "PM_deg": 79.3351502807173,
+    "max_crossover_Hz": 26576.764359052995
+  },
+  "minimum_PM_corner": {
+    "C_F": 0.08,
+    "ESR_ohm": 0.0001,
+    "inner_Hz": 15000.0,
+    "lag_s": 4e-06,
+    "vref_V": 6.175,
+    "power_W": 2000,
+    "stable": true,
+    "max_pole_real_per_s": -13659.874597626214,
+    "PM_deg": 46.084285557242396,
+    "max_crossover_Hz": 5899.283522238251
+  },
+  "least_damped_corner": {
+    "C_F": 0.12,
+    "ESR_ohm": 0.0006,
+    "inner_Hz": 40000.0,
+    "lag_s": 5e-07,
+    "vref_V": 6.325,
+    "power_W": 200,
+    "stable": true,
+    "max_pole_real_per_s": -7800.7790051273105,
+    "PM_deg": 83.73810860077023,
+    "max_crossover_Hz": 25639.06152146206
+  },
+  "transient_corner_count": 128,
+  "transient_band_failures": 0,
+  "settling_failures": 11,
+  "maximum_settling_s": 0.00012596584440227712,
+  "worst_voltage_corner": {
+    "direction": "up",
+    "load_mode": "ideal_cpl",
+    "C_F": 0.08,
+    "ESR_ohm": 0.0001,
+    "Vin_V": 20.925,
+    "vref_V": 6.175,
+    "inner_Hz": 15000.0,
+    "lag_s": 4e-06,
+    "min_V": 6.101871616008101,
+    "max_V": 6.175033223911318,
+    "ripple_ESL_measurement_reserve_V": 0.015,
+    "total_peak_error_with_reserve_V": 0.16312838399189944,
+    "transient_band_model_pass": true,
+    "settling_after_model_ramp_s": 6.898129574410414e-05,
+    "settling_model_pass": true,
+    "command_ramp_end_s": 0.00027314285714285716,
+    "realized_99_9pct_ramp_end_s": 0.00027314285714285716,
+    "max_abs_actual_load_slew_A_per_us": 3.6228242264776527,
+    "current_command_saturated": false,
+    "duty_saturated": false,
+    "max_total_inductor_current_A": 355.1928420483487,
+    "min_duty": 0.29417576859068284,
+    "max_duty": 0.34056941404266977
+  },
+  "nominal_transients": [
+    {
+      "direction": "up",
+      "load_mode": "ideal_cpl",
+      "C_F": 0.1,
+      "ESR_ohm": 0.00025,
+      "Vin_V": 22.5,
+      "vref_V": 6.25,
+      "inner_Hz": 25000.0,
+      "lag_s": 2e-06,
+      "min_V": 6.191433831293801,
+      "max_V": 6.250693408096685,
+      "ripple_ESL_measurement_reserve_V": 0.015,
+      "total_peak_error_with_reserve_V": 0.07356616870619913,
+      "transient_band_model_pass": true,
+      "settling_after_model_ramp_s": 0.0,
+      "settling_model_pass": true,
+      "command_ramp_end_s": 0.00027314285714285716,
+      "realized_99_9pct_ramp_end_s": 0.00027314285714285716,
+      "max_abs_actual_load_slew_A_per_us": 3.5654233272483933,
+      "current_command_saturated": false,
+      "duty_saturated": false,
+      "max_total_inductor_current_A": 318.89630114833597,
+      "min_duty": 0.2784717175517821,
+      "max_duty": 0.30662455194121296
+    },
+    {
+      "direction": "down",
+      "load_mode": "ideal_cpl",
+      "C_F": 0.1,
+      "ESR_ohm": 0.00025,
+      "Vin_V": 22.5,
+      "vref_V": 6.25,
+      "inner_Hz": 25000.0,
+      "lag_s": 2e-06,
+      "min_V": 6.2493727035265545,
+      "max_V": 6.307956484001341,
+      "ripple_ESL_measurement_reserve_V": 0.015,
+      "total_peak_error_with_reserve_V": 0.07295648400134112,
+      "transient_band_model_pass": true,
+      "settling_after_model_ramp_s": 0.0,
+      "settling_model_pass": true,
+      "command_ramp_end_s": 0.00027314285714285716,
+      "realized_99_9pct_ramp_end_s": 0.00027314285714285716,
+      "max_abs_actual_load_slew_A_per_us": 3.5416463983021944,
+      "current_command_saturated": false,
+      "duty_saturated": false,
+      "max_total_inductor_current_A": 288.0,
+      "min_duty": 0.25650074608371165,
+      "max_duty": 0.2841951255521397
+    },
+    {
+      "direction": "up",
+      "load_mode": "slew_limited_cpl",
+      "C_F": 0.1,
+      "ESR_ohm": 0.00025,
+      "Vin_V": 22.5,
+      "vref_V": 6.25,
+      "inner_Hz": 25000.0,
+      "lag_s": 2e-06,
+      "min_V": 6.19163538985277,
+      "max_V": 6.250693042028752,
+      "ripple_ESL_measurement_reserve_V": 0.015,
+      "total_peak_error_with_reserve_V": 0.07336461014722971,
+      "transient_band_model_pass": true,
+      "settling_after_model_ramp_s": 0.0,
+      "settling_model_pass": true,
+      "command_ramp_end_s": 0.00027314285714285716,
+      "realized_99_9pct_ramp_end_s": 0.00027439261151503244,
+      "max_abs_actual_load_slew_A_per_us": 3.500000000000143,
+      "current_command_saturated": false,
+      "duty_saturated": false,
+      "max_total_inductor_current_A": 318.8694075924813,
+      "min_duty": 0.27847442598142513,
+      "max_duty": 0.3063370046036441
+    },
+    {
+      "direction": "down",
+      "load_mode": "slew_limited_cpl",
+      "C_F": 0.1,
+      "ESR_ohm": 0.00025,
+      "Vin_V": 22.5,
+      "vref_V": 6.25,
+      "inner_Hz": 25000.0,
+      "lag_s": 2e-06,
+      "min_V": 6.24937269771282,
+      "max_V": 6.30790260463787,
+      "ripple_ESL_measurement_reserve_V": 0.015,
+      "total_peak_error_with_reserve_V": 0.07290260463786989,
+      "transient_band_model_pass": true,
+      "settling_after_model_ramp_s": 0.0,
+      "settling_model_pass": true,
+      "command_ramp_end_s": 0.00027314285714285716,
+      "realized_99_9pct_ramp_end_s": 0.0002736427588917273,
+      "max_abs_actual_load_slew_A_per_us": 3.500000000000143,
+      "current_command_saturated": false,
+      "duty_saturated": false,
+      "max_total_inductor_current_A": 288.0,
+      "min_duty": 0.2564221481280192,
+      "max_duty": 0.28419237364995814
+    }
+  ],
+  "nominal_linear": {
+    "power_W": 1800,
+    "stable_linear_poles": true,
+    "max_closed_loop_pole_real_per_s": -11281.715380451045,
+    "closed_loop_poles": [
+      {
+        "real": -545876.9734763406,
+        "imag": 0.0
+      },
+      {
+        "real": -108366.01340948697,
+        "imag": 122217.66402762647
+      },
+      {
+        "real": -108366.01340948697,
+        "imag": -122217.66402762647
+      },
+      {
+        "real": -11281.715380451045,
+        "imag": 7692.599227400996
+      },
+      {
+        "real": -11281.715380451045,
+        "imag": -7692.599227400996
+      },
+      {
+        "real": -18048.688509152315,
+        "imag": 0.0
+      }
+    ],
+    "unity_crossings": [
+      {
+        "Hz": 6855.699065052717,
+        "phase_deg": -93.76937765584495,
+        "PM_deg": 86.23062234415505,
+        "direction": "descending"
+      }
+    ],
+    "minimum_descending_PM_deg": 86.23062234415505,
+    "open_loop_RHP_poles": 1,
+    "incremental_load_R_ohm": -0.021701388888888888,
+    "closed_loop_gain_stability_edges": [
+      {
+        "gain_multiplier": 0.01417009458205968,
+        "gain_change_dB": -36.97254501858006,
+        "stable_above": true
+      },
+      {
+        "gain_multiplier": 11.326939000228538,
+        "gain_change_dB": 21.082251233597475,
+        "stable_above": false
+      }
+    ]
+  },
+  "time_step_convergence": {
+    "coarse_step_s": 5e-07,
+    "fine_step_s": 1.25e-07,
+    "peak_error_difference_V": 3.4290348338572585e-10,
+    "fine_result": {
+      "direction": "up",
+      "load_mode": "ideal_cpl",
+      "C_F": 0.08,
+      "ESR_ohm": 0.0001,
+      "Vin_V": 20.925,
+      "vref_V": 6.175,
+      "inner_Hz": 15000.0,
+      "lag_s": 4e-06,
+      "min_V": 6.101871616351004,
+      "max_V": 6.175033223970165,
+      "ripple_ESL_measurement_reserve_V": 0.015,
+      "total_peak_error_with_reserve_V": 0.16312838364899596,
+      "transient_band_model_pass": true,
+      "settling_after_model_ramp_s": 6.862267412302998e-05,
+      "settling_model_pass": true,
+      "command_ramp_end_s": 0.00027314285714285716,
+      "realized_99_9pct_ramp_end_s": 0.00027314285714285716,
+      "max_abs_actual_load_slew_A_per_us": 3.6228832043963286,
+      "current_command_saturated": false,
+      "duty_saturated": false,
+      "max_total_inductor_current_A": 355.19283027275867,
+      "min_duty": 0.29417577218085855,
+      "max_duty": 0.3405697988029549
+    }
+  },
+  "jacobian_max_scaled_error": 1.4612106621649187e-07,
+  "PI_iteration": {
+    "PI_only_nominal": {
+      "power_W": 1800,
+      "stable_linear_poles": true,
+      "max_closed_loop_pole_real_per_s": -26359.374286662867,
+      "closed_loop_poles": [
+        {
+          "real": -352938.7010131001,
+          "imag": 0.0
+        },
+        {
+          "real": -250256.75738895254,
+          "imag": 0.0
+        },
+        {
+          "real": -26359.374286662867,
+          "imag": 25584.065348220545
+        },
+        {
+          "real": -26359.374286662867,
+          "imag": -25584.065348220545
+        }
+      ],
+      "unity_crossings": [
+        {
+          "Hz": 10491.743229885575,
+          "phase_deg": -110.37211080503556,
+          "PM_deg": 69.62788919496444,
+          "direction": "descending"
+        }
+      ],
+      "minimum_descending_PM_deg": 69.62788919496444,
+      "open_loop_RHP_poles": 1,
+      "incremental_load_R_ohm": -0.021701388888888888
+    },
+    "PI_only_low_ESR_slow_actuator": {
+      "power_W": 2000,
+      "stable_linear_poles": true,
+      "max_closed_loop_pole_real_per_s": -22673.529714799573,
+      "closed_loop_poles": [
+        {
+          "real": -22673.529714799573,
+          "imag": 60906.32067212471
+        },
+        {
+          "real": -22673.529714799573,
+          "imag": -60906.32067212471
+        },
+        {
+          "real": -41026.09648445814,
+          "imag": 0.0
+        },
+        {
+          "real": -256266.3895347429,
+          "imag": 0.0
+        }
+      ],
+      "unity_crossings": [
+        {
+          "Hz": 9909.211250433398,
+          "phase_deg": -151.30106031747306,
+          "PM_deg": 28.69893968252694,
+          "direction": "descending"
+        }
+      ],
+      "minimum_descending_PM_deg": 28.69893968252694,
+      "open_loop_RHP_poles": 1,
+      "incremental_load_R_ohm": -0.01953125
+    }
+  },
+  "current_command_saturated_corner_count": 32,
+  "duty_saturated_corner_count": 0
+}
