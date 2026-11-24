@@ -1,0 +1,95 @@
+{
+  "scope": "Gain anchored to TI; first-order inner12.5/25kHz,2/6us delay,gm upper bound are assumptions. No vendor switching-model or sampled-data stability proof. No actual R/C tolerances or reference/static uncertainty incorporated here.",
+  "corner_count": 256,
+  "pass_count": 0,
+  "top": [
+    {
+      "Rcomp_ohm": 2200,
+      "Ccomp_F": 1e-08,
+      "Chf_F": 2.2e-09,
+      "Cfeedforward_F": 2.2e-08,
+      "minimum_PM_deg": 56.79179199220255,
+      "fc_min_Hz": 1852.5977697089036,
+      "fc_max_Hz": 16935.16159031685,
+      "conditional_screen_pass": false,
+      "rank": 1321.0956168149414
+    },
+    {
+      "Rcomp_ohm": 2200,
+      "Ccomp_F": 1e-08,
+      "Chf_F": 4.7e-09,
+      "Cfeedforward_F": 2.2e-08,
+      "minimum_PM_deg": 53.99361359684996,
+      "fc_min_Hz": 1577.4531888317454,
+      "fc_max_Hz": 8960.29190751597,
+      "conditional_screen_pass": false,
+      "rank": 1237.6175908201737
+    },
+    {
+      "Rcomp_ohm": 4700,
+      "Ccomp_F": 1e-08,
+      "Chf_F": 4.7e-09,
+      "Cfeedforward_F": 2.2e-08,
+      "minimum_PM_deg": 53.0034008067376,
+      "fc_min_Hz": 1678.9812551704367,
+      "fc_max_Hz": 16157.711616576467,
+      "conditional_screen_pass": false,
+      "rank": 1227.9661416517956
+    },
+    {
+      "Rcomp_ohm": 10000,
+      "Ccomp_F": 1e-08,
+      "Chf_F": 1e-08,
+      "Cfeedforward_F": 2.2e-08,
+      "minimum_PM_deg": 52.996488269569525,
+      "fc_min_Hz": 1426.67840882789,
+      "fc_max_Hz": 8372.374108841945,
+      "conditional_screen_pass": false,
+      "rank": 1202.5976062741795
+    },
+    {
+      "Rcomp_ohm": 4700,
+      "Ccomp_F": 1e-08,
+      "Chf_F": 1e-08,
+      "Cfeedforward_F": 2.2e-08,
+      "minimum_PM_deg": 52.826792907882464,
+      "fc_min_Hz": 1263.4253500763125,
+      "fc_max_Hz": 6464.571382313932,
+      "conditional_screen_pass": false,
+      "rank": 1182.8783931652806
+    },
+    {
+      "Rcomp_ohm": 10000,
+      "Ccomp_F": 1e-08,
+      "Chf_F": 4.7e-09,
+      "Cfeedforward_F": 1e-08,
+      "minimum_PM_deg": 52.031062739296424,
+      "fc_min_Hz": 1311.0040464041135,
+      "fc_max_Hz": 13483.031735700786,
+      "conditional_screen_pass": false,
+      "rank": 1171.7216594263398
+    },
+    {
+      "Rcomp_ohm": 1000,
+      "Ccomp_F": 1e-08,
+      "Chf_F": 2.2e-09,
+      "Cfeedforward_F": 2.2e-08,
+      "minimum_PM_deg": 46.12072850256982,
+      "fc_min_Hz": 1815.5443513696764,
+      "fc_max_Hz": 7951.087630934768,
+      "conditional_screen_pass": false,
+      "rank": 1103.969005188364
+    },
+    {
+      "Rcomp_ohm": 10000,
+      "Ccomp_F": 4.7e-09,
+      "Chf_F": 1e-08,
+      "Cfeedforward_F": 2.2e-08,
+      "minimum_PM_deg": 46.924061285002345,
+      "fc_min_Hz": 1618.7088546307439,
+      "fc_max_Hz": 8063.729487655298,
+      "conditional_screen_pass": false,
+      "rank": 1100.3521111631212
+    }
+  ]
+}

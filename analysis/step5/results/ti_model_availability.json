@@ -1,0 +1,10 @@
+{
+  "source": "https://www.ti.com/lit/zip/snvmbn0",
+  "retrieved_UTC": "2026-11-24",
+  "archive_sha256": "d4f7e13e124602abc154e84c2890d1bb6d03601f7a18166fe4811e471557a860",
+  "model_file": "LM5143-Q1_PSPICE_TRANS/LM5143-Q1_TRANS.LIB",
+  "model_bytes": 211399,
+  "model_sha256": "20321fcd93fe406da70a896416f825950b3bedb2de8e965a1fb3800dc02cc989",
+  "encrypted_marker_present": true,
+  "status": "Older LM5143-Q1 encrypted PSpice model, not a validated LM5143A-Q1 LTspice model. No decryption attempted; model not redistributed."
+}

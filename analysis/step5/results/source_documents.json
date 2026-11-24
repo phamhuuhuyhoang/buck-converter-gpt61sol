@@ -1,0 +1,44 @@
+[
+  {
+    "local_review_name": "lm5143a",
+    "sha256": "ddd5b95d44d15352fe4f8c7edaed54a491052e13c0e4bcec7490e41e10b321ea",
+    "bytes": 4154928,
+    "source": "https://www.ti.com/lit/ds/symlink/lm5143a-q1.pdf",
+    "review_date_UTC": "2026-11-24"
+  },
+  {
+    "local_review_name": "lmr36506",
+    "sha256": "661995ffe62892b60b4295c9a05819b50fcaaea52dfb11e6e2a1402af31ec150",
+    "bytes": 1872652,
+    "source": "https://www.ti.com/lit/ds/symlink/lmr36506.pdf",
+    "review_date_UTC": "2026-11-24"
+  },
+  {
+    "local_review_name": "tps7a20",
+    "sha256": "3b7c1495906b88f48223f21a9bba1aad2f1d90a673fc3394aa6b5b5ece52ff53",
+    "bytes": 8987703,
+    "source": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "review_date_UTC": "2026-11-24"
+  },
+  {
+    "local_review_name": "tps3808",
+    "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83",
+    "bytes": 2044617,
+    "source": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "review_date_UTC": "2026-11-24"
+  },
+  {
+    "local_review_name": "sn74lvc74a",
+    "sha256": "5ebad76badd3a17be3544fac926cdf3d78082a6b8b33aa9b824266fabe6d8eb3",
+    "bytes": 3491958,
+    "source": "https://www.ti.com/lit/ds/symlink/sn74lvc74a.pdf",
+    "review_date_UTC": "2026-11-24"
+  },
+  {
+    "local_review_name": "sn74hc393",
+    "sha256": "8013ba3aa27658b8aae87fa2d0a584fc8fc8b1ba4dd27b51871cdab3846f2c14",
+    "bytes": 2550118,
+    "source": "https://www.ti.com/lit/ds/symlink/sn74hc393.pdf",
+    "review_date_UTC": "2026-11-24"
+  }
+]

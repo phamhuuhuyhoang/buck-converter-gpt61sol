@@ -2,7 +2,9 @@
 
 **Status: selected six-phase electrical draft under development. Not for fabrication or assembly.**
 
-The user reviewed the conditional reports and authorized proceeding with the best-ranked six-phase125kHz stage. The first [populated electrical power-stage draft](kicad/selected_six_phase/README.md) now contains90symbols and verified exported connectivity. Controller/bias/clock/bulk/fault circuits and footprint selection remain incomplete; there is no routed PCB or manufacturing release. See [the selected-design review](docs/step4/selected_design.md).
+The user authorized development of the best-ranked six-phase 125 kHz stage. The latest [four-sheet electrical draft](kicad/integrated_six_phase/README.md) contains 196 components: power stage, three TI controllers, clock/reset logic and auxiliary supplies. KiCad ERC has zero errors/warnings and 357 exported pin/net checks pass. All footprints are unassigned; bulk banks, input/fault isolation, qualified manufacturer alternates, thermal design and routed PCB remain incomplete. See [controller integration and conditional worst-case analysis](docs/step5/controller_integration.md).
+
+**The new TI-gain transient proxy fails:** all 64 cases miss the 100 us settling requirement with the reserved static-error budget (approximately 483–664 us after the sampled actual-power endpoint). The current compensation is provisional. Bootstrap bias also lacks guaranteed diode/driver margin. ERC cleanliness does not resolve these electrical failures.
 
 The revised0.6mohm sense network gives a conditional half-load estimate of47.261W loss,95.487% efficiency. The96% target remains open. TI LM5143A-Q1 is the preferred controller path after the LTC3890 internal-bias screen failed with the conservative paired-MOSFET gate load; the successful six-phase ADI functional simulation is not a qualification of either implementation.
 
@@ -20,7 +22,7 @@ See [docs/requirements.md](docs/requirements.md) for confirmed requirements, pro
 - Every component must have two independent manufacturers (user selected). Distributor aliases do not qualify.
 - Git tracks requirements, calculation iterations, and results.
 
-## Current iteration3: restored execution and controller diagnostics
+## Historical iteration 3: restored execution and controller diagnostics
 
 See [reconnected validation](docs/step3/reconnected_validation.md), [design review](docs/step3/design_iteration.md) and [worst-case analysis](docs/step3/worst_case_analysis.md).
 
@@ -40,7 +42,7 @@ See [power-stage optimization](docs/power_stage_optimization.md) and [control mo
 2. `analysis/results.json`, `analysis/corners.csv`: executable analysis outputs.
 3. `sourcing/candidates.csv`: manufacturer-level candidate register, NOT a purchasable BOM.
 4. `manufacturing/RELEASE_HOLD.md`: required production handoff and missing work.
-5. `kicad/`: readable architecture notes and 200 x 140 mm mechanical study only.
+5. `kicad/integrated_six_phase/`: latest electrical draft; older folders preserve the historical studies.
 
 Run `python3 analysis/calculate.py` from this directory. Standard-library Python only. The numerical sweep uses explicit engineering assumptions; it is not transistor-level SPICE, controller simulation, extracted-parasitic simulation, thermal FEA, or hardware validation.
 

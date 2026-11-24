@@ -1,0 +1,22 @@
+{
+  "component_count": 196,
+  "sheet_count": 4,
+  "functional_pin_net_checks": 357,
+  "six_shunt_series_checks": 6,
+  "logic_source": "Actual exported U11/U12/U13 and U16 pin nets",
+  "Johnson_period_steps": 6,
+  "phase_offsets_steps": [
+    0,
+    1,
+    2
+  ],
+  "duty_fraction": 0.5,
+  "assert_reset_clears_started": true,
+  "enable_truth_table_checked": true,
+  "default_external_permits_disable_converter": true,
+  "clock_loss_watchdog_present": false,
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "power_flags": "5intent declarations:2external/source boundaries,VIN_RAW/VIN_PROTECTED;post-inductorAUX5;PGND andAGNDreturns. Not proof of supply or isolator qualification.",
+  "hardware_timing_or_load_qualified": false
+}

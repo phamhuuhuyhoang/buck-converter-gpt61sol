@@ -1,0 +1,52 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-23T19:24:08",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8b6e1e11-048d-4f31-91d5-94f9e1b3487a",
+            "violations": []
+        },
+        {
+            "path": "/TI primary and two secondary controllers/",
+            "uuid_path": "/8b6e1e11-048d-4f31-91d5-94f9e1b3487a/80f0851f-c0ff-4d57-b6d2-c8db34542461",
+            "violations": []
+        },
+        {
+            "path": "/Clock generation and enable interlock/",
+            "uuid_path": "/8b6e1e11-048d-4f31-91d5-94f9e1b3487a/471a6b5e-5453-487b-bae9-63860841211f",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary bias and logic supply/",
+            "uuid_path": "/8b6e1e11-048d-4f31-91d5-94f9e1b3487a/b5df12af-072e-4794-97b5-2d50fe2f03f0",
+            "violations": []
+        }
+    ],
+    "source": "buck_integrated.kicad_sch"
+}

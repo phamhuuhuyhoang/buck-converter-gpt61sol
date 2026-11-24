@@ -18,3 +18,7 @@ Open [iteration3_review/README.md](iteration3_review/README.md) for the latest a
 ## Selected six-phase electrical draft
 
 The user reviewed the reports and authorized schematic development. [selected_six_phase/README.md](selected_six_phase/README.md) now links the populated90-symbol power-stage sheet and inspected PDF. This supersedes the earlier statement that all KiCad files are annotation-only. Controller/bias/bulk/fault circuits and footprints remain incomplete; no PCB or manufacturing release is represented.
+
+## Latest integrated electrical draft
+
+[Four-sheet integrated_six_phase project](integrated_six_phase/README.md) supersedes the power-stage-only draft for current development. It contains 196 components, three TI controllers, clock/reset and auxiliary supplies. Exported connectivity checks pass and ERC has no errors/warnings. Compensation/transient and bootstrap-bias qualification fail or remain open; all footprints are blank. No routed PCB or manufacturing release exists. Earlier files and the user's open history/lock files are preserved.

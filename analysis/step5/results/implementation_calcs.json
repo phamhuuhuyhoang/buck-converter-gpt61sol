@@ -1,0 +1,121 @@
+{
+  "status": "Before-placement calculation screen; assumptions and unqualified components remain explicit",
+  "controller": {
+    "primary": "LM5143QRHARQ1",
+    "pins": 40,
+    "EP_pin": 41,
+    "configuration": "U1 MODE=VDDA1,FB2=AGND,FB1=divider;U2/U3 MODE/FB1/FB2=ownVDDA;allCOMP andSS shared;three externalSYNC clocks",
+    "RRT_ohm": 178000,
+    "approx_free_frequency_Hz": 123595.50561797753,
+    "external_clock_Hz": 125000,
+    "pullup_gate_R_ohm": 1,
+    "pulldown_gate_R_ohm": 0.47
+  },
+  "compensation": {
+    "Rcomp_ohm": 15000,
+    "Ccomp_F": 2.2e-08,
+    "Chf_F": 4.7e-10,
+    "Cff_F": 0,
+    "conditional_corners": 256,
+    "minimum_PM_deg": 58.692109580172534,
+    "fc_min_Hz": 1536.4372967338354,
+    "fc_max_Hz": 9786.977456739949,
+    "max_real_pole_pade_per_s": -3456.5808564449403,
+    "all_pade_stable": true,
+    "meets_original_2p5kHz_minimum_goal": false,
+    "qualified": false,
+    "limits": "gm upper bound,first-order inner12.5/25kHz and2/6us delay are assumptions; no R/C tolerance, actual sampled-data or transient proof. Values are provisional."
+  },
+  "auxiliary": {
+    "primary": "LMR36506RFRPER,adjustable FPWM",
+    "Vnom_V": 5.15,
+    "Rtop_ohm": 41500,
+    "Rbottom_ohm": 10000,
+    "conditional_Vmin_V": 5.062462957692764,
+    "conditional_Vmax_V": 5.2119404060473835,
+    "including20mV_positive_transient_V": 5.231940406047383,
+    "max_recommended_controller_bias_V": 5.25,
+    "reference_bounds_V": [
+      0.985,
+      1.01
+    ],
+    "assumed_divider_fraction_each": 0.0007000000000000001,
+    "divider_life_drift_not_guaranteed": true,
+    "design_load_A": 0.25,
+    "calculated_gate_logic_allowance_A": 0.21323999999999999,
+    "Lnom_H": 4.7e-05,
+    "Lmin_H": 3.76e-05,
+    "fmin_Hz": 340000,
+    "worst_ripple_A": 0.3166722876596784,
+    "inductor_peak_A": 0.4083361438298392,
+    "inductor_required_Isat_A": 1.0,
+    "Cin_F": 4.7e-06,
+    "Cout_nominal_F": 4.4e-05,
+    "Cout_effective_minimum_target_F": 2e-05,
+    "Cauxboot_F": 1e-07,
+    "Cr_VCC_F": 1e-06,
+    "RRT_ohm": 39200,
+    "implementation_not_transient_or_thermal_qualified": true
+  },
+  "bootstrap": {
+    "Cnom_F": 4.7e-06,
+    "Ceff_minimum_target_F": 2e-06,
+    "Q_assumed_max_C": 5e-08,
+    "Vcc_switch_drop_assumed_max_V": 0.12,
+    "Vcc_ripple_assumed_max_V": 0.02,
+    "driver_drop_assumed_max_V": 0.05,
+    "bias_dynamic_assumed_V": 0.02,
+    "diode_drop_cases": {
+      "0.3": {
+        "HS_on_gate_lower_bound_V": 4.527462957692765,
+        "margin_over4v5_V": 0.027462957692764967,
+        "passes_assumed_4v5": true
+      },
+      "0.45": {
+        "HS_on_gate_lower_bound_V": 4.377462957692765,
+        "margin_over4v5_V": -0.12253704230723539,
+        "passes_assumed_4v5": false
+      }
+    },
+    "cold_pulse_Vf_maximum_qualification_target_V": 0.3,
+    "all_parameters_guaranteed": false
+  },
+  "softstart": {
+    "CSS_F": 2.2e-06,
+    "all6_SS_typical_current_A": 0.00012,
+    "nominal_time_s": 0.011000000000000001,
+    "assumed_cap_and_current_corner_time_s": [
+      0.0076521739130434785,
+      0.015529411764705882
+    ],
+    "startup_CPL_behavior_requires_separate_verification": true
+  },
+  "enable": {
+    "common_pulldown_ohm": 4700,
+    "assumed_six_pin_source_leakage_A": 8.4e-05,
+    "undriven_node_upper_V": 0.3948,
+    "logic_condition": "CLOCK_STARTED and RUN_ENABLE and FAULT_OK; external permits defaultlow",
+    "clock_loss_after_start_not_detected": true
+  },
+  "reset": {
+    "supervisor": "TPS3808G33DBVR",
+    "threshold_nominal_V": 3.07,
+    "CT_F": 1e-08,
+    "typ_delay_s": 0.05764285714285714,
+    "release": "Two750kHz flip-flops before Johnson counter release",
+    "logic_LDO": "TPS7A2033PDBVR,3.3V;exact ordering code audit remains"
+  },
+  "clock": {
+    "oscillator_Hz": 6000000,
+    "binary_divide": 8,
+    "Johnson_divide": 6,
+    "result_Hz": 125000,
+    "output_phases_deg": [
+      0,
+      60,
+      120
+    ],
+    "after_reset_ILLEGAL_states_excluded_by_logic_plan": true,
+    "clock_started_flag_not_a_clock_watchdog": true
+  }
+}

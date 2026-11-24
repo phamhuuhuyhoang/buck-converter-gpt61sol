@@ -28,3 +28,9 @@ See [the current pre-placement review](../docs/step3/design_iteration.md) and [c
 ## Selected-design development
 
 The user authorized proceeding after reviewing the conditional studies. A populated six-phase power-stage schematic now exists in kicad/selected_six_phase, but its controller, bias, clock, bulk-capacitor and fault-isolation circuits are unfinished and footprints are unassigned. The working-parts CSV is not a qualified purchasable BOM. Selection does not establish96% half-load efficiency or a manufacturing release. See docs/step4/selected_design.md.
+
+## Integrated controller draft, 2026-11-24
+
+The latest `kicad/integrated_six_phase` project has 196 electrical components on four sheets, including TI controllers, clock/reset and auxiliary bias. This supersedes the historical power-stage-only status above. Zero ERC violations and passing connection/logic checks do not release the design. All 64 conditional TI-gain proxy transients fail the reserved settling/voltage budgets; bootstrap gate-bias margin is unqualified. No usable LM5143A-Q1 LTspice vendor model has been established.
+
+Main bulk/input isolation/clamps, autonomous fault shutdown/watchdog, terminals, actual manufacturer alternates, footprints, hot thermal/loss/density proof and PCB routing remain outstanding. `working_parts.csv` is not a procurement BOM. See `docs/step5/controller_integration.md` for calculations and next gates.

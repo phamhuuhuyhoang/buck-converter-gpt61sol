@@ -59,3 +59,7 @@ The model stays inside31.25mV dynamic headroom after the ramp with an assumed ad
 Primary sources: [TI CSD18540Q5B](https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf),[TI CSD18510Q5B](https://www.ti.com/lit/ds/symlink/csd18510q5b.pdf),[ADI LTC3890](https://www.analog.com/media/en/technical-documentation/data-sheets/LTC3890.pdf),[TI LM5143A-Q1](https://www.ti.com/lit/ds/symlink/lm5143a-q1.pdf),and the prior Würth/Bourns source register. Reviewed2026-11-23.
 
 KiCad ERC currently reports zero errors and six isolated-label warnings at the unfinished TG driver interfaces. Project-local symbols and50mil connection-grid endpoints were corrected; the warnings are preserved, not suppressed. BG and other unfinished interfaces still need the controller circuit even where ERC does not warn. This is not full-circuit acceptance.
+
+## Subsequent controller integration
+
+This report preserves the step-4 selection. The current four-sheet, 196-component controller/bias/clock draft and its failed transient/conditional bias screens are documented in [step 5](../step5/controller_integration.md). Step-4 ADI model results do not qualify the TI implementation.
