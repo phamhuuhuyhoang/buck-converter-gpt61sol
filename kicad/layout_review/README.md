@@ -1,18 +1,20 @@
 # Six-phase PCB review project
 
-**Routing/checks in progress. Not for fabrication, assembly or energizing.**
+**Partially routed review draft. Not for fabrication, assembly or energizing.**
 
-Open `buck_integrated.kicad_pro` in KiCad10. The project contains a five-sheet,283-item schematic and a200×140mm eight-layer physical board. Four mounting holes are additional non-BOM features. Custom footprints and maximum-envelope body models are local to this directory. Standard footprints need the installed KiCad10 libraries.
+Open `buck_integrated.kicad_pro` in KiCad 10. The five-sheet schematic has 283 electrical items, all represented on the 200 × 140 mm eight-layer board. Four mounting holes are additional non-BOM features. Custom footprints and simplified maximum-envelope models are local; standard footprints/models use installed KiCad 10 libraries.
 
-Read [the layout review and conditional WCA](../../docs/step6/layout_review.md). The first placed-board geometry check was free of shorts, clearance and courtyard overlaps. This is not the routed DRC result; final review evidence will be saved separately.
+Current checks: zero ERC findings, 892 physical pad/net checks pass, zero native schematic/PCB parity issues. Routing remains incomplete: **4 unconnected items** and **7 other DRC findings**. See `drc.json`, `review_checks.json` and `open_routes.csv`. There are no DRC exclusions intended to hide these findings.
 
-- `buck_integrated.pdf`: readable schematic.
-- `review_bom.csv`: per-reference footprint and sourcing gaps; not a procurement BOM.
-- `package_audit.csv`: source drawings and explicit custom-pattern changes/holds.
-- `placement_manifest.json`: footprint positions and schematic associations.
-- `review_body_envelopes.json`: simplified mechanical bodies; not detailed manufacturer3D models.
-- `create_schematic.py`, `create_footprints.py`, `create_layout.py`: reproducible schematic, custom libraries and initial placement/power copper.
-- `prepare_router.py`: route rules and reproducible DSN proposals.
-- `add_review_models.py`, `build_review_registers.py`: review models and registers.
+- [Layout review and conditional worst-case analysis](../../docs/step6/layout_review.md).
+- [Five-sheet schematic PDF](buck_integrated.pdf).
+- [Top copper/placement](layout_top.pdf), [mirrored bottom copper/placement](layout_bottom.pdf), [eight copper layers](layout_copper_layers.pdf).
+- [3D maximum-envelope illustration](placement_3d.png), excluding heatsink, busbars and terminal hardware.
+- [Review BOM](review_bom.csv): per-reference footprint and sourcing gaps; zero qualified independent-manufacturer pairs. Not a procurement BOM.
+- [Package audit](package_audit.csv): source drawings, custom-pattern deviations and open checks.
 
-Use the KiCad-bundled Python for scripts importing `pcbnew`; use ordinary Python3 for the others. Regeneration changes schematic UUIDs, so regenerate the board/netlist and all checks together. Never regenerate the initial placement on top of a reviewed routed board without retaining its checkpoint. External source isolation/clamping is an explicit prototype boundary. Control, bias, source/fault, hot-current, thermal/density, manufacturer-alternate and manufacturing gates remain open.
+`create_schematic.py`, `create_footprints.py` and `create_layout.py` generate the initial design; **they do not recreate the final routed checkpoint**. The versioned native board is authoritative for subsequent routing edits. `repair_routes.py` proposes local geometry from the current native DRC; every run requires fresh KiCad DRC. Do not regenerate initial placement over the routed board. Use KiCad's bundled Python for `pcbnew` scripts. `export_review.mjs` records the native review-export CLI commands for a Node environment.
+
+The proposed filled/capped laser microvias on B.Cu/In6.Cu and F.Cu/In1.Cu require an approved sequential-build HDI stackup. The 6 mm round inductor holes are an unapproved deviation. Gate paths include narrow connectivity traces; geometric clearance is not gate-drive qualification.
+
+Compensation/CPL response, gate bias, VIN/VCCX sequencing, source isolation/clamps and autonomous faults, hot-current capability, thermal/density, current collectors, terminal hardware and manufacturer alternates remain open. See the review report before energizing; this draft must not be energized.

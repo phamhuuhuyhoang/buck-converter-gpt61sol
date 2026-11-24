@@ -50,6 +50,7 @@
     "density_compliance": false
   },
   "hold": [
+    "VIN_PROTECTED/VCCX power-down sequencing can violate TI VIN>VCCX requirement; isolation/interlock unresolved",
     "Transient model still fails; no validated TI switching model",
     "Bootstrap rail margin unqualified",
     "External input fault isolation and clamp required for prototype boundary",

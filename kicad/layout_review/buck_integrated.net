@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/kicad/layout_review/buck_integrated.kicad_sch</source>
-    <date>2026-11-23T20:53:03</date>
+    <date>2026-11-23T21:21:05</date>
     <tool>Eeschema 10.0.3</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -9634,36 +9634,36 @@
       <node ref="RVS4" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="RVS5" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="RVS6" pin="1" pinfunction="1_1" pintype="passive"/>
-      <node ref="U1" pin="26" pinfunction="VOUT1_26" pintype="input"/>
-      <node ref="U1" pin="5" pinfunction="VOUT2_5" pintype="input"/>
-      <node ref="U2" pin="26" pinfunction="VOUT1_26" pintype="input"/>
-      <node ref="U2" pin="5" pinfunction="VOUT2_5" pintype="input"/>
-      <node ref="U3" pin="26" pinfunction="VOUT1_26" pintype="input"/>
-      <node ref="U3" pin="5" pinfunction="VOUT2_5" pintype="input"/>
     </net>
     <net code="124" name="VOUTSNS1" class="Default">
       <node ref="CCS1" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RVS1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="VOUT1_26" pintype="input"/>
     </net>
     <net code="125" name="VOUTSNS2" class="Default">
       <node ref="CCS2" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RVS2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VOUT2_5" pintype="input"/>
     </net>
     <net code="126" name="VOUTSNS3" class="Default">
       <node ref="CCS3" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RVS3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="26" pinfunction="VOUT1_26" pintype="input"/>
     </net>
     <net code="127" name="VOUTSNS4" class="Default">
       <node ref="CCS4" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RVS4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="VOUT2_5" pintype="input"/>
     </net>
     <net code="128" name="VOUTSNS5" class="Default">
       <node ref="CCS5" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RVS5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="26" pinfunction="VOUT1_26" pintype="input"/>
     </net>
     <net code="129" name="VOUTSNS6" class="Default">
       <node ref="CCS6" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="RVS6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="VOUT2_5" pintype="input"/>
     </net>
     <net code="130" name="VOUT_FB" class="Default">
       <node ref="RFBT1" pin="1" pinfunction="1_1" pintype="passive"/>

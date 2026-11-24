@@ -30,6 +30,8 @@ The positive-current-sense 10-ohm filters are next to the shunt inputs. New RVS1
 | JAUX1 / JAUX2 | VIN_RAW auxiliary input / return | Low-current auxiliary only; no on-board connection shorts VIN_RAW to VIN_PROTECTED |
 | JCTRL1 | RUN/FAULT permits and PG monitoring, 3.3 V logic | Prototype header; not a power connector or autonomous protection system |
 
+**Additional bias-sequencing hold:** TI requires controller VIN to remain above an externally driven VCCX during all conditions. Here VIN is on VIN_PROTECTED while the auxiliary supply is on VIN_RAW. An external main-rail interruption could therefore leave VCCX powered with controller VIN low. The supply-sequencing/isolation/discharge circuit must be revised and verified before energizing; do not assume that disabling EN resolves this pin-level condition.
+
 Default RUN/FAULT permits remain low. The clock-started flag does not detect later clock loss. No autonomous fault latch/watchdog or high-side-short isolation has been completed. The bench supply's 150 A / 10 us / three 60 s retries / power-cycle reset behavior remains an external assumption; it does not bound discharge of the bench output capacitors or the converter capacitor bank.
 
 ## Package audit and manufacturing questions
@@ -43,6 +45,8 @@ Eight custom footprint types are supplied with documented logical pin numbers. O
 - **Würth's 85.7 A / 40 K rating uses a 40 mm wide, 1,000 µm copper test fixture.** This board's tentative copper construction does not reproduce that test condition. The part's typical 156.9 A saturation point is not a guaranteed hot-current bound.
 - The two-terminal Bourns shunt pattern and Kelvin take-off location need confirmation against the manufacturer's sense-point geometry; whole-terminal TCR and copper/contact errors remain in the accuracy budget.
 - The 47 µH auxiliary inductor's 6 × 6 mm footprint is an explicit provisional envelope with no approved exact part. M5 collectors are custom PCB landing-pad features, not qualified connectors.
+
+**HDI review proposal:** controller escapes now include 0.30 mm copper / 0.10 mm drill laser microvias between B.Cu and adjacent In6.Cu, plus a F.Cu-to-In1.Cu HOL4 land escape. This requires a sequential-build stackup, filled/capped via-in-pad processing and explicit fabricator/assembler approval. It is not a standard through-hole eight-layer fabrication specification. Routing these escapes does not qualify gate-loop inductance or manufacturability.
 
 Tentative stackup for discussion: 70 µm outer copper, 35 µm inner copper, total 2.0 mm board thickness. A symmetric dielectric proposal is 0.10/0.20/0.20/0.65/0.20/0.20/0.10 mm between the eight copper layers. These dimensions sum to 2.0 mm before mask/finish allowances. No fabricator-approved stackup, finished plating, material system or impedance construction has been established.
 
@@ -66,6 +70,25 @@ Tentative stackup for discussion: 70 µm outer copper, 35 µm inner copper, tota
 **Soft-start correction:** the previous step-5 calculation incorrectly summed six soft-start charging sources. In this primary/secondary configuration only primary SS1 provides the specified 16/21/28 µA charging current; the other SS pins present leakage. The 2.2 µF shared capacitor therefore gives about **62.9 ms nominal**, with a conditional approximately 37.3–101.1 ms range using capacitor/current/reference/leakage bounds. The old 11 ms nominal figure is superseded. Startup with a physical CPL/UVLO contract remains unverified.
 
 The previous 95.487% conditional half-load efficiency estimate excludes the complete updated bulk/leakage/collector/layout loss model and must not be carried forward as a qualified result. Even adding only the conservative 2.592 W leakage allowance lowers that illustrative estimate to about 95.25%. The 96% target remains unmet. Natural-convection operation at 2 kW/40°C and complete-assembly density have not passed.
+
+<!-- ACTUAL_REVIEW_STATUS_START -->
+## Saved verification checkpoint
+
+KiCad 10.0.3 native results for this saved board:
+
+| Check | Result |
+|---|---|
+| Schematic | 283 electrical components, 5 sheets; zero ERC findings |
+| Physical parity | 892 pad/net checks pass; zero native schematic/PCB parity issues |
+| Functional connectivity | 357 controller/logic pin checks and six series-shunt checks pass |
+| PCB | 287 footprints; 3743 segments/vias; 13 zones; 36 microvias |
+| Unconnected native DRC items | **4 open**; see `open_routes.csv` |
+| Other native DRC findings | **7**: 6 via_dangling, 1 track_dangling |
+| Shorts and copper-clearance findings | 0 shorts; 0 clearance errors |
+| Narrowest routed gate-family segment | 0.150 mm; electrical loop/drive suitability unqualified |
+
+**Placement and routing draft for review; routing completion is not accepted.** Open routes and dangling items are retained visibly, without DRC exclusions. Review the controller escape and local placement before further routing. The saved native DRC JSON is authoritative; passing metadata checks does not close these routing failures. No fabrication/assembly package is released.
+<!-- ACTUAL_REVIEW_STATUS_END -->
 
 ## Verification evidence and review decision
 

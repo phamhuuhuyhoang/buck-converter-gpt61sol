@@ -5,5 +5,5 @@
   "shunts": 12,
   "controller_ICs": 3,
   "sheets": 5,
-  "status": "Integrated electrical draft; all footprints blank; bulk/fault circuits unfinished; transient qualification failed"
+  "status": "Review land patterns assigned; compensation,bias sequencing,protection,thermal,density and dual-source qualification OPEN"
 }

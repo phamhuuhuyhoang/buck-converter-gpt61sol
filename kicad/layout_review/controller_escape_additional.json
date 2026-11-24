@@ -1,0 +1,54 @@
+{
+  "process": "HDI proposal:B-toIn6 laser microvias0.30mm copper/0.10mm drill;filled/capped required; vendor stackup/qualification OPEN",
+  "rows": [
+    {
+      "ref": "U2",
+      "pin": "1",
+      "net": "SS_SHARED",
+      "added": true,
+      "x_mm": 101.9,
+      "y_mm": 67.75
+    },
+    {
+      "ref": "U2",
+      "pin": "36",
+      "added": false,
+      "reason": "No clearB/In6 microvia candidate"
+    },
+    {
+      "ref": "U2",
+      "pin": "38",
+      "net": "VDDA2",
+      "added": true,
+      "x_mm": 100.25,
+      "y_mm": 67.19999999999999
+    },
+    {
+      "ref": "U3",
+      "pin": "1",
+      "net": "SS_SHARED",
+      "added": true,
+      "x_mm": 157.0,
+      "y_mm": 67.75
+    },
+    {
+      "ref": "U3",
+      "pin": "35",
+      "added": false,
+      "reason": "No clearB/In6 microvia candidate"
+    },
+    {
+      "ref": "U3",
+      "pin": "36",
+      "added": false,
+      "reason": "No clearB/In6 microvia candidate"
+    },
+    {
+      "ref": "U3",
+      "pin": "38",
+      "added": false,
+      "reason": "No clearB/In6 microvia candidate"
+    }
+  ],
+  "added": 3
+}

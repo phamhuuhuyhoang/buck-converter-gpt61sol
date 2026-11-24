@@ -32,3 +32,6 @@ analysis/step4/spice/*.log
 kicad/layout_review/route_*.dsn
 kicad/layout_review/routed*.ses
 kicad/layout_review/*.lck
+
+# Local Freerouting diagnostic log.
+logs/freerouting.log

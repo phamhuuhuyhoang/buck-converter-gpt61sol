@@ -117,4 +117,5 @@
 (wire(pts(xy 257.81 224.79)(xy 262.89 224.79))(stroke(width 0)(type default))(uuid 4a856fe0-94e6-43c7-8c5c-b75f2bddb60a))
 (global_label "PGND" (shape bidirectional)(at 262.89 224.79 0)(effects(font(size 1.1 1.1))(justify left))(uuid 910c7406-c0e3-4301-8e64-5fbca5eca3e9)(property "Intersheetrefs" "${INTERSHEET_REFS}"(at 262.89 224.79 0)(effects(font(size 1.1 1.1))(hide yes))))
 (text "Do not connect6.25V output to VCCX: recommended bias max5.25V. No bias-rail overshoot qualification exists yet." (at 15.24 278.13 0) (effects(font(size 1.3 1.3))(justify left top)) (uuid 63675dd8-7933-44ce-a834-f3f96755709d))
+(text "VIN/VCCX interruption sequencing remains unresolved. TI requires VIN above external VCCX. DO NOT ENERGIZE."(at 15.24 31.75 0)(effects(font(size 1.3 1.3))(justify left top))(uuid 429d3e4f-96e4-4955-b077-581fe08e6fc9))
 )

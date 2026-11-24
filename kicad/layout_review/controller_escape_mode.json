@@ -1,0 +1,22 @@
+{
+  "process": "HDI proposal:B-toIn6 laser microvias0.30mm copper/0.10mm drill;filled/capped required; vendor stackup/qualification OPEN",
+  "rows": [
+    {
+      "ref": "U2",
+      "pin": "34",
+      "net": "VDDA2",
+      "added": true,
+      "x_mm": 98.25,
+      "y_mm": 67.19999999999999
+    },
+    {
+      "ref": "U1",
+      "pin": "34",
+      "net": "VDDA1",
+      "added": true,
+      "x_mm": 43.25,
+      "y_mm": 67.1
+    }
+  ],
+  "added": 2
+}

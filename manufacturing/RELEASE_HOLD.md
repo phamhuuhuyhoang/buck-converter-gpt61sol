@@ -2,7 +2,7 @@
 
 This directory contains **no manufacturable fabrication or assembly set**.
 
-The requested final manufacturing package is outstanding. The analytical feasibility gate has not passed. Sending the mechanical study to a board house would produce an unpopulated outline, not a buck converter.
+The requested final manufacturing package is outstanding. The analytical feasibility gate has not passed. The latest project is a populated and partially routed electrical PCB review draft. Review PDFs are not fabrication or assembly instructions.
 
 Do not order parts from `sourcing/candidates.csv`: it is an incomplete sourcing register, not a BOM or qualified AVL. Independent manufacturers are not established by naming two distributors. All populated parts, fitted mechanical items and alternate controller configurations need exact approved selections and qualification evidence.
 
@@ -34,3 +34,9 @@ The user authorized proceeding after reviewing the conditional studies. A popula
 The latest `kicad/integrated_six_phase` project has 196 electrical components on four sheets, including TI controllers, clock/reset and auxiliary bias. This supersedes the historical power-stage-only status above. Zero ERC violations and passing connection/logic checks do not release the design. All 64 conditional TI-gain proxy transients fail the reserved settling/voltage budgets; bootstrap gate-bias margin is unqualified. No usable LM5143A-Q1 LTspice vendor model has been established.
 
 Main bulk/input isolation/clamps, autonomous fault shutdown/watchdog, terminals, actual manufacturer alternates, footprints, hot thermal/loss/density proof and PCB routing remain outstanding. `working_parts.csv` is not a procurement BOM. See `docs/step5/controller_integration.md` for calculations and next gates.
+
+## Current layout review, November 23, 2026
+
+`kicad/layout_review` contains 283 electrical components, 287 footprints, eight-layer copper proposals, review plots, a sourcing-gap BOM and native verification evidence. See `docs/step6/layout_review.md` and `kicad/layout_review/review_checks.json` for the current routing status. The proposed B.Cu-to-In6.Cu and F.Cu-to-In1.Cu microvia process needs an approved HDI stackup and filled/capped via-in-pad fabrication. The 6 mm round inductor holes are a deliberate deviation requiring vendor/fabricator approval.
+
+Compensation still fails the conditional CPL settling screen. Gate-bias margin, VIN/VCCX sequencing, input isolation/clamping and autonomous faults, current collectors, natural-convection cooling, density, hot limits and manufacturer alternates remain unresolved. There are no released Gerbers, drills, procurement BOM or assembler placement files. Do not energize this draft.

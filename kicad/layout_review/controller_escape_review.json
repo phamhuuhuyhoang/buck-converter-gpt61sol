@@ -1,0 +1,86 @@
+{
+  "process": "HDI proposal:B-toIn6 laser microvias0.30mm copper/0.10mm drill;filled/capped required; vendor stackup/qualification OPEN",
+  "rows": [
+    {
+      "ref": "U3",
+      "pin": "25",
+      "net": "VIN_PROTECTED",
+      "added": true,
+      "x_mm": 151.1,
+      "y_mm": 70.25
+    },
+    {
+      "ref": "U1",
+      "pin": "19",
+      "net": "LOL1",
+      "added": true,
+      "x_mm": 42.25,
+      "y_mm": 72.9
+    },
+    {
+      "ref": "U2",
+      "pin": "8",
+      "net": "HOL4",
+      "added": true,
+      "x_mm": 101.9,
+      "y_mm": 71.25
+    },
+    {
+      "ref": "U2",
+      "pin": "21",
+      "net": "SW3",
+      "added": true,
+      "x_mm": 96.1,
+      "y_mm": 72.25
+    },
+    {
+      "ref": "U1",
+      "pin": "26",
+      "net": "VOUTSNS1",
+      "added": true,
+      "x_mm": 41.1,
+      "y_mm": 69.75
+    },
+    {
+      "ref": "U1",
+      "pin": "27",
+      "net": "CSF1",
+      "added": true,
+      "x_mm": 41.1,
+      "y_mm": 69.25
+    },
+    {
+      "ref": "U2",
+      "pin": "23",
+      "net": "HOL3",
+      "added": true,
+      "x_mm": 96.1,
+      "y_mm": 71.25
+    },
+    {
+      "ref": "U3",
+      "pin": "26",
+      "net": "VOUTSNS5",
+      "added": true,
+      "x_mm": 151.1,
+      "y_mm": 69.75
+    },
+    {
+      "ref": "U1",
+      "pin": "2",
+      "net": "COMP_SHARED",
+      "added": true,
+      "x_mm": 46.9,
+      "y_mm": 68.25
+    },
+    {
+      "ref": "U3",
+      "pin": "2",
+      "net": "COMP_SHARED",
+      "added": true,
+      "x_mm": 156.9,
+      "y_mm": 68.25
+    }
+  ],
+  "added": 10
+}

@@ -1199,8 +1199,8 @@
   {
     "ref": "CCOMP1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 59,
-    "y_mm": 80,
+    "x_mm": 63,
+    "y_mm": 86,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/406d0397-c9f2-46f6-b456-8cefe5a1741d"
@@ -1298,8 +1298,8 @@
   {
     "ref": "CSS1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 59,
-    "y_mm": 89,
+    "x_mm": 63,
+    "y_mm": 91,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/008691e6-c211-4d71-9937-0d5a17238776"
@@ -1910,8 +1910,8 @@
   {
     "ref": "CLDOOUT1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 25,
-    "y_mm": 71,
+    "x_mm": 18,
+    "y_mm": 76,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/24347566-53a4-4b59-8c72-967953eba411"

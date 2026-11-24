@@ -34,7 +34,7 @@ for ic in range(1,4):
   at('CCS'+str(n),x+12,61 if k==0 else 79.5,0,True);at('RPG'+str(n),x+18,58 if k==0 else 81,0,True)
 at('RFBV1',182,19,0,True)
 # Quiet common analog network placed next to primary controller; Kelvin star between planes.
-for r,x,y,a in [('RFBT1',60,56,0),('RFBB1',65,56,0),('RCOMP1',53,80,0),('CCOMP1',59,80,0),('CHF1',53,84,0),('CSS1',59,89,0),('RAG1',182,39,0)]:at(r,x,y,a,True)
+for r,x,y,a in [('RFBT1',60,56,0),('RFBB1',65,56,0),('RCOMP1',53,80,0),('CCOMP1',63,86,0),('CHF1',53,84,0),('CSS1',63,91,0),('RAG1',182,39,0)]:at(r,x,y,a,True)
 # Digital circuitry, back of board; leaves power-stage tops free for cooling/mechanical review.
 for r,x,y,a in [('X1',23,102,0),('U10',43,102,0),('U11',62,102,0),('U12',81,102,0),('U13',114,111.5,0),('U14',17,87,0),('U15',23,94,0),('U16',130,102,0),('JCTRL1',184,68,0),('RPOR1',18,91,0),('CPOR1',13,94,0),('RRUN1',130,91,0),('RRUNPD1',136,91,0),('RFAULT1',130,95,0),('RFAULTPD1',136,95,0),('RENPD1',123,88,0)]:at(r,x,y,a,True)
 for i,r in enumerate(['X1','U10','U11','U12','U13','U14','U15','U16']):at('CDEC'+r,22+i*16,110,0,True)
@@ -42,7 +42,7 @@ at('CDECU15',108,111,0,True)
 # Bias corner on back; sourceVIN_RAW is low-current prototype auxiliary input only.
 for r,x,y,a in [('U20',20,37,0),('LAUX1',27,37,0),('U21',34,45,0),('CAUXIN1',15,35,0),('CAUXHF1',17,40,0),('CAUXVCC1',21,43,0),('RAUXRT1',16,44,0),('CAUXBOOT1',23,40,0),('CAUXOUT1',29,44,90),('CAUXOUT2',29,50,90),('RAUXTOP1',27,32,0),('RAUXBOT1',21,32,0),('RAUXPG1',15,48,0),('CLDOIN1',35,40,0),('CLDOOUT1',39,45,90)]:at(r,x-3,y+16,a,True)
 # LDO and caps use the unobstructed left-center corridor.
-at('U21',21,68,0,True);at('CLDOIN1',17,70,90,True);at('CLDOOUT1',25,71,90,True);at('RAUXRT1',10,48,0,True);at('RAUXPG1',17,62,0,True);at('CAUXBOOT1',18,57,0,True)
+at('U21',21,68,0,True);at('CLDOIN1',17,70,90,True);at('CLDOOUT1',18,76,90,True);at('RAUXRT1',10,48,0,True);at('RAUXPG1',17,62,0,True);at('CAUXBOOT1',18,57,0,True)
 for r,x,y in [('JIN1',9,62),('JIN2',9,80),('JOUTP1',189,11),('JOUTN1',189,29),('JOUTP2',189,129),('JOUTN2',189,111),('JAUX1',8,36),('JAUX2',8,41)]:at(r,x,y)
 assert len(placements)==len(parts),(len(placements),len(parts),set(c.attrib['ref']for c in parts)-placements.keys())
 fps={};pads={};manifest=[]
@@ -114,12 +114,12 @@ for n in range(1,7):
  # Source pins route to GND via banks; gate4 is kept separate.
  for r in ['QLA'+str(n),'QLB'+str(n)]:
   for k in [1,2,3]:
-   a=pt(r,k);z=(a[0]+(1.0 if bot else -1.0),a[1]);track('PGND',[a,z],.65,p.F_Cu,True);via('PGND',*z,.35,.75)
+   a=pt(r,k);zy=(60 if r.startswith('QLA')else 52)+1.2*(k-1);z=(xx(-13.87),yy(zy));track('PGND',[a,z],.65,p.F_Cu,True);via('PGND',*z,.35,.75)
  # Local MLCC:short power via pair at each pad, later reviewed against the filled plane.
  for j in range(4):
   r=('CIN'+str(100+(n-1)*3+j)if j else'CIN'+str(n))
   for k in [1,2]:
-   a=pt(r,k);net=pn[(r,str(k))];z=(a[0]+(.9 if k==1 else-.9),a[1]);track(net,[a,z],.8,p.F_Cu,True);via(net,*z,.35,.75)
+   a=pt(r,k);net=pn[(r,str(k))];z=(a[0],a[1]+((-1 if bot else 1)*(1.4 if k==1 else -1.4)));track(net,[a,z],.8,p.F_Cu,True);via(net,*z,.35,.75)
 # Stitch controller EPs with offset internal vias; tent/fill requirements remain open.
 for ic in range(1,4):
  x,y,_,_=placements['U'+str(ic)]

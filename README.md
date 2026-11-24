@@ -1,12 +1,12 @@
 # 2 kW, 22.5 V to 6.25 V buck converter
 
-**Status: selected six-phase electrical draft under development. Not for fabrication or assembly.**
+**Status: eight-layer layout review draft. Not for fabrication, assembly or energizing.**
 
-The user authorized development of the best-ranked six-phase 125 kHz stage. The latest [four-sheet electrical draft](kicad/integrated_six_phase/README.md) contains 196 components: power stage, three TI controllers, clock/reset logic and auxiliary supplies. KiCad ERC has zero errors/warnings and 357 exported pin/net checks pass. All footprints are unassigned; bulk banks, input/fault isolation, qualified manufacturer alternates, thermal design and routed PCB remain incomplete. See [controller integration and conditional worst-case analysis](docs/step5/controller_integration.md).
+The latest [native KiCad review project](kicad/layout_review/README.md) contains 283 electrical components on five sheets, 287 physical footprints including four non-BOM mounting holes, and a 200 × 140 mm eight-layer PCB. Read the [layout review and conditional worst-case analysis](docs/step6/layout_review.md) and actual saved ERC/DRC evidence before interpreting the routing. The review BOM records sourcing gaps; it has zero qualified dual-manufacturer pairs.
 
-**The new TI-gain transient proxy fails:** all 64 cases miss the 100 us settling requirement with the reserved static-error budget (approximately 483–664 us after the sampled actual-power endpoint). The current compensation is provisional. Bootstrap bias also lacks guaranteed diode/driver margin. ERC cleanliness does not resolve these electrical failures.
+The extended 80–190 mF CPL proxy still fails all 64 reserved transient/settling cases, with approximately 483–743 us settling after the sampled actual-power endpoint. The current compensation is provisional. Bootstrap gate-drive margin and VIN/VCCX sequencing are unqualified. Protection, collector/busbar ampacity, thermal/density and manufacturing qualification remain open. The review uses a proposed HDI microvia escape process requiring vendor approval.
 
-The revised0.6mohm sense network gives a conditional half-load estimate of47.261W loss,95.487% efficiency. The96% target remains open. TI LM5143A-Q1 is the preferred controller path after the LTC3890 internal-bias screen failed with the conservative paired-MOSFET gate load; the successful six-phase ADI functional simulation is not a qualification of either implementation.
+The selected stage's earlier conditional half-load estimate is 47.261 W loss / 95.487% efficiency, before a completed bulk-bank/collector/layout loss revision. The 96% target remains open. Passing ERC or geometric DRC cannot establish efficiency, stability or hardware safety.
 
 ## Current requirements (revision 0.7)
 

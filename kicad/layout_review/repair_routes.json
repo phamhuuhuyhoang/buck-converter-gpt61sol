@@ -1,0 +1,359 @@
+{
+  "scope": "Obstacle-aware proposals; nativeDRC required",
+  "count": 57,
+  "completed": 26,
+  "rows": [
+    {
+      "net": "PGND",
+      "routed": true
+    },
+    {
+      "net": "PGND",
+      "routed": true
+    },
+    {
+      "net": "PGND",
+      "routed": true
+    },
+    {
+      "net": "SW6",
+      "routed": true
+    },
+    {
+      "net": "SW6",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 25 [VIN_PROTECTED] of U1 on B.Cu",
+        "Track [VIN_PROTECTED] on F.Cu, length 1.2700 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 25 [VIN_PROTECTED] of U2 on B.Cu",
+        "Track [VIN_PROTECTED] on F.Cu, length 1.2700 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [VIN_PROTECTED] on F.Cu, length 1.2700 mm",
+        "Pad 25 [VIN_PROTECTED] of U3 on B.Cu"
+      ]
+    },
+    {
+      "net": "VIN_PROTECTED",
+      "routed": true
+    },
+    {
+      "net": "GH3",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [LOL1] on F.Cu, length 6.4932 mm",
+        "Pad 19 [LOL1] of U1 on B.Cu"
+      ]
+    },
+    {
+      "net": "SW2",
+      "routed": true
+    },
+    {
+      "net": "SW2",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "",
+      "items": [
+        "Pad 3 [SW5] of QH5 on F.Cu",
+        "Track [SW5] on In2.Cu, length 2.0293 mm"
+      ]
+    },
+    {
+      "net": "LOL5",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 1 [HOL4] of RGOFFH4 on F.Cu",
+        "Pad 8 [HOL4] of U2 on B.Cu"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [SW3] on F.Cu, length 1.2700 mm",
+        "Track [SW3] on B.Cu, length 0.7938 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Track [SW3] on B.Cu, length 0.7938 mm",
+        "Track [SW3] on F.Cu, length 1.8500 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "",
+      "items": [
+        "Pad 26 [VOUTSNS1] of U1 on B.Cu",
+        "Track [VOUTSNS1] on In1.Cu, length 23.3931 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [BG4] on F.Cu, length 7.5000 mm",
+        "Pad 13 [BG4] of U2 on B.Cu"
+      ]
+    },
+    {
+      "net": "BOOST4",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 1 [HOL6] of RGOFFH6 on F.Cu",
+        "Pad 8 [HOL6] of U3 on B.Cu"
+      ]
+    },
+    {
+      "net": "BG3",
+      "routed": true
+    },
+    {
+      "net": "SW1",
+      "routed": true
+    },
+    {
+      "net": "SW1",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "",
+      "items": [
+        "Track [VCC1] on In2.Cu, length 6.6784 mm",
+        "Track [VCC1] on B.Cu, length 1.8750 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [CSF1] on In3.Cu, length 5.6459 mm",
+        "Pad 27 [CSF1] of U1 on B.Cu"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 23 [HOL3] of U2 on B.Cu",
+        "Track [HOL3] on F.Cu, length 2.2091 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [BOOST5] on F.Cu, length 1.7050 mm",
+        "Track [BOOST5] on B.Cu, length 0.1793 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 26 [VOUTSNS5] of U3 on B.Cu",
+        "Track [VOUTSNS5] on In3.Cu, length 22.3690 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Track [TG1] on F.Cu, length 2.9096 mm",
+        "Pad 22 [TG1] of U1 on B.Cu"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "",
+      "items": [
+        "Pad 26 [VOUTSNS3] of U2 on B.Cu",
+        "Track [VOUTSNS3] on In1.Cu, length 23.7930 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [VOUTSNS4] on In3.Cu, length 2.5319 mm",
+        "Pad 5 [VOUTSNS4] of U2 on B.Cu"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 27 [CSF5] of U3 on B.Cu",
+        "Track [CSF5] on B.Cu, length 0.9986 mm"
+      ]
+    },
+    {
+      "net": "LOGIC3V3",
+      "routed": true
+    },
+    {
+      "net": "CLK750K",
+      "routed": true
+    },
+    {
+      "net": "CLK750K",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Track [VDDA3] on B.Cu, length 0.3857 mm",
+        "Track [VDDA3] on B.Cu, length 1.1833 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Pad 38 [VDDA3] of U3 on B.Cu",
+        "Track [VDDA3] on B.Cu, length 0.3856 mm"
+      ]
+    },
+    {
+      "net": "VDDA3",
+      "routed": true
+    },
+    {
+      "net": "AGND",
+      "routed": true
+    },
+    {
+      "net": "AGND",
+      "routed": true
+    },
+    {
+      "net": "AGND",
+      "routed": true
+    },
+    {
+      "net": "AGND",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 35 [AGND] of U2 on B.Cu",
+        "Track [AGND] on B.Cu, length 1.1338 mm"
+      ]
+    },
+    {
+      "net": "AGND",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 28 [VDDA2] of U2 on B.Cu",
+        "Track [VDDA2] on B.Cu, length 0.4537 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Pad 28 [VDDA2] of U2 on B.Cu",
+        "Via [VDDA2] on F.Cu - B.Cu"
+      ]
+    },
+    {
+      "net": "VDDA2",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Track [COMP_SHARED] on B.Cu, length 0.6371 mm",
+        "Pad 2 [COMP_SHARED] of U1 on B.Cu"
+      ]
+    },
+    {
+      "net": "COMP_SHARED",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "Search limit reached",
+      "items": [
+        "Track [COMP_SHARED] on B.Cu, length 0.3649 mm",
+        "Pad 2 [COMP_SHARED] of U3 on B.Cu"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "",
+      "items": [
+        "Pad 6 [AUX5] of U1 on B.Cu",
+        "Track [AUX5] on In6.Cu, length 0.2605 mm"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "",
+      "items": [
+        "Track [AUX5] on In6.Cu, length 3.4250 mm",
+        "Pad 6 [AUX5] of U2 on B.Cu"
+      ]
+    },
+    {
+      "net": "AUX_RT",
+      "routed": true
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Track [VDDA1] on B.Cu, length 0.3637 mm",
+        "Via [VDDA1] on F.Cu - B.Cu"
+      ]
+    },
+    {
+      "routed": false,
+      "error": "No geometric path",
+      "items": [
+        "Track [VDDA1] on B.Cu, length 0.3856 mm",
+        "Pad 38 [VDDA1] of U1 on B.Cu"
+      ]
+    }
+  ]
+}

@@ -31,7 +31,7 @@ allparts.extend(ns['parts'])
 p=R/'buck_integrated.kicad_sch';t=p.read_text();pos=t.rfind('(sheet_instances');t=t[:pos]+'\n'.join(ns['a'])+'\n'+t[pos:];p.write_text(t)
 '''
 # Quiet negative-current-sense and output-terminal feedback nets.
-source=source.replace("5:'VOUT',26:'VOUT'","5:f'VOUTSNS{b}',26:f'VOUTSNS{a}'").replace("f'CSF{n}','VOUT')","f'CSF{n}',f'VOUTSNS{n}')").replace("38,267,'VOUT','FB6'","38,267,'VOUT_FB','FB6'")
+source=source.replace("26:'VOUT'","26:f'VOUTSNS{a}'").replace("5:'VOUT'","5:f'VOUTSNS{b}'").replace("f'CSF{n}','VOUT')","f'CSF{n}',f'VOUTSNS{n}')").replace("38,267,'VOUT','FB6'","38,267,'VOUT_FB','FB6'")
 source=source.replace('# Write child sheets, project-local symbols, hierarchy and merged engineering inventory.',insert+'\n# Write child sheets, project-local symbols, hierarchy and merged engineering inventory.')
 source=source.replace("'paper \"A3\"'", "'paper \"A3\"'")
 source=source.replace('Controllers, clock and bias are on child sheets; bulk banks and fault isolation remain unfinished.','Controllers, clock, bias and provisional bulk banks are on child sheets; input fault isolation remains unfinished.').replace('no footprint/pad audit completed.','review land patterns assigned; qualification remains open.')
@@ -85,3 +85,11 @@ with (R/'working_parts.csv').open('w',newline='')as f:
 (R/'footprint_map.json').write_text(json.dumps(mapping,indent=2)+'\n')
 (R/'fp-lib-table').write_text('(fp_lib_table\n (version 7)\n (lib (name "Review")(type "KiCad")(uri "${KIPRJMOD}/Review.pretty")(options "")(descr "Review-only audited pin mappings; see package audit")))\n')
 print('Review schematic',len(parts),'components; all footprints assigned for review')
+
+# Repeatable review notices; physical power-down correction remains unresolved.
+import uuid
+for name in ['controllers','aux_bias']:
+ p=R/(name+'.kicad_sch');t=p.read_text();pos=t.rfind('\n)')
+ msg='VIN/VCCX interruption sequencing remains unresolved. TI requires VIN above external VCCX. DO NOT ENERGIZE.'
+ t=t[:pos]+'\n(text '+json.dumps(msg)+'(at 15.24 31.75 0)(effects(font(size 1.3 1.3))(justify left top))(uuid '+str(uuid.uuid4())+'))'+t[pos:];p.write_text(t)
+(R/'expected_parts.json').write_text(json.dumps({'count':len(parts),'sheets':5,'FETs':18,'power_inductors':6,'shunts':12,'status':'Review land patterns assigned; compensation,bias sequencing,protection,thermal,density and dual-source qualification OPEN'},indent=2)+'\n')

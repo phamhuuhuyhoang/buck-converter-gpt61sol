@@ -1,4 +1,8 @@
-# KiCad study status
+# Current KiCad review project
+
+Open [layout_review/README.md](layout_review/README.md) for the five-sheet, 283-component electrical design and 200 × 140 mm, eight-layer PCB review draft. Actual native DRC and pin/net checks are stored with that project. This supersedes the historical study statuses below. It is not released for fabrication, assembly or energizing.
+
+# Historical KiCad study status
 
 KiCad 10.0.3 parsed and exported both native files.
 

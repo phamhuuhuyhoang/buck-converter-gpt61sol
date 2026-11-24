@@ -1,0 +1,5 @@
+issue,net,from,from_x_mm,from_y_mm,to,to_x_mm,to_y_mm,status
+ROUTE-01,HOL4,Micro via [HOL4] on F.Cu - In1.Cu,98.825,72.0,Micro via [HOL4] on In6.Cu - B.Cu,101.9,71.25,OPEN: local placement/escape/routing revision required
+ROUTE-02,CSF1,"Track [CSF1] on In3.Cu, length 5.6459 mm",61.8427,60.0569,Micro via [CSF1] on In6.Cu - B.Cu,41.1,69.25,OPEN: local placement/escape/routing revision required
+ROUTE-03,VDDA2,"Track [VDDA2] on B.Cu, length 0.4169 mm",98.25,67.5169,"Track [VDDA2] on In6.Cu, length 2.3335 mm",94.45,67.1,OPEN: local placement/escape/routing revision required
+ROUTE-04,VDDA1,"Track [VDDA1] on B.Cu, length 0.1344 mm",37.095,66.87,"Track [VDDA1] on B.Cu, length 0.3637 mm",43.5072,66.4571,OPEN: local placement/escape/routing revision required
