@@ -3,7 +3,7 @@ Run each board in a separate pcbnew process; compare the saved baseline and resu
 """
 from pathlib import Path
 import pcbnew as p,json,math,sys,re,collections
-R=Path(__file__).resolve().parent;board=Path(sys.argv[1])if len(sys.argv)>1 else R/'buck_integrated.kicad_pcb';label=sys.argv[2]if len(sys.argv)>2 else'after';b=p.LoadBoard(str(board));out=R.parent.parent/'analysis/step7/results';out.mkdir(parents=True,exist_ok=True);fps={f.GetReference():f for f in b.GetFootprints()};zones=list(b.Zones());area={};features=[];tails=[];violations=[]
+R=Path(__file__).resolve().parent;board=Path(sys.argv[1])if len(sys.argv)>1 else R/'buck_integrated.kicad_pcb';label=sys.argv[2]if len(sys.argv)>2 else'after';b=p.LoadBoard(str(board));out=Path(sys.argv[3])if len(sys.argv)>3 else R.parent.parent/'analysis/step7/results';out.mkdir(parents=True,exist_ok=True);fps={f.GetReference():f for f in b.GetFootprints()};zones=list(b.Zones());area={};features=[];tails=[];violations=[]
 def pad(ref,num):return next(a for a in fps[ref].Pads()if a.GetNumber()==str(num))
 def point(q):return[p.ToMM(q.x),p.ToMM(q.y)]
 def xy(q):return p.VECTOR2I(p.FromMM(q[0]),p.FromMM(q[1]))
@@ -44,4 +44,4 @@ for t in b.GetTracks():
 x={'board':str(board),'zones':len(zones),'filleted_zone_count':sum(z.GetCornerSmoothingType()==2 for z in zones),'solid_zone_count':sum(z.GetPadConnection()==p.ZONE_CONNECTION_FULL for z in zones),'filled_zone_area_mm2':{k:v.Area()/1e12 for k,v in area.items()},'minimum_audited_edge_length_mm':.05,'acute_outline_features':features,'acute_copper_tips':[q for q in features if q['copper_convex']],'protected_kelvin_tails':tails,'kelvin_pour_boundary_violations':violations,'qualification':'Geometry audit only. Minimum zone thickness settings do not qualify current capacity or thermal behavior.'}
 (out/('copper_audit_'+label+'.json')).write_text(json.dumps(x,indent=2)+'\n');print(json.dumps({'label':label,'zones':len(zones),'filleted':x['filleted_zone_count'],'acute_features':len(features),'protected_tails':len(tails),'kelvin_boundary_violations':len(violations),'areas':x['filled_zone_area_mm2']},indent=2))
 if label=='after':
- base=json.loads((out/'copper_audit_before.json').read_text());key=lambda q:(q['uuid'],q['net'],q['layer'],tuple(q['start_mm']),tuple(q['end_mm']),q['width_mm']);assert{key(q)for q in tails}=={key(q)for q in base['protected_kelvin_tails']},'Protected Kelvin routes changed';assert not violations,'New power pour overlaps a Kelvin tail outside its measuring terminal'
+ base=json.loads((R.parent.parent/'analysis/step7/results/copper_audit_before.json').read_text());key=lambda q:(q['uuid'],q['net'],q['layer'],tuple(q['start_mm']),tuple(q['end_mm']),q['width_mm']);assert{key(q)for q in tails}=={key(q)for q in base['protected_kelvin_tails']},'Protected Kelvin routes changed';assert not violations,'New power pour overlaps a Kelvin tail outside its measuring terminal'

@@ -12,35 +12,33 @@
   "schematic_sheets": 5,
   "ERC_violations": 0,
   "copper_layers": 8,
-  "segments_and_vias": 3716,
+  "segments_and_vias": 6086,
   "zones": 46,
-  "microvias": 33,
-  "microvia_layer_pairs": {
-    "14-2": 33
-  },
+  "microvias": 0,
+  "microvia_layer_pairs": {},
   "track_length_mm_by_width": {
-    "0.25": 79.92368170344582,
-    "0.2": 4856.033750160252,
-    "0.15": 743.1306626180567
+    "0.25": 103.11535522294548,
+    "0.2": 3466.8898360608814,
+    "0.15": 2314.925350719117
   },
   "gate_route_metrics": {
     "TG3": {
-      "length_mm": 6.751525077308172,
+      "length_mm": 10.077257147505696,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
+      "max_width_mm": 0.15,
       "vias": 1
     },
     "GH3": {
-      "length_mm": 13.789405653174958,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
-      "vias": 0
+      "length_mm": 27.53070262662195,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 3
     },
     "LOL1": {
-      "length_mm": 44.63469614769644,
+      "length_mm": 45.33481073092325,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
-      "vias": 5
+      "vias": 4
     },
     "GL1A": {
       "length_mm": 10.482436240520757,
@@ -49,16 +47,16 @@
       "vias": 0
     },
     "BOOST2": {
-      "length_mm": 19.354513208099714,
+      "length_mm": 23.478784258493008,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 2
+      "max_width_mm": 0.15,
+      "vias": 1
     },
     "GH5": {
-      "length_mm": 12.761804508182466,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
-      "vias": 0
+      "length_mm": 31.88116850145548,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
     },
     "GL5B": {
       "length_mm": 10.503022654570701,
@@ -67,14 +65,14 @@
       "vias": 0
     },
     "LOL5": {
-      "length_mm": 35.40536072312182,
-      "min_width_mm": 0.2,
+      "length_mm": 35.339977183508225,
+      "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 1
     },
     "BG2": {
-      "length_mm": 24.101765961314776,
-      "min_width_mm": 0.2,
+      "length_mm": 25.997092418620475,
+      "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 2
     },
@@ -85,7 +83,7 @@
       "vias": 0
     },
     "BG5": {
-      "length_mm": 35.31339479770079,
+      "length_mm": 32.007550821758485,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 2
@@ -97,19 +95,19 @@
       "vias": 0
     },
     "HOL4": {
-      "length_mm": 5.210660171779821,
+      "length_mm": 12.17958341459736,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 3
+      "max_width_mm": 0.15,
+      "vias": 1
     },
     "GH4": {
-      "length_mm": 13.587368633814219,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
-      "vias": 0
+      "length_mm": 29.286590996490983,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 3
     },
     "BG4": {
-      "length_mm": 23.40342712474619,
+      "length_mm": 26.223205780732084,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 2
@@ -121,21 +119,21 @@
       "vias": 0
     },
     "HOL5": {
-      "length_mm": 5.766370156657055,
+      "length_mm": 11.327788768025957,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 1
+      "max_width_mm": 0.15,
+      "vias": 2
     },
     "BOOST4": {
-      "length_mm": 28.133583986199643,
+      "length_mm": 25.50222908748136,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 3
+      "max_width_mm": 0.15,
+      "vias": 4
     },
     "LOL6": {
-      "length_mm": 28.410565268073352,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
+      "length_mm": 28.81512511314973,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
       "vias": 2
     },
     "GL6B": {
@@ -145,28 +143,28 @@
       "vias": 0
     },
     "TG4": {
-      "length_mm": 4.337947097051546,
+      "length_mm": 15.112702603936597,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 1
+      "max_width_mm": 0.15,
+      "vias": 2
     },
     "GH2": {
-      "length_mm": 13.180118960684302,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
-      "vias": 0
+      "length_mm": 34.21653134767691,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 5
     },
     "HOL6": {
-      "length_mm": 18.527691193458114,
+      "length_mm": 10.250833505855908,
       "min_width_mm": 0.15,
       "max_width_mm": 0.15,
       "vias": 2
     },
     "GH6": {
-      "length_mm": 12.825430583300628,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
-      "vias": 0
+      "length_mm": 31.244601338676283,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 5
     },
     "GL2A": {
       "length_mm": 10.482436240520757,
@@ -175,8 +173,8 @@
       "vias": 0
     },
     "BG1": {
-      "length_mm": 28.436052300588667,
-      "min_width_mm": 0.2,
+      "length_mm": 31.449226041917587,
+      "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 2
     },
@@ -187,10 +185,10 @@
       "vias": 0
     },
     "BOOST6": {
-      "length_mm": 22.489658971980734,
+      "length_mm": 26.75504654678657,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 3
+      "max_width_mm": 0.15,
+      "vias": 4
     },
     "GL6A": {
       "length_mm": 10.482436240520755,
@@ -199,20 +197,20 @@
       "vias": 0
     },
     "HOL1": {
-      "length_mm": 6.691700081553397,
+      "length_mm": 11.996417918127483,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 2
+      "max_width_mm": 0.15,
+      "vias": 1
     },
     "GH1": {
-      "length_mm": 12.783631990809543,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
-      "vias": 0
+      "length_mm": 31.616489983813327,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 6
     },
     "BG3": {
-      "length_mm": 32.25977631085024,
-      "min_width_mm": 0.2,
+      "length_mm": 32.060888232683205,
+      "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 1
     },
@@ -223,33 +221,33 @@
       "vias": 0
     },
     "BOOST1": {
-      "length_mm": 23.43685687993968,
+      "length_mm": 28.919386375006752,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 2
+      "max_width_mm": 0.15,
+      "vias": 3
     },
     "BG6": {
-      "length_mm": 27.24629838240544,
+      "length_mm": 29.332025759823075,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 2
     },
     "HOL3": {
-      "length_mm": 17.10733764908629,
+      "length_mm": 11.327788768025956,
       "min_width_mm": 0.15,
       "max_width_mm": 0.15,
       "vias": 2
     },
     "LOL3": {
-      "length_mm": 33.44641039009333,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
-      "vias": 2
-    },
-    "BOOST5": {
-      "length_mm": 25.469853820880616,
+      "length_mm": 35.55757011930386,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
+      "vias": 3
+    },
+    "BOOST5": {
+      "length_mm": 33.9549202809395,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
       "vias": 2
     },
     "GL3B": {
@@ -259,8 +257,8 @@
       "vias": 0
     },
     "LOL2": {
-      "length_mm": 28.34929200669758,
-      "min_width_mm": 0.2,
+      "length_mm": 29.290275019067966,
+      "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 2
     },
@@ -271,46 +269,46 @@
       "vias": 0
     },
     "LOL4": {
-      "length_mm": 28.037637563925383,
+      "length_mm": 29.450568843582104,
       "min_width_mm": 0.15,
       "max_width_mm": 0.2,
       "vias": 3
     },
     "TG1": {
-      "length_mm": 40.57854746045256,
+      "length_mm": 16.396245660260746,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 4
+      "max_width_mm": 0.15,
+      "vias": 2
     },
     "TG5": {
-      "length_mm": 8.205740385101608,
-      "min_width_mm": 0.2,
-      "max_width_mm": 0.2,
+      "length_mm": 16.39624566026075,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
       "vias": 2
     },
     "BOOST3": {
-      "length_mm": 27.45238901687512,
+      "length_mm": 28.007611474397603,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
+      "max_width_mm": 0.15,
       "vias": 2
     },
     "TG6": {
-      "length_mm": 3.6733388006748338,
+      "length_mm": 13.983136386629859,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 1
+      "max_width_mm": 0.15,
+      "vias": 3
     },
     "TG2": {
-      "length_mm": 4.109992911693995,
+      "length_mm": 4.957652153104252,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
+      "max_width_mm": 0.15,
       "vias": 1
     },
     "HOL2": {
-      "length_mm": 7.177538821700907,
+      "length_mm": 10.25083350585591,
       "min_width_mm": 0.15,
-      "max_width_mm": 0.2,
-      "vias": 1
+      "max_width_mm": 0.15,
+      "vias": 2
     }
   },
   "DRC_exclusions_count": 0,
@@ -318,5 +316,20 @@
   "DRC_unconnected_items": 0,
   "DRC_schematic_parity_count": 0,
   "release": "HOLD",
-  "qualification": "No gate-loop/current/thermal/transient/source/EMI or manufacturing qualification is implied by geometric/parity checks."
+  "qualification": "No gate-loop/current/thermal/transient/source/EMI or manufacturing qualification is implied by geometric/parity checks.",
+  "conventional_via_audit": {
+    "board_sha256": "b33a63de4fd1505e35694be2dd339c86537a9476d0d38b272339bd2ed704c40d",
+    "through_vias": 482,
+    "micro_blind_buried_vias": 0,
+    "via_in_pad_count": 0,
+    "filled_or_capped_vias": 0,
+    "all_tented": true,
+    "minimum_land_to_pad_bbox_clearance_mm": 0.11533687531930037,
+    "drill_counts_mm": {
+      "0.3": 366,
+      "0.35": 72,
+      "0.2": 14,
+      "0.4": 30
+    }
+  }
 }

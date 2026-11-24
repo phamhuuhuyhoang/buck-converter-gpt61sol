@@ -1,5 +1,8 @@
 # Power-copper and fillet revision
 
+> Process update: the current native board supersedes the historical HDI/via-in-pad proposal. See [conventional through-via revision](../step8/conventional_vias.md) for current manufacturing-process and verification results. Historical iteration descriptions below are retained for traceability.
+
+
 November 24, 2026. Baseline: `2f24ead`. The authoritative edited board remains `kicad/layout_review/buck_integrated.kicad_pcb`; the schematic, footprints and component locations are unchanged.
 
 ## Changes

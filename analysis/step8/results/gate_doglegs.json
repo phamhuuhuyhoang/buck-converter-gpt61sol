@@ -1,0 +1,220 @@
+{
+  "escapes": [
+    {
+      "net": "TG1",
+      "start": [
+        40.975,
+        66.0
+      ],
+      "end": [
+        40.975,
+        69.0
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG1",
+      "start": [
+        40.975,
+        69.0
+      ],
+      "end": [
+        43.6,
+        69.0
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG1",
+      "start": [
+        43.6,
+        69.0
+      ],
+      "end": [
+        43.6,
+        67.875
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG4",
+      "start": [
+        102.025,
+        74.0
+      ],
+      "end": [
+        102.025,
+        71.0
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG4",
+      "start": [
+        102.025,
+        71.0
+      ],
+      "end": [
+        99.4,
+        71.0
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG4",
+      "start": [
+        99.4,
+        71.0
+      ],
+      "end": [
+        99.4,
+        72.125
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG5",
+      "start": [
+        150.975,
+        66.0
+      ],
+      "end": [
+        150.975,
+        69.0
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG5",
+      "start": [
+        150.975,
+        69.0
+      ],
+      "end": [
+        153.6,
+        69.0
+      ],
+      "layer": 0
+    },
+    {
+      "net": "TG5",
+      "start": [
+        153.6,
+        69.0
+      ],
+      "end": [
+        153.6,
+        67.875
+      ],
+      "layer": 0
+    }
+  ],
+  "clipped_routing": [
+    {
+      "uuid": "0def487a-aa3d-494a-bb04-94579a22e8af",
+      "net": "GH5"
+    },
+    {
+      "uuid": "19b0c2d6-2c02-4fd7-b433-5c51f05ddc57",
+      "net": "GH5"
+    },
+    {
+      "uuid": "1fcb58e3-6bc5-472a-aa44-93fb49c57197",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "3914bd9d-632e-4298-bab8-bd1583e9c383",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "40d0192c-5907-44fa-bd69-729c0d1101cf",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "48a93cf7-f912-4094-82b0-6367faee05a5",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "54414140-1d65-4217-8d57-4b715bd94f09",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "9d3862f1-6613-4612-a8d3-4b90e557606c",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "9fea7c85-d567-4132-b075-9daa60c2d60d",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "b72fa434-6ecc-48fc-8aed-38b3063901b0",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "bd9c5e38-8f3a-4959-a31e-6cf3889e73a3",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "dda7aea5-ce67-4eb1-a2a8-1611510b6e56",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "f0c28401-90c2-44ca-8f0a-f5d323d41ffe",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "8970504e-9839-457a-a73f-4e19b08173a6",
+      "net": "GH4"
+    },
+    {
+      "uuid": "b348bc22-1939-4c6d-a9d3-8e19f9d68012",
+      "net": "GH4"
+    },
+    {
+      "uuid": "9905807e-3878-4624-8900-53d6ef5aa2cf",
+      "net": "GH4"
+    },
+    {
+      "uuid": "00c27b0c-e7dc-4094-8cb5-5fa1c945d289",
+      "net": "HOL1"
+    },
+    {
+      "uuid": "03c542d1-03cd-4a1d-b006-28800e56a91f",
+      "net": "HOL1"
+    },
+    {
+      "uuid": "a7750d2d-b83b-433a-8abb-598da7ba3245",
+      "net": "HOL1"
+    },
+    {
+      "uuid": "c3a8972b-ab22-48cd-9b47-c103d12a64c1",
+      "net": "HOL1"
+    },
+    {
+      "uuid": "092e696d-46be-4d44-8302-8bfcaa53106c",
+      "net": "GH1"
+    },
+    {
+      "uuid": "4964b3a9-4da4-4c9f-839a-1a9e7a214f9e",
+      "net": "GH1"
+    },
+    {
+      "uuid": "4d44fd4a-5048-4e53-a646-17c15ab5fc85",
+      "net": "GH1"
+    },
+    {
+      "uuid": "994ba9df-fc6f-4031-994c-bd6df8faf495",
+      "net": "GH1"
+    },
+    {
+      "uuid": "9ff65679-9610-4224-a13a-2c3d844c3854",
+      "net": "GH1"
+    },
+    {
+      "uuid": "a1dd8599-da2d-4c9b-8a36-683750f87b13",
+      "net": "GH1"
+    }
+  ],
+  "no_fill_or_cap": true,
+  "native_DRC_required": true
+}

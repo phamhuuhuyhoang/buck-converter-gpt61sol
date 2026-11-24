@@ -1,0 +1,456 @@
+{
+  "via_count": 459,
+  "microvia_count": 33,
+  "vias_with_SMD_land_gap_under_0p1mm": [
+    {
+      "via": "49203c74-b32d-47e1-9d72-31e127f5df43",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 44.6,
+      "y_mm": 69.4,
+      "diameter_mm": 0.45,
+      "pad": "U1:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "60485830-255f-4fc4-8872-985d21a3190f",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 154.6,
+      "y_mm": 70.6,
+      "diameter_mm": 0.45,
+      "pad": "U3:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "7a4db7fe-7cfe-430d-8939-8466e51b40a9",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 43.4,
+      "y_mm": 69.4,
+      "diameter_mm": 0.45,
+      "pad": "U1:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "82a4c332-5c26-4ee6-ab95-5b00d6eee004",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 153.4,
+      "y_mm": 69.4,
+      "diameter_mm": 0.45,
+      "pad": "U3:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "839a1dd7-9d13-489d-b237-b18f154b8618",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 154.6,
+      "y_mm": 69.4,
+      "diameter_mm": 0.45,
+      "pad": "U3:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "a6709e28-4900-43e2-93ee-86cf4925e699",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 44.6,
+      "y_mm": 70.6,
+      "diameter_mm": 0.45,
+      "pad": "U1:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "a8137f9b-8094-4290-afbe-ffe3fc9839e1",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 99.6,
+      "y_mm": 69.4,
+      "diameter_mm": 0.45,
+      "pad": "U2:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "ab0fbb87-b2ae-4e2e-9513-6457864e00c1",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 98.4,
+      "y_mm": 70.6,
+      "diameter_mm": 0.45,
+      "pad": "U2:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "c5928fc9-9a0a-46cf-9c46-8f5c259c4e83",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 99.6,
+      "y_mm": 70.6,
+      "diameter_mm": 0.45,
+      "pad": "U2:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "cbac5269-68d2-4a4b-aacf-366b5b4001d4",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 43.4,
+      "y_mm": 70.6,
+      "diameter_mm": 0.45,
+      "pad": "U1:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "ef12c360-ad77-43de-b01a-e571cfd8d43c",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 98.4,
+      "y_mm": 69.4,
+      "diameter_mm": 0.45,
+      "pad": "U2:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "f9770f5a-b702-4518-8dcc-3698e49671a1",
+      "type": 4,
+      "net": "PGND",
+      "x_mm": 153.4,
+      "y_mm": 70.6,
+      "diameter_mm": 0.45,
+      "pad": "U3:41",
+      "gap_mm": -0.225
+    },
+    {
+      "via": "04d7499c-ca3a-4018-93d5-987e0b195391",
+      "type": 1,
+      "net": "VIN_PROTECTED",
+      "x_mm": 41.1,
+      "y_mm": 70.25,
+      "diameter_mm": 0.3,
+      "pad": "U1:25",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "51973004-0af5-4fc1-8444-57002e93990b",
+      "type": 1,
+      "net": "VIN_PROTECTED",
+      "x_mm": 151.1,
+      "y_mm": 70.25,
+      "diameter_mm": 0.3,
+      "pad": "U3:25",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "a2aec901-b0bf-4756-ac36-0a0f41779413",
+      "type": 1,
+      "net": "VIN_PROTECTED",
+      "x_mm": 96.1,
+      "y_mm": 70.25,
+      "diameter_mm": 0.3,
+      "pad": "U2:25",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "00013db9-dd2c-41d0-b64c-f753168766ac",
+      "type": 1,
+      "net": "LOL1",
+      "x_mm": 42.25,
+      "y_mm": 72.9,
+      "diameter_mm": 0.3,
+      "pad": "U1:19",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "cf3390cd-931b-4ef6-8076-a50da1bc9466",
+      "type": 1,
+      "net": "LOL1",
+      "x_mm": 42.25,
+      "y_mm": 72.9,
+      "diameter_mm": 0.3,
+      "pad": "U1:19",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "89042345-cd1b-428d-97ef-b9568cb1b211",
+      "type": 1,
+      "net": "HOL4",
+      "x_mm": 101.9,
+      "y_mm": 71.25,
+      "diameter_mm": 0.3,
+      "pad": "U2:8",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "9115117b-4968-42d2-aeff-0fccdb3ec55c",
+      "type": 1,
+      "net": "HOL4",
+      "x_mm": 101.9,
+      "y_mm": 71.25,
+      "diameter_mm": 0.3,
+      "pad": "U2:8",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "94cbd3a8-9c80-45d7-9f4c-aac5f9cafd14",
+      "type": 1,
+      "net": "SW3",
+      "x_mm": 96.1,
+      "y_mm": 72.25,
+      "diameter_mm": 0.3,
+      "pad": "U2:21",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "1d6f3d18-a301-4d4c-afd7-365453564ed3",
+      "type": 1,
+      "net": "VOUTSNS1",
+      "x_mm": 41.1,
+      "y_mm": 69.75,
+      "diameter_mm": 0.3,
+      "pad": "U1:26",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "684fe16f-e065-4b8f-a7b6-6e215d4b9c26",
+      "type": 1,
+      "net": "BG4",
+      "x_mm": 100.25,
+      "y_mm": 72.9,
+      "diameter_mm": 0.3,
+      "pad": "U2:13",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "415ad689-b9d2-4cb4-bdd6-27e9fa54b806",
+      "type": 1,
+      "net": "HOL6",
+      "x_mm": 156.9,
+      "y_mm": 71.25,
+      "diameter_mm": 0.3,
+      "pad": "U3:8",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "fcb6fc61-4236-4944-86c9-b9f45363c685",
+      "type": 1,
+      "net": "CSF1",
+      "x_mm": 41.1,
+      "y_mm": 69.25,
+      "diameter_mm": 0.3,
+      "pad": "U1:27",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "b3365c44-977a-4377-a119-24cf356c7851",
+      "type": 1,
+      "net": "HOL3",
+      "x_mm": 96.1,
+      "y_mm": 71.25,
+      "diameter_mm": 0.3,
+      "pad": "U2:23",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "5634b45b-ecb1-479e-9513-a9f025530f5b",
+      "type": 1,
+      "net": "VOUTSNS5",
+      "x_mm": 151.1,
+      "y_mm": 69.75,
+      "diameter_mm": 0.3,
+      "pad": "U3:26",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "6de3f9f0-8746-4844-8db4-fdc9d2a14b88",
+      "type": 1,
+      "net": "TG1",
+      "x_mm": 41.1,
+      "y_mm": 71.75,
+      "diameter_mm": 0.3,
+      "pad": "U1:22",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "7fd7ac15-1943-4344-8583-64f39e541fc9",
+      "type": 1,
+      "net": "VOUTSNS3",
+      "x_mm": 96.1,
+      "y_mm": 69.75,
+      "diameter_mm": 0.3,
+      "pad": "U2:26",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "c926d4c1-4e17-49fb-806e-297a49ecd74d",
+      "type": 1,
+      "net": "VOUTSNS4",
+      "x_mm": 101.9,
+      "y_mm": 69.75,
+      "diameter_mm": 0.3,
+      "pad": "U2:5",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "29793338-be28-4bc8-9a7c-2821947ae25b",
+      "type": 1,
+      "net": "CSF5",
+      "x_mm": 151.1,
+      "y_mm": 69.25,
+      "diameter_mm": 0.3,
+      "pad": "U3:27",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "11068730-67f9-4ebe-aeba-27f2c300dc17",
+      "type": 1,
+      "net": "VDDA3",
+      "x_mm": 155.25,
+      "y_mm": 67.099999,
+      "diameter_mm": 0.3,
+      "pad": "U3:38",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "4de8ec0f-74cc-474c-874e-316dff32153a",
+      "type": 1,
+      "net": "VDDA3",
+      "x_mm": 154.25,
+      "y_mm": 67.099999,
+      "diameter_mm": 0.3,
+      "pad": "U3:36",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "007ec210-fd28-489c-b20c-89a37a80b87f",
+      "type": 1,
+      "net": "AGND",
+      "x_mm": 98.75,
+      "y_mm": 67.099999,
+      "diameter_mm": 0.3,
+      "pad": "U2:35",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "8939c297-f740-4837-8e32-29babe5a0229",
+      "type": 1,
+      "net": "AGND",
+      "x_mm": 153.75,
+      "y_mm": 67.099999,
+      "diameter_mm": 0.3,
+      "pad": "U3:35",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "3d19b906-81d3-4b17-baea-6d36e9711ecf",
+      "type": 1,
+      "net": "VDDA2",
+      "x_mm": 98.25,
+      "y_mm": 67.199999,
+      "diameter_mm": 0.3,
+      "pad": "U2:34",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "df0542f6-fd4e-46e4-847a-32aa7b8b04c1",
+      "type": 1,
+      "net": "VDDA2",
+      "x_mm": 96.1,
+      "y_mm": 68.75,
+      "diameter_mm": 0.3,
+      "pad": "U2:28",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "d730e33d-6ac6-4c93-8654-693e1b626402",
+      "type": 1,
+      "net": "SS_SHARED",
+      "x_mm": 157.0,
+      "y_mm": 67.75,
+      "diameter_mm": 0.3,
+      "pad": "U3:1",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "0a02fd85-1490-4f0f-9c49-34978b2b1130",
+      "type": 1,
+      "net": "COMP_SHARED",
+      "x_mm": 41.1,
+      "y_mm": 68.25,
+      "diameter_mm": 0.3,
+      "pad": "U1:29",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "1d2300da-714d-45bc-813b-2b161c7488fb",
+      "type": 1,
+      "net": "COMP_SHARED",
+      "x_mm": 46.9,
+      "y_mm": 68.25,
+      "diameter_mm": 0.3,
+      "pad": "U1:2",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "27e5ba79-7d51-4a8c-8b4a-cbda7684b29f",
+      "type": 1,
+      "net": "COMP_SHARED",
+      "x_mm": 46.9,
+      "y_mm": 68.25,
+      "diameter_mm": 0.3,
+      "pad": "U1:2",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "e144f5f6-1c01-4ec5-87d5-e6615acd88e4",
+      "type": 1,
+      "net": "COMP_SHARED",
+      "x_mm": 156.9,
+      "y_mm": 68.25,
+      "diameter_mm": 0.3,
+      "pad": "U3:2",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "dabe445b-8909-4cfe-985f-41cdb643623f",
+      "type": 1,
+      "net": "AUX5",
+      "x_mm": 46.9,
+      "y_mm": 70.25,
+      "diameter_mm": 0.3,
+      "pad": "U1:6",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "261b86a5-a80e-41c2-835d-c251691c926a",
+      "type": 1,
+      "net": "VDDA1",
+      "x_mm": 45.25,
+      "y_mm": 67.099999,
+      "diameter_mm": 0.3,
+      "pad": "U1:38",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "d530c74f-9219-4f82-9fe0-c18113fa0726",
+      "type": 1,
+      "net": "VDDA1",
+      "x_mm": 43.25,
+      "y_mm": 67.099999,
+      "diameter_mm": 0.3,
+      "pad": "U1:34",
+      "gap_mm": -0.15
+    },
+    {
+      "via": "e1dbb594-e5dc-4d2b-9ebb-93ee511c5565",
+      "type": 1,
+      "net": "VDDA1",
+      "x_mm": 44.25,
+      "y_mm": 67.099999,
+      "diameter_mm": 0.3,
+      "pad": "U1:36",
+      "gap_mm": -0.15
+    }
+  ]
+}

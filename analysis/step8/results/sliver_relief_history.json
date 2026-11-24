@@ -1,0 +1,493 @@
+[
+  {
+    "cutouts": [
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In1.Cu",
+        "position_mm": [
+          109.882955,
+          99.827523
+        ],
+        "geometric_angle_deg": 39.99985132625373,
+        "adjacent_lengths_mm": [
+          0.10376398868586328,
+          15.566545000000005
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 39.99985132625373,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In1.Cu",
+        "position_mm": [
+          160.982804,
+          72.927523
+        ],
+        "geometric_angle_deg": 44.99999999999692,
+        "adjacent_lengths_mm": [
+          3.6666960000000017,
+          0.37398594814244246
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.99999999999692,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In1.Cu",
+        "position_mm": [
+          105.591916,
+          66.813392
+        ],
+        "geometric_angle_deg": 45.00000000000837,
+        "adjacent_lengths_mm": [
+          0.06872087963640129,
+          10.782584
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00000000000837,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In1.Cu",
+        "position_mm": [
+          87.703805,
+          68.627523
+        ],
+        "geometric_angle_deg": 45.0,
+        "adjacent_lengths_mm": [
+          2.5224606063132042,
+          2.1456950000000035
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.0,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In1.Cu",
+        "position_mm": [
+          40.507802,
+          67.802523
+        ],
+        "geometric_angle_deg": 45.00001580566671,
+        "adjacent_lengths_mm": [
+          1.7416979999999995,
+          2.5632726884030483
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00001580566671,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "PWR_R1 input plane with bulk extensions",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          122.047635,
+          63.720942
+        ],
+        "geometric_angle_deg": 45.00000000000012,
+        "adjacent_lengths_mm": [
+          2.186914397009628,
+          38.05186500000001
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00000000000012,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "PWR_R1 input plane with bulk extensions",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          96.671379,
+          63.540342
+        ],
+        "geometric_angle_deg": 45.00000000000001,
+        "adjacent_lengths_mm": [
+          0.6077441362942073,
+          11.728921
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00000000000001,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "PWR_R1 input plane with bulk extensions",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          107.998702,
+          69.520942
+        ],
+        "geometric_angle_deg": 29.99963067000369,
+        "adjacent_lengths_mm": [
+          28.200798000000006,
+          0.080844902622247
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 29.99963067000369,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "PWR_R1 input plane with bulk extensions",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          159.860095,
+          74.720942
+        ],
+        "geometric_angle_deg": 44.99999999999968,
+        "adjacent_lengths_mm": [
+          11.039404999999988,
+          1.7788925710615544
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.99999999999968,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "PWR_R1 input plane with bulk extensions",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          52.370178,
+          72.120942
+        ],
+        "geometric_angle_deg": 45.000000000001855,
+        "adjacent_lengths_mm": [
+          0.15604715289937104,
+          28.429321999999992
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.000000000001855,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "PWR_R1 input plane with bulk extensions",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          18.1386,
+          60.555642
+        ],
+        "geometric_angle_deg": 29.999832352269376,
+        "adjacent_lengths_mm": [
+          9.4359,
+          0.15024476143946022
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 29.999832352269376,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "PWR_R1 input plane with bulk extensions",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          49.263041,
+          61.058469
+        ],
+        "geometric_angle_deg": 29.99980086866283,
+        "adjacent_lengths_mm": [
+          0.12202273454565604,
+          4.061458999999999
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 29.99980086866283,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          95.507804,
+          67.802523
+        ],
+        "geometric_angle_deg": 44.999999999999815,
+        "adjacent_lengths_mm": [
+          1.7416960000000046,
+          3.0609917166513214
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.999999999999815,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          87.952059,
+          70.727523
+        ],
+        "geometric_angle_deg": 45.000000000000014,
+        "adjacent_lengths_mm": [
+          1.797440999999992,
+          0.3267130313929925
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.000000000000014,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          104.269303,
+          74.641023
+        ],
+        "geometric_angle_deg": 44.99994167317739,
+        "adjacent_lengths_mm": [
+          4.828497000000013,
+          0.6946072546158785
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.99994167317739,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          160.613205,
+          74.727523
+        ],
+        "geometric_angle_deg": 44.999999999999446,
+        "adjacent_lengths_mm": [
+          2.0778629750014885,
+          10.336295000000007
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.999999999999446,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          105.591916,
+          66.813392
+        ],
+        "geometric_angle_deg": 45.00000000000837,
+        "adjacent_lengths_mm": [
+          0.06872087963640129,
+          10.782584
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00000000000837,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          52.622605,
+          75.427523
+        ],
+        "geometric_angle_deg": 45.0000000000002,
+        "adjacent_lengths_mm": [
+          1.4796421528362889,
+          4.526895000000003
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.0000000000002,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          50.047723,
+          61.237397
+        ],
+        "geometric_angle_deg": 45.00000000000001,
+        "adjacent_lengths_mm": [
+          0.14419180060599954,
+          47.53964800000001
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00000000000001,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          153.261981,
+          68.698346
+        ],
+        "geometric_angle_deg": 44.99999999999833,
+        "adjacent_lengths_mm": [
+          6.184009000000003,
+          0.3448559771846819
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.99999999999833,
+        "radius_mm": 0.2
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          161.012511,
+          66.797812
+        ],
+        "geometric_angle_deg": 44.999999999998046,
+        "adjacent_lengths_mm": [
+          0.3340120000000013,
+          0.29392590416294395
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.999999999998046,
+        "radius_mm": 0.2
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          105.782801,
+          64.927525
+        ],
+        "geometric_angle_deg": 45.000045448854515,
+        "adjacent_lengths_mm": [
+          44.066699,
+          0.8914247703048215
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.000045448854515,
+        "radius_mm": 0.2
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          104.269301,
+          74.641025
+        ],
+        "geometric_angle_deg": 44.999941673414895,
+        "adjacent_lengths_mm": [
+          4.828499000000008,
+          0.6946100830429961
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.999941673414895,
+        "radius_mm": 0.2
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          47.150999,
+          75.427525
+        ],
+        "geometric_angle_deg": 45.0,
+        "adjacent_lengths_mm": [
+          9.998501000000005,
+          0.12658625596802167
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.0,
+        "radius_mm": 0.2
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          49.228696,
+          67.703625
+        ],
+        "geometric_angle_deg": 30.000209396074517,
+        "adjacent_lengths_mm": [
+          38.97610400000001,
+          0.12622520099013373
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 30.000209396074517,
+        "radius_mm": 0.2
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          50.632802,
+          65.127525
+        ],
+        "geometric_angle_deg": 45.00002079229932,
+        "adjacent_lengths_mm": [
+          37.616698,
+          1.9485211239073097
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00002079229932,
+        "radius_mm": 0.2
+      },
+      {
+        "zone": "",
+        "net": "AGND",
+        "layer": "In6.Cu",
+        "position_mm": [
+          139.047399,
+          67.627525
+        ],
+        "geometric_angle_deg": 45.000000000012044,
+        "adjacent_lengths_mm": [
+          0.5021009999999819,
+          0.09561497895202761
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.000000000012044,
+        "radius_mm": 0.2
+      }
+    ],
+    "native_DRC_required": true
+  }
+]

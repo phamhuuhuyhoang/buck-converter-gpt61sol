@@ -1,6 +1,6 @@
 """Independent exported-schematic/physical-pad parity and review metrics; no electrical qualification."""
 from pathlib import Path
-import pcbnew as p,xml.etree.ElementTree as E,json,collections,re,math
+import pcbnew as p,xml.etree.ElementTree as E,json,collections,re,math,hashlib
 R=Path(__file__).resolve().parent;e=E.parse(R/'buck_integrated.net').getroot();components={c.attrib['ref']:c for c in e.findall('./components/comp')};pn={}
 for n in e.findall('./nets/net'):
  for q in n.findall('node'):pn[(q.attrib['ref'],q.attrib['pin'])]=n.attrib['name']
@@ -38,4 +38,9 @@ for t in b.GetTracks():
 project=json.loads((R/'buck_integrated.kicad_pro').read_text());exclusions=project['board']['design_settings'].get('drc_exclusions',[]);assert not exclusions,'DRC exclusions require separate review'
 drcpath=R/'drc.json';drc=json.loads(drcpath.read_text())if drcpath.exists()else None
 summary={'electrical_schematic_items':len(components),'PCB_footprints':len(fps),'non_BOM_mounting_holes':4,'physical_pad_net_checks':checks,'footprint_pin_sets_match_schematic':True,'all_component_paths_match_schematic':True,'output_bank_polarity_convention_checked':True,'six_quiet_negative_sense_nets_checked':True,'terminal_feedback_boundary_checked':True,'external_power_boundaries_distinct':True,'schematic_sheets':len(erc['sheets']),'ERC_violations':len(ev),'copper_layers':b.GetCopperLayerCount(),'segments_and_vias':len(list(b.GetTracks())),'zones':len(list(b.Zones())),'microvias':sum(isinstance(t,p.PCB_VIA)and t.GetViaType()==p.VIATYPE_MICROVIA for t in b.GetTracks()),'microvia_layer_pairs':dict(collections.Counter(str(t.TopLayer())+'-'+str(t.BottomLayer())for t in b.GetTracks()if isinstance(t,p.PCB_VIA)and t.GetViaType()==p.VIATYPE_MICROVIA)),'track_length_mm_by_width':dict(widths),'gate_route_metrics':dict(gate),'DRC_exclusions_count':len(exclusions),'DRC_violations_by_type':dict(collections.Counter(v['type']for v in drc['violations']))if drc else None,'DRC_unconnected_items':len(drc.get('unconnected_items',[]))if drc else None,'DRC_schematic_parity_count':len(drc.get('schematic_parity',[]))if drc else None,'release':'HOLD','qualification':'No gate-loop/current/thermal/transient/source/EMI or manufacturing qualification is implied by geometric/parity checks.'}
+via_audit=json.loads((R.parent.parent/'analysis/step8/results/conventional_via_audit.json').read_text())
+assert via_audit['board_sha256']==hashlib.sha256((R/'buck_integrated.kicad_pcb').read_bytes()).hexdigest(), 'Via audit is stale'
+assert summary['microvias']==0 and via_audit['micro_blind_buried_vias']==0 and via_audit['via_in_pad_count']==0
+assert via_audit['filled_or_capped_vias']==0 and via_audit['all_tented']
+summary['conventional_via_audit']={k:v for k,v in via_audit.items()if k not in ['vias','method']}
 (R/'review_checks.json').write_text(json.dumps(summary,indent=2)+'\n');print(json.dumps({k:v for k,v in summary.items()if k not in ['track_length_mm_by_width','gate_route_metrics']},indent=2))

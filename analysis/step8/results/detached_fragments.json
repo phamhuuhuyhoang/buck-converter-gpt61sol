@@ -1,0 +1,101 @@
+{
+  "removed": [
+    {
+      "uuid": "113e58c3-5899-46ab-bc9a-00e315169c73",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "cd679705-0909-45ae-96d5-439ce2e5bc21",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "7baf2043-7a3f-4cd6-9d59-4a13e8f1de4a",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "194905ca-bda4-45be-aad7-6598ab52c411",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "73277556-31ee-4802-a526-620cca6f9f80",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "bc1cc49d-5500-41ca-b772-90cd110622a6",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "23d78890-12b3-4b01-87f8-59f2c3024504",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "e4d4b84d-a556-466c-b1d3-09d21336b9b4",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "edc657f7-fb3c-4c9e-83f1-ba905cb916ec",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "18fc859c-6a46-48b7-b7dd-67e2ace7732c",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "147d4d85-8a30-4afc-8ade-3ae1ba0327a6",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "f2b778f9-14ba-4e02-b9fc-935a6a10d15a",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "64247615-1762-448d-885b-2399a8bf2956",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "f3b0d3cb-73cf-4ce6-8fb5-d304675f2ba9",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "a0fdd4e7-e48d-40e4-ad58-2c24a49657a7",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "64cbfe9a-e4eb-4028-8b2d-960c9340d14a",
+      "net": "HOL4"
+    },
+    {
+      "uuid": "00ffc3d8-3c60-4b33-97b4-82b213f39625",
+      "net": "GH4"
+    },
+    {
+      "uuid": "a37d0c2d-b220-45bf-a2c6-06b299bc0ba4",
+      "net": "GH4"
+    },
+    {
+      "uuid": "77aa958f-72d1-484e-9059-84020e121f09",
+      "net": "GH4"
+    },
+    {
+      "uuid": "7ab4dfa0-9355-47e9-a788-fdf5f59d8bae",
+      "net": "HOL1"
+    },
+    {
+      "uuid": "cd2ae4d1-c8cf-4a5e-bbc2-e498621ffb9d",
+      "net": "HOL1"
+    },
+    {
+      "uuid": "925d6db9-fbb6-45d0-8702-98cc59884088",
+      "net": "HOL1"
+    },
+    {
+      "uuid": "3a9b5d8c-e3ab-4583-9eca-54675f4cdc0d",
+      "net": "GH1"
+    },
+    {
+      "uuid": "874adadd-8605-495f-9bb8-f4ea044036d1",
+      "net": "GH1"
+    }
+  ],
+  "policy": "Only unlocked, pad-free components with no filled-zone contact"
+}

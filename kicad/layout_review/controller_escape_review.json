@@ -82,5 +82,6 @@
       "y_mm": 68.25
     }
   ],
-  "added": 10
+  "added": 10,
+  "status": "SUPERSEDED by docs/step8/conventional_vias.md; historical HDI proposal only, none of these microvias remain in the native board"
 }

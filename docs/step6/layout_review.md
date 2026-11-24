@@ -1,5 +1,8 @@
 # Six-phase PCB layout review
 
+> Process update: the current native board supersedes the historical HDI/via-in-pad proposal. See [conventional through-via revision](../step8/conventional_vias.md) for current manufacturing-process and verification results. Historical iteration descriptions below are retained for traceability.
+
+
 Review session: November 24, 2026, America/Los_Angeles. Requirements revision 0.7 remains unchanged. This is an engineering review draft; it is not a fabrication, assembly, or energization release.
 
 ## Review scope
@@ -83,7 +86,7 @@ KiCad 10.0.3 native results for this saved board:
 | Schematic | 283 electrical components, 5 sheets; zero ERC findings |
 | Physical parity | 892 pad/net checks pass; zero native schematic/PCB parity issues |
 | Functional connectivity | 357 controller/logic pin checks and six series-shunt checks pass |
-| PCB | 287 footprints; 3716 segments/vias; 46 zones; 33 microvias |
+| PCB | 287 footprints; 6086 segments/vias; 46 zones; 0 microvias |
 | Unconnected native DRC items | **0 open**; see `open_routes.csv` |
 | Other native DRC findings | **0**: none |
 | Shorts and copper-clearance findings | 0 shorts; 0 clearance errors |
@@ -91,6 +94,8 @@ KiCad 10.0.3 native results for this saved board:
 
 **Geometric routing checks pass; the layout is ready for engineering review.** Native DRC has no exclusions, findings or open connections. Electrical performance and manufacturing qualification remain held. No fabrication/assembly package is released.
 <!-- ACTUAL_REVIEW_STATUS_END -->
+
+
 
 
 

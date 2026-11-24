@@ -8,7 +8,7 @@ def xy(q):return p.VECTOR2I(p.FromMM(q[0]),p.FromMM(q[1]))
 def pt(q):return p.ToMM(q.x),p.ToMM(q.y)
 def cross(a,z):return a[0]*z[1]-a[1]*z[0]
 for t in tracks:
- if t.m_Uuid.AsString()not in ids or isinstance(t,p.PCB_VIA):continue
+ if t.m_Uuid.AsString()not in ids or isinstance(t,(p.PCB_VIA,p.PCB_ARC)) or t.IsLocked():continue
  a,z=pt(t.GetStart()),pt(t.GetEnd());r=(z[0]-a[0],z[1]-a[1]);den=r[0]*r[0]+r[1]*r[1]
  if den<1e-10:continue
  cuts={0.,1.};n=t.GetNetCode();layer=t.GetLayer()

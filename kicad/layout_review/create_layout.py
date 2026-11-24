@@ -1,3 +1,4 @@
+raise SystemExit("Historical initial-placement generator retired: it predates the through-via-only layout. Use the versioned native PCB; see docs/step8/conventional_vias.md.")
 """Native eight-layer PCB review layout; explicit provisional power copper and locked critical routes."""
 from pathlib import Path
 import pcbnew as p,xml.etree.ElementTree as E,json,math,re

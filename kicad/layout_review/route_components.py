@@ -21,6 +21,7 @@ def nodes(comp,n):
  for o in comp.values():
   ls=objlayers(o)
   if isinstance(o,(p.PAD,p.PCB_VIA)):points=[pt(o.GetPosition())]
+  elif isinstance(o,p.PCB_ARC):points=[pt(o.GetStart()),pt(o.GetEnd())]
   else:
    a,z=pt(o.GetStart()),pt(o.GetEnd());steps=max(1,math.ceil(math.dist(a,z)/S));points=[(a[0]+(z[0]-a[0])*j/steps,a[1]+(z[1]-a[1])*j/steps)for j in range(steps+1)]
   for q in points:
@@ -82,5 +83,6 @@ for rec in sorted(drc['unconnected_items'],key=lambda r:0 if '[CSF1]'in r['items
    last=v
   seg(net,world(start),world(last),last[2]);results.append({'net':net.GetNetname(),'proposed':True,'visited':visited});print('PROPOSED',net.GetNetname(),visited,flush=True)
  except Exception as ex:results.append({'net':net.GetNetname(),'proposed':False,'error':str(ex)});print('OPEN',net.GetNetname(),str(ex),flush=True)
+for z in b.Zones():z.UnFill()
 b.BuildConnectivity();p.ZONE_FILLER(b).Fill(b.Zones());p.SaveBoard(str(R/'buck_integrated.kicad_pcb'),b)
 (R/'component_route_proposals.json').write_text(json.dumps({'native_DRC_required':True,'rows':results},indent=2)+'\n')

@@ -5,7 +5,7 @@ from pathlib import Path
 from array import array
 import pcbnew as p,json,math,heapq,itertools,sys
 R=Path(__file__).resolve().parent;b=p.LoadBoard(str(R/'buck_integrated.kicad_pcb'));drc=json.loads((R/'drc.json').read_text())
-S=.05;W=4001;H=2801;N=W*H;layers=[p.F_Cu,p.In1_Cu,p.In2_Cu,p.In3_Cu,p.In4_Cu,p.In5_Cu,p.In6_Cu,p.B_Cu];occ=[array('h',[0])*N for _ in layers];vocc=array('h',[0])*N;clear=.18;tw=.15
+S=.05;W=4001;H=2801;N=W*H;layers=[p.F_Cu,p.In1_Cu,p.In2_Cu,p.In3_Cu,p.In4_Cu,p.In5_Cu,p.In6_Cu,p.B_Cu];occ=[array('h',[0])*N for _ in layers];vocc=array('h',[0])*N;clear=.23;tw=.15
 nets={n.GetNetname():n for n in b.GetNetInfo().NetsByNetcode().values()if n.GetNetname()};items={};existingvia={}
 def xy(x,y):return p.VECTOR2I(p.FromMM(x),p.FromMM(y))
 def pt(v):return p.ToMM(v.x),p.ToMM(v.y)
@@ -34,9 +34,9 @@ for f in b.GetFootprints():
    if not a.GetLayerSet().Contains(l):continue
    if circle:disk(occ[i],c,(x2-x1)/2+clear+tw/2,n)
    else:box(occ[i],x1-clear-tw/2,y1-clear-tw/2,x2+clear+tw/2,y2+clear+tw/2,n)
-  if a.GetAttribute()==p.PAD_ATTRIB_SMD:box(vocc,x1-.425,y1-.425,x2+.425,y2+.425,-1)
+  if a.GetAttribute()==p.PAD_ATTRIB_SMD:box(vocc,x1-.5,y1-.5,x2+.5,y2+.5,-1)
   else:
-   disk(vocc,c,max(x2-x1,y2-y1)/2+.425,n);dr=p.ToMM(a.GetDrillSize().x)/2
+   disk(vocc,c,max(x2-x1,y2-y1)/2+.5,n);dr=p.ToMM(a.GetDrillSize().x)/2
    if dr:disk(vocc,c,dr+.4,-1)
 for t in b.GetTracks():
  items[t.m_Uuid.AsString()]=t;n=t.GetNetCode()or -1
@@ -44,12 +44,14 @@ for t in b.GetTracks():
   a=pt(t.GetPosition());r=p.ToMM(t.GetWidth(p.F_Cu))/2;existingvia[grid(a)]=(n,{i for i,l in enumerate(layers)if t.GetLayerSet().Contains(l)})
   for i,A in enumerate(occ):
    if t.GetLayerSet().Contains(layers[i]):disk(A,a,r+clear+tw/2,n)
-  disk(vocc,a,r+.425,n);disk(vocc,a,p.ToMM(t.GetDrill())/2+.4,-1)
+  disk(vocc,a,r+.5,n);disk(vocc,a,p.ToMM(t.GetDrill())/2+.4,-1)
+ elif isinstance(t,p.PCB_ARC):
+  bb=t.GetBoundingBox();x1,y1=p.ToMM(bb.GetX()),p.ToMM(bb.GetY());x2,y2=p.ToMM(bb.GetRight()),p.ToMM(bb.GetBottom());box(occ[layers.index(t.GetLayer())],x1-clear-tw/2,y1-clear-tw/2,x2+clear+tw/2,y2+clear+tw/2,n);box(vocc,x1-.5,y1-.5,x2+.5,y2+.5,n)
  else:
   a,z=pt(t.GetStart()),pt(t.GetEnd());r=p.ToMM(t.GetWidth())/2
   if t.GetLayer()in layers:line(occ[layers.index(t.GetLayer())],a,z,r+clear+tw/2,n)
-  line(vocc,a,z,r+.425,n)
-# FilledF-side high-current zones remain reservations; do not cut the collector to route signals.
+  line(vocc,a,z,r+.5,n)
+# Native fill clears signal routing; power-island continuity must be verified afterward.
 for z in b.Zones():
  if True:continue # Native zone fill handles signal clearances; collector continuity remains a qualification hold.
  n=z.GetNetCode();bb=z.GetBoundingBox();box(occ[0],p.ToMM(bb.GetX())-.3,p.ToMM(bb.GetY())-.3,p.ToMM(bb.GetRight())+.3,p.ToMM(bb.GetBottom())+.3,n)
@@ -61,13 +63,13 @@ def objlayers(o):
  return[layers.index(o.GetLayer())]if o.GetLayer()in layers else[]
 def seg(net,a,z,l):
  if math.dist(a,z)<1e-6:return
- t=p.PCB_TRACK(b);t.SetStart(xy(*a));t.SetEnd(xy(*z));t.SetWidth(p.FromMM(tw));t.SetLayer(layers[l]);t.SetNet(net);b.Add(t);line(occ[l],a,z,tw/2+clear,net.GetNetCode());line(vocc,a,z,tw/2+.425,net.GetNetCode())
+ t=p.PCB_TRACK(b);t.SetStart(xy(*a));t.SetEnd(xy(*z));t.SetWidth(p.FromMM(tw));t.SetLayer(layers[l]);t.SetNet(net);b.Add(t);line(occ[l],a,z,tw/2+clear,net.GetNetCode());line(vocc,a,z,tw/2+.5,net.GetNetCode())
 def via(net,a):
  g=grid(a);n=net.GetNetCode()
  if (existingvia.get(g)or(0,set()))[0]==n:return
- v=p.PCB_VIA(b);v.SetPosition(xy(*a));v.SetWidth(p.FromMM(.45));v.SetDrill(p.FromMM(.2));v.SetViaType(p.VIATYPE_THROUGH);v.SetLayerPair(p.F_Cu,p.B_Cu);v.SetNet(net);b.Add(v);existingvia[g]=(n,set(range(len(layers))))
- for A in occ:disk(A,a,.225+clear+tw/2,n)
- disk(vocc,a,.65,n);disk(vocc,a,.45,-1)
+ v=p.PCB_VIA(b);v.SetPosition(xy(*a));v.SetWidth(p.FromMM(.6));v.SetDrill(p.FromMM(.3));v.SetViaType(p.VIATYPE_THROUGH);v.SetLayerPair(p.F_Cu,p.B_Cu);v.SetNet(net);v.SetIsFree(True);v.SetFrontTentingMode(p.TENTING_MODE_TENTED);v.SetBackTentingMode(p.TENTING_MODE_TENTED);v.SetFillingMode(p.FILLING_MODE_NOT_FILLED);v.SetCappingMode(p.CAPPING_MODE_NOT_CAPPED);b.Add(v);existingvia[g]=(n,set(range(len(layers))))
+ for A in occ:disk(A,a,.3+clear+tw/2,n)
+ disk(vocc,a,.8,n);disk(vocc,a,.55,-1)
 counter=itertools.count()
 def route(a,aa,z,zz,n):
  start=grid(a);target=grid(z);q=[];ds={};prev={};closed=set()

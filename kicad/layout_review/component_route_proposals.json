@@ -2,14 +2,49 @@
   "native_DRC_required": true,
   "rows": [
     {
-      "net": "CSF1",
+      "net": "PGND",
       "proposed": true,
-      "visited": 1488
+      "visited": 428
     },
     {
-      "net": "LOL1",
+      "net": "PGND",
       "proposed": true,
-      "visited": 306013
+      "visited": 2286
+    },
+    {
+      "net": "BOOST2",
+      "proposed": true,
+      "visited": 58336
+    },
+    {
+      "net": "GH5",
+      "proposed": true,
+      "visited": 26678
+    },
+    {
+      "net": "HOL4",
+      "proposed": true,
+      "visited": 17105
+    },
+    {
+      "net": "GH4",
+      "proposed": true,
+      "visited": 20900
+    },
+    {
+      "net": "GH4",
+      "proposed": true,
+      "visited": 105312
+    },
+    {
+      "net": "HOL1",
+      "proposed": true,
+      "visited": 181
+    },
+    {
+      "net": "GH1",
+      "proposed": true,
+      "visited": 32235
     }
   ]
 }

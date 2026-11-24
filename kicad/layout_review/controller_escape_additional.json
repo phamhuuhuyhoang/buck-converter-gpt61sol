@@ -50,5 +50,6 @@
       "reason": "No clearB/In6 microvia candidate"
     }
   ],
-  "added": 3
+  "added": 3,
+  "status": "SUPERSEDED by docs/step8/conventional_vias.md; historical HDI proposal only, none of these microvias remain in the native board"
 }

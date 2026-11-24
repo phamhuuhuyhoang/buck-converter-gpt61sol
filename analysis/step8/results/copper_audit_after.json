@@ -1,0 +1,299 @@
+{
+  "board": "kicad/layout_review/buck_integrated.kicad_pcb",
+  "zones": 46,
+  "filleted_zone_count": 46,
+  "solid_zone_count": 46,
+  "filled_zone_area_mm2": {
+    "PGND / F.Cu": 516.796326727686,
+    "CS1_KELVIN / F.Cu": 249.075844723585,
+    "VIN_PROTECTED / F.Cu": 1592.9527047746276,
+    "SW5 / F.Cu": 254.825070740598,
+    "SW1 / F.Cu": 253.7596322448225,
+    "CS6_KELVIN / F.Cu": 251.7882542866665,
+    "CS4_KELVIN / F.Cu": 254.292117302326,
+    "VOUT / F.Cu": 9722.357347324918,
+    "Net-(RSA2-Pad2) / F.Cu": 89.118768824801,
+    "Net-(RSA1-Pad2) / F.Cu": 94.763594843839,
+    "SW6 / F.Cu": 253.414882932979,
+    "Net-(RSA4-Pad2) / F.Cu": 92.914893573883,
+    "Net-(RSA6-Pad2) / F.Cu": 90.8662631123245,
+    "Net-(RSA3-Pad2) / F.Cu": 93.7087107205995,
+    "CS3_KELVIN / F.Cu": 254.7240323778835,
+    "SW2 / F.Cu": 253.2469738878,
+    "SW4 / F.Cu": 254.5612509019055,
+    "CS5_KELVIN / F.Cu": 254.076591328897,
+    "SW3 / F.Cu": 252.7006473020795,
+    "CS2_KELVIN / F.Cu": 255.279123426833,
+    "Net-(RSA5-Pad2) / F.Cu": 94.763594843839,
+    "VIN_PROTECTED / B.Cu": 30.3229397418,
+    "PGND / B.Cu": 11340.360682235367,
+    "PGND / In1.Cu": 25093.96883373208,
+    "VIN_PROTECTED / In2.Cu": 6299.97567713986,
+    "VOUT / In4.Cu": 10903.001320484198,
+    "PGND / In5.Cu": 25282.101809728734,
+    "AGND / In6.Cu": 3026.0108373375897
+  },
+  "minimum_audited_edge_length_mm": 0.05,
+  "acute_outline_features": [],
+  "acute_copper_tips": [],
+  "protected_kelvin_tails": [
+    {
+      "uuid": "3aee0578-d564-48f1-a3ea-95021149c1b1",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "start_mm": [
+        69.175,
+        31.5
+      ],
+      "end_mm": [
+        65.0,
+        31.6
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSB1:2",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "3bffc226-4899-403b-ae33-e59ba86167ea",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "start_mm": [
+        18.825,
+        108.5
+      ],
+      "end_mm": [
+        23.0,
+        108.4
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSB2:2",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "459dadb0-b3ba-45e6-bda3-203a7b4963ad",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "start_mm": [
+        179.175,
+        31.5
+      ],
+      "end_mm": [
+        175.0,
+        31.6
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSB5:2",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "5298ca5b-dfef-40c9-9145-a4f9e9f1f1e0",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "start_mm": [
+        128.824999,
+        108.5
+      ],
+      "end_mm": [
+        133.0,
+        108.4
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSB6:2",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "9846b557-77e0-477b-bdf1-23a89390114e",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "start_mm": [
+        124.175,
+        31.5
+      ],
+      "end_mm": [
+        120.0,
+        31.6
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSB3:2",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "ab7653d0-ff39-423e-99a0-14ecd66b360d",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "start_mm": [
+        73.825,
+        108.5
+      ],
+      "end_mm": [
+        78.0,
+        108.4
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSB4:2",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "40775807-d1a1-4bd5-ba00-47f2ad6acc1e",
+      "net": "VOUT",
+      "layer": "B.Cu",
+      "start_mm": [
+        182.825,
+        19.0
+      ],
+      "end_mm": [
+        182.825,
+        18.5
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "JOUTP1:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "ec3f090a-448c-4057-898e-845eac705175",
+      "net": "VOUT",
+      "layer": "B.Cu",
+      "start_mm": [
+        182.825,
+        18.5
+      ],
+      "end_mm": [
+        189.0,
+        11.0
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "JOUTP1:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "4aa215dd-7c25-4ee5-acf3-b89e52d91751",
+      "net": "PGND",
+      "layer": "B.Cu",
+      "start_mm": [
+        181.175,
+        29.0
+      ],
+      "end_mm": [
+        189.0,
+        29.0
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "JOUTN1:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "6aa6a51e-bfaa-4d12-acc8-d3a17a014d95",
+      "net": "PGND",
+      "layer": "B.Cu",
+      "start_mm": [
+        181.175,
+        39.0
+      ],
+      "end_mm": [
+        181.175,
+        29.0
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "JOUTN1:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "c8ee6a10-c7f1-431d-b95c-dfc6f038ecd1",
+      "net": "CS6_KELVIN",
+      "layer": "F.Cu",
+      "start_mm": [
+        128.824999,
+        88.0
+      ],
+      "end_mm": [
+        133.0,
+        89.6
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSA6:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "2d1a962c-02b8-4005-9342-41d9ae34b23d",
+      "net": "CS4_KELVIN",
+      "layer": "F.Cu",
+      "start_mm": [
+        73.825,
+        88.0
+      ],
+      "end_mm": [
+        78.0,
+        89.6
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSA4:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "5e48421d-27f5-4c96-9ee3-ccbc2fa8be3b",
+      "net": "CS2_KELVIN",
+      "layer": "F.Cu",
+      "start_mm": [
+        18.825,
+        88.0
+      ],
+      "end_mm": [
+        23.0,
+        89.6
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSA2:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "04eb310e-5a76-4242-9c37-f41f77694b00",
+      "net": "CS3_KELVIN",
+      "layer": "F.Cu",
+      "start_mm": [
+        124.175,
+        52.0
+      ],
+      "end_mm": [
+        120.0,
+        50.4
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSA3:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "2903cebb-a2a9-463b-81f2-42520808e4d7",
+      "net": "CS1_KELVIN",
+      "layer": "F.Cu",
+      "start_mm": [
+        69.175,
+        52.0
+      ],
+      "end_mm": [
+        65.0,
+        50.4
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSA1:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    },
+    {
+      "uuid": "64e029a5-5379-441e-8e7b-c496fe10c23e",
+      "net": "CS5_KELVIN",
+      "layer": "F.Cu",
+      "start_mm": [
+        179.175,
+        52.0
+      ],
+      "end_mm": [
+        175.0,
+        50.4
+      ],
+      "width_mm": 0.25,
+      "measurement_pad": "RSA5:1",
+      "pour_overlap_outside_measurement_pad_mm2": 0
+    }
+  ],
+  "kelvin_pour_boundary_violations": [],
+  "qualification": "Geometry audit only. Minimum zone thickness settings do not qualify current capacity or thermal behavior."
+}

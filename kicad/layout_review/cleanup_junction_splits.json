@@ -1,4 +1,60 @@
 {
-  "splits": [],
+  "splits": [
+    {
+      "uuid": "9b6bcd66-1ce7-4d27-9b15-56ddb5c2d673",
+      "net": "GH3",
+      "pieces": 7
+    },
+    {
+      "uuid": "a2149e5d-a0b9-4dde-8dd8-448d0eb273b4",
+      "net": "VCC1",
+      "pieces": 2
+    },
+    {
+      "uuid": "70accbd5-4f9f-4b94-a725-2e23d0233a3b",
+      "net": "VOUTSNS5",
+      "pieces": 2
+    },
+    {
+      "uuid": "528513fc-00c2-4c5c-966b-caa907b2f576",
+      "net": "VOUTSNS2",
+      "pieces": 2
+    },
+    {
+      "uuid": "10fe7ebd-6a48-4a97-bda7-e4d44a17c2a5",
+      "net": "VOUTSNS3",
+      "pieces": 2
+    },
+    {
+      "uuid": "61e71df2-879d-4e96-8daa-6f6bca2dab7a",
+      "net": "VOUTSNS3",
+      "pieces": 2
+    },
+    {
+      "uuid": "036a410b-0d86-4cb1-8f89-ccb06ea77956",
+      "net": "CLK_A",
+      "pieces": 2
+    },
+    {
+      "uuid": "52bde1c7-069c-4e0a-93ad-9ef5998e393a",
+      "net": "AGND",
+      "pieces": 2
+    },
+    {
+      "uuid": "fbccdfcc-4a06-4338-8adb-836062555a63",
+      "net": "AUX5",
+      "pieces": 2
+    },
+    {
+      "uuid": "bc92a8d4-1074-4a3d-808c-d698ed10e1e7",
+      "net": "PG3",
+      "pieces": 2
+    },
+    {
+      "uuid": "ca8d4799-abd2-486d-a154-22838f60acae",
+      "net": "PG2",
+      "pieces": 2
+    }
+  ],
   "native_DRC_required": true
 }

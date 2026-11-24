@@ -4,7 +4,7 @@ Run audit_power_copper.py first, then fresh native DRC and a new copper audit af
 """
 from pathlib import Path
 import pcbnew as p,json,math
-R=Path(__file__).resolve().parent;A=R.parent.parent/'analysis/step7/results';audit=json.loads((A/'copper_audit_after.json').read_text());b=p.LoadBoard(str(R/'buck_integrated.kicad_pcb'));zones=list(b.Zones());applied=[];retained=[]
+R=Path(__file__).resolve().parent;A=R.parent.parent/'analysis/step8/results';audit=json.loads((A/'copper_audit_after.json').read_text());b=p.LoadBoard(str(R/'buck_integrated.kicad_pcb'));zones=list(b.Zones());applied=[];retained=[]
 for feature in audit['acute_copper_tips']:
  matching=[z for z in zones if z.GetNetname()==feature['net']and b.GetLayerName(z.GetLayer())==feature['layer']and z.GetZoneName()==feature['zone']];assert len(matching)==1,feature
  z=matching[0];x,y=feature['position_mm'];radius=.2 if feature['net']=='AGND'else .35;circle=p.SHAPE_POLY_SET();circle.NewOutline()

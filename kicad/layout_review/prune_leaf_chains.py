@@ -38,7 +38,7 @@ while queue:
  uid=queue.popleft()
  if uid in seen:continue
  t=objects[uid]
- if isinstance(t,(p.PCB_VIA,p.PAD)):continue
+ if isinstance(t,(p.PCB_VIA,p.PAD,p.PCB_ARC)) or t.IsLocked():continue
  if endpoint_connected(uid,t.GetStart())and endpoint_connected(uid,t.GetEnd()):continue
  if not preserves_connections(uid):continue
  seen.add(uid);removed.append({'uuid':uid,'net':t.GetNetname()})

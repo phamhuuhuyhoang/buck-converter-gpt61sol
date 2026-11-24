@@ -2,8 +2,8 @@
   {
     "ref": "CBOOT1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 51,
-    "y_mm": 68.5,
+    "x_mm": 53.0,
+    "y_mm": 68.1,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/274e41a4-3694-4c73-9df6-b7f9974de162"
@@ -11,8 +11,8 @@
   {
     "ref": "CBOOT2",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 37,
-    "y_mm": 71.5,
+    "x_mm": 35.0,
+    "y_mm": 71.9,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e09d46bf-5498-4509-ab10-e929750cbf81"
@@ -20,8 +20,8 @@
   {
     "ref": "CBOOT3",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 106,
-    "y_mm": 68.5,
+    "x_mm": 108.0,
+    "y_mm": 68.1,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/0c3b9a55-2a43-4d9b-92f8-f16378e5442f"
@@ -29,8 +29,8 @@
   {
     "ref": "CBOOT4",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 92,
-    "y_mm": 71.5,
+    "x_mm": 90.0,
+    "y_mm": 71.9,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/937022a3-2c23-4295-af9f-3c238dc4afe0"
@@ -38,8 +38,8 @@
   {
     "ref": "CBOOT5",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 161,
-    "y_mm": 68.5,
+    "x_mm": 163.0,
+    "y_mm": 68.1,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/02c38330-ed8b-4800-b288-0f9ce267bf9b"
@@ -47,8 +47,8 @@
   {
     "ref": "CBOOT6",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 147,
-    "y_mm": 71.5,
+    "x_mm": 145.0,
+    "y_mm": 71.9,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/96b86848-529a-4c9b-b828-e5a79d10f5ae"
@@ -56,8 +56,8 @@
   {
     "ref": "CIN1",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 54,
-    "y_mm": 64,
+    "x_mm": 54.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/927f422c-c9d6-4f6b-9588-440b611bd0cd"
@@ -65,8 +65,8 @@
   {
     "ref": "CIN2",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 34,
-    "y_mm": 76,
+    "x_mm": 34.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4c249aa7-eeb5-4090-987c-2ec0f98c9d8b"
@@ -74,8 +74,8 @@
   {
     "ref": "CIN3",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 109,
-    "y_mm": 64,
+    "x_mm": 109.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b147eaf9-76fe-4b9a-8630-5ec3a141b3b2"
@@ -83,8 +83,8 @@
   {
     "ref": "CIN4",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 89,
-    "y_mm": 76,
+    "x_mm": 89.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b0111627-9a3b-4a17-afa4-b73fd8544aa4"
@@ -92,8 +92,8 @@
   {
     "ref": "CIN5",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 164,
-    "y_mm": 64,
+    "x_mm": 164.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4bdc8102-22b1-4692-842b-95dea8c0b747"
@@ -101,8 +101,8 @@
   {
     "ref": "CIN6",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 144,
-    "y_mm": 76,
+    "x_mm": 144.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/7e7d5c76-a02d-4f2e-9197-60f723b4f52b"
@@ -110,8 +110,8 @@
   {
     "ref": "CIN101",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 58,
-    "y_mm": 64,
+    "x_mm": 58.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/327fc813-8408-4f84-ac43-58a68975ba1e"
@@ -119,8 +119,8 @@
   {
     "ref": "CIN102",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 62,
-    "y_mm": 64,
+    "x_mm": 62.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/0db33730-618b-4c17-b4f7-3ff13e9f07fb"
@@ -128,8 +128,8 @@
   {
     "ref": "CIN103",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 66,
-    "y_mm": 64,
+    "x_mm": 66.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/bf7d5dde-014b-4ebe-80ba-681d5494f28a"
@@ -137,8 +137,8 @@
   {
     "ref": "CIN104",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 30,
-    "y_mm": 76,
+    "x_mm": 30.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/cbb2ce82-e5b3-441f-b898-3d6293e5879e"
@@ -146,8 +146,8 @@
   {
     "ref": "CIN105",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 26,
-    "y_mm": 76,
+    "x_mm": 26.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/6320de7c-e143-489a-8b35-214a581cf86d"
@@ -155,8 +155,8 @@
   {
     "ref": "CIN106",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 22,
-    "y_mm": 76,
+    "x_mm": 22.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/fdefb94e-9bca-421a-8855-ced3a1fa8537"
@@ -164,8 +164,8 @@
   {
     "ref": "CIN107",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 113,
-    "y_mm": 64,
+    "x_mm": 113.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/655e91b1-ed99-49a9-b38e-c41d3990e0f5"
@@ -173,8 +173,8 @@
   {
     "ref": "CIN108",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 117,
-    "y_mm": 64,
+    "x_mm": 117.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/0ea2791c-4f45-49ca-9913-3b0d3b45c30f"
@@ -182,8 +182,8 @@
   {
     "ref": "CIN109",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 121,
-    "y_mm": 64,
+    "x_mm": 121.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/53033cfa-9c50-4542-a3bb-4472f179e65b"
@@ -191,8 +191,8 @@
   {
     "ref": "CIN110",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 85,
-    "y_mm": 76,
+    "x_mm": 85.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/50c83928-3b1b-468f-80d5-011eabe6e189"
@@ -200,8 +200,8 @@
   {
     "ref": "CIN111",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 81,
-    "y_mm": 76,
+    "x_mm": 81.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e7c97f3b-8574-4ab0-b18c-8b45db1398d5"
@@ -209,8 +209,8 @@
   {
     "ref": "CIN112",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 77,
-    "y_mm": 76,
+    "x_mm": 77.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f038cef2-0ee3-4919-8578-bff926c95828"
@@ -218,8 +218,8 @@
   {
     "ref": "CIN113",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 168,
-    "y_mm": 64,
+    "x_mm": 168.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b2bd5f62-63df-4efe-b4a0-c22dafda72c8"
@@ -227,8 +227,8 @@
   {
     "ref": "CIN114",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 172,
-    "y_mm": 64,
+    "x_mm": 172.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/608b0040-465e-46d9-a0d3-cf673c2b22d4"
@@ -236,8 +236,8 @@
   {
     "ref": "CIN115",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 176,
-    "y_mm": 64,
+    "x_mm": 176.0,
+    "y_mm": 64.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4f1236c0-d866-4520-ad10-6ab5c772818a"
@@ -245,8 +245,8 @@
   {
     "ref": "CIN116",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 140,
-    "y_mm": 76,
+    "x_mm": 140.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4a0b0018-7de6-41a8-a51f-b601f6a8da1e"
@@ -254,8 +254,8 @@
   {
     "ref": "CIN117",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 136,
-    "y_mm": 76,
+    "x_mm": 136.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/962bb7e8-1fd7-4719-9a4c-2bd84a35e716"
@@ -263,8 +263,8 @@
   {
     "ref": "CIN118",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 132,
-    "y_mm": 76,
+    "x_mm": 132.0,
+    "y_mm": 76.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/bc1405eb-8e14-4c70-b1dd-3dda2d1e7319"
@@ -272,8 +272,8 @@
   {
     "ref": "DBOOT1",
     "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
-    "x_mm": 57,
-    "y_mm": 69,
+    "x_mm": 59.0,
+    "y_mm": 67.4,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/8347f9f9-b912-42f9-9788-4ac1cb68d263"
@@ -281,8 +281,8 @@
   {
     "ref": "DBOOT2",
     "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
-    "x_mm": 31,
-    "y_mm": 71,
+    "x_mm": 29.0,
+    "y_mm": 72.6,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/47318578-9b92-4a60-bbea-15397effd679"
@@ -290,8 +290,8 @@
   {
     "ref": "DBOOT3",
     "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
-    "x_mm": 112,
-    "y_mm": 69,
+    "x_mm": 114.0,
+    "y_mm": 67.4,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/edc2811e-9b38-4c74-a22e-5df4a8e2c484"
@@ -299,8 +299,8 @@
   {
     "ref": "DBOOT4",
     "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
-    "x_mm": 86,
-    "y_mm": 71,
+    "x_mm": 84.0,
+    "y_mm": 72.6,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e67586e7-c141-4e3e-a408-476dc32b5b6f"
@@ -308,8 +308,8 @@
   {
     "ref": "DBOOT5",
     "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
-    "x_mm": 167,
-    "y_mm": 69,
+    "x_mm": 169.0,
+    "y_mm": 67.4,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/40b4e76b-7b7f-48fd-bbaa-a77a581142d5"
@@ -317,8 +317,8 @@
   {
     "ref": "DBOOT6",
     "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
-    "x_mm": 141,
-    "y_mm": 71,
+    "x_mm": 139.0,
+    "y_mm": 72.6,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/49818a84-bdf8-4ef0-b44a-a6b78235e632"
@@ -326,8 +326,8 @@
   {
     "ref": "L1",
     "footprint": "Review:WE_HCFT_2520_74437625200122",
-    "x_mm": 44,
-    "y_mm": 42,
+    "x_mm": 44.0,
+    "y_mm": 42.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/926b30dd-7e02-4b56-a7f5-303a02e71ea7"
@@ -335,8 +335,8 @@
   {
     "ref": "L2",
     "footprint": "Review:WE_HCFT_2520_74437625200122",
-    "x_mm": 44,
-    "y_mm": 98,
+    "x_mm": 44.0,
+    "y_mm": 98.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/846f2bf9-a08f-4e70-abac-93cc16378144"
@@ -344,8 +344,8 @@
   {
     "ref": "L3",
     "footprint": "Review:WE_HCFT_2520_74437625200122",
-    "x_mm": 99,
-    "y_mm": 42,
+    "x_mm": 99.0,
+    "y_mm": 42.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/83487d80-6ffa-4e99-bc35-d0af056dc8d4"
@@ -353,8 +353,8 @@
   {
     "ref": "L4",
     "footprint": "Review:WE_HCFT_2520_74437625200122",
-    "x_mm": 99,
-    "y_mm": 98,
+    "x_mm": 99.0,
+    "y_mm": 98.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/450babd8-bc85-4d02-a01a-e2afe16e2d00"
@@ -362,8 +362,8 @@
   {
     "ref": "L5",
     "footprint": "Review:WE_HCFT_2520_74437625200122",
-    "x_mm": 154,
-    "y_mm": 42,
+    "x_mm": 154.0,
+    "y_mm": 42.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/1a82f0fe-ab02-411a-aaae-b9842484f5fa"
@@ -371,8 +371,8 @@
   {
     "ref": "L6",
     "footprint": "Review:WE_HCFT_2520_74437625200122",
-    "x_mm": 154,
-    "y_mm": 98,
+    "x_mm": 154.0,
+    "y_mm": 98.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/d509bdbb-e4b5-4a8b-a260-a261895800ec"
@@ -380,8 +380,8 @@
   {
     "ref": "QH1",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 44,
-    "y_mm": 64,
+    "x_mm": 44.0,
+    "y_mm": 62.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e8404615-3313-4bbd-ad0e-d9149f118f46"
@@ -389,8 +389,8 @@
   {
     "ref": "QH2",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 44,
-    "y_mm": 76,
+    "x_mm": 44.0,
+    "y_mm": 78.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/3f5c9929-c5af-4b11-962a-29ad2ec6f934"
@@ -398,8 +398,8 @@
   {
     "ref": "QH3",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 99,
-    "y_mm": 64,
+    "x_mm": 99.0,
+    "y_mm": 62.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/bce7b3f4-fa15-460a-907b-0c84a9f1c91f"
@@ -407,8 +407,8 @@
   {
     "ref": "QH4",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 99,
-    "y_mm": 76,
+    "x_mm": 99.0,
+    "y_mm": 78.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/fb3be27f-c4ec-4116-8d8b-8dc28a3867d3"
@@ -416,8 +416,8 @@
   {
     "ref": "QH5",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 154,
-    "y_mm": 64,
+    "x_mm": 154.0,
+    "y_mm": 62.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/bb1f6ec0-6d2a-443d-8fba-a0147c8d2bb5"
@@ -425,8 +425,8 @@
   {
     "ref": "QH6",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 154,
-    "y_mm": 76,
+    "x_mm": 154.0,
+    "y_mm": 78.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/045574fd-5870-433b-a2bc-1cf4e8768f71"
@@ -434,8 +434,8 @@
   {
     "ref": "QLA1",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 35,
-    "y_mm": 64,
+    "x_mm": 35.0,
+    "y_mm": 64.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/7c21081d-8e42-418d-9da8-f7c1a2f68f5d"
@@ -443,8 +443,8 @@
   {
     "ref": "QLA2",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 53,
-    "y_mm": 76,
+    "x_mm": 53.0,
+    "y_mm": 76.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e221f20e-9083-412c-a63a-d99e04cc436d"
@@ -452,8 +452,8 @@
   {
     "ref": "QLA3",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 90,
-    "y_mm": 64,
+    "x_mm": 90.0,
+    "y_mm": 64.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b916066b-f697-4563-91e1-6ad8e210bacc"
@@ -461,8 +461,8 @@
   {
     "ref": "QLA4",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 108,
-    "y_mm": 76,
+    "x_mm": 108.0,
+    "y_mm": 76.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/34bd9711-63ae-4020-9440-ddfbe0103400"
@@ -470,8 +470,8 @@
   {
     "ref": "QLA5",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 145,
-    "y_mm": 64,
+    "x_mm": 145.0,
+    "y_mm": 64.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/c7072cd6-c3e8-41cc-959f-79649bbc371a"
@@ -479,8 +479,8 @@
   {
     "ref": "QLA6",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 163,
-    "y_mm": 76,
+    "x_mm": 163.0,
+    "y_mm": 76.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/22142ac5-da02-4f7b-8fc7-e825f8586e54"
@@ -488,7 +488,7 @@
   {
     "ref": "QLB1",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 35,
+    "x_mm": 35.0,
     "y_mm": 56.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -497,7 +497,7 @@
   {
     "ref": "QLB2",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 53,
+    "x_mm": 53.0,
     "y_mm": 83.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -506,7 +506,7 @@
   {
     "ref": "QLB3",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 90,
+    "x_mm": 90.0,
     "y_mm": 56.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -515,7 +515,7 @@
   {
     "ref": "QLB4",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 108,
+    "x_mm": 108.0,
     "y_mm": 83.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -524,7 +524,7 @@
   {
     "ref": "QLB5",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 145,
+    "x_mm": 145.0,
     "y_mm": 56.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -533,7 +533,7 @@
   {
     "ref": "QLB6",
     "footprint": "Review:TI_Q5B_5x6",
-    "x_mm": 163,
+    "x_mm": 163.0,
     "y_mm": 83.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -542,8 +542,8 @@
   {
     "ref": "RFBV1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 182,
-    "y_mm": 19,
+    "x_mm": 182.0,
+    "y_mm": 19.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/40867a05-872e-45f5-8c09-5e7e89eb188d"
@@ -551,8 +551,8 @@
   {
     "ref": "RGH1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 40,
-    "y_mm": 68,
+    "x_mm": 41.8,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/12edfda5-5be3-4652-b5fb-93ee9753b3ff"
@@ -560,8 +560,8 @@
   {
     "ref": "RGH2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 48,
-    "y_mm": 72,
+    "x_mm": 46.2,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/bab06b78-0873-4423-8619-7fa3fd77bd5d"
@@ -569,8 +569,8 @@
   {
     "ref": "RGH3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 95,
-    "y_mm": 68,
+    "x_mm": 96.8,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/9961b72f-c166-4552-aafe-145636fda414"
@@ -578,8 +578,8 @@
   {
     "ref": "RGH4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 103,
-    "y_mm": 72,
+    "x_mm": 101.2,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/3050e005-7c28-482d-a93c-08592c0ac14f"
@@ -587,8 +587,8 @@
   {
     "ref": "RGH5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 150,
-    "y_mm": 68,
+    "x_mm": 151.8,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/d626fe8a-740e-47c4-a31b-240792eb813d"
@@ -596,8 +596,8 @@
   {
     "ref": "RGH6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 158,
-    "y_mm": 72,
+    "x_mm": 156.2,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/80a1cbab-7a0c-4394-a948-823189bfbf36"
@@ -605,8 +605,8 @@
   {
     "ref": "RGLA1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 29,
-    "y_mm": 66,
+    "x_mm": 29.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/a9b405a0-b95b-45c9-8f67-e3329137a3cc"
@@ -614,8 +614,8 @@
   {
     "ref": "RGLA2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 59,
-    "y_mm": 74,
+    "x_mm": 59.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/686271ae-7187-4dfb-8d8b-bc478b5e93a4"
@@ -623,8 +623,8 @@
   {
     "ref": "RGLA3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 84,
-    "y_mm": 66,
+    "x_mm": 84.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/de61fbe0-d386-4a35-90b4-5fcbbcdf003f"
@@ -632,8 +632,8 @@
   {
     "ref": "RGLA4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 114,
-    "y_mm": 74,
+    "x_mm": 114.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/6f02cc39-37ef-4945-86ed-f43f8fcf7422"
@@ -641,8 +641,8 @@
   {
     "ref": "RGLA5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 139,
-    "y_mm": 66,
+    "x_mm": 139.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e6b0b559-4f28-47b4-93d5-bd2a5ad58c91"
@@ -650,8 +650,8 @@
   {
     "ref": "RGLA6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 169,
-    "y_mm": 74,
+    "x_mm": 169.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/5f0b7b5a-900d-4e08-a20f-3f844180395c"
@@ -659,7 +659,7 @@
   {
     "ref": "RGLB1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 29,
+    "x_mm": 29.0,
     "y_mm": 58.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -668,7 +668,7 @@
   {
     "ref": "RGLB2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 59,
+    "x_mm": 59.0,
     "y_mm": 81.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -677,7 +677,7 @@
   {
     "ref": "RGLB3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 84,
+    "x_mm": 84.0,
     "y_mm": 58.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -686,7 +686,7 @@
   {
     "ref": "RGLB4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 114,
+    "x_mm": 114.0,
     "y_mm": 81.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -695,7 +695,7 @@
   {
     "ref": "RGLB5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 139,
+    "x_mm": 139.0,
     "y_mm": 58.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -704,7 +704,7 @@
   {
     "ref": "RGLB6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 169,
+    "x_mm": 169.0,
     "y_mm": 81.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -713,8 +713,8 @@
   {
     "ref": "RGOFFH1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 45,
-    "y_mm": 68,
+    "x_mm": 45.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/234543b9-2a9d-4838-894c-c553fa137f27"
@@ -722,8 +722,8 @@
   {
     "ref": "RGOFFH2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 43,
-    "y_mm": 72,
+    "x_mm": 43.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/16e75df3-17ae-424b-b96c-f960ec79a3e0"
@@ -731,8 +731,8 @@
   {
     "ref": "RGOFFH3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 100,
-    "y_mm": 68,
+    "x_mm": 100.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/49f60593-4c0c-460d-b5c9-e5d0b84fba9c"
@@ -740,8 +740,8 @@
   {
     "ref": "RGOFFH4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 98,
-    "y_mm": 72,
+    "x_mm": 98.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/08a476ef-eb19-41c9-a61e-c6f6f9dc2362"
@@ -749,8 +749,8 @@
   {
     "ref": "RGOFFH5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 155,
-    "y_mm": 68,
+    "x_mm": 155.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/d78749f8-69bb-4038-9e81-5933c7e5d96e"
@@ -758,8 +758,8 @@
   {
     "ref": "RGOFFH6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 153,
-    "y_mm": 72,
+    "x_mm": 153.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/76d48950-bf55-4674-a793-97d9d5153721"
@@ -767,8 +767,8 @@
   {
     "ref": "RGOFFLA1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 24,
-    "y_mm": 66,
+    "x_mm": 24.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4e79db27-6a10-4126-b663-6385014854ef"
@@ -776,8 +776,8 @@
   {
     "ref": "RGOFFLA2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 64,
-    "y_mm": 74,
+    "x_mm": 64.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/a5379970-9f79-4bd2-aa55-7aa7bdf19f40"
@@ -785,8 +785,8 @@
   {
     "ref": "RGOFFLA3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 79,
-    "y_mm": 66,
+    "x_mm": 79.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/7c1bc211-7068-4439-b143-042978e648ea"
@@ -794,8 +794,8 @@
   {
     "ref": "RGOFFLA4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 119,
-    "y_mm": 74,
+    "x_mm": 119.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/def9d71e-aa3c-46b9-8d5c-a47db98aa91f"
@@ -803,8 +803,8 @@
   {
     "ref": "RGOFFLA5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 134,
-    "y_mm": 66,
+    "x_mm": 134.0,
+    "y_mm": 66.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/664d8b45-14f8-4236-8829-06ad49bb42ed"
@@ -812,8 +812,8 @@
   {
     "ref": "RGOFFLA6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 174,
-    "y_mm": 74,
+    "x_mm": 174.0,
+    "y_mm": 74.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/dc45b385-8c0c-47ec-bf7a-b27cee1a119f"
@@ -821,7 +821,7 @@
   {
     "ref": "RGOFFLB1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 24,
+    "x_mm": 24.0,
     "y_mm": 58.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -830,7 +830,7 @@
   {
     "ref": "RGOFFLB2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 64,
+    "x_mm": 64.0,
     "y_mm": 81.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -839,7 +839,7 @@
   {
     "ref": "RGOFFLB3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 79,
+    "x_mm": 79.0,
     "y_mm": 58.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -848,7 +848,7 @@
   {
     "ref": "RGOFFLB4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 119,
+    "x_mm": 119.0,
     "y_mm": 81.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -857,7 +857,7 @@
   {
     "ref": "RGOFFLB5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 134,
+    "x_mm": 134.0,
     "y_mm": 58.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -866,7 +866,7 @@
   {
     "ref": "RGOFFLB6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 174,
+    "x_mm": 174.0,
     "y_mm": 81.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -875,8 +875,8 @@
   {
     "ref": "RHPD1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 51,
-    "y_mm": 71,
+    "x_mm": 52.0,
+    "y_mm": 70.3,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/9af0a704-0fa0-4aa0-8a4a-1a42f356ca0f"
@@ -884,8 +884,8 @@
   {
     "ref": "RHPD2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 37,
-    "y_mm": 69,
+    "x_mm": 36.0,
+    "y_mm": 69.7,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/17b8a091-0e93-40b4-bd26-1526ade12504"
@@ -893,8 +893,8 @@
   {
     "ref": "RHPD3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 106,
-    "y_mm": 71,
+    "x_mm": 107.0,
+    "y_mm": 70.3,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/9d111cbb-337f-42f8-8367-d73aa476422f"
@@ -902,8 +902,8 @@
   {
     "ref": "RHPD4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 92,
-    "y_mm": 69,
+    "x_mm": 91.0,
+    "y_mm": 69.7,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/a18fedf2-17e0-4906-87df-6960741e1b74"
@@ -911,8 +911,8 @@
   {
     "ref": "RHPD5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 161,
-    "y_mm": 71,
+    "x_mm": 162.0,
+    "y_mm": 70.3,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/1f2564c3-4e92-49e7-842c-4515205b6468"
@@ -920,8 +920,8 @@
   {
     "ref": "RHPD6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 147,
-    "y_mm": 69,
+    "x_mm": 146.0,
+    "y_mm": 69.7,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/912dae6f-61d3-424d-bb13-15dc84d28967"
@@ -929,8 +929,8 @@
   {
     "ref": "RLPDA1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 29,
-    "y_mm": 69,
+    "x_mm": 29.0,
+    "y_mm": 69.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e6e3fb72-edfd-4312-8fcb-98368fb417eb"
@@ -938,8 +938,8 @@
   {
     "ref": "RLPDA2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 59,
-    "y_mm": 71,
+    "x_mm": 59.0,
+    "y_mm": 71.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/abd196bf-37f5-4a41-a5cf-61c5dc838300"
@@ -947,8 +947,8 @@
   {
     "ref": "RLPDA3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 84,
-    "y_mm": 69,
+    "x_mm": 84.0,
+    "y_mm": 69.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/a543f99e-bc41-4129-a9b2-b753b3c308b5"
@@ -956,8 +956,8 @@
   {
     "ref": "RLPDA4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 114,
-    "y_mm": 71,
+    "x_mm": 114.0,
+    "y_mm": 71.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4e8e8b33-6c91-4117-9c3d-8bee9fa97c66"
@@ -965,8 +965,8 @@
   {
     "ref": "RLPDA5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 139,
-    "y_mm": 69,
+    "x_mm": 139.0,
+    "y_mm": 69.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/eaed8de9-54c0-4a85-99fc-ca21b676900b"
@@ -974,8 +974,8 @@
   {
     "ref": "RLPDA6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 169,
-    "y_mm": 71,
+    "x_mm": 169.0,
+    "y_mm": 71.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4510fcc7-3fd6-4e6c-b92f-a74fcfc1eaa4"
@@ -983,7 +983,7 @@
   {
     "ref": "RLPDB1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 29,
+    "x_mm": 29.0,
     "y_mm": 55.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -992,7 +992,7 @@
   {
     "ref": "RLPDB2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 59,
+    "x_mm": 59.0,
     "y_mm": 84.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -1001,7 +1001,7 @@
   {
     "ref": "RLPDB3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 84,
+    "x_mm": 84.0,
     "y_mm": 55.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -1010,7 +1010,7 @@
   {
     "ref": "RLPDB4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 114,
+    "x_mm": 114.0,
     "y_mm": 84.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -1019,7 +1019,7 @@
   {
     "ref": "RLPDB5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 139,
+    "x_mm": 139.0,
     "y_mm": 55.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -1028,7 +1028,7 @@
   {
     "ref": "RLPDB6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 169,
+    "x_mm": 169.0,
     "y_mm": 84.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -1037,8 +1037,8 @@
   {
     "ref": "RSA1",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 65,
-    "y_mm": 47,
+    "x_mm": 65.0,
+    "y_mm": 47.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f8db23de-c233-4563-988d-46976c475ba4"
@@ -1046,8 +1046,8 @@
   {
     "ref": "RSA2",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 23,
-    "y_mm": 93,
+    "x_mm": 23.0,
+    "y_mm": 93.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/3c59f265-4076-4dfe-9c41-85552d74b3db"
@@ -1055,8 +1055,8 @@
   {
     "ref": "RSA3",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 120,
-    "y_mm": 47,
+    "x_mm": 120.0,
+    "y_mm": 47.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/3c4589df-0345-476f-b3c3-dd523fd73254"
@@ -1064,8 +1064,8 @@
   {
     "ref": "RSA4",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 78,
-    "y_mm": 93,
+    "x_mm": 78.0,
+    "y_mm": 93.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/d26e16be-4f34-4ccd-b3d4-32ff9fc251f6"
@@ -1073,8 +1073,8 @@
   {
     "ref": "RSA5",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 175,
-    "y_mm": 47,
+    "x_mm": 175.0,
+    "y_mm": 47.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/579de328-55c8-4713-b538-76f03f3db698"
@@ -1082,8 +1082,8 @@
   {
     "ref": "RSA6",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 133,
-    "y_mm": 93,
+    "x_mm": 133.0,
+    "y_mm": 93.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e124973d-6394-48be-88c5-99964a82fd34"
@@ -1091,8 +1091,8 @@
   {
     "ref": "RSB1",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 65,
-    "y_mm": 35,
+    "x_mm": 65.0,
+    "y_mm": 35.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/869cd2d1-ad98-4fde-8647-ff9214919ea1"
@@ -1100,8 +1100,8 @@
   {
     "ref": "RSB2",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 23,
-    "y_mm": 105,
+    "x_mm": 23.0,
+    "y_mm": 105.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/490117bc-2560-4405-b622-57ccc436b430"
@@ -1109,8 +1109,8 @@
   {
     "ref": "RSB3",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 120,
-    "y_mm": 35,
+    "x_mm": 120.0,
+    "y_mm": 35.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/af8f0051-204c-408b-afe5-9f37241d3ec8"
@@ -1118,8 +1118,8 @@
   {
     "ref": "RSB4",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 78,
-    "y_mm": 105,
+    "x_mm": 78.0,
+    "y_mm": 105.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/877cadf9-cc55-47ea-984b-75719e75a56f"
@@ -1127,8 +1127,8 @@
   {
     "ref": "RSB5",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 175,
-    "y_mm": 35,
+    "x_mm": 175.0,
+    "y_mm": 35.0,
     "rotation_deg": 90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/046c7bee-0fef-4dc6-bd4d-0021bfcacf09"
@@ -1136,8 +1136,8 @@
   {
     "ref": "RSB6",
     "footprint": "Review:CSS2H_3920_Kelvin",
-    "x_mm": 133,
-    "y_mm": 105,
+    "x_mm": 133.0,
+    "y_mm": 105.0,
     "rotation_deg": -90.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/2f028d5d-2b38-4c35-9b20-7cdd50fd4a25"
@@ -1145,7 +1145,7 @@
   {
     "ref": "RVS1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 70,
+    "x_mm": 70.0,
     "y_mm": 31.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -1154,7 +1154,7 @@
   {
     "ref": "RVS2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 18,
+    "x_mm": 18.0,
     "y_mm": 108.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -1163,7 +1163,7 @@
   {
     "ref": "RVS3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 125,
+    "x_mm": 125.0,
     "y_mm": 31.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -1172,7 +1172,7 @@
   {
     "ref": "RVS4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 73,
+    "x_mm": 73.0,
     "y_mm": 108.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -1181,7 +1181,7 @@
   {
     "ref": "RVS5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 180,
+    "x_mm": 180.0,
     "y_mm": 31.5,
     "rotation_deg": 0.0,
     "side": "F",
@@ -1190,7 +1190,7 @@
   {
     "ref": "RVS6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 128,
+    "x_mm": 128.0,
     "y_mm": 108.5,
     "rotation_deg": 180.0,
     "side": "F",
@@ -1199,8 +1199,8 @@
   {
     "ref": "CCOMP1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 63,
-    "y_mm": 86,
+    "x_mm": 63.0,
+    "y_mm": 86.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/406d0397-c9f2-46f6-b456-8cefe5a1741d"
@@ -1208,8 +1208,8 @@
   {
     "ref": "CCS1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 56,
-    "y_mm": 61,
+    "x_mm": 56.0,
+    "y_mm": 61.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/847e351f-0b99-4bda-aac7-0e064917568c"
@@ -1217,7 +1217,7 @@
   {
     "ref": "CCS2",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 56,
+    "x_mm": 56.0,
     "y_mm": 79.5,
     "rotation_deg": 180.0,
     "side": "B",
@@ -1226,8 +1226,8 @@
   {
     "ref": "CCS3",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 111,
-    "y_mm": 61,
+    "x_mm": 111.0,
+    "y_mm": 61.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/2d634019-5b1c-4b48-bb35-fbf1904b27f6"
@@ -1235,7 +1235,7 @@
   {
     "ref": "CCS4",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 111,
+    "x_mm": 111.0,
     "y_mm": 79.5,
     "rotation_deg": 180.0,
     "side": "B",
@@ -1244,8 +1244,8 @@
   {
     "ref": "CCS5",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 166,
-    "y_mm": 61,
+    "x_mm": 166.0,
+    "y_mm": 61.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/66acc4e5-01a2-4d66-b4fd-bb2ace81fa66"
@@ -1253,7 +1253,7 @@
   {
     "ref": "CCS6",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 166,
+    "x_mm": 166.0,
     "y_mm": 79.5,
     "rotation_deg": 180.0,
     "side": "B",
@@ -1262,8 +1262,8 @@
   {
     "ref": "CHF1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 53,
-    "y_mm": 84,
+    "x_mm": 53.0,
+    "y_mm": 84.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/a54e41af-0bfa-42a4-b15b-b8022143de01"
@@ -1271,8 +1271,8 @@
   {
     "ref": "CRES1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 37,
-    "y_mm": 75,
+    "x_mm": 37.0,
+    "y_mm": 75.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/f84a0769-c004-481d-9c85-bfba2fd57755"
@@ -1280,8 +1280,8 @@
   {
     "ref": "CRES2",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 92,
-    "y_mm": 75,
+    "x_mm": 92.0,
+    "y_mm": 75.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/38c0de3c-f0ff-40c9-9932-809e14098a6a"
@@ -1289,8 +1289,8 @@
   {
     "ref": "CRES3",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 147,
-    "y_mm": 75,
+    "x_mm": 147.0,
+    "y_mm": 75.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/ab0e0785-4821-47d0-9915-deb95c93d69f"
@@ -1298,8 +1298,8 @@
   {
     "ref": "CSS1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 63,
-    "y_mm": 91,
+    "x_mm": 63.0,
+    "y_mm": 91.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/008691e6-c211-4d71-9937-0d5a17238776"
@@ -1307,8 +1307,8 @@
   {
     "ref": "CVCCA1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 44,
-    "y_mm": 64,
+    "x_mm": 44.0,
+    "y_mm": 62.5,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/822581a3-dd93-4bb5-a019-638bcb10dadd"
@@ -1316,8 +1316,8 @@
   {
     "ref": "CVCCA2",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 99,
-    "y_mm": 64,
+    "x_mm": 99.0,
+    "y_mm": 62.5,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/7a906879-06c0-44fb-91fd-6b9c7a8ad2fa"
@@ -1325,8 +1325,8 @@
   {
     "ref": "CVCCA3",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 154,
-    "y_mm": 64,
+    "x_mm": 154.0,
+    "y_mm": 62.5,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/fd8f55aa-da07-411d-b470-70520495fc30"
@@ -1334,8 +1334,8 @@
   {
     "ref": "CVCCB1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 44,
-    "y_mm": 76,
+    "x_mm": 44.0,
+    "y_mm": 77.5,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/30ad710d-7956-4862-8277-72696a80f2af"
@@ -1343,8 +1343,8 @@
   {
     "ref": "CVCCB2",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 99,
-    "y_mm": 76,
+    "x_mm": 99.0,
+    "y_mm": 77.5,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/6d508c85-3853-4b6e-add7-48d75c85d9e4"
@@ -1352,8 +1352,8 @@
   {
     "ref": "CVCCB3",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 154,
-    "y_mm": 76,
+    "x_mm": 154.0,
+    "y_mm": 77.5,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/c08fdeda-3034-451a-9793-04a57df08bfa"
@@ -1361,8 +1361,8 @@
   {
     "ref": "CVCCX1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 51,
-    "y_mm": 70,
+    "x_mm": 51.0,
+    "y_mm": 70.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/66421429-8634-4fdb-9264-26549a538422"
@@ -1370,8 +1370,8 @@
   {
     "ref": "CVCCX2",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 106,
-    "y_mm": 70,
+    "x_mm": 106.0,
+    "y_mm": 70.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/25f1996c-c020-41c4-bd9d-4f9963efecc9"
@@ -1379,8 +1379,8 @@
   {
     "ref": "CVCCX3",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 161,
-    "y_mm": 70,
+    "x_mm": 161.0,
+    "y_mm": 70.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/8f637116-870d-479a-b385-63e576cae90a"
@@ -1388,8 +1388,8 @@
   {
     "ref": "CVDDA1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 37,
-    "y_mm": 66,
+    "x_mm": 37.0,
+    "y_mm": 66.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/a306a45b-eae6-4526-8591-e9d910272bb0"
@@ -1397,8 +1397,8 @@
   {
     "ref": "CVDDA2",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 92,
-    "y_mm": 66,
+    "x_mm": 92.0,
+    "y_mm": 66.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/99fd88cb-8276-40e3-9c8e-62e6e5142e5d"
@@ -1406,8 +1406,8 @@
   {
     "ref": "CVDDA3",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 147,
-    "y_mm": 66,
+    "x_mm": 147.0,
+    "y_mm": 66.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/740ca546-3d7a-491b-a35e-bccb0099c7e3"
@@ -1415,8 +1415,8 @@
   {
     "ref": "CVIN1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 51,
-    "y_mm": 61,
+    "x_mm": 51.0,
+    "y_mm": 61.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/26e61e8f-5513-4523-85bb-9154f35ca0fd"
@@ -1424,8 +1424,8 @@
   {
     "ref": "CVIN2",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 106,
-    "y_mm": 61,
+    "x_mm": 106.0,
+    "y_mm": 61.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/15367883-ac7f-4bdd-b2c9-34cbec767190"
@@ -1433,8 +1433,8 @@
   {
     "ref": "CVIN3",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 161,
-    "y_mm": 61,
+    "x_mm": 161.0,
+    "y_mm": 61.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/84c35133-2cf1-479c-a991-d6b50b6d8c52"
@@ -1442,8 +1442,8 @@
   {
     "ref": "RCOMP1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 53,
-    "y_mm": 80,
+    "x_mm": 53.0,
+    "y_mm": 80.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/38659d25-a49e-4412-a8c7-13821f0ac9f3"
@@ -1451,8 +1451,8 @@
   {
     "ref": "RCS1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 70,
-    "y_mm": 52,
+    "x_mm": 70.0,
+    "y_mm": 52.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/96baf16b-5956-4862-9f3f-2f2b9eea4b32"
@@ -1460,8 +1460,8 @@
   {
     "ref": "RCS2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 18,
-    "y_mm": 88,
+    "x_mm": 18.0,
+    "y_mm": 88.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/c136cd8d-b57d-4aac-9622-445bcc3d5d88"
@@ -1469,8 +1469,8 @@
   {
     "ref": "RCS3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 125,
-    "y_mm": 52,
+    "x_mm": 125.0,
+    "y_mm": 52.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/480e27a4-4962-4e84-8930-3d5a4c64dda1"
@@ -1478,8 +1478,8 @@
   {
     "ref": "RCS4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 73,
-    "y_mm": 88,
+    "x_mm": 73.0,
+    "y_mm": 88.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/09581f02-b9e9-44cf-8b56-57b91fde52ed"
@@ -1487,8 +1487,8 @@
   {
     "ref": "RCS5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 180,
-    "y_mm": 52,
+    "x_mm": 180.0,
+    "y_mm": 52.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/07ea314d-1cf2-4873-b748-68128868b336"
@@ -1496,8 +1496,8 @@
   {
     "ref": "RCS6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 128,
-    "y_mm": 88,
+    "x_mm": 128.0,
+    "y_mm": 88.0,
     "rotation_deg": 180.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/4d55d350-426b-46e4-97f6-73f253eaaabd"
@@ -1505,8 +1505,8 @@
   {
     "ref": "RFBB1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 65,
-    "y_mm": 56,
+    "x_mm": 65.0,
+    "y_mm": 56.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/5057116a-4486-4b47-9df4-f0d31995e82a"
@@ -1514,8 +1514,8 @@
   {
     "ref": "RFBT1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 60,
-    "y_mm": 56,
+    "x_mm": 60.0,
+    "y_mm": 56.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/d8639513-9210-4ea3-a438-8d66133eb9e2"
@@ -1523,8 +1523,8 @@
   {
     "ref": "RPG1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 62,
-    "y_mm": 58,
+    "x_mm": 62.0,
+    "y_mm": 58.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/7c336302-3f16-4571-b3e3-2638378df642"
@@ -1532,8 +1532,8 @@
   {
     "ref": "RPG2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 62,
-    "y_mm": 81,
+    "x_mm": 62.0,
+    "y_mm": 81.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/5b4eca30-fb75-4045-bef3-7c24f9501740"
@@ -1541,8 +1541,8 @@
   {
     "ref": "RPG3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 117,
-    "y_mm": 58,
+    "x_mm": 117.0,
+    "y_mm": 58.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/5cb754c0-e80b-4d68-822a-c224ec24ad8e"
@@ -1550,8 +1550,8 @@
   {
     "ref": "RPG4",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 117,
-    "y_mm": 81,
+    "x_mm": 117.0,
+    "y_mm": 81.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/f21d9853-4cb1-4ef0-827f-b003fcc2a2e8"
@@ -1559,8 +1559,8 @@
   {
     "ref": "RPG5",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 172,
-    "y_mm": 58,
+    "x_mm": 172.0,
+    "y_mm": 58.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/199e7bc2-613e-4aa8-8c68-6ee20d8e91ca"
@@ -1568,8 +1568,8 @@
   {
     "ref": "RPG6",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 172,
-    "y_mm": 81,
+    "x_mm": 172.0,
+    "y_mm": 81.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/d14a6eae-d7ca-49bf-9260-4994980b8e48"
@@ -1577,8 +1577,8 @@
   {
     "ref": "RRT1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 37,
-    "y_mm": 71,
+    "x_mm": 37.0,
+    "y_mm": 71.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/c2eccad7-cbb8-4990-97b8-e383ed3525be"
@@ -1586,8 +1586,8 @@
   {
     "ref": "RRT2",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 92,
-    "y_mm": 71,
+    "x_mm": 92.0,
+    "y_mm": 71.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/71d050bf-4081-4e09-83e0-0c6aa9d7af85"
@@ -1595,8 +1595,8 @@
   {
     "ref": "RRT3",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 147,
-    "y_mm": 71,
+    "x_mm": 147.0,
+    "y_mm": 71.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/5a5fbe35-f08f-42e5-aa60-12b88843c106"
@@ -1604,8 +1604,8 @@
   {
     "ref": "U1",
     "footprint": "Review:TI_RHA0040N",
-    "x_mm": 44,
-    "y_mm": 70,
+    "x_mm": 44.0,
+    "y_mm": 70.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/1fbd6c34-78f4-46bf-8f0e-f3c4b80c8cfe"
@@ -1613,8 +1613,8 @@
   {
     "ref": "U2",
     "footprint": "Review:TI_RHA0040N",
-    "x_mm": 99,
-    "y_mm": 70,
+    "x_mm": 99.0,
+    "y_mm": 70.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/6e6d0785-a91a-4ab2-ad41-9fef2eeaf442"
@@ -1622,8 +1622,8 @@
   {
     "ref": "U3",
     "footprint": "Review:TI_RHA0040N",
-    "x_mm": 154,
-    "y_mm": 70,
+    "x_mm": 154.0,
+    "y_mm": 70.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de/2cc4931e-2a7f-4149-8154-2b1fbeacd60a"
@@ -1631,8 +1631,8 @@
   {
     "ref": "CDECU10",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 38,
-    "y_mm": 110,
+    "x_mm": 38.0,
+    "y_mm": 110.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/7e7408e0-d5dd-473c-872d-ab834c05d372"
@@ -1640,8 +1640,8 @@
   {
     "ref": "CDECU11",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 54,
-    "y_mm": 110,
+    "x_mm": 54.0,
+    "y_mm": 110.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/44ffe115-ec57-470d-85a3-bf1e8b42c74e"
@@ -1649,8 +1649,8 @@
   {
     "ref": "CDECU12",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 70,
-    "y_mm": 110,
+    "x_mm": 70.0,
+    "y_mm": 110.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/26f5826c-d850-43ae-a8e0-f407daf2aea2"
@@ -1658,8 +1658,8 @@
   {
     "ref": "CDECU13",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 86,
-    "y_mm": 110,
+    "x_mm": 86.0,
+    "y_mm": 110.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/7c7a8eea-b6b6-418d-8355-7751fefaad44"
@@ -1667,8 +1667,8 @@
   {
     "ref": "CDECU14",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 102,
-    "y_mm": 110,
+    "x_mm": 102.0,
+    "y_mm": 110.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/7359f7fb-8350-4bc5-af33-5f8a1c79b0cb"
@@ -1676,8 +1676,8 @@
   {
     "ref": "CDECU15",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 108,
-    "y_mm": 111,
+    "x_mm": 108.0,
+    "y_mm": 111.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/74fe2ac1-fef1-486f-95bd-40fab33378c2"
@@ -1685,8 +1685,8 @@
   {
     "ref": "CDECU16",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 134,
-    "y_mm": 110,
+    "x_mm": 134.0,
+    "y_mm": 110.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/08001c5e-5649-4b4a-a1b0-a1ea99a9a544"
@@ -1694,8 +1694,8 @@
   {
     "ref": "CDECX1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 22,
-    "y_mm": 110,
+    "x_mm": 22.0,
+    "y_mm": 110.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/b9f16338-3bec-434c-8ac7-729679f773b1"
@@ -1703,8 +1703,8 @@
   {
     "ref": "CPOR1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 13,
-    "y_mm": 94,
+    "x_mm": 13.0,
+    "y_mm": 94.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/6e75b8d6-4949-4633-8994-4536506b9f9b"
@@ -1712,8 +1712,8 @@
   {
     "ref": "JCTRL1",
     "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical",
-    "x_mm": 184,
-    "y_mm": 68,
+    "x_mm": 184.0,
+    "y_mm": 68.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/a976f77b-c730-4066-a40c-44e89c3208e4"
@@ -1721,8 +1721,8 @@
   {
     "ref": "RENPD1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 123,
-    "y_mm": 88,
+    "x_mm": 123.0,
+    "y_mm": 88.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/36defe14-2f6e-4926-9541-f17b35351cee"
@@ -1730,8 +1730,8 @@
   {
     "ref": "RFAULT1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 130,
-    "y_mm": 95,
+    "x_mm": 130.0,
+    "y_mm": 95.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/80faa369-c8e1-47ba-a0ec-98de8fb3c647"
@@ -1739,8 +1739,8 @@
   {
     "ref": "RFAULTPD1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 136,
-    "y_mm": 95,
+    "x_mm": 136.0,
+    "y_mm": 95.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/57b720da-cfb7-40c6-8f30-54dfe1bf48aa"
@@ -1748,8 +1748,8 @@
   {
     "ref": "RPOR1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 18,
-    "y_mm": 91,
+    "x_mm": 18.0,
+    "y_mm": 91.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/61fe89a0-d28e-4629-a3c6-94f604097c7f"
@@ -1757,8 +1757,8 @@
   {
     "ref": "RRUN1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 130,
-    "y_mm": 91,
+    "x_mm": 130.0,
+    "y_mm": 91.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/14bbd3b6-a48e-4f14-961c-94ae4c8f9cee"
@@ -1766,8 +1766,8 @@
   {
     "ref": "RRUNPD1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 136,
-    "y_mm": 91,
+    "x_mm": 136.0,
+    "y_mm": 91.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/f6381a20-c9fe-4427-8e7a-04c7ce7eee84"
@@ -1775,8 +1775,8 @@
   {
     "ref": "U10",
     "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
-    "x_mm": 43,
-    "y_mm": 102,
+    "x_mm": 43.0,
+    "y_mm": 102.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/3d0913ab-c538-4704-85dc-227a2c76875f"
@@ -1784,8 +1784,8 @@
   {
     "ref": "U11",
     "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
-    "x_mm": 62,
-    "y_mm": 102,
+    "x_mm": 62.0,
+    "y_mm": 102.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/7dea9e76-73e7-4938-a3e1-d3aa68ea975d"
@@ -1793,8 +1793,8 @@
   {
     "ref": "U12",
     "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
-    "x_mm": 81,
-    "y_mm": 102,
+    "x_mm": 81.0,
+    "y_mm": 102.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/52818d4c-b095-4624-adf5-9d72eac15808"
@@ -1802,7 +1802,7 @@
   {
     "ref": "U13",
     "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
-    "x_mm": 114,
+    "x_mm": 114.0,
     "y_mm": 111.5,
     "rotation_deg": 180.0,
     "side": "B",
@@ -1811,8 +1811,8 @@
   {
     "ref": "U14",
     "footprint": "Package_TO_SOT_SMD:SOT-23-6",
-    "x_mm": 17,
-    "y_mm": 87,
+    "x_mm": 17.0,
+    "y_mm": 87.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/0cd998eb-1c77-49f6-a4c9-9a1436385bfe"
@@ -1820,8 +1820,8 @@
   {
     "ref": "U15",
     "footprint": "Package_TO_SOT_SMD:SOT-23-5",
-    "x_mm": 23,
-    "y_mm": 94,
+    "x_mm": 23.0,
+    "y_mm": 94.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/c4cc0b92-1afa-4372-b21d-387e20b6adc8"
@@ -1829,8 +1829,8 @@
   {
     "ref": "U16",
     "footprint": "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm",
-    "x_mm": 130,
-    "y_mm": 102,
+    "x_mm": 130.0,
+    "y_mm": 102.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/55a0b80b-9194-4e6f-9593-1ce807701f9c"
@@ -1838,8 +1838,8 @@
   {
     "ref": "X1",
     "footprint": "Oscillator:Oscillator_SMD_Abracon_ASV-4Pin_7.0x5.1mm",
-    "x_mm": 23,
-    "y_mm": 102,
+    "x_mm": 23.0,
+    "y_mm": 102.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de/2d4c8aab-1d57-4bd1-b698-f21006bf35b5"
@@ -1847,8 +1847,8 @@
   {
     "ref": "CAUXBOOT1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 18,
-    "y_mm": 57,
+    "x_mm": 18.0,
+    "y_mm": 57.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/e468ab0e-b9da-409f-859c-666e30bfb828"
@@ -1856,8 +1856,8 @@
   {
     "ref": "CAUXHF1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 14,
-    "y_mm": 56,
+    "x_mm": 14.0,
+    "y_mm": 56.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/77200912-0f3f-4799-9012-13802fd1b728"
@@ -1865,8 +1865,8 @@
   {
     "ref": "CAUXIN1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 12,
-    "y_mm": 51,
+    "x_mm": 12.0,
+    "y_mm": 51.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/ea2627e6-c124-4ba1-932c-600c60f6758d"
@@ -1874,8 +1874,8 @@
   {
     "ref": "CAUXOUT1",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 26,
-    "y_mm": 60,
+    "x_mm": 26.0,
+    "y_mm": 60.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/f17375f7-178f-4d27-94f5-471a4a1303db"
@@ -1883,8 +1883,8 @@
   {
     "ref": "CAUXOUT2",
     "footprint": "Capacitor_SMD:C_1210_3225Metric",
-    "x_mm": 26,
-    "y_mm": 66,
+    "x_mm": 26.0,
+    "y_mm": 66.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/7daf6844-fa35-4817-82bd-2e352b7a7bc6"
@@ -1892,8 +1892,8 @@
   {
     "ref": "CAUXVCC1",
     "footprint": "Capacitor_SMD:C_0603_1608Metric",
-    "x_mm": 18,
-    "y_mm": 59,
+    "x_mm": 18.0,
+    "y_mm": 59.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/5056bf16-6ead-4056-9d17-5a9d4651b46a"
@@ -1901,8 +1901,8 @@
   {
     "ref": "CLDOIN1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 17,
-    "y_mm": 70,
+    "x_mm": 17.0,
+    "y_mm": 70.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/2f83454d-d0a6-4534-942e-8750dcfab224"
@@ -1910,8 +1910,8 @@
   {
     "ref": "CLDOOUT1",
     "footprint": "Capacitor_SMD:C_1206_3216Metric",
-    "x_mm": 18,
-    "y_mm": 76,
+    "x_mm": 18.0,
+    "y_mm": 76.0,
     "rotation_deg": 90.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/24347566-53a4-4b59-8c72-967953eba411"
@@ -1919,8 +1919,8 @@
   {
     "ref": "LAUX1",
     "footprint": "Review:Aux_L_6x6_PROVISIONAL",
-    "x_mm": 24,
-    "y_mm": 53,
+    "x_mm": 24.0,
+    "y_mm": 53.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/5d3d878d-9d2f-412c-ad75-df915d44f565"
@@ -1928,8 +1928,8 @@
   {
     "ref": "RAG1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 182,
-    "y_mm": 39,
+    "x_mm": 182.0,
+    "y_mm": 39.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/b96d51da-6f25-4e77-bfe7-9dbdd56f60d9"
@@ -1937,8 +1937,8 @@
   {
     "ref": "RAUXBOT1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 18,
-    "y_mm": 48,
+    "x_mm": 18.0,
+    "y_mm": 48.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/3776319b-bf5d-4cb4-8bd6-174a6af8eb07"
@@ -1946,8 +1946,8 @@
   {
     "ref": "RAUXPG1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 17,
-    "y_mm": 62,
+    "x_mm": 17.0,
+    "y_mm": 62.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/6d879408-7480-46fe-9124-69d80f925984"
@@ -1955,8 +1955,8 @@
   {
     "ref": "RAUXRT1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 10,
-    "y_mm": 48,
+    "x_mm": 10.0,
+    "y_mm": 48.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/d163311d-5d97-421b-8187-70c0c291fa66"
@@ -1964,8 +1964,8 @@
   {
     "ref": "RAUXTOP1",
     "footprint": "Resistor_SMD:R_0603_1608Metric",
-    "x_mm": 24,
-    "y_mm": 48,
+    "x_mm": 24.0,
+    "y_mm": 48.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/53cc0e07-847f-4a44-b6a0-993ed261018d"
@@ -1973,8 +1973,8 @@
   {
     "ref": "U20",
     "footprint": "Review:TI_RPE0009B",
-    "x_mm": 17,
-    "y_mm": 53,
+    "x_mm": 17.0,
+    "y_mm": 53.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/6a6836f1-ac6c-4e64-ad29-66f7482d2549"
@@ -1982,8 +1982,8 @@
   {
     "ref": "U21",
     "footprint": "Package_TO_SOT_SMD:SOT-23-5",
-    "x_mm": 21,
-    "y_mm": 68,
+    "x_mm": 21.0,
+    "y_mm": 68.0,
     "rotation_deg": 180.0,
     "side": "B",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17/15620355-68d3-40c4-b1a5-5eb7031faf38"
@@ -1991,8 +1991,8 @@
   {
     "ref": "CIBULK1",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 75,
-    "y_mm": 45,
+    "x_mm": 75.0,
+    "y_mm": 45.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/8cd95f4d-fe4c-4b20-b0e3-84ae75a32608"
@@ -2000,8 +2000,8 @@
   {
     "ref": "CIBULK2",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 65,
-    "y_mm": 95,
+    "x_mm": 65.0,
+    "y_mm": 95.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/4f363903-1d9b-4952-908c-c2eefc7e247f"
@@ -2009,8 +2009,8 @@
   {
     "ref": "CIBULK3",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 130,
-    "y_mm": 45,
+    "x_mm": 130.0,
+    "y_mm": 45.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/a247601a-d868-4643-9dca-7aea9c15e9d8"
@@ -2018,8 +2018,8 @@
   {
     "ref": "CIBULK4",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 120,
-    "y_mm": 95,
+    "x_mm": 120.0,
+    "y_mm": 95.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/8231dbd3-dd5b-4a97-9c63-fc2f7b151377"
@@ -2027,8 +2027,8 @@
   {
     "ref": "CIBULK5",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 185,
-    "y_mm": 45,
+    "x_mm": 185.0,
+    "y_mm": 45.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/2f8e1cbd-1fbb-4c2e-9105-8ee24e465c0a"
@@ -2036,8 +2036,8 @@
   {
     "ref": "CIBULK6",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 175,
-    "y_mm": 95,
+    "x_mm": 175.0,
+    "y_mm": 95.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/7e138b0a-aa4d-4731-bdf8-de21654eb2b5"
@@ -2045,8 +2045,8 @@
   {
     "ref": "COUT1",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 27,
-    "y_mm": 9,
+    "x_mm": 27.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/457feb06-db40-4bab-868a-d022d631c598"
@@ -2054,8 +2054,8 @@
   {
     "ref": "COUT2",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 40,
-    "y_mm": 9,
+    "x_mm": 40.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/9a055e8e-e045-4647-bb45-b3b50e8512e2"
@@ -2063,8 +2063,8 @@
   {
     "ref": "COUT3",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 53,
-    "y_mm": 9,
+    "x_mm": 53.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/9d565667-f821-49e0-a3f8-a0ac380d5284"
@@ -2072,8 +2072,8 @@
   {
     "ref": "COUT4",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 66,
-    "y_mm": 9,
+    "x_mm": 66.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/ff016652-4b2f-4102-a4e2-58109caca80c"
@@ -2081,8 +2081,8 @@
   {
     "ref": "COUT5",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 79,
-    "y_mm": 9,
+    "x_mm": 79.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/4ca640e3-a471-4279-b6ae-20cf8d2596aa"
@@ -2090,8 +2090,8 @@
   {
     "ref": "COUT6",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 92,
-    "y_mm": 9,
+    "x_mm": 92.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/004ea37d-e385-4490-8187-871e4cbcdfe6"
@@ -2099,8 +2099,8 @@
   {
     "ref": "COUT7",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 105,
-    "y_mm": 9,
+    "x_mm": 105.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/b1096c78-5810-4f4e-8d29-688e9a1419b4"
@@ -2108,8 +2108,8 @@
   {
     "ref": "COUT8",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 118,
-    "y_mm": 9,
+    "x_mm": 118.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/3c124d04-3438-45ba-b23c-d0e15544bc9c"
@@ -2117,8 +2117,8 @@
   {
     "ref": "COUT9",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 131,
-    "y_mm": 9,
+    "x_mm": 131.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/87d5f6a6-f9be-495d-a07f-3b02e818a19b"
@@ -2126,8 +2126,8 @@
   {
     "ref": "COUT10",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 144,
-    "y_mm": 9,
+    "x_mm": 144.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/ad72238f-d4fe-496e-a3b6-f519dd797266"
@@ -2135,8 +2135,8 @@
   {
     "ref": "COUT11",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 157,
-    "y_mm": 9,
+    "x_mm": 157.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/2267ecbc-7af5-4971-bbc8-ef3b0a518238"
@@ -2144,8 +2144,8 @@
   {
     "ref": "COUT12",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 170,
-    "y_mm": 9,
+    "x_mm": 170.0,
+    "y_mm": 9.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/ffec67d1-e937-47ba-b7b8-288b86439e6c"
@@ -2153,8 +2153,8 @@
   {
     "ref": "COUT13",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 27,
-    "y_mm": 22,
+    "x_mm": 27.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/0b385d97-8c37-4a11-9df6-26d292f13809"
@@ -2162,8 +2162,8 @@
   {
     "ref": "COUT14",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 40,
-    "y_mm": 22,
+    "x_mm": 40.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/c514ad64-9306-4c40-9925-b84fe90938b9"
@@ -2171,8 +2171,8 @@
   {
     "ref": "COUT15",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 53,
-    "y_mm": 22,
+    "x_mm": 53.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/4c55c070-f29c-4835-a389-392e0c736f9b"
@@ -2180,8 +2180,8 @@
   {
     "ref": "COUT16",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 66,
-    "y_mm": 22,
+    "x_mm": 66.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/e99d350f-6373-463f-8f57-ccdfbf76dc94"
@@ -2189,8 +2189,8 @@
   {
     "ref": "COUT17",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 79,
-    "y_mm": 22,
+    "x_mm": 79.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/43aeecb8-14ab-4dca-9966-746ec3f19206"
@@ -2198,8 +2198,8 @@
   {
     "ref": "COUT18",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 92,
-    "y_mm": 22,
+    "x_mm": 92.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/400cba52-24db-4a0e-9ec8-64d4020f5ec2"
@@ -2207,8 +2207,8 @@
   {
     "ref": "COUT19",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 105,
-    "y_mm": 22,
+    "x_mm": 105.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/36a8b193-66df-47b8-a57b-6bbe66e13ad2"
@@ -2216,8 +2216,8 @@
   {
     "ref": "COUT20",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 118,
-    "y_mm": 22,
+    "x_mm": 118.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/2d04d837-2103-416c-8ee7-18166a5c6d07"
@@ -2225,8 +2225,8 @@
   {
     "ref": "COUT21",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 131,
-    "y_mm": 22,
+    "x_mm": 131.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/96b7c216-9ecc-41d9-abe7-c44a0b891d8e"
@@ -2234,8 +2234,8 @@
   {
     "ref": "COUT22",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 144,
-    "y_mm": 22,
+    "x_mm": 144.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/707f0c37-4945-415d-88c2-13ce20734e80"
@@ -2243,8 +2243,8 @@
   {
     "ref": "COUT23",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 157,
-    "y_mm": 22,
+    "x_mm": 157.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/d6a9f88e-9aa1-4267-b8be-62cee334b626"
@@ -2252,8 +2252,8 @@
   {
     "ref": "COUT24",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 170,
-    "y_mm": 22,
+    "x_mm": 170.0,
+    "y_mm": 22.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/637ba222-6049-429b-bbd6-4bac416aff6f"
@@ -2261,8 +2261,8 @@
   {
     "ref": "COUT25",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 27,
-    "y_mm": 118,
+    "x_mm": 27.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/895ead33-0001-4345-91af-1b781ee4f097"
@@ -2270,8 +2270,8 @@
   {
     "ref": "COUT26",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 40,
-    "y_mm": 118,
+    "x_mm": 40.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/458812fc-1867-4a21-8265-d10a4cc5c02b"
@@ -2279,8 +2279,8 @@
   {
     "ref": "COUT27",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 53,
-    "y_mm": 118,
+    "x_mm": 53.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/5c78f1d8-444a-4448-be1b-4c2439790976"
@@ -2288,8 +2288,8 @@
   {
     "ref": "COUT28",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 66,
-    "y_mm": 118,
+    "x_mm": 66.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/bdcd56a2-9935-4475-9983-2aeebe2d2551"
@@ -2297,8 +2297,8 @@
   {
     "ref": "COUT29",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 79,
-    "y_mm": 118,
+    "x_mm": 79.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/d38d3150-f867-4407-84c8-be731e7f224a"
@@ -2306,8 +2306,8 @@
   {
     "ref": "COUT30",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 92,
-    "y_mm": 118,
+    "x_mm": 92.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/aab27d04-7f53-45fb-ac6c-cc7ecd715a53"
@@ -2315,8 +2315,8 @@
   {
     "ref": "COUT31",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 105,
-    "y_mm": 118,
+    "x_mm": 105.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/d55e2727-b05e-4dbb-a277-94637a4bf48e"
@@ -2324,8 +2324,8 @@
   {
     "ref": "COUT32",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 118,
-    "y_mm": 118,
+    "x_mm": 118.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/9c3067d2-78b1-4e11-97a1-d4002a8534b5"
@@ -2333,8 +2333,8 @@
   {
     "ref": "COUT33",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 131,
-    "y_mm": 118,
+    "x_mm": 131.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/98defe6e-b926-4741-984d-48e72946375d"
@@ -2342,8 +2342,8 @@
   {
     "ref": "COUT34",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 144,
-    "y_mm": 118,
+    "x_mm": 144.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/fc07b7b9-ec9a-4fc0-8048-ebd69b1ab277"
@@ -2351,8 +2351,8 @@
   {
     "ref": "COUT35",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 157,
-    "y_mm": 118,
+    "x_mm": 157.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/b33d965c-8725-4a91-ad9c-932cbe4ce60f"
@@ -2360,8 +2360,8 @@
   {
     "ref": "COUT36",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 170,
-    "y_mm": 118,
+    "x_mm": 170.0,
+    "y_mm": 118.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/2311b293-7415-4347-9596-e2c0e1e36cfe"
@@ -2369,8 +2369,8 @@
   {
     "ref": "COUT37",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 27,
-    "y_mm": 131,
+    "x_mm": 27.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/fee81f5a-5505-4161-a89a-05da6a1b112a"
@@ -2378,8 +2378,8 @@
   {
     "ref": "COUT38",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 40,
-    "y_mm": 131,
+    "x_mm": 40.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/fe26f00d-3ef8-4f8f-b266-58101782f125"
@@ -2387,8 +2387,8 @@
   {
     "ref": "COUT39",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 53,
-    "y_mm": 131,
+    "x_mm": 53.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/f6612d22-68af-47bb-b190-bdd9d4b075bc"
@@ -2396,8 +2396,8 @@
   {
     "ref": "COUT40",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 66,
-    "y_mm": 131,
+    "x_mm": 66.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/da812e75-7921-4494-8aeb-21e4bed1d89f"
@@ -2405,8 +2405,8 @@
   {
     "ref": "COUT41",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 79,
-    "y_mm": 131,
+    "x_mm": 79.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/dd2ea324-dfae-48e2-b6ba-d0faf9e89fb4"
@@ -2414,8 +2414,8 @@
   {
     "ref": "COUT42",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 92,
-    "y_mm": 131,
+    "x_mm": 92.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/956688aa-d3da-47f5-aa9e-75c59cf095fd"
@@ -2423,8 +2423,8 @@
   {
     "ref": "COUT43",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 105,
-    "y_mm": 131,
+    "x_mm": 105.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/baa1e483-24cb-4ee8-bd56-e8e07db7856a"
@@ -2432,8 +2432,8 @@
   {
     "ref": "COUT44",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 118,
-    "y_mm": 131,
+    "x_mm": 118.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/57996789-22f4-4e86-af44-388e63d573e5"
@@ -2441,8 +2441,8 @@
   {
     "ref": "COUT45",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 131,
-    "y_mm": 131,
+    "x_mm": 131.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/0d9eeb1d-d05e-4714-85c2-74c22d094fb2"
@@ -2450,8 +2450,8 @@
   {
     "ref": "COUT46",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 144,
-    "y_mm": 131,
+    "x_mm": 144.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/ab4600eb-cc6f-4900-9156-665b0b823d7f"
@@ -2459,8 +2459,8 @@
   {
     "ref": "COUT47",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 157,
-    "y_mm": 131,
+    "x_mm": 157.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/6ad1a52e-7124-4f64-9e6d-be5cdc6d1fa1"
@@ -2468,8 +2468,8 @@
   {
     "ref": "COUT48",
     "footprint": "Review:CP_D10_P5_H21p5",
-    "x_mm": 170,
-    "y_mm": 131,
+    "x_mm": 170.0,
+    "y_mm": 131.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/9cb769f0-d39d-45c7-8f17-1df2518872bf"
@@ -2477,8 +2477,8 @@
   {
     "ref": "JAUX1",
     "footprint": "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm",
-    "x_mm": 8,
-    "y_mm": 36,
+    "x_mm": 8.0,
+    "y_mm": 36.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/00a6bfcf-3a7e-4cec-b70d-bcb14c4525ed"
@@ -2486,8 +2486,8 @@
   {
     "ref": "JAUX2",
     "footprint": "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm",
-    "x_mm": 8,
-    "y_mm": 41,
+    "x_mm": 8.0,
+    "y_mm": 41.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/3a461f2c-f7d1-47a1-8b03-d3d8b987852b"
@@ -2495,8 +2495,8 @@
   {
     "ref": "JIN1",
     "footprint": "Review:Collector_M5",
-    "x_mm": 9,
-    "y_mm": 62,
+    "x_mm": 9.0,
+    "y_mm": 62.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/6de6d7e9-90da-45c6-b1d5-d7f1ef61cf9f"
@@ -2504,8 +2504,8 @@
   {
     "ref": "JIN2",
     "footprint": "Review:Collector_M5",
-    "x_mm": 9,
-    "y_mm": 80,
+    "x_mm": 9.0,
+    "y_mm": 80.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/b18a9336-eb12-40e5-8a28-6f948e0082d1"
@@ -2513,8 +2513,8 @@
   {
     "ref": "JOUTN1",
     "footprint": "Review:Collector_M5",
-    "x_mm": 189,
-    "y_mm": 29,
+    "x_mm": 189.0,
+    "y_mm": 29.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/8d5cca0c-a7c1-486c-95b0-5d9f3ab1c30f"
@@ -2522,8 +2522,8 @@
   {
     "ref": "JOUTN2",
     "footprint": "Review:Collector_M5",
-    "x_mm": 189,
-    "y_mm": 111,
+    "x_mm": 189.0,
+    "y_mm": 111.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/5946d24f-92da-468d-8321-c670788f9b3e"
@@ -2531,8 +2531,8 @@
   {
     "ref": "JOUTP1",
     "footprint": "Review:Collector_M5",
-    "x_mm": 189,
-    "y_mm": 11,
+    "x_mm": 189.0,
+    "y_mm": 11.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/27db2882-90b6-4bee-b58b-be17151dd6d6"
@@ -2540,8 +2540,8 @@
   {
     "ref": "JOUTP2",
     "footprint": "Review:Collector_M5",
-    "x_mm": 189,
-    "y_mm": 129,
+    "x_mm": 189.0,
+    "y_mm": 129.0,
     "rotation_deg": 0.0,
     "side": "F",
     "schematic_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56/f0bdbe5c-8352-4469-ab6d-5c94ce0b59f4"
