@@ -1,0 +1,15 @@
+{
+  "splits": [
+    {
+      "uuid": "67f8dca8-6e76-4a62-89a1-cc151b74877a",
+      "net": "VCC1",
+      "pieces": 2
+    },
+    {
+      "uuid": "897f77c4-c97a-4cb6-a3fb-b65146a8a3c8",
+      "net": "ENABLE6",
+      "pieces": 4
+    }
+  ],
+  "native_DRC_required": true
+}

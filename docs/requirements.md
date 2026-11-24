@@ -1,6 +1,6 @@
-# Converter requirements baseline — revision 0.7
+# Converter requirements baseline — revision 0.8
 
-Updated November 21, 2026. This document and `requirements.json` define the current requirements. Git retains the earlier, stricter combined ±2% interpretation. The current baseline separates steady-state regulation and transient excursion.
+Updated November 24, 2026. This document and `requirements.json` define the current requirements. Git retains the earlier, stricter combined ±2% interpretation. The current baseline separates steady-state regulation and transient excursion.
 
 **Status:** user decisions recorded; input-bus stress limits and several acceptance details remain open. This is not schematic-placement or production-release approval.
 

@@ -1,0 +1,14 @@
+{
+  "removed": [
+    {
+      "uuid": "38c64a14-3540-42d7-91f1-a04d0c6b55ed",
+      "net": "VCC1"
+    },
+    {
+      "uuid": "47458115-da78-4c5b-8d6b-e753ec4cb904",
+      "net": "ENABLE6"
+    }
+  ],
+  "preserved_neighbor_connectivity_and_pad_via_anchors": true,
+  "native_DRC_required": true
+}

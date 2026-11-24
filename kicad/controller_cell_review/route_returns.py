@@ -62,9 +62,6 @@ def search(starts,goals,n):
    xx,yy=x+dx,y+dy
    if not free(l,xx,yy,n):continue
    if dx and dy and(not free(l,x+dx,y,n)or not free(l,x,y+dy,n)):continue
-   # Keep AUX5 off the two reserved escape corridors on In6.
-   if n==nets['AUX5'].GetNetCode()and l==6 and((39.5<S*xx<41.05 and 68.9<S*yy<69.6)or(102.15<S*xx<103.15 and 70.9<S*yy<71.6)):continue
-   if n==nets['LOL1'].GetNetCode()and l==6 and 39.0<S*xx<42.0 and 68.3<S*yy<69.8:continue
    neighbors.append(((xx,yy,l),1.414214 if dx and dy else 1))
   known=existingvia.get((x,y))
   if known and known[0]==n and l in known[1]:

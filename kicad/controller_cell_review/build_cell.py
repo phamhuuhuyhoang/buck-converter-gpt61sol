@@ -19,10 +19,10 @@ for n,sgn in [(1,1),(2,-1)]:
  def place(ref,x,y,ang=0,back=False):put(ref+str(n),40+sgn*x,28+y,ang if sgn==1 else 180-ang,back)
  place('QH',10,0 if n==1 else 3.5)
  for k,y in [('A',8),('B',15.5)]:place('QL'+k,10,y+3)
- place('RGH',6,1.9,0,True);place('RGOFFH',8.5,-1.5,0,True);place('RHPD',15,4.5,90,True)
+ place('RGH',4.4,3.0,180,True);place('RGOFFH',8.5,-1.5,0,True);put('RHPD'+str(n),40+sgn*7.23,28+(0 if n==1 else 3.5)+(1.3 if n==1 else -1.3),90 if n==1 else 270,True)
  for k,y in [('A',11),('B',18.5)]:
-  place('RGL'+k,4.5,y+3);place('RGOFFL'+k,3.5,y+5.6);place('RLPD'+k,15,y+3,90)
- place('CBOOT',7,7,90,True);place('DBOOT',11,7,90,True)
+  place('RGL'+k,4.5,y+3);place('RGOFFL'+k,3.5,y+5.6);put('RLPD'+k+str(n),40+sgn*7.23,28+y+(1.3 if n==1 else-1.3),90 if n==1 else 270,True)
+ place('CBOOT',4.5,6.5,90,True);place('DBOOT',11,7,90,True)
  # Sense filter placeholders in the quiet upper region, not power-current terminations.
  place('RCS',12,-8);place('CCS',9,-8)
 # Correct reference pattern for four ceramics per phase; all use existing exact footprint proposals.
@@ -48,9 +48,34 @@ def track(net,points,w=.65,layer=p.F_Cu,lock=False):
  for a,z in zip(points,points[1:]):
   if math.dist(a,z)<1e-6:continue
   t=p.PCB_TRACK(b);t.SetStart(xy(*a));t.SetEnd(xy(*z));t.SetWidth(mm(w));t.SetLayer(layer);t.SetNet(nets[net]);t.SetLocked(lock);b.Add(t)
-def via(net,x,y):
- v=p.PCB_VIA(b);v.SetPosition(xy(x,y));v.SetWidth(mm(.6));v.SetDrill(mm(.3));v.SetViaType(p.VIATYPE_THROUGH);v.SetLayerPair(p.F_Cu,p.B_Cu);v.SetNet(nets[net]);v.SetIsFree(True);v.SetFrontTentingMode(p.TENTING_MODE_TENTED);v.SetBackTentingMode(p.TENTING_MODE_TENTED);v.SetFillingMode(p.FILLING_MODE_NOT_FILLED);v.SetCappingMode(p.CAPPING_MODE_NOT_CAPPED);b.Add(v)
+def via(net,x,y,diam=.6):
+ v=p.PCB_VIA(b);v.SetPosition(xy(x,y));v.SetWidth(mm(diam));v.SetDrill(mm(.3));v.SetViaType(p.VIATYPE_THROUGH);v.SetLayerPair(p.F_Cu,p.B_Cu);v.SetNet(nets[net]);v.SetIsFree(True);v.SetFrontTentingMode(p.TENTING_MODE_TENTED);v.SetBackTentingMode(p.TENTING_MODE_TENTED);v.SetFillingMode(p.FILLING_MODE_NOT_FILLED);v.SetCappingMode(p.CAPPING_MODE_NOT_CAPPED);b.Add(v)
 print('Pads ready',flush=True)
+# The high-side pull-down also returns locally behind its MOSFET.
+for n,sgn in [(1,1),(2,-1)]:
+ for num,net in [(1,'GH'+str(n)),(2,'SW'+str(n))]:
+  a=pt(pad('RHPD'+str(n),num).GetPosition());end=[40+sgn*6.1,a[1]];track(net,[a,end],.65,p.B_Cu);via(net,*end)
+  track(net,[pt(pad('QH'+str(n),4 if num==1 else 3).GetPosition()),end],.65)
+# Pull-downs sit behind their own MOSFET source/gate, not across drain copper.
+for n,sgn in [(1,1),(2,-1)]:
+ for kind in ['A','B']:
+  ref='RLPD'+kind+str(n);qref='QL'+kind+str(n)
+  for num,net in [(1,'GL'+str(n)+kind),(2,'PGND')]:
+   a=pt(pad(ref,num).GetPosition());end=[40+sgn*6,a[1]];track(net,[a,end],.65,p.B_Cu);via(net,*end,.6 if num==1 else .8)
+   target=pt(pad(qref,4 if num==1 else 3).GetPosition());track(net,[target,end],.65)
+  for num in [1,2]:
+   a=pt(pad(qref,num).GetPosition());end=[40+sgn*6,a[1]];track('PGND',[a,end],.65);via('PGND',*end,.8)
+# Each local MLCC return goes directly to the adjacent ground plane.
+for n in [1,2]:
+ for j in range(4):
+  ref='CIN'+str(n)if j==0 else'CIN'+str(100+(n-1)*3+j)
+  a=pt(pad(ref,2).GetPosition());stem=[a[0],a[1]-1.525];track('PGND',[a,stem],.65)
+  for dx in [-.55,.55]:end=[stem[0]+dx,stem[1]];track('PGND',[stem,end],.65);via('PGND',*end,.8)
+  if j:
+   a=pt(pad(ref,1).GetPosition());stem=[a[0],a[1]+1.525];track('VIN_PROTECTED',[a,stem],.65)
+   for dx in [-.55,.55]:end=[stem[0]+dx,stem[1]];track('VIN_PROTECTED',[stem,end],.65);via('VIN_PROTECTED',*end,.8)
+for num,net in [(1,'VIN_PROTECTED'),(2,'PGND')]:
+ a=pt(pad('CVIN1',num).GetPosition());end=[a[0],a[1]+1.5];track(net,[a,end],.25);via(net,*end)
 # Fine-pitch necks diverge before expanding to the 0.65mm trunk width.
 fan=[]
 for num in [8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]:

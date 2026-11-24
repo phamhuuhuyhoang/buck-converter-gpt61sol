@@ -1,69 +1,77 @@
-# Datasheet layout audit and controller-cell rework
+# TI layout audit and revised controller cell
 
-November 24, 2026. User directed continued design with efficiency optimization deferred. Requirements revision 0.8 records that priority; earlier efficiency targets are reference values, not a reason to stop correctness work. Loss calculations remain necessary for thermal sizing.
+November 24, 2026. **The revised two-phase cell passes geometric routing checks: zero native DRC findings, zero open connections and ten direct power-copper checks.** Full-board integration, electrical performance and manufacturing release remain held.
 
-## Decision
+The user directed continued design without efficiency optimization. Requirements revision 0.8 records that priority. Earlier efficiency targets remain reference values; correctness work proceeds independently of efficiency-driven optimization. Loss calculations remain necessary for thermal sizing.
 
-The saved full-board `1cab5e5` geometry is preserved, but **is not accepted as a datasheet-compliant power layout**. Its zero native DRC established spacing and net connectivity only. A separate two-phase, 55-component native KiCad trial now evaluates a revised structure before disturbing all six power stages. **The trial is not accepted for replication or fabrication.** Nine local power-copper connections remain open, and actual gate/return coupling and commutation geometry are unqualified. No manufacturing package or new full-system schematic release is claimed.
+## Scope and reference basis
 
-## Reference basis
+The original full-board `1cab5e5` checkpoint remains in `kicad/layout_review`. A zero DRC result did not establish suitable gate routing or grounding. Rework is evaluated first in `kicad/controller_cell_review/controller_cell.kicad_pcb`: 55 existing schematic components, including U1 and power stages 1–2. This isolated cell has no inductors, shunts, output bank, power terminals, auxiliary source or clock generator. It cannot operate as a standalone converter; no new full-system schematic parity or performance acceptance is claimed.
 
-Reviewed TI LM5143A-Q1 datasheet SNVSCC1, sections 12.1–12.2 and figures 12-1–12-4, and the referenced LM5143-Q1EVM-2100 guide SNVU623B, section 7.3. Key checks are short gate loops, 0.65 mm gate trunks, adequate vias, local bypassing, paired sensing, shielding and local analog/power-ground connection. TI's example is a structural reference, not a 2 kW current rating. The no-HDI/no-via-in-pad instruction remains active; the exposed-pad heat path is consequently a deliberate deviation requiring thermal verification.
+Reviewed the TI LM5143A-Q1 datasheet SNVSCC1 sections 12.1–12.2, figures 12-1–12-4, and referenced EVM guide SNVU623B section 7.3. Checks address short gate loops, 0.65 mm trunks, local bypassing, paired sensing, shielding and local ground connection. The EVM is a structural reference, not a 2 kW rating. No-HDI/no-via-in-pad remains mandatory; the resulting EP heat path requires thermal verification.
 
-- [TI controller datasheet](https://www.ti.com/lit/ds/symlink/lm5143a-q1.pdf)
-- [TI EVM guide](https://www.ti.com/lit/ug/snvu623b/snvu623b.pdf)
+- [TI LM5143A-Q1 datasheet](https://www.ti.com/lit/ds/symlink/lm5143a-q1.pdf)
+- [TI LM5143-Q1 EVM guide](https://www.ti.com/lit/ug/snvu623b/snvu623b.pdf)
 
-## Measured baseline and trial
+## Implemented cell structure
 
-| Item | Full-board baseline, phases 1–2 | Isolated trial |
+The controller and MOSFETs occupy the same board face. Gate pull-downs sit behind their own MOSFET gate/source region, avoiding cross-drain gate routes; keep the drain heat-spreading region and eventual heatsink/assembly clearance under review. Input MLCC negatives use paired local through-vias into ground, and input positives have local stitching into the input collector. VCC bypass returns and controller PGND escapes have explicit local ground connections. Bootstrap capacitors moved closer to their pins.
+
+In1.Cu and In5.Cu are reserved ground planes; In2.Cu is the input collector. **No foreign signal tracks cut these planes.** Continuous inner signal chains were reassigned to In3/In4/In6 or cleared back-side corridors, preserving through-via connectivity and trace widths. This removed the isolated ground-plane region observed in the earlier trial. Power plates use polygon pours with filleted outlines; nine local round reliefs remove the audited acute tips.
+
+RAG1 is directly behind U1 rather than at the output-terminal region. This demonstrates the local connection for one controller only. It does not resolve the full three-controller ground/remote-feedback architecture, and must not be copied three times onto the existing global AGND net without schematic analysis.
+
+## Measured comparison
+
+| Metric | Original full-board phases 1–2 | Revised isolated cell |
 |---|---:|---:|
-| Aggregate gate-family copper length, including branches | 283.09 mm | 221.27 mm (21.8% less) |
-| Fraction of that copper at least 0.65 mm wide | 0% | 92.4% |
-| Controller side | Back, opposite power MOSFETs | Front, same side as MOSFETs |
-| Analog star | Output-terminal region; 141.08 mm from U1 AGND pin | RAG1 behind U1 at the same X/Y center |
-| Phase-1 HB-to-bootstrap-pad geometric span | 10.89 mm | 7.32 mm |
-| Phase-1 SW-to-bootstrap-pad geometric span | 14.00 mm | 5.25 mm |
-| Component/pad subset | Full 283-item schematic | 55 footprints / 191 matching pad-net checks |
-| Via construction | Conventional through only | 79 conventional through only; no via-in-pad or filled/capped vias |
-| Nominal minimum audited land-to-pad gap | 0.1153 mm | 0.1243 mm |
+| Aggregate gate-family copper, including branches | 283.09 mm | 171.11 mm (39.6% less) |
+| Fraction at least 0.65 mm wide | 0% | 90.2% |
+| Controller / MOSFET placement | Opposite faces | Same face |
+| U1 AGND-pin distance to RAG1 center | 141.08 mm | Local tie behind U1 |
+| Phase-1 HB-to-bootstrap-pad straight-line span | 10.89 mm | 5.55 mm |
+| Phase-1 SW-to-bootstrap-pad straight-line span | 14.00 mm | 3.20 mm |
 
-The full-board AGND-pin-to-star distances are 141.08 / 87.86 / 39.85 mm for U1/U2/U3. All 836.50 mm of audited gate-family routing across the old six-phase layout is below 0.65 mm. These are geometry measurements, not extracted impedances. Net length includes branches and is not closed-loop perimeter or delay matching.
+The old six-phase board has 836.50 mm of audited gate-family routing below 0.65 mm. Its AGND-pin-to-star distances are 141.08 / 87.86 / 39.85 mm. Net lengths include branches and are not loop perimeter or extracted impedance. The trial's longest gate-family net is branched BG1 at 23.65 mm; actual drive/return coupling still requires review.
 
-The trial separates an upper quiet-signal fanout from the lower driver sector. Quiet signals use an ordinary 0.60/0.30 mm through-via ring; gate trunks use 0.65 mm copper, with 0.20 mm fine-pitch escapes and 0.60/0.30 or 0.80/0.30 mm through-vias. Gate turn-off outputs have separate conventional escapes to avoid the quiet-signal ring. All vias are explicitly tented and unfilled/uncapped. Four 0.60/0.30 mm corner thermal vias per controller connect through 0.65 mm surface straps outside the EP solder land. Signal routing precedes the wide driver routing. The trial retains the original component values and 125 kHz operating proposal; no efficiency-driven component search was performed.
+The remaining narrow gate copper is 0.20 mm fine-pitch escape routing. This is an explicit engineering exception: 0.65 mm parallel trunks cannot fit 0.50 mm pin pitch with 0.15 mm clearance. Neck length, current and loop impedance remain acceptance items. Bootstrap spans are improved but are not proof of adequate bias or minimum loop area. Sense nets are connected; their differential coupling and shielding have not been signed off.
 
-These are improvements, not blanket compliance. Bootstrap spans remain longer than desirable and need another placement pass. Fine-pitch necks are an explicit engineering exception: 0.65 mm parallel trunks cannot fit a 0.50 mm pin pitch with 0.15 mm clearance. The neck lengths and actual current loops require review. CS/VOUT connections are electrically complete but their pairing, layer assignment and coupling have not been signed off.
+## Actual native verification
 
-## Conditional calculations
-
-`analysis/step9/prelayout_screen.py` records the geometry/conductor screens; `audit_existing_layout.py` records baseline measurements. This is a layout-stage conditional analysis, not a new passed full-converter worst-case analysis.
-
-- The maximum equal parallel trace width on the 0.50 mm pin pitch is 0.35 mm at 0.15 mm clearance. The trial uses short 0.20 mm necks before the wide trunks; long narrow gate routing is not accepted as the final geometry.
-- A 0.80/0.30 mm through-via has 0.25 mm nominal annulus. A 2.0 mm board / 0.30 mm drill gives 6.67:1 thickness/drill ratio. These are nominal dimensions; plating, registration and stackup remain unapproved.
-- Assuming 70 µm copper at 100°C, a 10 mm × 0.65 mm trunk is approximately 4.98 mΩ. An illustrative 3.6 mm × 0.20 mm neck adds 5.83 mΩ. Their combined conductor drop at a 4.25 A gate-current pulse is about 46 mV, excluding driver, resistor, via and inductive effects. This does not establish current rating or dynamic gate voltage.
-- An ideal 10 mm long, 0.65 mm wide broadside pair separated by 0.10 mm has an approximate parallel-strip inductance of 1.93 nH. At 4.25 A / 10 ns this alone corresponds to about 0.82 V. This idealized sensitivity example excludes fringing, device/package inductance and vias. The actual trial has not been shown to have this paired geometry; extraction and transient switching simulation are mandatory.
-- The full design still requires 326.531 A output capability at 2 kW / 6.125 V, and 100 µs settling after the specified CPL ramps. No current-capacity, thermal, bias-sequencing or transient failure is closed by these routing changes.
-
-## Actual saved native checks
-
-| Check | Result |
+| Check | Saved result |
 |---|---|
-| Original schematic pad/net subset | 191/191 pass; full-system schematic parity is not claimed for an isolated subset |
-| Micro/blind/buried vias | 0 |
-| Via land in a component solder pad | 0 |
-| Filled/capped vias | 0 |
-| Shorts / clearance / courtyard findings | 0 / 0 / 0 |
-| Remaining native findings | 9 redundant/single-layer via warnings and 3 dangling-track warnings |
-| Remaining unconnected native items | **9**: VIN_PROTECTED ×5, PGND ×1, SW1 ×2, SW2 ×1 |
-| Gate, bootstrap, VCC, sense, feedback, compensation, soft-start and enable nets | No unconnected items in this saved trial |
+| KiCad 10.0.3 native DRC | **0 findings, 0 open connections; no exclusions** |
+| Original schematic component/pad subset | 55 footprints; 191/191 pad-net checks pass |
+| Via construction | 110 through-vias, 0.30 mm drills; zero micro/blind/buried or in-pad vias; tented, unfilled/uncapped |
+| Minimum audited land-to-pad separation | 0.1243 mm nominal |
+| Direct copper checks | 10/10 pass: eight phase plates plus input and high-current ground collectors |
+| Phase plates | Each SW island contacts QH source pins and both low-side drains; each input plate contacts QH drain pins and all four MLCC positives; each low-side source plate contacts all three source pads |
+| Collector contact checks | One In2 input island contacts all 14 input vias; one In1 ground island contacts all 30 selected 0.80 mm ground stitches |
+| Signal tracks on reserved ground/input planes | 0 |
+| Power-zone shaping | 10 filleted zones; zero audited acute corners ≤45.01° with adjacent edges ≥0.05 mm |
 
-See `kicad/controller_cell_review/drc.json`, `open_power_connections.csv` and `analysis/step9/results/cell_checks.json`. The native DRC is **not clean**. Some unconnected reports are separate filled islands of the same zone; they must be resolved by a current-path design, not hidden through exclusions. The power polygons are exploratory envelopes and must be reworked around actual commutation paths. The trial has no inductors, shunts, output bank, power terminals, auxiliary regulator or clock generator and cannot operate as a standalone converter.
+These checks do not establish ampacity, current sharing, thermal behavior, tolerance-qualified fabrication or full-system schematic parity. The `open_power_connections.csv` register is now empty. Detailed evidence is in `analysis/step9/results/cell_checks.json`, `cell_power_paths.json`, `copper_audit_cell.json`, `plane_reservation.json`, and the native cell `drc.json`.
 
-## Required next design work
+The earlier `d620244` trial retained nine power-copper gaps. They were closed by changing local return/placement structure and collector connectivity, rather than treating thin routing bridges as accepted power paths. The original full-board native PCB remains unchanged during this cell study.
 
-1. Rework the nine local power-copper connections, including input feed and SW islands; prove broad power-path continuity without relying on narrow routing bridges. Minimize and extract the commutation loops before calling the cell accepted.
-2. Pair each gate drive with its actual source/ground return, shorten bootstrap and bypass paths further, then simulate switching stress and verify driver current and dead time.
-3. Resolve the full three-controller ground architecture and remote output-voltage reference in the schematic. **Do not simply replicate RAG1 three times onto the existing global AGND net.** Local ties, shared COMP/SS reference noise, power-ground drop and the output-negative Kelvin boundary must be analyzed together. A differential remote-sense circuit or a bounded return-drop budget may be necessary.
-4. Resolve VCCX/VIN sequencing and bootstrap drive margin, then revise compensation against the 100 µs CPL requirement and implement autonomous local fault/clock-loss shutdown. The old 64-case transient failures remain open.
-5. Verify controller and MOSFET cooling with no in-pad thermal vias, and complete manufacturer-qualified parts, current collectors, mechanical fit and prototype tests. Efficiency optimization remains deferred.
+## Conditional worst-case implications
 
-Only after these cell-level checks pass should the full-board schematic and PCB adopt the geometry. The original full-board project remains at `kicad/layout_review/buck_integrated.kicad_pro`; the trial is `kicad/controller_cell_review/controller_cell.kicad_pro`. Both remain held from fabrication and energizing.
+`prelayout_screen.py` records the geometry/conductor screen. It is not a passed full-converter worst-case analysis.
+
+- At 0.50 mm pitch and 0.15 mm clearance, equal parallel traces are limited to 0.35 mm width. Short diverging escapes are necessary; long narrow gate trunks are not accepted as the final structure.
+- A 0.80/0.30 mm via has 0.25 mm nominal annulus; thermal/quiet vias use 0.60/0.30 mm. A 2.0 mm board / 0.30 mm drill is 6.67:1 thickness/drill ratio. Stackup, plating and registration tolerances still need fabricator approval.
+- Assuming 70 µm copper at 100°C, a 10 mm × 0.65 mm trunk is 4.98 mΩ; an illustrative 3.6 mm × 0.20 mm neck adds 5.83 mΩ. At a 4.25 A pulse, their conductor drop is about 46 mV, excluding driver, gate resistor, via and inductive effects. This is not a current rating or dynamic gate-voltage guarantee.
+- An ideal 10 mm × 0.65 mm broadside pair at 0.10 mm spacing has approximately 1.93 nH in a parallel-strip approximation. At 4.25 A / 10 ns that corresponds to 0.82 V. This is a sensitivity example, not extraction of this cell: vias, branches, fringing and device/package inductance are excluded.
+- Four corner thermal vias connect through 0.65 mm surface straps outside each EP solder land. This differs from direct in-pad heat transfer and needs junction-temperature analysis and hardware verification at 40°C ambient.
+
+The full converter still requires 326.531 A capability at 2 kW / 6.125 V, 100 µs settling after the specified CPL ramps, natural-convection cooling and the complete assembly density target. Those requirements are unchanged.
+
+## Next acceptance gates
+
+1. Extract and simulate each drive/source-return loop and the commutation loops. Check gate voltage, source bounce, dead time, ringing and bootstrap refresh; review pin necks and paired sense routes.
+2. Resolve local ground domains, shared COMP/SS reference noise, power-ground drop and the output-negative Kelvin reference together. Do not simply add three local AGND/PGND ties to the existing global net. Differential remote sensing or a bounded return-drop budget may be needed.
+3. Fix VCCX/VIN sequencing and establish bootstrap-drive margin. Retained bias values are provisional; the isolated cell does not fix the original sequencing defect.
+4. Revise and validate compensation against the 100 µs CPL requirement and implement autonomous local fault/clock-loss shutdown. The prior 64-case transient failures remain open.
+5. Qualify source/clamp behavior, hot copper/via/contact currents, cooling, mechanical fit and independent-manufacturer alternates. Local polygons and collector contact areas are not 2 kW thermal/current proof.
+
+After these checks, integrate the accepted cell into the full schematic and PCB and repeat full-system verification. Efficiency optimization is deferred; losses must still support thermal sizing. **No fabrication, assembly or energization release is issued.**

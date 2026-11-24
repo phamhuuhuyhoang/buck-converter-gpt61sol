@@ -62,9 +62,6 @@ def search(starts,goals,n):
    xx,yy=x+dx,y+dy
    if not free(l,xx,yy,n):continue
    if dx and dy and(not free(l,x+dx,y,n)or not free(l,x,y+dy,n)):continue
-   # Keep AUX5 off the two reserved escape corridors on In6.
-   if n==nets['AUX5'].GetNetCode()and l==6 and((39.5<S*xx<41.05 and 68.9<S*yy<69.6)or(102.15<S*xx<103.15 and 70.9<S*yy<71.6)):continue
-   if n==nets['LOL1'].GetNetCode()and l==6 and 39.0<S*xx<42.0 and 68.3<S*yy<69.8:continue
    neighbors.append(((xx,yy,l),1.414214 if dx and dy else 1))
   known=existingvia.get((x,y))
   if known and known[0]==n and l in known[1]:
@@ -79,7 +76,8 @@ def search(starts,goals,n):
  raise RuntimeError('No component path; local copper revision required')
 results=[]
 items.update({z.m_Uuid.AsString():z for z in b.Zones()})
-for rec in drc['unconnected_items']:
+priority=['GH1','GH2','GL1A','GL1B','GL2A','GL2B','HOL1','HOL2','TG1','TG2','BG1','BG2','LOL1','LOL2','BOOST1','BOOST2']
+for rec in sorted(drc['unconnected_items'],key=lambda q:next((i for i,n in enumerate(priority)if '['+n+']'in q['items'][0]['description']),99)):
  a,z=[items[q['uuid']]for q in rec['items'][:2]];net=a.GetNet();n=net.GetNetCode()
  if not __import__('re').fullmatch(r'(TG|GH|HOL|BG|LOL|GL|BOOST)[12][AB]?',net.GetNetname()):continue
  try:

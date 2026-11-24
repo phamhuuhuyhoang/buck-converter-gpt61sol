@@ -2,14 +2,39 @@
   "native_DRC_required": true,
   "rows": [
     {
-      "net": "HOL2",
+      "net": "GH2",
       "proposed": true,
-      "visited": 12715
+      "visited": 59
+    },
+    {
+      "net": "GH2",
+      "proposed": false,
+      "error": "No accessible component copper"
     },
     {
       "net": "HOL1",
+      "proposed": false,
+      "error": "No accessible component copper"
+    },
+    {
+      "net": "HOL2",
       "proposed": true,
-      "visited": 6917
+      "visited": 92756
+    },
+    {
+      "net": "TG2",
+      "proposed": true,
+      "visited": 258
+    },
+    {
+      "net": "BG1",
+      "proposed": true,
+      "visited": 8966
+    },
+    {
+      "net": "BG2",
+      "proposed": true,
+      "visited": 9816
     }
   ]
 }

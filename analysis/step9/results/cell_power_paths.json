@@ -1,0 +1,268 @@
+{
+  "paths": [
+    {
+      "path": "phase1 switch plate",
+      "net": "SW1",
+      "terminals": [
+        "QH1:1",
+        "QH1:2",
+        "QH1:3",
+        "QLA1:5",
+        "QLB1:5"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168,
+        17.267048013586,
+        0.415632925556,
+        17.267048013586,
+        0.415632925556
+      ]
+    },
+    {
+      "path": "phase1 local input plate",
+      "net": "VIN_PROTECTED",
+      "terminals": [
+        "QH1:5",
+        "QH1:6",
+        "QH1:7",
+        "QH1:8",
+        "CIN1:1",
+        "CIN101:1",
+        "CIN102:1",
+        "CIN103:1"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        17.2451414602775,
+        0.415632925556,
+        0.415632925556,
+        0.415632925556,
+        0.415632925556,
+        3.046342005292,
+        3.046342005292,
+        3.046342005292,
+        3.046342005292
+      ]
+    },
+    {
+      "path": "phase1 low-side A source plate",
+      "net": "PGND",
+      "terminals": [
+        "QLA1:1",
+        "QLA1:2",
+        "QLA1:3"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.960789819931,
+        0.9653577060175,
+        0.9653577060175
+      ]
+    },
+    {
+      "path": "phase1 low-side B source plate",
+      "net": "PGND",
+      "terminals": [
+        "QLB1:1",
+        "QLB1:2",
+        "QLB1:3"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase2 switch plate",
+      "net": "SW2",
+      "terminals": [
+        "QH2:1",
+        "QH2:2",
+        "QH2:3",
+        "QLA2:5",
+        "QLB2:5"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168,
+        17.267048013586,
+        0.415632925556,
+        17.267048013586,
+        0.415632925556
+      ]
+    },
+    {
+      "path": "phase2 local input plate",
+      "net": "VIN_PROTECTED",
+      "terminals": [
+        "QH2:5",
+        "QH2:6",
+        "QH2:7",
+        "QH2:8",
+        "CIN2:1",
+        "CIN104:1",
+        "CIN105:1",
+        "CIN106:1"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        17.243881675885,
+        0.415632925556,
+        0.415632925556,
+        0.415632925556,
+        0.415632925556,
+        3.046342005292,
+        3.046342005292,
+        3.046342005292,
+        3.046342005292
+      ]
+    },
+    {
+      "path": "phase2 low-side A source plate",
+      "net": "PGND",
+      "terminals": [
+        "QLA2:1",
+        "QLA2:2",
+        "QLA2:3"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.962755739222,
+        0.9653577918355,
+        0.9653577918355
+      ]
+    },
+    {
+      "path": "phase2 low-side B source plate",
+      "net": "PGND",
+      "terminals": [
+        "QLB2:1",
+        "QLB2:2",
+        "QLB2:3"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "input collector",
+      "net": "VIN_PROTECTED",
+      "layer": "In2.Cu",
+      "terminals": [
+        "0946d64e-1cfe-4e8a-a6ea-c27f6bc5614c",
+        "1f9797dd-8bda-40c4-b8f6-646130edafb1",
+        "4622beb9-9c21-44b4-afe2-d17542d7659f",
+        "4a898867-5595-412b-b25e-75c15b8b3abf",
+        "53a08249-cb12-4208-8b42-031ca6c889cf",
+        "5d44ceb1-3302-4117-9080-110391346fe2",
+        "6ea5069b-fdcd-40f7-b7d6-bc0d84c90449",
+        "7fe2726b-2b3e-4580-9dc7-9a2f99e8cb5a",
+        "82a28961-260e-4ba9-b7a5-fc0588809977",
+        "8d114c32-85f9-41c0-8233-d8ce22579c78",
+        "bfba08e5-f71e-42f1-b909-21ff18a40e2c",
+        "dd862105-3bd6-47bb-988a-597e2b81665a",
+        "efaf3f86-a1dc-4526-b26c-2e9787e538c2",
+        "fdb10555-905d-4df1-942e-5984c916f076"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.496932580596,
+        0.496932569487,
+        0.496932569487,
+        0.279524209724,
+        0.496932569487,
+        0.496932580596,
+        0.496932580596,
+        0.496932569487,
+        0.496932580596,
+        0.496932580596,
+        0.496932569487,
+        0.496932580596,
+        0.496932569487,
+        0.270216674661
+      ]
+    },
+    {
+      "path": "high-current ground collector",
+      "net": "PGND",
+      "layer": "In1.Cu",
+      "terminals": [
+        "080d0478-75b8-4a67-b4fe-5deb87fbc9a5",
+        "092c7ae3-9f58-468d-ab1d-0acad631269f",
+        "0f3a2656-6038-4f98-b965-8c3af30d5ba4",
+        "268b040f-3b5e-48b1-aa38-13287c931344",
+        "28e77a2b-d0d8-4bc5-910a-420c2d30eae3",
+        "2b5530cc-330c-4703-abf5-bc579ff73f31",
+        "2bf4e04f-1d8b-474f-910e-c048e1d6dc48",
+        "3935fbdf-bb70-45c0-8879-9d373ba4e0b6",
+        "490d4616-86d4-4f78-b74a-9652ea460176",
+        "629105d9-4e72-46e1-bc5f-a27ebea20598",
+        "66ef1d94-9ee9-4a6f-b713-6960d12fdf0c",
+        "6c6853ba-b947-4eb9-8770-ea59658a5605",
+        "73f3fcda-2d91-4a43-92a1-f29740925db2",
+        "7aa29a07-5929-4b3e-85c4-c0eb149c7350",
+        "812e4ba8-3622-49e2-9a24-9d9b3a507add",
+        "8c848be8-6c7d-4d39-a5b1-d92dbec7f096",
+        "8c8e14b8-5bcc-4345-8d71-52f1adf78b3f",
+        "97d09a19-fd79-49aa-802c-d1b9fb2bc8d2",
+        "9982fce8-4ec3-4fdd-b0b7-d0631491aa3c",
+        "a161ed9d-5de2-4e9e-a230-bec2fdd0631a",
+        "a27be828-70bb-49d9-a404-ec7da662c1e0",
+        "a9f8ec2e-46d6-46b3-b63b-c9cdf82f7d78",
+        "c176a275-4699-4943-895f-8e68becf65ca",
+        "c501e3f5-a657-438e-a292-46a763d71437",
+        "c5c6577a-4f26-452d-831b-4a6f1b89befc",
+        "c6486f2e-4370-4814-a398-85c6dd809887",
+        "cc8ad757-3f91-4c05-8c86-c7ff7f24589c",
+        "e7d6ed0f-c695-4b0b-abf8-71f9f0afaf52",
+        "ec79ce80-d9d2-47d1-ac27-8e7c1fbc662b",
+        "fa734aaa-7c31-4b81-81f5-6100c99adfbb"
+      ],
+      "one_direct_filled_island": true,
+      "contact_areas_mm2": [
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932623629,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596,
+        0.496932580596
+      ]
+    }
+  ],
+  "failed_paths": [],
+  "qualification": "Direct filled-island continuity only; no conductor/contact/via current rating or extracted parasitic acceptance."
+}

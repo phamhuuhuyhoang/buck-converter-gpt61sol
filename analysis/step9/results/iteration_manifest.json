@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-24",
+  "baseline_full_board_commit": "1cab5e5",
+  "initial_cell_checkpoint_commit": "d620244",
+  "latest_cell_board_sha256": "d42ecb8e437c3312d53a52df8399f8382096f33f9cc4d7c48a5036bc78833b51",
+  "native_DRC_findings": 0,
+  "unconnected_items": 0,
+  "direct_copper_checks_passed": 10,
+  "full_board_native_changed": false,
+  "efficiency_optimization": "deferred by user",
+  "release": "HOLD: parasitics, grounding/remote sense, bias, transient/protection, hot current/thermal and sourcing qualifications remain"
+}

@@ -1,0 +1,169 @@
+[
+  {
+    "cutouts": [
+      {
+        "zone": "CELL PGND In1.Cu 7",
+        "net": "PGND",
+        "layer": "In1.Cu",
+        "position_mm": [
+          42.943956,
+          48.552525
+        ],
+        "geometric_angle_deg": 33.750047040864374,
+        "adjacent_lengths_mm": [
+          2.5055440000000004,
+          0.08504584863472033
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 33.750047040864374,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL PGND In1.Cu 7",
+        "net": "PGND",
+        "layer": "In1.Cu",
+        "position_mm": [
+          38.050999,
+          24.527525
+        ],
+        "geometric_angle_deg": 44.99999999999886,
+        "adjacent_lengths_mm": [
+          4.9985010000000045,
+          0.12658625596801915
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.99999999999886,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL VIN_PROTECTED In2.Cu 8",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          34.450876,
+          47.935931
+        ],
+        "geometric_angle_deg": 45.00000000000001,
+        "adjacent_lengths_mm": [
+          0.07693321779309795,
+          7.4986239999999995
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 45.00000000000001,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL VIN_PROTECTED In2.Cu 8",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          42.943956,
+          48.552525
+        ],
+        "geometric_angle_deg": 33.750047040864374,
+        "adjacent_lengths_mm": [
+          2.5055440000000004,
+          0.08504584863472033
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 33.750047040864374,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL VIN_PROTECTED In2.Cu 8",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          44.063548,
+          37.03093
+        ],
+        "geometric_angle_deg": 30.000087734451643,
+        "adjacent_lengths_mm": [
+          0.057113848522057226,
+          1.2859520000000018
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 30.000087734451643,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL VIN_PROTECTED In2.Cu 8",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          43.939349,
+          28.402525
+        ],
+        "geometric_angle_deg": 30.00001963960717,
+        "adjacent_lengths_mm": [
+          0.11392393236278242,
+          1.6101510000000019
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 30.00001963960717,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL VIN_PROTECTED In2.Cu 8",
+        "net": "VIN_PROTECTED",
+        "layer": "In2.Cu",
+        "position_mm": [
+          38.050999,
+          24.527525
+        ],
+        "geometric_angle_deg": 44.99999999999886,
+        "adjacent_lengths_mm": [
+          4.9985010000000045,
+          0.12658625596801915
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.99999999999886,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL PGND In5.Cu 9",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          42.943956,
+          48.552525
+        ],
+        "geometric_angle_deg": 33.750047040864374,
+        "adjacent_lengths_mm": [
+          2.5055440000000004,
+          0.08504584863472033
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 33.750047040864374,
+        "radius_mm": 0.35
+      },
+      {
+        "zone": "CELL PGND In5.Cu 9",
+        "net": "PGND",
+        "layer": "In5.Cu",
+        "position_mm": [
+          38.050999,
+          24.527525
+        ],
+        "geometric_angle_deg": 44.99999999999886,
+        "adjacent_lengths_mm": [
+          4.9985010000000045,
+          0.12658625596801915
+        ],
+        "hole_boundary": false,
+        "copper_convex": true,
+        "copper_interior_angle_deg": 44.99999999999886,
+        "radius_mm": 0.35
+      }
+    ],
+    "native_DRC_required": true
+  }
+]

@@ -1,0 +1,2601 @@
+{
+  "signal_chains": 23,
+  "conflict_edges": 23,
+  "signal_layers": [
+    "In3.Cu",
+    "In4.Cu",
+    "In6.Cu",
+    "B.Cu where pad/track clearance permits"
+  ],
+  "reserved_planes": [
+    "In1.Cu PGND",
+    "In2.Cu VIN_PROTECTED",
+    "In5.Cu PGND"
+  ],
+  "changes": [
+    {
+      "uuid": "09b83b51-b1d5-48d8-abfc-636a6153fb01",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "1771e0e3-d000-4f3f-844b-302546891a80",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "2b69da72-07ea-4663-9d87-ffb694809ab3",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "2fdbe040-b6d3-42c4-8f74-c850ff3f219b",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "37192bc3-ce74-46c8-b4df-614054c79fed",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "3c2b42d6-a514-4d38-b648-b499b7847bd7",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "4033c5c4-1f3d-4b29-8fe0-7b3f5f0981d7",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "4ac057a0-447a-4364-be4b-5d82677dbced",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "60ca05ad-72b9-4977-9032-f566fe1801ce",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "67db9baf-2332-4b34-aa48-e8c31be26a94",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "691bed7e-fa2f-478b-be94-9461dfa8ecb5",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "69a7d8fc-22f0-4b84-8bff-a500cff39f88",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "75fc0299-5aaf-49ef-b6c7-3f3708cc4e94",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "770410ed-3972-4479-b344-1acc8b286b37",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "82749da4-591b-4867-8953-f261f4a430b3",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "9347a0b9-52bd-4c6a-add2-ea799a2ce9ff",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "9eae252f-64eb-4ae8-9b74-ef017775e3a7",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "a08c9261-d199-4ab8-8cf0-cbc6e412dcdf",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "a7a48c2c-9502-423f-87db-8bbbba3bed0a",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "b0249bd7-f5a7-4708-b7f1-3d4c9e5b5b20",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "b0c40deb-3d93-44c5-9429-826a7cc4fa8e",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "b777a217-698c-47c0-94ab-2aec4f3f32bf",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "c2f80850-4cd0-46cf-857f-21cf0f8645af",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "c7a24aec-a0a3-44a4-be5e-ec8f97845cde",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "c88faee1-2441-4a45-9548-76be02973bff",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "ca765ab2-9d1b-475b-9554-da61bff06b68",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "db4448ee-6ddf-44d3-8a03-de0ff1eb229d",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "dd617440-2dec-40ba-b0be-50f29464ec0f",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "dd6eb8d9-602e-4234-bf01-1a004d7ddfa6",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "dde61bf7-029d-4bd5-881d-b1519cda0ad5",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "e1b01b9d-7889-4d4a-a138-4dc2015f6729",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "f928ac50-39e7-4148-961e-669ea89811aa",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "fe0df6f8-5c54-47b0-be82-b6a44db1fbc5",
+      "net": "VDDA1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 0
+    },
+    {
+      "uuid": "1af8a59a-404a-40fc-bfee-eef7b6419388",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "2ac49aa1-ea59-407b-934f-55c8a5039c80",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "2e259c39-60af-4ad9-b7c2-5c549f060aa4",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "34d9c9cd-4a84-4047-bdf9-275534db7b05",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "3bb4fc7a-bdde-4807-bbf7-271e1a5af2d1",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "3dca3c03-c323-4a62-a057-4ae58fd671a0",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "3e41405b-ba0f-4e7f-afd2-e57af84e29c4",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "4bd66986-477a-46df-9bc1-c6b0028274c2",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "4cbe9832-271d-45bc-aa97-f368e8d5bdce",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "5509ea91-874b-4617-8dff-7863f8a9c6a9",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "7d49e160-8eac-4fa9-a921-4f3755f1889b",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "87a511c8-1007-41e1-8ecb-2ea63b521ff4",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "92a31efc-675c-45d0-b76f-da3b5e5fffac",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "94cbd23f-a84b-4565-886a-0e732897e5f0",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "995adae8-21ab-47a2-b0a3-3a69471be895",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "a786d272-0237-4a9f-a6e3-d18dffaa668a",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "ad4af9d5-a639-4342-88f7-b9207765cf31",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "af27d6a1-5d4f-4c9a-9465-4c299393fe95",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "ba34c662-a631-4db9-850f-cee77dbb2a35",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "c499ac9e-b13a-448f-8e0f-243c0610bf53",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "e0d1b33c-fcb3-47c9-af99-3295259a2146",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "e1ab3231-2a34-40b9-a10d-15ac207e5fa7",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "e611858f-8a66-4e25-ac79-00252fa4b50f",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "f21074eb-d498-4258-984e-367855426198",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "f6661039-d4ee-4d5b-b4a4-88dd797d14f8",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "f838fa06-0449-4a92-a1fc-b730efcd5eb1",
+      "net": "AGND",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 1
+    },
+    {
+      "uuid": "164d279d-7e34-47b7-8a7a-5952ba2e5bbb",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "42de1612-97f7-456c-a5f8-2b9e8e33233d",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "4d8fc584-68cf-4ef3-b7bf-e8e071d2de1e",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "58fa3149-3579-4b3d-934e-d50a17e43b7a",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "6c889837-2dee-4ccc-a8e3-c58a9f190898",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "834023a6-d3ba-4a57-96fd-7a5cf2c425de",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "a8070b80-7144-4ca0-887c-b885534959fd",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "aa290af3-ef5f-4c6c-91ce-4affe7e9deab",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "d724ded9-d800-44e5-a5ec-00812d5fd45b",
+      "net": "AGND",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 2
+    },
+    {
+      "uuid": "12ff3cc4-a2e6-4864-93c8-be2c90e5c5d4",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "217b89e4-2419-4097-a0be-18dfbf4cab5c",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "363f1f7c-d741-4589-9da4-fbff36cf8d0a",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "a8799794-db48-4f84-82c2-8fa78d1aafb8",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "c2ac6a5c-5115-44d3-8b20-da419624222e",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "d74e0e85-3ddd-4db1-865c-3de6401e651a",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "ef785f86-5b12-45fa-8bc1-3cdd9c065b06",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "f2e8191a-3ffb-422c-93dd-aec331b902d2",
+      "net": "AGND",
+      "from": "In4.Cu",
+      "to": "B.Cu",
+      "chain": 3
+    },
+    {
+      "uuid": "0600f40f-a781-49dd-ac85-f6725167f359",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "0bf75862-6864-46e7-b450-a4b5deb8b422",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "30037ade-ca2a-44ab-81ad-af079f559a3d",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "37dea755-a942-4539-847e-57e0d574ea38",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "3f2d6043-8f92-439f-a976-a43ac7e2c3c9",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "591e28a6-ebdc-42d0-87f6-366e658216cd",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "60e29f4b-2900-45de-bb63-8b93d68ca421",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "7209c58e-30d8-4921-b6bd-356be205ae90",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "77ea5a97-200c-4ab5-bc2c-03e9200b7cd1",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "7829a056-37bf-4bc6-b144-211c7cb05ab6",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "876bf6eb-47bb-4349-aa03-0e0829deaec2",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "931846ce-46d5-4927-80f8-6c363c0a1209",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "9a0d9b3c-62c5-4914-bca9-90fe5a810171",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "abe0cc84-c386-4d65-a0a6-122f2bb9269d",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "b2e96d00-5510-47a5-84c5-ecf87e7452e9",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "be027d0b-00f5-4262-84ff-b80f26418569",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "cdb22c36-3d2f-46ba-99f6-d3a5289669dc",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "ce67f040-8bbe-4cbd-b50d-1be56bf7ad48",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "d456e7b8-87a9-4f7f-b96a-df5c4326675e",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "d84a7c39-c882-4ab9-bec3-22b0f1837bdf",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "db4fb0f7-4dc7-4924-b673-30b557a8530c",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "eda53a66-9a07-42f3-a92b-5caa64405545",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "ee6ede68-1298-4ccd-bb0e-d03f827f8d27",
+      "net": "BG1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 4
+    },
+    {
+      "uuid": "16b203a6-5e98-4301-9270-b6748f84f3a6",
+      "net": "COMP_SHARED",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 5
+    },
+    {
+      "uuid": "4faa8e15-7a7c-43a4-b255-92feeec4a01a",
+      "net": "COMP_SHARED",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 5
+    },
+    {
+      "uuid": "5a9586f4-1ce4-40d0-a951-55f086723d50",
+      "net": "COMP_SHARED",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 5
+    },
+    {
+      "uuid": "b47a51aa-cf18-4a9e-8238-af643f2ac111",
+      "net": "COMP_SHARED",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 5
+    },
+    {
+      "uuid": "db8b3eba-9925-48b8-a7bb-11d8588ac1f4",
+      "net": "COMP_SHARED",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 5
+    },
+    {
+      "uuid": "1b08aa27-5510-45e3-ba67-9f47f070c932",
+      "net": "COMP_SHARED",
+      "from": "In5.Cu",
+      "to": "In4.Cu",
+      "chain": 6
+    },
+    {
+      "uuid": "43024043-c7f0-47b5-ac45-5891d6f86875",
+      "net": "COMP_SHARED",
+      "from": "In5.Cu",
+      "to": "In4.Cu",
+      "chain": 6
+    },
+    {
+      "uuid": "97a784e0-1cb0-4f9f-a712-90862277336b",
+      "net": "COMP_SHARED",
+      "from": "In5.Cu",
+      "to": "In4.Cu",
+      "chain": 6
+    },
+    {
+      "uuid": "b02a9441-76fc-4d39-8ac1-767a1b15f4d5",
+      "net": "COMP_SHARED",
+      "from": "In5.Cu",
+      "to": "In4.Cu",
+      "chain": 6
+    },
+    {
+      "uuid": "525e9d53-ac21-41db-90fa-67941285297a",
+      "net": "LOL1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 7
+    },
+    {
+      "uuid": "84fadfaf-d268-4281-8c7e-1c4de6ec3b86",
+      "net": "LOL1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 7
+    },
+    {
+      "uuid": "8b3b7318-ba02-4634-ab68-0417330ddf3a",
+      "net": "LOL1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 7
+    },
+    {
+      "uuid": "f4b47d9b-368b-44a3-bc23-bf486e71b13a",
+      "net": "LOL1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 8
+    },
+    {
+      "uuid": "f91787c4-54b5-4447-be10-cd1073659b1f",
+      "net": "LOL1",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 8
+    },
+    {
+      "uuid": "31ae47f9-9bd4-4422-91f2-0f68e9bce8a0",
+      "net": "SS_SHARED",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 9
+    },
+    {
+      "uuid": "000ca722-9a39-4b2e-9475-7880deb31b7f",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "0015f72a-c39e-47ba-aadf-92c2843ad094",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "42fc9e4b-cac7-474e-92c8-19ef90dccc90",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "54b93d66-b181-4ac2-b89c-d3db53889724",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "5c0ee293-927c-44f0-81fe-bfaeb4e1756b",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "68db02dd-7714-4021-82c2-d50367d550b2",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "71cb843b-880e-4674-bac1-796b30f830c8",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "b0f7d738-eac1-410b-addd-bdcf7e4622ab",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "bdfb51e0-c5d9-4925-9858-e59630a4f40e",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "da55bd88-995b-4930-8b7e-7a819ee5c425",
+      "net": "VOUTSNS2",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 11
+    },
+    {
+      "uuid": "02c8fa32-0317-4600-bcd8-54f9e53fce9c",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "09a527af-7467-4555-86b5-978007eb038f",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "1e16bb04-a51d-43e6-9359-43a4731f4223",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "3b415fe6-09cc-4e1a-a5dc-ce2524fdd3d4",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "50cf4e08-d10e-4287-9ed7-c6978444dc66",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "6d394e01-c299-4ac5-992e-4402a3bdfc5a",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "9facc3e7-b936-4145-ae67-891954953a8f",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "a8971147-8a81-497a-90d2-2a6fb0df0321",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "ac9f9a43-7d66-4fe2-b593-0940f0453894",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "ad40151b-5af6-4e71-affb-b877c9a5122e",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "b0864dd1-a8bc-4174-a98e-8d0cb03f7d77",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "b0a9b80c-a174-4df9-9c97-bfece22ba76c",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "f919c5c5-cb7f-4339-8b6e-1acd4b492228",
+      "net": "AUX5",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 12
+    },
+    {
+      "uuid": "014fb412-f4c1-4db8-a8da-3c1cca2698c4",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "14235698-26c9-4437-8818-c91c7fe1830a",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "17439495-3eec-4c94-a29f-1ca73a37d700",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "1786f8a3-fdc3-49ea-9d16-28dbdefb44a4",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "17e31df6-1ee1-4ba6-a039-9ddac9670fb2",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "1a89d410-1b18-474e-9599-8e029024c658",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "1c10e13e-4316-4ead-9603-7bc30f73d0dd",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "1f10dc22-7cb5-45a7-9f1a-0fadac1869e0",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "216bd9f7-bd67-434f-8996-a034928fbf00",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "2302a009-8183-4c44-aaab-1f265cc9200b",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "23b696a9-377f-4fc9-9008-547203d4b5a0",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "24b6eede-e920-4026-aad2-a3dbea9c31c2",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "24f762dd-e38b-47aa-a1a6-19d11eaa318b",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "2d96162a-70b6-42fe-b0eb-b4b6d58fd70e",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "2f95bad8-7463-4939-98bc-33e8eeea0008",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "3c273c8b-4561-42b0-8fbe-730b05b9b0a0",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "3dc3fa4c-9f21-4175-81de-8f985a7cd616",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "41a4c796-9308-4bc4-8ebb-3467d84113bf",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "4fc813ce-e565-4162-a678-e42fcec63779",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "513e949e-22cf-4a38-9c13-b1beb25893a8",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "58bac1d1-fd0b-4bc6-9767-ef49fa71f742",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "5936907f-2945-4d50-ae60-d2d0de212386",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "5bab4cd5-f42e-4861-b01c-f25a3640dc89",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "5bd3ce49-fc57-43d6-af26-e0c3be2e7a33",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "61b79352-f246-4610-8d6e-7f9761ddd932",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "6790fa5b-f61f-47e0-bd5b-5e38317366d3",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "698f3b4e-7e3f-4ecf-b0d3-31a1b84ed4f0",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "6ca7ece8-2488-4006-b307-8a93b67ecdb4",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "728083bf-7c29-41b8-a7a4-85660763a882",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "78f93df3-e761-4b49-b083-e8a5d2b8515e",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "7acbf6a1-4837-4106-86e8-41e999ad33a4",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "7ddb2055-6569-4fa1-81e5-e5905eefcd55",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "87f7e03b-38eb-49e7-ab84-894ce46f86b2",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "92c9ad24-f6cb-412f-bf07-ce4e169e3715",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "97a46e6d-7fb0-4002-a5c4-db590875fd60",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "9997c7ee-aa6d-427d-a07e-5e3da07a0e39",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "9a15e5ad-7481-4301-a1eb-f17b60302f5c",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "9e2390f7-5a44-404e-9daf-9caaf208db4c",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "9fc625c2-cb6d-46d1-879c-3887788a1937",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "a35af40e-1ba2-4518-9eb2-05f1dd35683f",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "a42b53c7-60d6-432c-9a7f-a599c7aaf050",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "adb225b7-f25d-4e39-8af0-46cf1e87eabf",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "b956120f-b344-43b9-8032-39641e67f47b",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "bfd15265-e9de-4f50-964b-d525e911f701",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "c5f6eceb-1c32-4369-b6d6-ba45d4ea5be3",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "c8843d6f-eddf-42b3-82fa-f2bb09c690f7",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "c8f949b8-b0a6-49e6-9ac4-6a3b6ea9c174",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "d46fcdde-5009-47ea-a277-a3a78b784e7f",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "d48961f9-85b2-4de6-a3c9-f1a404f24cb3",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "d5790b6a-5ca8-437b-9c05-8d3551ce101b",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "dfda71fa-fbaa-4d8a-8f92-e98e99402268",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "eb527a5d-6fba-419c-960d-d490177a1e1a",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "ee70d54d-2f94-4243-b898-06ace3544a7d",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "f26f1126-36f9-4235-ba4e-f81ba7a7b58e",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "faa50a3a-f8d6-428b-82e7-15414ed22dee",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "fba49dc9-65a6-4745-8ca4-c7bc26e9d3ff",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "fc796d3c-07de-48f7-8315-6fab0f4462d0",
+      "net": "HOL2",
+      "from": "In2.Cu",
+      "to": "In3.Cu",
+      "chain": 13
+    },
+    {
+      "uuid": "85f6c5d0-19b0-4370-aa11-bd13e7206ea0",
+      "net": "LOL2",
+      "from": "In1.Cu",
+      "to": "In4.Cu",
+      "chain": 14
+    },
+    {
+      "uuid": "13ba6965-e05a-44c0-ab7e-016332e8885c",
+      "net": "BG2",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 15
+    },
+    {
+      "uuid": "32b4e4a4-47bf-4a0c-9015-607eddb6bdaa",
+      "net": "BG2",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 15
+    },
+    {
+      "uuid": "3c3f76ea-e1f1-44cd-a83d-5c27011c9681",
+      "net": "BG2",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 15
+    },
+    {
+      "uuid": "61013551-5ff0-4993-86ae-2239fffffe25",
+      "net": "BG2",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 15
+    },
+    {
+      "uuid": "00803f46-6932-46d7-8c1f-560028ad4031",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "044ed7f9-47cd-4477-92ed-beb8d72fc6e6",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "048182f0-4f01-4ccc-8e99-828a1d13c17b",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "04875813-e79a-45f2-93a1-a215d005184f",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "0e66b998-0ca9-45e9-923e-eb21ea6dd410",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "19a8f66b-1570-4025-99f0-75f8e79a077f",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "1ae4af48-3929-4bb8-a508-3a4003c2e471",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "1b663bf5-1aac-4a73-ac62-e314ff82c276",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "1e49d272-cfba-494c-b947-e282ad935a2f",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "2a6819be-6080-4319-8802-355d26aa31f7",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "2ca9ba16-0a60-4fa5-ade2-acbfb32737f8",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "38d5df47-f875-406b-9f44-09da52205e74",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "3a7ab588-8de2-4974-9bcf-0277ba5923e7",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "52ef8b06-4e01-4aa4-b5f1-6103d635ac90",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "5432730b-a936-4324-894c-7a72dca8422f",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "54f88779-25a0-4ee0-ac44-7f3355cea759",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "568609dc-36cc-4943-8c48-17fd447f3d85",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "59b0ffe0-c440-452b-a17b-36c98e6564d3",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "5f28441c-c0ae-446f-b4fd-fda939508fca",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "629a9e9a-17c7-494c-9630-371bc04beb29",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "67361c9a-4dae-4ebb-9ea1-399dab793e35",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "69b9c33c-e5bd-4397-a22b-8ca3e825720d",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "75999820-f047-484c-91a9-0a0f1c4d33ae",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "7b03f308-b2ae-46b6-b3ad-77df15cf9778",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "7c7d88af-1d13-419e-b630-ef30970c260a",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "8ec4828c-ad60-4ee4-9924-84382c0186f7",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "961cbdca-8344-44e0-b34c-b00710130d66",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "96afc4f5-3e9a-4534-b152-cf5ccfb4bb9f",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "a0ac7333-77a6-4fca-8632-76fe20db18cf",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "a24161e9-31a2-4325-9fda-5039b44a0f37",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "a7ae6978-0b6f-4199-8572-9e654a39025c",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "a88bda03-48a7-433e-ba48-9bfd08579d5a",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "b0b3a460-8163-4878-9864-3842c5b6f098",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "b7ba611f-dd29-4f4a-b436-6f6c116db632",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "b8726f5c-8260-40f0-af66-1a08d4a0cb74",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "bdd1ca6f-33d3-4993-a04b-2bdf0a8455bb",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "bf07ba90-faba-4c4a-a633-96ed9fc80a42",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "c4f8a2ac-3986-42a8-80a8-569ec3285848",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "c8a6ff43-fc26-4cee-8028-ea365c5beb16",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "cd4f2e3f-8a3a-40f0-96aa-b46c89495df2",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "d7521fa6-8d0e-4b8e-8110-bc20a0eac048",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "dddd06a3-aee8-4bff-8488-88846e72ed6f",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "e8c8cd7e-b038-421e-be51-9a4c89511410",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "e8d4b11e-00d4-422f-8583-aeec00e827c4",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "ea72cd8d-1bed-4db7-a541-053e00dc6050",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "ee3584e1-fd48-40bc-b3d9-c1de4c76e8cf",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "f1c7c6a2-d40a-480f-97d6-62c71911308b",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "f692bc78-f712-4df2-8984-1ae00eac67e1",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "fbd7843f-2503-4ccd-9a5e-157b56ccef09",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "fc4c9dce-f60d-4d0c-ab5e-a8ea684237c5",
+      "net": "BG2",
+      "from": "In2.Cu",
+      "to": "In4.Cu",
+      "chain": 16
+    },
+    {
+      "uuid": "0143232f-0361-4e0a-9f36-906c4fc000c2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "042a7a2f-e95e-4de5-907e-40b417a84e5d",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "0a0cef17-46a7-4d11-a337-9dab04a99a9a",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "12ca4d65-1855-42ed-8f6a-02f54e8b03d5",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "194fc96b-3986-420c-ab55-643daadb7273",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "1f5c194d-935f-4b14-8aa5-91c61fccc94b",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "1fc226b6-55f2-40b8-aa2c-ef5910220565",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "20c17ab5-615c-45bd-b833-41ba13813d83",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "23713068-53ed-4dab-b67b-7d99eade89eb",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "24a174bc-b7bf-4e05-8df8-08bcd8135c50",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "28e12ab8-f384-445d-9241-26fa44d3d283",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "2e3c8340-6732-4ae6-895c-37eaf42fcc63",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "31405da3-6e8a-417a-b7d5-4317c393aeea",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "34d50479-0da1-46c9-b82c-0a8542bbe331",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "3547ced1-dc79-4e4a-b1ef-62f42094cac2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "36533b01-70e2-43b1-afd7-fe44aa06247b",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "3a5d7d44-6db5-40a7-bf62-54fcbad27586",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "3d77fb84-8e18-445a-9e38-b10ffc0def32",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "43f20365-0f12-418f-9953-bafa1f13a7bb",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "452775a0-e2a5-493c-90ed-e5e56386a312",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "464a34f0-ac6b-4d0a-b368-1eb088c19727",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "46ec3b44-7b88-4e84-8ee1-231cc5d5f528",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "4ebc8a18-51c7-419a-b3b0-6fbe1ddc62c8",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "52d8d70d-17c1-4924-90fc-e2bc7d4e974c",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "57389e39-4028-4d44-85a8-2e83392b81d1",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "5aa80ea8-646c-4db1-a7e0-4b5d93c4729b",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "5bd27a7f-a954-43e5-a307-8be569fad065",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "62271d71-e8b3-4c48-9e84-29e78873ef13",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "636e88aa-3dc4-4615-affc-44ed4f512b97",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "63737f9f-8b66-4ae5-947c-c1f0e5222534",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "64d7f2fd-00b8-4f8a-ab77-d6324f45d9f8",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "65680b67-b29a-45e1-bd7e-31969bb9113c",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "6653b259-651d-418e-bd84-092d11de77ea",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "670c0ec9-11a0-4f10-9233-d2116392c47c",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "684cee21-5e99-4ec5-a319-c311c56a5230",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "696352d7-91e4-4fc7-910c-478c68386497",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "6a90621b-08c1-4d3b-9ed4-7f498cbd5331",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "6b459ca7-afe0-4039-8c58-4ccff636114d",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "6da1122a-52a6-4ec6-ba07-89b455aa9c5c",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "72ac427f-ec03-4cf0-a8d6-2ce6b484931e",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "7549ac1b-0231-4f14-844b-33f37b6e68fa",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "79355be9-91a2-4305-8eca-4481a70094f0",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "7ee04e94-dbc1-450a-a217-f7528d63cf30",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "7f555603-f431-4382-8b5b-ac353d714508",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "83246253-c2bd-4cd1-bf21-9e23a8283b67",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "8429f7ce-e7a3-43ab-85c9-9eb77dc3c6a9",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "861df82e-0daf-49a8-a0f0-f2a23a564de2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "88491e17-490a-42bc-919f-de8fcdc5937e",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "8abccfd1-ca9a-4fe6-b589-073fdbce86dc",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "8bb3be3a-0cdc-488f-9627-00d985ffd43b",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "8bff800e-d4f4-470c-8f09-e5b64b3a3721",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "90dd6b52-edc0-4cea-a9b5-e977900daf88",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "94e94cad-a56a-4e8f-b555-eb7f61f2d0f1",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "9ab7563c-beb7-47c4-bc5e-be2957e01d12",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "9fbfa834-0c7c-48a9-bc98-52f007631e52",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "a24afed4-49d4-4ac3-a278-3d1e0955f9e7",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "a2c8d498-2bce-4548-b846-e52604b76ac4",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "a4fd2d02-fae0-4c8b-8a59-fdc3a5b096e2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "af868663-4e64-4d23-b72e-c621a5ad3429",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "b30fad3f-7581-4e62-b0d1-88bf510ee9e2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "b502b47c-cb78-4f64-bafd-6636ca49ea80",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "bae71a1a-8cea-495d-9e61-3790ff68625a",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "bbfd2b6e-50c5-493a-a5f1-61602f3a080f",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "bcf41484-c685-4fc8-8bae-ad5be2f7c76e",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "c5b2f9e1-bbe6-4d7e-92a4-0785b6373185",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "c5c1e1cc-4e22-4114-bdc6-b60578320043",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "c791bec8-6ca5-41b4-984d-6133beaca691",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "cbd83f30-98e4-4639-bc06-adf52da86752",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "d035066e-7fea-46d6-be58-f1ccb7cd02fd",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "d3a82149-a2c2-4757-8f58-105d1fda6012",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "deb9caa5-1159-4c9c-96b9-e6c849b84966",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "decbab3a-b584-4703-b225-40d60e25c7a7",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "df74a178-5a5c-4666-bec4-480c331d6465",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "e177479b-1d90-4fb7-943e-f4867e661ac8",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "e191f07c-96d3-49b6-a3d2-0aed1314d965",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "e6dea4d0-7f04-422b-b454-20f46b513ef2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "e73674e6-dc5b-480f-a734-2efd3964e403",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "e8c41679-2d47-4e7d-9825-de065120c5f2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "ec703c04-3e2b-44b9-bb6b-9310b823e923",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "ef90a543-b049-422f-9d27-5d5955b950fa",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "effb10ee-39d7-4114-8e3d-6ced29c90efd",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "f39d8b69-0caf-4f32-9727-b87febcd3efb",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "f583d551-3202-45af-9233-f5a5aee7ec21",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "fd981cfa-eccb-40f5-babf-00697eb407a2",
+      "net": "HOL1",
+      "from": "In5.Cu",
+      "to": "In3.Cu",
+      "chain": 18
+    },
+    {
+      "uuid": "47c78fe0-d555-444a-a04a-a1c10d48e8fe",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "4bd9fc18-4708-4d5f-8884-3decca85eee7",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "50ed265b-ee80-4546-b23f-8a7026881ac4",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "73a50f4a-e8ab-46bc-a38d-0e4418961395",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "7d7525d1-c851-4c17-aadf-7ab539a64667",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "7e57b4ba-25de-4d60-8626-6ae9b715488e",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "8c969f3f-2c7d-49ea-a700-f37b130d6041",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "9044b9d9-a05c-4a83-8e95-8550eb75ac3b",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "9de078f2-62a9-4a02-9ac9-6822f788e918",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "d01afe26-b07a-4902-8129-c902f97dd30c",
+      "net": "VOUTSNS1",
+      "from": "In1.Cu",
+      "to": "In6.Cu",
+      "chain": 19
+    },
+    {
+      "uuid": "491d6391-2907-49c9-9f21-8508ffe5e8ec",
+      "net": "FB6",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 20
+    },
+    {
+      "uuid": "91d4c0fb-4d26-4756-b5b9-e14195bfe948",
+      "net": "FB6",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 20
+    },
+    {
+      "uuid": "bf639c15-2889-4c44-82bc-5363e8d82791",
+      "net": "FB6",
+      "from": "In2.Cu",
+      "to": "B.Cu",
+      "chain": 20
+    },
+    {
+      "uuid": "03643bb5-ae1e-4426-ad4a-0c5a59b46767",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "11c5edfb-9ffd-49a3-9e3f-d3e2e1045c08",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "26d7623e-eb93-4227-aa8e-dd855e09282f",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "35648880-eb58-4da8-a722-3680433bcdc3",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "5b43d9f1-6d16-472b-846d-53b8620bc17b",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "5ce98be0-ea34-45bf-a455-7050a2069245",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "629dc73c-0237-4f8b-a288-b71fda1de579",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "65cbfdb9-2af1-4b2d-9f8c-827a3f3b4b0d",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "66b14116-c6ec-4a79-9f48-5de0f900b020",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "737d67ba-7244-4e5a-873f-d0492daf9dd3",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "849c1f42-1ccb-4bfc-9168-71efca8b6f91",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "9f2a82a0-566a-4670-99a9-7d1d9eb5bf5a",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "ae9a1ab3-5d5f-4445-bf05-68030ca1dc63",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "afd5f14c-3071-41d4-8141-527cf53fe623",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "c6c29698-4982-4339-9d91-141651526d3c",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "cac17d95-3dd6-4b41-a332-a7e7cd57c6a5",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "fd186c05-cf1a-49d2-a242-cc7344e1d907",
+      "net": "ENABLE6",
+      "from": "In6.Cu",
+      "to": "In3.Cu",
+      "chain": 21
+    },
+    {
+      "uuid": "29ff7f13-fe79-4332-9c5d-da38bb59b6a6",
+      "net": "GL2B",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 22
+    },
+    {
+      "uuid": "45781d6b-4ad5-492a-a559-0d2609aa28d4",
+      "net": "GL2B",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 22
+    },
+    {
+      "uuid": "765444ff-2ba4-488c-9a18-f2e688af26f8",
+      "net": "GL2B",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 22
+    },
+    {
+      "uuid": "897f3eef-d61f-4a4b-9900-1cbbcc212c15",
+      "net": "GL2B",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 22
+    },
+    {
+      "uuid": "e7ed7f4b-d544-4ada-8069-efe851dafd4d",
+      "net": "GL2B",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 22
+    },
+    {
+      "uuid": "f9566d5b-6dc6-4fd9-b69e-2b006c8b45a1",
+      "net": "GL2B",
+      "from": "In1.Cu",
+      "to": "In3.Cu",
+      "chain": 22
+    }
+  ],
+  "native_DRC_required": true
+}
