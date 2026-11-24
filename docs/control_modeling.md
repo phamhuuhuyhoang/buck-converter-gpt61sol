@@ -23,6 +23,10 @@ Nominal ideal-CPL ramp results are 6.191434 V minimum on ramp-up and 6.307956 V 
 
 ![Averaged-model transient results](../analysis/step2/plots/control_transients.png)
 
+## Visual LTspice schematics
+
+Open [aggregate_up.asc](../analysis/step2/spice/aggregate_up.asc) or [aggregate_down.asc](../analysis/step2/spice/aggregate_down.asc) for the connected graphical testbenches. Both have 23 components, annotated model sections and the same equations as the validated decks. LTspice GUI-generated exports reproduce the original deck measurements exactly at reported precision. See the [schematic guide](../analysis/step2/spice/README.md).
+
 ## Equations, assumptions and compensation
 
 For a constant power P at operating voltage V, incremental load conductance is negative: `δIload = −g δV`, where `g=P/V²`. Its incremental resistance at 2 kW and 6.25 V is **−19.531 mΩ**. With an ideal capacitor C and series ESR R, the current-to-output-voltage transfer function is

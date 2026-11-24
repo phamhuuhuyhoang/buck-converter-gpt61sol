@@ -1,0 +1,24 @@
+{
+  "up": {
+    "path": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step2/spice/aggregate_up.asc",
+    "component_count": 23,
+    "unwired_placement_warning_count": 46,
+    "wiring_warnings": [],
+    "validation": {
+      "file": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step2/spice/aggregate_up.asc",
+      "issue_count": 0,
+      "issues": []
+    }
+  },
+  "down": {
+    "path": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step2/spice/aggregate_down.asc",
+    "component_count": 23,
+    "unwired_placement_warning_count": 46,
+    "wiring_warnings": [],
+    "validation": {
+      "file": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step2/spice/aggregate_down.asc",
+      "issue_count": 0,
+      "issues": []
+    }
+  }
+}

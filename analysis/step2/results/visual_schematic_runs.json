@@ -1,0 +1,115 @@
+{
+  "scope": "Graphical ASC models visually inspected and run in LTspice; LTspice-generated exports rerun via MCP and compared against original decks.",
+  "up": {
+    "job_id": "sim_1795481455_6347e433",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 5.061324165901169,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795481455_6347e433.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795481455_6347e433.log",
+    "signals": [
+      "time",
+      "V(cmd)",
+      "V(cur)",
+      "V(int)",
+      "V(out)",
+      "V(pcmd)"
+    ],
+    "warnings": [],
+    "observations": [],
+    "measurements": {
+      "vmin": {
+        "values": [
+          6.19143390656
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vmax": {
+        "values": [
+          6.25069332123
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vend": {
+        "values": [
+          6.24999809265
+        ],
+        "at": 0.001
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.001
+    },
+    "point_count": 10063,
+    "comparison_to_original_deck_abs_difference_V": {
+      "vmin": 0.0,
+      "vmax": 0.0,
+      "vend": 0.0
+    },
+    "source_sha256": {
+      "aggregate_up.asc": "a1d71dca343ed333481eb67d680f9acda426edda11e58192cf4757172bb19761",
+      "aggregate_up.cir": "31f06b3a49aff728797836457938334012678ba4c07b1c3d504fa600639c7d8d",
+      "aggregate_up_visual_export.cir": "97b1039367c81594bd84f78e09964af8af0f64f7b109d4aeffbc064d9dd3faca"
+    }
+  },
+  "down": {
+    "job_id": "sim_1795481536_dc8d6099",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 4.50206170801539,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795481536_dc8d6099.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795481536_dc8d6099.log",
+    "signals": [
+      "time",
+      "V(cmd)",
+      "V(cur)",
+      "V(int)",
+      "V(out)",
+      "V(pcmd)"
+    ],
+    "warnings": [],
+    "observations": [],
+    "measurements": {
+      "vmin": {
+        "values": [
+          6.2493724823
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vmax": {
+        "values": [
+          6.30795669556
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vend": {
+        "values": [
+          6.24999856949
+        ],
+        "at": 0.001
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.001
+    },
+    "point_count": 10362,
+    "comparison_to_original_deck_abs_difference_V": {
+      "vmin": 0.0,
+      "vmax": 0.0,
+      "vend": 0.0
+    },
+    "source_sha256": {
+      "aggregate_down.asc": "015fdd59530d0d9bca77ee809e4369f3f05392b3d1dec2ad2fc5743e2df5346f",
+      "aggregate_down.cir": "41c7856b9be78e9a2ba2bb45f2a85cdeb3f19d1c35f088f0d542fb9fe186cd85",
+      "aggregate_down_visual_export.cir": "4f4aaf67d7734299c7bcf50deb13ed2688b7e149704e1e8f8d5b37aa132770e2"
+    }
+  }
+}
