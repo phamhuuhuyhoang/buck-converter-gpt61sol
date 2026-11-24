@@ -7,3 +7,6 @@ analysis/step2/spice/*.raw
 analysis/step2/spice/*.log
 analysis/step2/spice/*.op.raw
 analysis/step2/spice/.ltspice-mcp/
+analysis/step2/spice/**/.ltspice-mcp/
+analysis/step2/spice/*.db
+analysis/step2/spice/*.net
