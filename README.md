@@ -18,6 +18,17 @@ See [docs/requirements.md](docs/requirements.md) for confirmed requirements, pro
 - Every component must have two independent manufacturers (user selected). Distributor aliases do not qualify.
 - Git tracks requirements, calculation iterations, and results.
 
+## Current iteration3: requested steps1–5
+
+See [iteration3 review](docs/step3/design_iteration.md), [preliminary worst-case circuit analysis](docs/step3/worst_case_analysis.md) and [calculation scripts/results](analysis/step3/README.md).
+
+- Expanded screen:4608 magnetic-screened survivors; no all-target conservative efficiency pass. Best-ranked half-load efficiency95.54%; full-load loss116.75W. Frequency, current limit and dual-manufacturer implementation remain blockers.
+- Provisional hot accuracy approximately±1.50%, so the±1% settling allocation is not closed.
+- New vendor-controller diagnostic:60s timeout, then transport loss during rerun. No usable new controller result.
+- Input network:7 unstable cases among81 hypothetical RLC/CPL corners; a parallelRC damper proposal needs full verification.
+- Thermal/density:the proposed opposite-side heatsink stack fails the old200×140mm envelope; natural-convection compliance remains unproven.
+- KiCad electrical placement remains held. The Mac disconnected during this iteration; scripts, reports and reconstructed diagnostic deck were preserved directly through GitHub. Reconcile uncommitted local step3 files after reconnecting.
+
 ## First optimization and control study
 
 See [power-stage optimization](docs/power_stage_optimization.md) and [control modeling / conditional worst-case analysis](docs/control_modeling.md). The sweep retains 3,600 candidates; no conservative efficiency case passes all four targets. The bounded aggregate CPL model has 729 stable linear corners and 128 transient voltage passes, but 11 settling failures with the existing ±1.2% static-error allocation (maximum about 126 µs). A tighter ±1.0% allocation passes a separate sensitivity study and remains a component qualification target. Actual controller, input-bus, hot protection and thermal verification remain open.
