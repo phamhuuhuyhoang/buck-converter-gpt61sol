@@ -1,0 +1,120 @@
+{
+  "status": "COMPLETED",
+  "scope": "Nominal ideal-CPL averaged-model transient cross-check only; no vendor controller or switching-device verification.",
+  "smoke_test": {
+    "job_id": "sim_1795480455_e9fb769e",
+    "measured_V": 0.632120469681,
+    "expected_V": 0.6321205588285577,
+    "warnings": [],
+    "observations": []
+  },
+  "testbench_correction": "Added unity buffer between cascaded normalized current-actuator RC poles to remove unintended interstage loading; added 1G numerical DC reference (6.25nA), not a BOM component.",
+  "up": {
+    "job_id": "sim_1795480522_fdb812d1",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 5.143675707979128,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795480522_fdb812d1.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795480522_fdb812d1.log",
+    "signals": [
+      "time",
+      "V(cmd)",
+      "V(cur)",
+      "V(int)",
+      "V(out)",
+      "V(pcmd)"
+    ],
+    "warnings": [],
+    "observations": [],
+    "measurements": {
+      "vmin": {
+        "values": [
+          6.19143390656
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vmax": {
+        "values": [
+          6.25069332123
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vend": {
+        "values": [
+          6.24999809265
+        ],
+        "at": 0.001
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.001
+    },
+    "point_count": 10063
+  },
+  "down": {
+    "job_id": "sim_1795480527_657bc222",
+    "status": "completed",
+    "sim_type": "Transient Analysis",
+    "duration": 4.059665042092092,
+    "step_count": 1,
+    "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795480527_657bc222.raw",
+    "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795480527_657bc222.log",
+    "signals": [
+      "time",
+      "V(cmd)",
+      "V(cur)",
+      "V(int)",
+      "V(out)",
+      "V(pcmd)"
+    ],
+    "warnings": [],
+    "observations": [],
+    "measurements": {
+      "vmin": {
+        "values": [
+          6.2493724823
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vmax": {
+        "values": [
+          6.30795669556
+        ],
+        "range_from": 0.0002,
+        "range_to": 0.001
+      },
+      "vend": {
+        "values": [
+          6.24999856949
+        ],
+        "at": 0.001
+      }
+    },
+    "range": {
+      "time_start": 0,
+      "time_end": 0.001
+    },
+    "point_count": 10362
+  },
+  "comparison_to_python": [
+    {
+      "direction": "up",
+      "extrema_errors_V": {
+        "min_V": 7.526619949516089e-08,
+        "max_V": 8.686668540036635e-08
+      }
+    },
+    {
+      "direction": "down",
+      "extrema_errors_V": {
+        "min_V": 2.2122655440881545e-07,
+        "max_V": 2.1155865859157075e-07
+      }
+    }
+  ]
+}

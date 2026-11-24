@@ -1,6 +1,6 @@
 Aggregate current-loop CPL cross-check (up); NOT a switching power-stage model
 * Signal voltages cur/int/cmd represent amperes, pcmd represents watts.
-* UNVERIFIED DECK: connector could not access repository; local simulator failed.
+* Aggregate-model cross-check only; see results/spice_crosscheck.json for run status.
 * No input source, switching ripple, parasitics, current sharing or vendor macro-model.
 .param KP=2500 KI=30Meg RATIO=10.416666666667
 Vref ref 0 6.25
@@ -18,11 +18,15 @@ Ccomp fcmd 0 63.66197723676u IC=32.0
 Bcmd cmd 0 V={limit(V(fcmd),0,420)}
 Rlag cmd lag 1
 Clag lag 0 2u IC=32.0
-Rinner lag cur 1
+* Buffer isolates cascaded normalized current-actuator poles.
+Binnerdrive innerdrive 0 V=V(lag)
+Rinner innerdrive cur 1
 Cinner cur 0 6.366197723676u IC=32.0
 Bstage 0 out I=V(cur)
 Resr out cap 250u
 Cout cap 0 100m IC=6.25
+* Weak numerical DC reference: 6.25 nA at nominal; not a physical BOM component.
+Rreference cap 0 1G
 Bload out 0 I=V(pcmd)/V(out)
 .ic V(out)=6.25 V(cap)=6.25 V(cur)=32.0 V(lag)=32.0 V(int)=32.0 V(filt)=0 V(fcmd)=32.0
 .options plotwinsize=0 reltol=1e-7 abstol=1n vntol=1n

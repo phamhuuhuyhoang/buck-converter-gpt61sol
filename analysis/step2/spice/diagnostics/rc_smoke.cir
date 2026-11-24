@@ -1,0 +1,7 @@
+RC connector smoke test
+V1 in 0 PULSE(0 1 1m 1n 1n 5m 10m)
+R1 in out 1k
+C1 out 0 1u
+.tran 0 4m 0 2u
+.meas tran v_at_2ms FIND V(out) AT=2m
+.end
