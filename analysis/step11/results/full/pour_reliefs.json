@@ -1,0 +1,38 @@
+[
+  {
+    "zone": "",
+    "net": "PGND",
+    "layer": "In1.Cu",
+    "position_mm": [
+      95.773499,
+      72.453105
+    ],
+    "geometric_angle_deg": 42.35290096655975,
+    "adjacent_lengths_mm": [
+      0.0543332948568425,
+      0.06600156437541255
+    ],
+    "hole_boundary": false,
+    "copper_convex": false,
+    "copper_interior_angle_deg": 317.64709903344027,
+    "radius_mm": 0.35
+  },
+  {
+    "zone": "",
+    "net": "PGND",
+    "layer": "In1.Cu",
+    "position_mm": [
+      95.714,
+      72.259394
+    ],
+    "geometric_angle_deg": 42.353639428000854,
+    "adjacent_lengths_mm": [
+      0.05433189420588738,
+      0.06600066092093441
+    ],
+    "hole_boundary": false,
+    "copper_convex": false,
+    "copper_interior_angle_deg": 317.64636057199914,
+    "radius_mm": 0.35
+  }
+]

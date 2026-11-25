@@ -1,0 +1,80 @@
+{
+  "board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-1vpylvih/after.kicad_pcb",
+  "board_sha256": "7ef15ba357c5ff6fc4045bd82d10c47b68cd0358268358e679d54a40a04ce21c",
+  "policy": {
+    "straight_segment_directions_deg": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "integer_coordinate_tolerance_nm": 0,
+    "track_arcs_allowed": false,
+    "small_enclosed_gap_max_area_mm2": 0.1,
+    "minimum_resolved_area_mm2": 1e-07,
+    "unanchored_copper_island_max_area_mm2": 0.02,
+    "polygon_error_mm": 0.001,
+    "foreign_copper_and_NPTH_clearance_holes_excluded": true,
+    "native_DRC_also_required": true
+  },
+  "off_45_tracks": [],
+  "track_arcs": [],
+  "small_enclosed_gaps": [],
+  "small_unanchored_copper_islands": [],
+  "classified_clearance_apertures": [
+    {
+      "net": "COLLECTOR",
+      "layer": "F.Cu",
+      "area_mm2": 0.095766053888,
+      "bbox_mm": [
+        19.83,
+        14.83,
+        20.17,
+        15.17
+      ],
+      "outline_mm": [
+        [
+          19.929584,
+          14.83
+        ],
+        [
+          19.83,
+          14.929584
+        ],
+        [
+          19.83,
+          15.070416
+        ],
+        [
+          19.929584,
+          15.17
+        ],
+        [
+          20.070416,
+          15.17
+        ],
+        [
+          20.17,
+          15.070416
+        ],
+        [
+          20.17,
+          14.929584
+        ],
+        [
+          20.070416,
+          14.83
+        ]
+      ],
+      "foreign_nets_inside": [
+        "FOREIGN"
+      ],
+      "NPTH_items": []
+    }
+  ],
+  "pass": true
+}

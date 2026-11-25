@@ -1,0 +1,58 @@
+{
+  "repairs": [
+    {
+      "position_mm": [
+        39.05,
+        23.6
+      ],
+      "net": "VDDA1",
+      "layer": "In3.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "4cbde690-a834-4cdb-9efe-a3cd0a7c6535",
+        "ad4ecad3-39e4-43ad-9a4b-b82e4b6ceb49"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          39.05,
+          23.55
+        ],
+        [
+          38.5,
+          23.0
+        ],
+        [
+          38.45,
+          23.0
+        ]
+      ]
+    },
+    {
+      "position_mm": [
+        45.75,
+        29.275
+      ],
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "93373ac2-354d-41c1-8d50-fd229b8bf6df",
+        "c59d73e1-39e3-42a6-9ae5-05f9bfa6a189"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          45.775,
+          29.3
+        ],
+        [
+          45.75,
+          29.3
+        ]
+      ]
+    }
+  ],
+  "held": [],
+  "native_DRC_required": true
+}

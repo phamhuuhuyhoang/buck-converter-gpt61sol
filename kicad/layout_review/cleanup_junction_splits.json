@@ -1,10 +1,4 @@
 {
-  "splits": [
-    {
-      "uuid": "b1d75468-90e6-43bd-a4d9-4b8d948062fc",
-      "net": "CLK_B",
-      "pieces": 2
-    }
-  ],
+  "splits": [],
   "native_DRC_required": true
 }

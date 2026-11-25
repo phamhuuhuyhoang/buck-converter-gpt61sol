@@ -1,0 +1,169 @@
+{
+  "board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-1vpylvih/before.kicad_pcb",
+  "board_sha256": "41ade1e41deddb5f7d3aa8a2c2df389798bd0cce23aaa829acf7030d27cd112e",
+  "policy": {
+    "straight_segment_directions_deg": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "integer_coordinate_tolerance_nm": 0,
+    "track_arcs_allowed": false,
+    "small_enclosed_gap_max_area_mm2": 0.1,
+    "minimum_resolved_area_mm2": 1e-07,
+    "unanchored_copper_island_max_area_mm2": 0.02,
+    "polygon_error_mm": 0.001,
+    "foreign_copper_and_NPTH_clearance_holes_excluded": true,
+    "native_DRC_also_required": true
+  },
+  "off_45_tracks": [
+    {
+      "uuid": "39bcd252-5586-4564-9511-d500d2ac1b5e",
+      "net": "BAD_DIRECTION",
+      "layer": "F.Cu",
+      "start_mm": [
+        14.0,
+        10.0
+      ],
+      "end_mm": [
+        16.0,
+        10.7
+      ],
+      "width_mm": 0.15,
+      "locked": false
+    }
+  ],
+  "track_arcs": [
+    {
+      "uuid": "55086125-4e38-40e6-b2c8-6aeb095f6658",
+      "net": "BAD_ARC",
+      "layer": "F.Cu"
+    }
+  ],
+  "small_enclosed_gaps": [
+    {
+      "net": "TRIANGLE",
+      "layer": "F.Cu",
+      "area_mm2": 0.04121614799,
+      "bbox_mm": [
+        10.25,
+        9.706066,
+        10.541837,
+        9.925
+      ],
+      "outline_mm": [
+        [
+          10.25,
+          9.856066
+        ],
+        [
+          10.25,
+          9.925
+        ],
+        [
+          10.509903,
+          9.925
+        ],
+        [
+          10.522836,
+          9.885195
+        ],
+        [
+          10.541837,
+          9.847903
+        ],
+        [
+          10.4,
+          9.706066
+        ]
+      ],
+      "foreign_nets_inside": [],
+      "NPTH_items": [],
+      "boundary_items": [
+        {
+          "uuid": "07152cf1-f6b4-41da-a8ad-c109a69c3f7b",
+          "kind": "track",
+          "locked": false
+        },
+        {
+          "uuid": "d9e816fe-03f5-4980-8066-6a8ca7d9f3ed",
+          "kind": "track",
+          "locked": false
+        },
+        {
+          "uuid": "fa33e13f-1bb6-427f-ab9c-165a24490bae",
+          "kind": "track",
+          "locked": false
+        },
+        {
+          "uuid": "a722e42d-a7e9-4c23-aa22-ab6899f60d5b",
+          "kind": "via",
+          "locked": false
+        },
+        {
+          "uuid": "9fb16554-eff3-49ff-b89d-dd47c4a0fe20",
+          "kind": "pad",
+          "locked": false
+        }
+      ]
+    }
+  ],
+  "small_unanchored_copper_islands": [],
+  "classified_clearance_apertures": [
+    {
+      "net": "COLLECTOR",
+      "layer": "F.Cu",
+      "area_mm2": 0.095766053888,
+      "bbox_mm": [
+        19.83,
+        14.83,
+        20.17,
+        15.17
+      ],
+      "outline_mm": [
+        [
+          19.929584,
+          14.83
+        ],
+        [
+          19.83,
+          14.929584
+        ],
+        [
+          19.83,
+          15.070416
+        ],
+        [
+          19.929584,
+          15.17
+        ],
+        [
+          20.070416,
+          15.17
+        ],
+        [
+          20.17,
+          15.070416
+        ],
+        [
+          20.17,
+          14.929584
+        ],
+        [
+          20.070416,
+          14.83
+        ]
+      ],
+      "foreign_nets_inside": [
+        "FOREIGN"
+      ],
+      "NPTH_items": []
+    }
+  ],
+  "pass": false
+}

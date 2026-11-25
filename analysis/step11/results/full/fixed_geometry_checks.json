@@ -1,0 +1,350 @@
+{
+  "board_sha256": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
+  "footprints_unchanged": 287,
+  "via_geometry_and_process_unchanged": 480,
+  "protected_path_components_preserved": 14,
+  "original_locked_segments_accounted_for": 16,
+  "current_locked_segments": 29,
+  "paths": [
+    {
+      "original_uuids": [
+        "04eb310e-5a76-4242-9c37-f41f77694b00"
+      ],
+      "net": "CS3_KELVIN",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          120000000,
+          50400000
+        ],
+        [
+          124175000,
+          52000000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "2bbea7a8-4914-4d43-97d7-24b4bc827945",
+        "cbe79614-d311-429f-b780-5d5e02f2ce6b"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "2903cebb-a2a9-463b-81f2-42520808e4d7"
+      ],
+      "net": "CS1_KELVIN",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          65000000,
+          50400000
+        ],
+        [
+          69175000,
+          52000000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "1f71b661-2617-40eb-8a86-901cefc3f32c",
+        "f2f29a60-12e2-48d6-985f-74960aa38780"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "2d1a962c-02b8-4005-9342-41d9ae34b23d"
+      ],
+      "net": "CS4_KELVIN",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          73825000,
+          88000000
+        ],
+        [
+          78000000,
+          89600000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "67601657-b0d0-4d89-aa09-5eb0592681f9",
+        "9051d99e-f063-4c16-8f92-fd49d76b298d"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "3aee0578-d564-48f1-a3ea-95021149c1b1"
+      ],
+      "net": "VOUT",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          65000000,
+          31600000
+        ],
+        [
+          69175000,
+          31500000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "de1cf2f1-a11f-47f4-b00c-c91a435225d9",
+        "fc0668a8-c2f2-4c35-84de-bd4cd8fd875d"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "3bffc226-4899-403b-ae33-e59ba86167ea"
+      ],
+      "net": "VOUT",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          18825000,
+          108500000
+        ],
+        [
+          23000000,
+          108400000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "4d54044b-78e0-40b8-9cba-5bb8969ff7db",
+        "94a44e29-ed5f-4f16-8bdc-1d7ef256c328"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "40775807-d1a1-4bd5-ba00-47f2ad6acc1e",
+        "ec3f090a-448c-4057-898e-845eac705175"
+      ],
+      "net": "VOUT",
+      "layer": 2,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          182825000,
+          19000000
+        ],
+        [
+          189000000,
+          11000000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "40775807-d1a1-4bd5-ba00-47f2ad6acc1e",
+        "a23f22e2-8bf0-47f9-a753-b8e95457d48a",
+        "b2b4af34-3d68-49cd-9439-9bf149fc4dc8"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "459dadb0-b3ba-45e6-bda3-203a7b4963ad"
+      ],
+      "net": "VOUT",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          175000000,
+          31600000
+        ],
+        [
+          179175000,
+          31500000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "343c7a0e-a0d7-43da-8184-0d7cc4193c83",
+        "5e13a875-edc1-4103-9f53-86bcd7152dc4"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "4aa215dd-7c25-4ee5-acf3-b89e52d91751",
+        "6aa6a51e-bfaa-4d12-acc8-d3a17a014d95"
+      ],
+      "net": "PGND",
+      "layer": 2,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          181175000,
+          39000000
+        ],
+        [
+          189000000,
+          29000000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "4aa215dd-7c25-4ee5-acf3-b89e52d91751",
+        "6aa6a51e-bfaa-4d12-acc8-d3a17a014d95"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "5298ca5b-dfef-40c9-9145-a4f9e9f1f1e0"
+      ],
+      "net": "VOUT",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          128824999,
+          108500000
+        ],
+        [
+          133000000,
+          108400000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "54bfdc75-b91b-472d-a034-a8ff3562c6d1",
+        "c496dd15-2fc5-4011-9727-37bbdf68cf5c"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "5e48421d-27f5-4c96-9ee3-ccbc2fa8be3b"
+      ],
+      "net": "CS2_KELVIN",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          18825000,
+          88000000
+        ],
+        [
+          23000000,
+          89600000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "55854c9a-ce8b-4ce7-b7d0-0fe8581f25e0",
+        "9c5bfff9-d334-4ddd-b24e-8356881ca864"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "64e029a5-5379-441e-8e7b-c496fe10c23e"
+      ],
+      "net": "CS5_KELVIN",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          175000000,
+          50400000
+        ],
+        [
+          179175000,
+          52000000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "9553d957-25d3-478e-a16c-56e631e2b68a",
+        "f2e53932-7825-41ad-b19f-dc97dbf990eb"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "9846b557-77e0-477b-bdf1-23a89390114e"
+      ],
+      "net": "VOUT",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          120000000,
+          31600000
+        ],
+        [
+          124175000,
+          31500000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "4ab50c6e-4d2f-474c-9ea7-59f4dacc991f",
+        "98f0a86a-cd69-4f6b-86ed-45add39731db"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "ab7653d0-ff39-423e-99a0-14ecd66b360d"
+      ],
+      "net": "VOUT",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          73825000,
+          108500000
+        ],
+        [
+          78000000,
+          108400000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "580b750b-b7d5-48c7-b74c-e78685412945",
+        "f6963835-8f45-4b2c-aa22-bf82ef708cba"
+      ],
+      "unbranched_path_preserved": true
+    },
+    {
+      "original_uuids": [
+        "c8ee6a10-c7f1-431d-b95c-dfc6f038ecd1"
+      ],
+      "net": "CS6_KELVIN",
+      "layer": 0,
+      "width_nm": 250000,
+      "terminal_endpoints_nm": [
+        [
+          128824999,
+          88000000
+        ],
+        [
+          133000000,
+          89600000
+        ]
+      ],
+      "original_anchors_preserved": true,
+      "current_locked_segment_uuids": [
+        "3848bb16-b10d-40d5-8472-4fc57aa6a366",
+        "5c2bdb84-3797-4f7d-8013-6f3bb07acefc"
+      ],
+      "unbranched_path_preserved": true
+    }
+  ],
+  "qualification": "Endpoint/placement/process invariants; the separate filled-copper audit must also show no power-pour bypass of any sense leg."
+}

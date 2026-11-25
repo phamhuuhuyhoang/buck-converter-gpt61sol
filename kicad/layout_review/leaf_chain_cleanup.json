@@ -1,8 +1,24 @@
 {
   "removed": [
     {
-      "uuid": "8f488485-d038-47f3-a96d-b088ce146010",
-      "net": "CLK_B"
+      "uuid": "f2ad86b9-0cdf-4396-8025-5012bf563e43",
+      "net": "CLK750K"
+    },
+    {
+      "uuid": "47cc8f54-ff51-4778-acc9-b3097885600a",
+      "net": "CLK750K"
+    },
+    {
+      "uuid": "98ee7b92-a0c2-40fe-836b-26663aac1932",
+      "net": "CLK750K"
+    },
+    {
+      "uuid": "140ed3a0-344a-4d35-ba42-ac4f000a92ea",
+      "net": "CLK750K"
+    },
+    {
+      "uuid": "656f5098-3986-49ad-ab08-57a43b988320",
+      "net": "CLK750K"
     }
   ],
   "preserved_neighbor_connectivity_and_pad_via_anchors": true,

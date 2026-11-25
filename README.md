@@ -2,7 +2,7 @@
 
 **Status: full-board layout rework; the revised two-phase cell passes geometric routing checks and awaits electrical/system verification. Not for fabrication, assembly or energizing.**
 
-The latest [routing-quality revision](docs/step10/routing_quality.md) cleans both boards, including GH3 pad/via approaches, and adds a mandatory independent zigzag/acute-entry audit. Both boards pass native DRC and the new routing gate. Full-board straight segments fall from 5,591 to 1,885; the cell falls from 1,051 to 318. Updated native boards and review plots remain in their existing project directories.
+The latest [strict 45° and copper-gap revision](docs/step11/strict_45_and_slivers.md) reroutes both boards with horizontal/vertical/45° straight segments, removes the GH3 triangular gap, and adds validated native direction rules plus a required area-based geometry DRC. Both boards pass native and extended checks. Updated boards and review plots remain in their existing project directories; run `analysis/step11/verify.mjs` for the current acceptance gate.
 
 The latest [native KiCad review project](kicad/layout_review/README.md) contains 283 electrical components on five sheets, 287 physical footprints including four non-BOM mounting holes, and a 200 × 140 mm eight-layer PCB. Native KiCad DRC reports zero findings, open connections or schematic/PCB parity issues, without exclusions. Read the [layout review and conditional worst-case analysis](docs/step6/layout_review.md) and actual saved ERC/DRC evidence before interpreting the routing. The review BOM records sourcing gaps; it has zero qualified dual-manufacturer pairs.
 

@@ -2,7 +2,7 @@
 
 **Routed engineering review draft. Not for fabrication, assembly or energizing.**
 
-**Latest routing cleanup:** [step 10 report and required verifier](../../docs/step10/routing_quality.md). The native board and all copper/placement review plots here are updated. Run the independent routing gate as well as native DRC; native angle/length warnings alone do not cover the demonstrated zigzag cases.
+**Latest revision:** [strict 45° routing and area-based copper-gap DRC](../../docs/step11/strict_45_and_slivers.md). The board and review plots here are updated. Native DRC and the mandatory extended geometry gate pass; the GH3 triangle is removed. Ordinary KiCad DRC does not execute the separate copper-union area test.
 
 **Subsequent datasheet audit requires layout rework.** This preserves the full-board geometric checkpoint; it is not accepted as TI-compliant placement/routing. See [the audit and controller-cell trial](../../docs/step9/layout_rework.md).
 

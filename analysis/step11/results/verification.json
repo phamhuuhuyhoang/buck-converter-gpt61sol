@@ -1,0 +1,71 @@
+{
+  "scope": "Strict octilinear routing and small copper-gap geometry revision. Electrical qualification and release remain HOLD.",
+  "boards": [
+    {
+      "board": "kicad/layout_review/buck_integrated.kicad_pcb",
+      "board_sha256": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
+      "custom_rules_sha256": "2b8e7723d05b355a93355afa38d03f61ac214be24615a31233dd8255281ebbe9",
+      "native_DRC_findings": 0,
+      "open_connections": 0,
+      "schematic_parity": 0,
+      "off_45_segments": 0,
+      "track_arcs": 0,
+      "small_enclosed_gaps": 0,
+      "unanchored_small_islands": 0,
+      "exposed_acute_two_track_junctions": 0,
+      "acute_filled_copper_features": 0,
+      "power_pour_sense_bypasses": 0,
+      "footprints_unchanged": 287,
+      "vias_unchanged": 480,
+      "protected_sense_paths": 14,
+      "current_locked_segments": 29,
+      "short_segments_for_review": 715
+    },
+    {
+      "board": "kicad/controller_cell_review/controller_cell.kicad_pcb",
+      "board_sha256": "ac4acc766a6e8ab0ba1dd259e3c91742efb57e0123058a924b2ad92897892d31",
+      "custom_rules_sha256": "2b8e7723d05b355a93355afa38d03f61ac214be24615a31233dd8255281ebbe9",
+      "native_DRC_findings": 0,
+      "open_connections": 0,
+      "schematic_parity": "subset only",
+      "off_45_segments": 0,
+      "track_arcs": 0,
+      "small_enclosed_gaps": 0,
+      "unanchored_small_islands": 0,
+      "exposed_acute_two_track_junctions": 0,
+      "acute_filled_copper_features": 0,
+      "power_pour_sense_bypasses": 0,
+      "footprints_unchanged": 55,
+      "vias_unchanged": 110,
+      "protected_sense_paths": 0,
+      "current_locked_segments": 0,
+      "short_segments_for_review": 102
+    }
+  ],
+  "regressions": {
+    "triangle_bounded_by_only_45_degree_tracks_detected": true,
+    "non_45_direction_detected": true,
+    "track_arc_detected": true,
+    "foreign_net_clearance_aperture_excluded": true,
+    "via_drill_not_misclassified_as_gap": true,
+    "fixed_fixture_passes": true,
+    "triangle_area_mm2": 0.04121614799,
+    "native_bad_board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-1vpylvih/before.kicad_pcb",
+    "native_good_board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-1vpylvih/after.kicad_pcb",
+    "native_direction_failure_detected": true,
+    "native_legal_directions_pass": true,
+    "native_rule_files_tested": [
+      "full",
+      "cell"
+    ],
+    "fixture_note": "The minimal fixture has an intentional single-layer via warning; assertions and extended-DRC outcomes are tested separately."
+  },
+  "area_rule": {
+    "enclosed_empty_gap_max_mm2": 0.1,
+    "minimum_resolved_polygon_area_mm2": 1e-7,
+    "unanchored_copper_island_max_mm2": 0.02,
+    "polygon_approximation_mm": 0.001,
+    "origin": "Engineering review policy; not a fabricator specification."
+  },
+  "geometry_checker_sha256": "8e40fa78b1e5d6afc0ab6f02ee707d955c9743e9fb79046175ba3463c48e1fc6"
+}

@@ -1,0 +1,30 @@
+{
+  "board": "kicad/layout_review/buck_integrated.kicad_pcb",
+  "board_sha256": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
+  "policy": {
+    "straight_segment_directions_deg": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "integer_coordinate_tolerance_nm": 0,
+    "track_arcs_allowed": false,
+    "small_enclosed_gap_max_area_mm2": 0.1,
+    "minimum_resolved_area_mm2": 1e-07,
+    "unanchored_copper_island_max_area_mm2": 0.02,
+    "polygon_error_mm": 0.001,
+    "foreign_copper_and_NPTH_clearance_holes_excluded": true,
+    "native_DRC_also_required": true
+  },
+  "off_45_tracks": [],
+  "track_arcs": [],
+  "small_enclosed_gaps": [],
+  "small_unanchored_copper_islands": [],
+  "classified_clearance_apertures": [],
+  "pass": true
+}

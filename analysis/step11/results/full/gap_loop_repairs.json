@@ -1,0 +1,19 @@
+{
+  "removed_redundant_tracks": [
+    {
+      "net": "CLK750K",
+      "uuid": "84490a77-c47f-4336-89a6-154b3eb08c19",
+      "layer": "B.Cu",
+      "length_mm": 0.28284271247461906,
+      "gap_area_mm2": 0.063152467466,
+      "gap_bbox_mm": [
+        80.794389,
+        101.199943,
+        82.863578,
+        101.2308
+      ],
+      "all_neighbor_connections_preserved": true
+    }
+  ],
+  "held": []
+}

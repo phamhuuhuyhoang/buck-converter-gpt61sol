@@ -1,0 +1,231 @@
+{
+  "full": {
+    "footprints_count": 287,
+    "footprints_sha256": "2a54b9bf7b7b82a888b56f113b17202dd4e9ad44b5a370367aa633322d94219b",
+    "vias_count": 480,
+    "vias_sha256": "8a7798b2b040c1df2e958c6ba9941f95a107317eefbddcd4b0e814799ba6bd93",
+    "locked_tracks": {
+      "04eb310e-5a76-4242-9c37-f41f77694b00": {
+        "end": [
+          120000000,
+          50400000
+        ],
+        "layer": 0,
+        "net": "CS3_KELVIN",
+        "start": [
+          124175000,
+          52000000
+        ],
+        "width": 250000
+      },
+      "2903cebb-a2a9-463b-81f2-42520808e4d7": {
+        "end": [
+          65000000,
+          50400000
+        ],
+        "layer": 0,
+        "net": "CS1_KELVIN",
+        "start": [
+          69175000,
+          52000000
+        ],
+        "width": 250000
+      },
+      "2d1a962c-02b8-4005-9342-41d9ae34b23d": {
+        "end": [
+          78000000,
+          89600000
+        ],
+        "layer": 0,
+        "net": "CS4_KELVIN",
+        "start": [
+          73825000,
+          88000000
+        ],
+        "width": 250000
+      },
+      "3aee0578-d564-48f1-a3ea-95021149c1b1": {
+        "end": [
+          65000000,
+          31600000
+        ],
+        "layer": 0,
+        "net": "VOUT",
+        "start": [
+          69175000,
+          31500000
+        ],
+        "width": 250000
+      },
+      "3bffc226-4899-403b-ae33-e59ba86167ea": {
+        "end": [
+          23000000,
+          108400000
+        ],
+        "layer": 0,
+        "net": "VOUT",
+        "start": [
+          18825000,
+          108500000
+        ],
+        "width": 250000
+      },
+      "40775807-d1a1-4bd5-ba00-47f2ad6acc1e": {
+        "end": [
+          182825000,
+          18500000
+        ],
+        "layer": 2,
+        "net": "VOUT",
+        "start": [
+          182825000,
+          19000000
+        ],
+        "width": 250000
+      },
+      "459dadb0-b3ba-45e6-bda3-203a7b4963ad": {
+        "end": [
+          175000000,
+          31600000
+        ],
+        "layer": 0,
+        "net": "VOUT",
+        "start": [
+          179175000,
+          31500000
+        ],
+        "width": 250000
+      },
+      "4aa215dd-7c25-4ee5-acf3-b89e52d91751": {
+        "end": [
+          189000000,
+          29000000
+        ],
+        "layer": 2,
+        "net": "PGND",
+        "start": [
+          181175000,
+          29000000
+        ],
+        "width": 250000
+      },
+      "5298ca5b-dfef-40c9-9145-a4f9e9f1f1e0": {
+        "end": [
+          133000000,
+          108400000
+        ],
+        "layer": 0,
+        "net": "VOUT",
+        "start": [
+          128824999,
+          108500000
+        ],
+        "width": 250000
+      },
+      "5e48421d-27f5-4c96-9ee3-ccbc2fa8be3b": {
+        "end": [
+          23000000,
+          89600000
+        ],
+        "layer": 0,
+        "net": "CS2_KELVIN",
+        "start": [
+          18825000,
+          88000000
+        ],
+        "width": 250000
+      },
+      "64e029a5-5379-441e-8e7b-c496fe10c23e": {
+        "end": [
+          175000000,
+          50400000
+        ],
+        "layer": 0,
+        "net": "CS5_KELVIN",
+        "start": [
+          179175000,
+          52000000
+        ],
+        "width": 250000
+      },
+      "6aa6a51e-bfaa-4d12-acc8-d3a17a014d95": {
+        "end": [
+          181175000,
+          29000000
+        ],
+        "layer": 2,
+        "net": "PGND",
+        "start": [
+          181175000,
+          39000000
+        ],
+        "width": 250000
+      },
+      "9846b557-77e0-477b-bdf1-23a89390114e": {
+        "end": [
+          120000000,
+          31600000
+        ],
+        "layer": 0,
+        "net": "VOUT",
+        "start": [
+          124175000,
+          31500000
+        ],
+        "width": 250000
+      },
+      "ab7653d0-ff39-423e-99a0-14ecd66b360d": {
+        "end": [
+          78000000,
+          108400000
+        ],
+        "layer": 0,
+        "net": "VOUT",
+        "start": [
+          73825000,
+          108500000
+        ],
+        "width": 250000
+      },
+      "c8ee6a10-c7f1-431d-b95c-dfc6f038ecd1": {
+        "end": [
+          133000000,
+          89600000
+        ],
+        "layer": 0,
+        "net": "CS6_KELVIN",
+        "start": [
+          128824999,
+          88000000
+        ],
+        "width": 250000
+      },
+      "ec3f090a-448c-4057-898e-845eac705175": {
+        "end": [
+          189000000,
+          11000000
+        ],
+        "layer": 2,
+        "net": "VOUT",
+        "start": [
+          182825000,
+          18500000
+        ],
+        "width": 250000
+      }
+    },
+    "baseline_commit": "1707b0f",
+    "baseline_board": "kicad/layout_review/buck_integrated.kicad_pcb",
+    "baseline_board_sha256": "66509b9194bb21353326a267597d3a146db01563273fc5b4fc84e5fd6e24c144"
+  },
+  "cell": {
+    "footprints_count": 55,
+    "footprints_sha256": "3b7cede26e62d136b70a42865ad00f8d4316ac59889a687a7b56c9a3bf0653b6",
+    "vias_count": 110,
+    "vias_sha256": "7fe4e655b84a051d8ec2d85f8b3fb226aff698e91370184743447c2012a8c403",
+    "locked_tracks": {},
+    "baseline_commit": "1707b0f",
+    "baseline_board": "kicad/controller_cell_review/controller_cell.kicad_pcb",
+    "baseline_board_sha256": "2e7b48a45f6c93e830b5ca38f924657c9755ad68a24d4b3ea8fee47047394db8"
+  }
+}

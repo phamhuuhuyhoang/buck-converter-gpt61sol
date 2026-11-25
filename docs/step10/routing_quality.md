@@ -1,5 +1,7 @@
 # Routing-quality gap closure
 
+**Historical checkpoint:** [step 11](../step11/strict_45_and_slivers.md) supersedes this free-angle cleanup with strict octilinear routing and an area-based gap check. It also corrects the earlier native rule syntax/loading issue. The old verifier entry point forwards to the current gate; measurements below describe the prior checkpoint.
+
 November 24, 2026. Both the full board and two-phase cell were updated. This
 revision removes raster staircases, short redundant jogs, overlapping pad/via
 entries and acute backtracks, including the GH3 gate-resistor example. Efficiency
