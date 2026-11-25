@@ -1,0 +1,49 @@
+{
+  "request": "10ms steady-state transient; phase1/2 inductor and switch-node currents",
+  "circuit": "analysis/step15/spice/ti_family_steady_10ms.cir",
+  "deck_sha256": "1879c8357a35fff265d4f915ae80585f390a6560928fef4e54c85f015acf6437",
+  "controller_model": "TI LM5143_TRANS manufacturer macro",
+  "fitted_controller": "LM5143A-Q1",
+  "exact_part_equivalence_approved": false,
+  "model_sha256": "8ad6f77144e37653273995eec9abaef30c5a37ff2dd61b34611b2f9c98a63acf",
+  "assumptions": {
+    "input_V": 22.5,
+    "constant_power_load_W": 2000,
+    "ideal_MOSFET_switches": true,
+    "load_engagement_s": [
+      0.08,
+      0.081
+    ]
+  },
+  "startup_model_parameter_MODE": 0,
+  "warmup_s": 0.1,
+  "capture_start_s": 0.1,
+  "capture_end_s": 0.11,
+  "capture_duration_s": 0.01,
+  "maximum_step_s": 5e-08,
+  "requested_plot_signals": [
+    "I(L1)",
+    "I(L2)",
+    "I(VISH1)",
+    "I(VISH2)"
+  ],
+  "high_side_current_definition": "Positive fromVIN_PROTECTED into the phase HS drain; includes its modeled switch-channel and body-diode currents. It is not a sum of all SW-node branch currents.",
+  "intended_plot_windows": {
+    "overview_s": [
+      0.1,
+      0.11
+    ],
+    "switching_detail_s": [
+      0.10996,
+      0.11
+    ]
+  },
+  "steadiness_checks_required": [
+    "Output stays within6.125..6.375V and OVP stays clear.",
+    "Compare first/last100-cycle mean voltage and inductor currents; extend warmup if not settled.",
+    "Inspect phase1/2 edge separation, all6phase mean current sharing and output/load power before accepting results."
+  ],
+  "manufacturer_controller_executed": false,
+  "plots_generated": false,
+  "release": "HOLD; no synthetic/ideal-controller curves are substituted for the required manufacturer-model run."
+}

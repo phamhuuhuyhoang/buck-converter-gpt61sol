@@ -1,0 +1,17 @@
+{
+  "job_id": "sim_1795593727_0ff48384",
+  "status": "failed",
+  "duration_s": 5.1652762909652665,
+  "circuit": "analysis/step15/spice/ti_family_steady_10ms.cir",
+  "integration_started": false,
+  "raw_output_generated": false,
+  "plots_generated": false,
+  "active_simulator": "LTspice",
+  "compatible_PSpice_simulator_detected": false,
+  "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795593727_0ff48384.fail",
+  "failure": "The Cadence-encrypted TI LM5143_TRANS.LIB body was rejected as node/device/directive syntax, including $CDNENCFINISH. No controller time-domain data was produced.",
+  "exact_LM5143A_Q1_model_equivalence_approved": false,
+  "encrypted_body_redistributed": false,
+  "required_resolution": "Compatible PSpice execution and TI-confirmed model coverage for LM5143A-Q1, or a manufacturer-provided compatible exact-part model.",
+  "release": "HOLD"
+}
