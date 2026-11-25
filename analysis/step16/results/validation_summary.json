@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "name": "nominal_sequence",
+      "status": "completed",
+      "job_id": "sim_1795594651_0625030c",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.007
+      },
+      "requested_deck_sha256": "705e54a0f0fa92027a531774b9f4d029f811606cf33beec3da7c999156dc89f5",
+      "final_V": 6.24826416304,
+      "ripple_V_pp": 0.000570297241211,
+      "phase_mean_A": [
+        53.3119784187,
+        53.3659804844,
+        53.3842610885,
+        53.3229026143,
+        53.4132421471,
+        53.2943261667
+      ],
+      "max_phase_mean_deviation_pct": 0.12082811444045216,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": true,
+      "startup_peak_V": 6.271859169006348,
+      "ramp_voltage_min_V": 6.23298454284668,
+      "ramp_voltage_max_V": 6.263453006744385,
+      "all_ramps_dynamic_band_pass": true,
+      "all_ramps_settled100us_pass": true,
+      "all_ramps_slew_screen_pass": true,
+      "settling_us_with_1p8pct_reserve": [
+        23.141294630768527,
+        3.834104354496701,
+        29.719134352301953
+      ],
+      "settled100us_with_1p8pct_reserve_pass": true,
+      "switch_frequency_Hz": 125002.45818729517,
+      "phase_deg": {
+        "1": 0,
+        "2": 179.9404122826204,
+        "3": 60.611063370143036,
+        "4": 240.68906991222826,
+        "5": 121.24003309366854,
+        "6": 301.3350615823466
+      },
+      "six_phase_clock_screen_pass": true
+    },
+    {
+      "name": "low_line_min_storage",
+      "status": "not completed"
+    },
+    {
+      "name": "high_line_max_storage",
+      "status": "not completed"
+    },
+    {
+      "name": "steady_10ms",
+      "status": "not completed"
+    },
+    {
+      "name": "phase_mismatch",
+      "status": "not completed"
+    }
+  ],
+  "all_requested_cases_completed": false,
+  "scope": "Manufacturer-macro functional tests with ideal power switches; not design qualification",
+  "PCB_controller_changed": false,
+  "loop_gain_phase_margin_verified": false,
+  "controller_process_temperature_corners_verified": false,
+  "source_fault_load_OVP_restart_qualified": false,
+  "fabrication_release": "HOLD"
+}

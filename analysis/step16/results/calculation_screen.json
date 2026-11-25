@@ -1,0 +1,58 @@
+{
+  "voltage_headroom_V": {
+    "steady": 0.125,
+    "transient": 0.1875
+  },
+  "cases": [
+    {
+      "vin_V": 20.925,
+      "duty": 0.29868578255675027,
+      "on_time_us": 2.389486260454002,
+      "phase_ripple_A_pp": 29.22142572680207,
+      "phase_mean_A_at_2kW": 53.333333333333336,
+      "phase_peak_A": 67.94404619673438
+    },
+    {
+      "vin_V": 22.5,
+      "duty": 0.2777777777777778,
+      "on_time_us": 2.2222222222222223,
+      "phase_ripple_A_pp": 30.092592592592595,
+      "phase_mean_A_at_2kW": 53.333333333333336,
+      "phase_peak_A": 68.37962962962963
+    },
+    {
+      "vin_V": 24.075,
+      "duty": 0.25960539979231567,
+      "on_time_us": 2.0768431983385254,
+      "phase_ripple_A_pp": 30.849775008653513,
+      "phase_mean_A_at_2kW": 53.333333333333336,
+      "phase_peak_A": 68.75822083766009
+    }
+  ],
+  "ideal_CPL_negative_incremental_resistance_ohm": -0.01953125,
+  "gate_current_bound_per_dual_A": 0.05807999999999999,
+  "internal_LDO_capability_A": 0.05,
+  "aux_proposal": {
+    "nominal_V": 5.5,
+    "tolerance_fraction": 0.02,
+    "maximum_V": 5.61,
+    "minimum_V": 5.39,
+    "rail_capacity_target_A": 0.5,
+    "schottky_bypass_required": true,
+    "qualified": false,
+    "nominal_enabled_startup_peak_A": 0.3593677282333374,
+    "inrush_soft_start_required": true
+  },
+  "Cboot_min_100x_nominal_gatecap_F": 6.24e-07,
+  "combined_SS_nominal_s": 0.002,
+  "static_error_screen": {
+    "reference_fraction": 0.015,
+    "divider_fraction": 0.0001744,
+    "feedback_six_pin_bias_V": 0.00204375,
+    "load_regulation_fraction": 0.001,
+    "line_variation_fraction": 0.000315,
+    "sum_fraction": 0.0168164,
+    "caveat": "Screen only; reference/load-reg/line-reg limits may overlap. Six correlated worst-sign FB currents conservative. Controller junction grade, real sense filters and layout offsets need separate qualification."
+  },
+  "scope": "Analytical screen, not manufacturer process/temperature-corner simulation or physical signoff"
+}

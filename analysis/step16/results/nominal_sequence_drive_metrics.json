@@ -1,0 +1,23 @@
+{
+  "all_exported_values_finite": true,
+  "plateau_definition": "Middle50% of each SW-high/low interval",
+  "phases": {
+    "1": {
+      "HS_Vgs_on_plateau_min_V": 5.508966445922852,
+      "LS_Vgs_on_plateau_min_V": 5.239511489868164,
+      "HS_Vgs_overall_max_V": 5.50909423828125,
+      "HS_Vgs_overall_min_V": 8.270144462585449e-07,
+      "LS_Vgs_overall_max_V": 5.25200891494751,
+      "both_on_plateaus_above_4p5V": true
+    },
+    "2": {
+      "HS_Vgs_on_plateau_min_V": 5.508966445922852,
+      "LS_Vgs_on_plateau_min_V": 5.239528656005859,
+      "HS_Vgs_overall_max_V": 5.509063720703125,
+      "HS_Vgs_overall_min_V": 8.270144462585449e-07,
+      "LS_Vgs_overall_max_V": 5.252007484436035,
+      "both_on_plateaus_above_4p5V": true
+    }
+  },
+  "scope": "Linear Cgs / generic diode plateau check, not guaranteed real-MOSFET drive."
+}

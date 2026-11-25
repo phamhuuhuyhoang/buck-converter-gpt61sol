@@ -1,0 +1,179 @@
+LTC3890 six-phase manufacturer-macro functional validation
+* Proposed controller replacement; NOT the current TI PCB.
+* Ideal power switches, lumped gate charge, generic diodes; no loss/SOA/EMI proof.
+* Shared FB/ITH/SS. Three PHASMD=GND ICs; real CLKOUT chain, one ideal master clock.
+* 5.5V auxiliary with external Schottky bypass per LTC3890 Rev D p21.
+.param VIN=22.5 COUT=0.1296 ESR=0.0001 LPH=1.2e-06 RS=0.0006
+.param GSCALE=1 RCOMP=15000 CCOMP=4.7e-09
+.lib LTC3890.sub
+Vinput source 0 {VIN}
+Rsource source cable 1u
+Lcable cable vin 1n Rser=1u
+Cin vin 0 1.56m Rser=2m
+Vaux aux_source 0 5.5
+Raux aux_source aux 100m
+Caux aux 0 100u Rser=10m
+Vrun run 0 PWL(0 0 100u 0 100.01u 5)
+Vmaster sync0 0 PULSE(0 5 0 10n 10n 3.98u 8u)
+Rtop out fb 6.8125k
+Rbottom fb 0 1k
+Rcomp ith z {RCOMP}
+Ccomp z 0 {CCOMP}
+Cpar ith 0 100p
+* Six nominal 1uA SS sources give about 2ms to 0.8V with shared 15nF.
+Css ss 0 15n
+.model PWR_H SW(Ron=3.3m Roff=1G Vt=2.5 Vh=.1)
+.model PWR_L SW(Ron=1.6m Roff=1G Vt=2.5 Vh=.1)
+.model BODY D(Is=1n Rs=1m N=1.2 Cjo=1p)
+.model BOOT D(Is=1n Rs=.1 N=1.1 Cjo=1p)
+.model BYPASS D(Is=10u Rs=.1 N=1.05 Cjo=20p BV=30)
+XU1 out freq0 0 sync1 sync0 0 run run out csf2 fb ith ss pg2 tg2 sw2 bst2 bg2 ivcc0 aux 0 vin bg1 bst1 sw1 tg1 pg1 ilim0 ss ith fb csf1 LTC3890
+Rfreq0 freq0 0 27.4k
+Civcc0 ivcc0 0 10u
+Civlocal0 ivcc0 0 1u
+Rilim0 ilim0 0 1T
+Dbypass0 aux ivcc0 BYPASS
+Rpg1 aux pg1 100k
+Dboot1 ivcc0 bst1 BOOT
+Cboot1 bst1 sw1 4.7u
+VISH1 vin hd1 0
+SH1 hd1 sw1 gh1 sw1 PWR_H
+SL1 sw1 0 gl1 0 PWR_L
+DH1 sw1 hd1 BODY
+DL1 0 sw1 BODY
+RGH1 tg1 gh1 1
+RGL1 bg1 gl1 .5
+CGH1 gh1 sw1 {6.24n*GSCALE}
+CGL1 gl1 0 {36n*GSCALE}
+RPDH1 gh1 sw1 100k
+RPDL1 gl1 0 50k
+L1 sw1 cs1 {LPH} Rser=240u
+Rsense1 cs1 out {RS}
+Rcs1 cs1 csf1 10
+Ccs1 csf1 out 1n
+Rpg2 aux pg2 100k
+Dboot2 ivcc0 bst2 BOOT
+Cboot2 bst2 sw2 4.7u
+VISH2 vin hd2 0
+SH2 hd2 sw2 gh2 sw2 PWR_H
+SL2 sw2 0 gl2 0 PWR_L
+DH2 sw2 hd2 BODY
+DL2 0 sw2 BODY
+RGH2 tg2 gh2 1
+RGL2 bg2 gl2 .5
+CGH2 gh2 sw2 {6.24n*GSCALE}
+CGL2 gl2 0 {36n*GSCALE}
+RPDH2 gh2 sw2 100k
+RPDL2 gl2 0 50k
+L2 sw2 cs2 {LPH} Rser=240u
+Rsense2 cs2 out {RS}
+Rcs2 cs2 csf2 10
+Ccs2 csf2 out 1n
+XU2 out freq1 0 sync2 sync1 0 run run out csf4 fb ith ss pg4 tg4 sw4 bst4 bg4 ivcc1 aux 0 vin bg3 bst3 sw3 tg3 pg3 ilim1 ss ith fb csf3 LTC3890
+Rfreq1 freq1 0 27.4k
+Civcc1 ivcc1 0 10u
+Civlocal1 ivcc1 0 1u
+Rilim1 ilim1 0 1T
+Dbypass1 aux ivcc1 BYPASS
+Rpg3 aux pg3 100k
+Dboot3 ivcc1 bst3 BOOT
+Cboot3 bst3 sw3 4.7u
+VISH3 vin hd3 0
+SH3 hd3 sw3 gh3 sw3 PWR_H
+SL3 sw3 0 gl3 0 PWR_L
+DH3 sw3 hd3 BODY
+DL3 0 sw3 BODY
+RGH3 tg3 gh3 1
+RGL3 bg3 gl3 .5
+CGH3 gh3 sw3 {6.24n*GSCALE}
+CGL3 gl3 0 {36n*GSCALE}
+RPDH3 gh3 sw3 100k
+RPDL3 gl3 0 50k
+L3 sw3 cs3 {LPH} Rser=240u
+Rsense3 cs3 out {RS}
+Rcs3 cs3 csf3 10
+Ccs3 csf3 out 1n
+Rpg4 aux pg4 100k
+Dboot4 ivcc1 bst4 BOOT
+Cboot4 bst4 sw4 4.7u
+VISH4 vin hd4 0
+SH4 hd4 sw4 gh4 sw4 PWR_H
+SL4 sw4 0 gl4 0 PWR_L
+DH4 sw4 hd4 BODY
+DL4 0 sw4 BODY
+RGH4 tg4 gh4 1
+RGL4 bg4 gl4 .5
+CGH4 gh4 sw4 {6.24n*GSCALE}
+CGL4 gl4 0 {36n*GSCALE}
+RPDH4 gh4 sw4 100k
+RPDL4 gl4 0 50k
+L4 sw4 cs4 {LPH} Rser=240u
+Rsense4 cs4 out {RS}
+Rcs4 cs4 csf4 10
+Ccs4 csf4 out 1n
+XU3 out freq2 0 sync3 sync2 0 run run out csf6 fb ith ss pg6 tg6 sw6 bst6 bg6 ivcc2 aux 0 vin bg5 bst5 sw5 tg5 pg5 ilim2 ss ith fb csf5 LTC3890
+Rfreq2 freq2 0 27.4k
+Civcc2 ivcc2 0 10u
+Civlocal2 ivcc2 0 1u
+Rilim2 ilim2 0 1T
+Dbypass2 aux ivcc2 BYPASS
+Rpg5 aux pg5 100k
+Dboot5 ivcc2 bst5 BOOT
+Cboot5 bst5 sw5 4.7u
+VISH5 vin hd5 0
+SH5 hd5 sw5 gh5 sw5 PWR_H
+SL5 sw5 0 gl5 0 PWR_L
+DH5 sw5 hd5 BODY
+DL5 0 sw5 BODY
+RGH5 tg5 gh5 1
+RGL5 bg5 gl5 .5
+CGH5 gh5 sw5 {6.24n*GSCALE}
+CGL5 gl5 0 {36n*GSCALE}
+RPDH5 gh5 sw5 100k
+RPDL5 gl5 0 50k
+L5 sw5 cs5 {LPH} Rser=240u
+Rsense5 cs5 out {RS}
+Rcs5 cs5 csf5 10
+Ccs5 csf5 out 1n
+Rpg6 aux pg6 100k
+Dboot6 ivcc2 bst6 BOOT
+Cboot6 bst6 sw6 4.7u
+VISH6 vin hd6 0
+SH6 hd6 sw6 gh6 sw6 PWR_H
+SL6 sw6 0 gl6 0 PWR_L
+DH6 sw6 hd6 BODY
+DL6 0 sw6 BODY
+RGH6 tg6 gh6 1
+RGL6 bg6 gl6 .5
+CGH6 gh6 sw6 {6.24n*GSCALE}
+CGL6 gl6 0 {36n*GSCALE}
+RPDH6 gh6 sw6 100k
+RPDL6 gl6 0 50k
+L6 sw6 cs6 {LPH} Rser=240u
+Rsense6 cs6 out {RS}
+Rcs6 cs6 csf6 10
+Ccs6 csf6 out 1n
+Rsyncend sync3 0 1G
+Cout out 0 {COUT} Rser={ESR}
+* Load startup behavior unspecified: resistive 200W equivalent until 2.7ms, then CPL.
+Vpower power 0 PWL(0 200 3.2m 200 3.20001m 1800 4.4m 1800 4.40001m 200 5.6m 200 5.60001m 2000)
+Cloadstate loadstate 0 1u IC=0
+Rloadref loadstate 0 1T
+Btrack 0 loadstate I=1u*limit((if(time<2.7m,max(0,V(out)/.1953125),V(power)/max(V(out),2))-V(loadstate))/100n,-3.5Meg,3.5Meg)
+Bload out 0 I=max(V(loadstate),0)
+.options plotwinsize=0 reltol=.0003 abstol=1n vntol=1u
+.save V(out) V(vin) V(ith) V(ss) V(aux) V(ivcc0) V(ivcc1) V(ivcc2) I(Bload) I(Vaux) I(Vinput)
++ V(sync0) V(sync1) V(sync2) V(sync3)
++ V(sw1) I(L1) V(gh1,sw1) V(gl1) I(VISH1) V(sw2) I(L2) V(gh2,sw2) V(gl2) I(VISH2) V(sw3) I(L3) V(gh3,sw3) V(gl3) I(VISH3) V(sw4) I(L4) V(gh4,sw4) V(gl4) I(VISH4) V(sw5) I(L5) V(gh5,sw5) V(gl5) I(VISH5) V(sw6) I(L6) V(gh6,sw6) V(gl6) I(VISH6)
++ I(Dbypass0) I(Dbypass1) I(Dbypass2)
+.tran 0 7m 0 100n startup
+.meas tran vfinal AVG V(out) FROM 6.5m TO 7m
+.meas tran vpp PP V(out) FROM 6.5m TO 7m
+.meas tran startup_peak MAX V(out) FROM 0 TO 2.7m
+.meas tran i1 AVG I(L1) FROM 6.5m TO 7m
+.meas tran i2 AVG I(L2) FROM 6.5m TO 7m
+.meas tran i3 AVG I(L3) FROM 6.5m TO 7m
+.meas tran i4 AVG I(L4) FROM 6.5m TO 7m
+.meas tran i5 AVG I(L5) FROM 6.5m TO 7m
+.meas tran i6 AVG I(L6) FROM 6.5m TO 7m
+.end

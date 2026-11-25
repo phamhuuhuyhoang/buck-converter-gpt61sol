@@ -35,6 +35,13 @@ analysis/step4/results/clock_waveforms/
 analysis/step4/spice/*.raw
 analysis/step4/spice/*.log
 
+# Reproducible LTC3890 validation runtime data (official model remains installed).
+analysis/step16/spice/sim_*
+analysis/step16/spice/*.raw
+analysis/step16/spice/*.log
+analysis/step16/spice/*.db
+analysis/step16/results/waveforms/
+
 # Reproducible layout-review router transport and runtime scratch.
 kicad/layout_review/route_*.dsn
 kicad/layout_review/routed*.ses

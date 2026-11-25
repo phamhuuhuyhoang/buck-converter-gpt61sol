@@ -1,0 +1,14 @@
+{
+  "all_exported_values_finite": true,
+  "frequency_Hz": 125002.45818729517,
+  "phase_deg_by_physical_phase": {
+    "1": 0,
+    "2": 179.9404122826204,
+    "3": 60.611063370143036,
+    "4": 240.68906991222826,
+    "5": 121.24003309366854,
+    "6": 301.3350615823466
+  },
+  "max_phase_error_deg": 1.3350615823466114,
+  "six_phase_5degree_screen_pass": true
+}
