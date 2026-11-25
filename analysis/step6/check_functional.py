@@ -34,6 +34,15 @@ for ic in range(1,4):
 for p,n in {1:'AUX_RT',2:'AUX_PG',3:'VIN_RAW',4:'VIN_RAW',5:'AUX_SW',6:'AUX_BOOT',7:'AUX_VCC',8:'AUX_FB',9:'PGND'}.items():check('U20',p,n)
 for p,n in {1:'AUX5',2:'PGND',3:'AUX5',5:'LOGIC3V3'}.items():check('U21',p,n)
 check('LAUX1',1,'AUX_SW');check('LAUX1',2,'AUX5');check('RAUXTOP1',1,'AUX5');check('RAUXTOP1',2,'AUX_FB');check('RAUXBOT1',1,'AUX_FB');check('RAUXBOT1',2,'PGND');check('RAG1',1,'AGND');check('RAG1',2,'PGND')
+# Adjustable-mode divider guidance must be checked independently of layout/ERC.
+for ref,pin,net in [('RFBT1',1,'VOUT_FB'),('RFBT1',2,'FB6'),('RFBB1',1,'FB6'),('RFBB1',2,'AGND')]:check(ref,pin,net)
+values={c.attrib['ref']:c.findtext('value') for c in e.findall('./components/comp')}
+def resistor_value(text):
+ v=text.split()[0].lower()
+ return float(v[:-1])*1000 if v.endswith('k') else float(v)
+rt,rb=resistor_value(values['RFBT1']),resistor_value(values['RFBB1']);rth=rt*rb/(rt+rb);setpoint=.6*(1+rt/rb)
+assert rth>5000,'FB divider outside TI adjustable-output impedance guidance'
+assert 6.125<=setpoint<=6.375,'Nominal feedback ratio does not target the specified output'
 # Execute the actual netlisted DFF network at750kHz; pin connections determine state transitions.
 ffs=[('U11',1),('U11',2),('U12',1),('U12',2),('U13',1),('U13',2)];state={x:0 for x in ffs}
 pins={1:dict(clr=1,d=2,clk=3,pre=4,q=5,qn=6),2:dict(clr=13,d=12,clk=11,pre=10,q=9,qn=8)}
@@ -73,4 +82,5 @@ asynchronous(0);assert env(0)['CLOCK_STARTED']==0
 rc=json.loads((K/'erc.json').read_text());violations=[x for sh in rc['sheets']for x in sh['violations']];assert not violations
 parts=e.findall('./components/comp');assert len(parts)==283
 out={'component_count':len(parts),'sheet_count':5,'functional_pin_net_checks':checks,'six_shunt_series_checks':6,'logic_source':'Actual exported U11/U12/U13 and U16 pin nets','Johnson_period_steps':6,'phase_offsets_steps':[0,1,2],'duty_fraction':.5,'assert_reset_clears_started':True,'enable_truth_table_checked':True,'default_external_permits_disable_converter':True,'clock_loss_watchdog_present':False,'ERC_errors':0,'ERC_warnings':0,'power_flags':'5intent declarations:2external/source boundaries,VIN_RAW/VIN_PROTECTED;post-inductorAUX5;PGND andAGNDreturns. Not proof of supply or isolator qualification.','hardware_timing_or_load_qualified':False}
+out['feedback_divider']={'top_ohm':rt,'bottom_ohm':rb,'thevenin_ohm':rth,'nominal_setpoint_V':setpoint,'adjustable_impedance_guidance_pass':True,'startup_mode_detection_simulated':False}
 (R/'analysis/step6/results/functional_connectivity.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

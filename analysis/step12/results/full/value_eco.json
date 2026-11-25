@@ -1,0 +1,18 @@
+{
+  "board": "kicad/layout_review/buck_integrated.kicad_pcb",
+  "changes": [
+    {
+      "reference": "RFBB1",
+      "old": "1k 0.01%",
+      "new": "10k 0.01%"
+    },
+    {
+      "reference": "RFBT1",
+      "old": "9.417k 0.01%",
+      "new": "94.2k 0.01%"
+    }
+  ],
+  "all_copper_zone_via_and_outline_blocks_unchanged": true,
+  "sha256_before": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
+  "sha256_after": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c"
+}

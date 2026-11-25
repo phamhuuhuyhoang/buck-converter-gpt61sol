@@ -1,6 +1,6 @@
 {
   "board": "kicad/layout_review/buck_integrated.kicad_pcb",
-  "board_sha256": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
+  "board_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
   "policy": {
     "straight_segment_directions_deg": [
       0,

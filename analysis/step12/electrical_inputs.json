@@ -1,0 +1,18 @@
+{
+  "scope": "Current electrical inputs for the next control iteration; not validated plant parameters.",
+  "feedback_top_ohm": 94200,
+  "feedback_bottom_ohm": 10000,
+  "feedback_beta": 0.09596928982725528,
+  "nominal_setpoint_V": 6.252,
+  "user_nominal_target_V": 6.25,
+  "recommended_conditional_static_reserve_fraction": 0.017,
+  "FB_node_capacitance_sensitivity_F": [
+    5e-12,
+    2e-11,
+    1e-10
+  ],
+  "CPL_settling_requirement_s": 0.0001,
+  "actual_TI_controller_model_validated": false,
+  "bias_sequencing_resolved": false,
+  "multi_controller_ground_integration_resolved": false
+}

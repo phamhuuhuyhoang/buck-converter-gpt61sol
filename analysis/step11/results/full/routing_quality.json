@@ -1,7 +1,7 @@
 {
   "board": "kicad/layout_review/buck_integrated.kicad_pcb",
-  "board_sha256": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
-  "before_sha256": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
+  "board_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
+  "before_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
   "applied": false,
   "policy": {
     "maximum_shortcut_deviation_mm": 0.5,
@@ -54847,8 +54847,8 @@
         70.85
       ],
       "foreign_obstacles": [
-        "213dd0e5-7b50-4193-b7de-5f2c46ee386f",
-        "06fb2513-b56f-4962-a953-35db15d40212"
+        "06fb2513-b56f-4962-a953-35db15d40212",
+        "213dd0e5-7b50-4193-b7de-5f2c46ee386f"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -54940,8 +54940,8 @@
         73.55
       ],
       "foreign_obstacles": [
-        "8da68595-2b8e-44ba-af73-364f885832a1",
         "a8dd9f86-df43-46b7-be02-037fffa04315",
+        "8da68595-2b8e-44ba-af73-364f885832a1",
         "1aa04863-593a-41e2-871c-4120cfb1983e"
       ],
       "lost_contacts": [],
@@ -54982,8 +54982,8 @@
         65.2288
       ],
       "foreign_obstacles": [
-        "ff8d2793-1373-4469-acc9-f81ae3fde449",
-        "ffb344df-a12d-442e-b411-92eb61b322bf"
+        "ffb344df-a12d-442e-b411-92eb61b322bf",
+        "ff8d2793-1373-4469-acc9-f81ae3fde449"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -54997,8 +54997,8 @@
       ],
       "foreign_obstacles": [
         "3339d093-a8b1-4012-b779-c0d186677937",
-        "75ccc597-1f4e-410f-bd6b-6472d77a4dd8",
-        "43a04954-0253-4176-8f51-77d8e8fd752e"
+        "43a04954-0253-4176-8f51-77d8e8fd752e",
+        "75ccc597-1f4e-410f-bd6b-6472d77a4dd8"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55011,8 +55011,8 @@
         69.25
       ],
       "foreign_obstacles": [
-        "2b5cd5b7-49c4-40cb-80ea-d11700231fe9",
-        "868c3d2a-d9ac-4737-893d-f126611beb99"
+        "868c3d2a-d9ac-4737-893d-f126611beb99",
+        "2b5cd5b7-49c4-40cb-80ea-d11700231fe9"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55146,8 +55146,8 @@
         70.75
       ],
       "foreign_obstacles": [
-        "3942ab55-d3a6-47a6-92b5-34ecbae16091",
-        "4bf743e3-1ef6-4788-865a-5d862b512041"
+        "4bf743e3-1ef6-4788-865a-5d862b512041",
+        "3942ab55-d3a6-47a6-92b5-34ecbae16091"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55173,8 +55173,8 @@
         102.635
       ],
       "foreign_obstacles": [
-        "16f7b086-57a1-49d3-a766-575cb1e5e3a6",
-        "a7d5d006-5b9e-4861-9697-6e7287923c86"
+        "a7d5d006-5b9e-4861-9697-6e7287923c86",
+        "16f7b086-57a1-49d3-a766-575cb1e5e3a6"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55292,8 +55292,8 @@
         65.45
       ],
       "foreign_obstacles": [
-        "e2dc9ecf-8e81-436e-a65f-5de34c8c0cc3",
-        "635c770f-53bc-4835-a7bd-cb701ab67b4b"
+        "635c770f-53bc-4835-a7bd-cb701ab67b4b",
+        "e2dc9ecf-8e81-436e-a65f-5de34c8c0cc3"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55387,8 +55387,8 @@
         70.75
       ],
       "foreign_obstacles": [
-        "1b3e0487-0e8f-4a5e-8fce-007180b3c539",
-        "b54ef269-e8a4-451a-8b3a-dd8cc6bf30a6"
+        "b54ef269-e8a4-451a-8b3a-dd8cc6bf30a6",
+        "1b3e0487-0e8f-4a5e-8fce-007180b3c539"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55414,8 +55414,8 @@
         70.75
       ],
       "foreign_obstacles": [
-        "6237e043-7ae6-4985-b105-f12601271094",
-        "2babd51d-50d7-42c0-8fab-407d45063a0c"
+        "2babd51d-50d7-42c0-8fab-407d45063a0c",
+        "6237e043-7ae6-4985-b105-f12601271094"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -57648,8 +57648,8 @@
       "length_mm": 0.07424621202458749,
       "locked": false,
       "land_contacts": [
-        "3f9f2eda-346b-4593-bc85-be701f08fc25",
-        "b9a2f090-69dd-422a-8736-8d59c3c99126"
+        "b9a2f090-69dd-422a-8736-8d59c3c99126",
+        "3f9f2eda-346b-4593-bc85-be701f08fc25"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -64698,8 +64698,8 @@
       "length_mm": 0.0245,
       "locked": false,
       "land_contacts": [
-        "5e836046-71d6-4b50-875c-73f7042df9ab",
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
+        "5e836046-71d6-4b50-875c-73f7042df9ab"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -64719,8 +64719,8 @@
       "length_mm": 0.21213203435596428,
       "locked": false,
       "land_contacts": [
-        "5e836046-71d6-4b50-875c-73f7042df9ab",
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
+        "5e836046-71d6-4b50-875c-73f7042df9ab"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -68439,8 +68439,8 @@
       "length_mm": 0.0005,
       "locked": false,
       "land_contacts": [
-        "0d53a43c-5d02-44b1-928a-a0431563006a",
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
+        "0d53a43c-5d02-44b1-928a-a0431563006a"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -68460,8 +68460,8 @@
       "length_mm": 0.2467802666341051,
       "locked": false,
       "land_contacts": [
-        "0d53a43c-5d02-44b1-928a-a0431563006a",
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
+        "0d53a43c-5d02-44b1-928a-a0431563006a"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -69937,8 +69937,8 @@
       "length_mm": 0.07424621202458749,
       "locked": false,
       "land_contacts": [
-        "3f9f2eda-346b-4593-bc85-be701f08fc25",
-        "b9a2f090-69dd-422a-8736-8d59c3c99126"
+        "b9a2f090-69dd-422a-8736-8d59c3c99126",
+        "3f9f2eda-346b-4593-bc85-be701f08fc25"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -72541,8 +72541,8 @@
       "length_mm": 0.0245,
       "locked": false,
       "land_contacts": [
-        "5e836046-71d6-4b50-875c-73f7042df9ab",
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
+        "5e836046-71d6-4b50-875c-73f7042df9ab"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -72562,8 +72562,8 @@
       "length_mm": 0.21213203435596428,
       "locked": false,
       "land_contacts": [
-        "5e836046-71d6-4b50-875c-73f7042df9ab",
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
+        "5e836046-71d6-4b50-875c-73f7042df9ab"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -73906,8 +73906,8 @@
       "length_mm": 0.0005,
       "locked": false,
       "land_contacts": [
-        "0d53a43c-5d02-44b1-928a-a0431563006a",
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
+        "0d53a43c-5d02-44b1-928a-a0431563006a"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -73927,8 +73927,8 @@
       "length_mm": 0.2467802666341051,
       "locked": false,
       "land_contacts": [
-        "0d53a43c-5d02-44b1-928a-a0431563006a",
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
+        "0d53a43c-5d02-44b1-928a-a0431563006a"
       ],
       "review_reason": "pad/via escape or entry"
     },

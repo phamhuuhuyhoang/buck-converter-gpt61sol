@@ -3,6 +3,7 @@
   "PCB_footprints": 287,
   "non_BOM_mounting_holes": 4,
   "physical_pad_net_checks": 892,
+  "physical_component_value_checks": 283,
   "footprint_pin_sets_match_schematic": true,
   "all_component_paths_match_schematic": true,
   "output_bank_polarity_convention_checked": true,
@@ -318,7 +319,7 @@
   "release": "HOLD",
   "qualification": "No gate-loop/current/thermal/transient/source/EMI or manufacturing qualification is implied by geometric/parity checks.",
   "conventional_via_audit": {
-    "board_sha256": "8fe3316b5fc2590bc83220d4256a2d96d464082a4562bed0b8b80ac64b21d03f",
+    "board_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
     "through_vias": 480,
     "micro_blind_buried_vias": 0,
     "via_in_pad_count": 0,

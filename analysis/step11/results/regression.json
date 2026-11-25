@@ -6,6 +6,6 @@
   "via_drill_not_misclassified_as_gap": true,
   "fixed_fixture_passes": true,
   "triangle_area_mm2": 0.04121614799,
-  "native_bad_board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-1vpylvih/before.kicad_pcb",
-  "native_good_board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-1vpylvih/after.kicad_pcb"
+  "native_bad_board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-z0d9vfzm/before.kicad_pcb",
+  "native_good_board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-z0d9vfzm/after.kicad_pcb"
 }

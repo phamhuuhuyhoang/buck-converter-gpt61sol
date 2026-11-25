@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/kicad/layout_review/buck_integrated.kicad_sch</source>
-    <date>2026-11-23T21:21:05</date>
+    <date>2026-11-24T19:28:55</date>
     <tool>Eeschema 10.0.3</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -4881,7 +4881,7 @@
       </units>
     </comp>
     <comp ref="RFBB1">
-      <value>1k 0.01%</value>
+      <value>10k 0.01%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
         <field name="Manufacturer"/>
@@ -4909,7 +4909,7 @@
       </units>
     </comp>
     <comp ref="RFBT1">
-      <value>9.417k 0.01%</value>
+      <value>94.2k 0.01%</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <fields>
         <field name="Manufacturer"/>

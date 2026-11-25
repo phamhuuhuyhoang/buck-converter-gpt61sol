@@ -1,6 +1,6 @@
 {
-  "board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-1vpylvih/before.kicad_pcb",
-  "board_sha256": "41ade1e41deddb5f7d3aa8a2c2df389798bd0cce23aaa829acf7030d27cd112e",
+  "board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-z0d9vfzm/before.kicad_pcb",
+  "board_sha256": "942bfe3b24d67cf0b2d850e46766f3ef19e2f2b773b4cb4cfe4195e57f9c127b",
   "policy": {
     "straight_segment_directions_deg": [
       0,
@@ -23,7 +23,7 @@
   },
   "off_45_tracks": [
     {
-      "uuid": "39bcd252-5586-4564-9511-d500d2ac1b5e",
+      "uuid": "be8f368f-3678-449c-a011-32159b809a68",
       "net": "BAD_DIRECTION",
       "layer": "F.Cu",
       "start_mm": [
@@ -40,7 +40,7 @@
   ],
   "track_arcs": [
     {
-      "uuid": "55086125-4e38-40e6-b2c8-6aeb095f6658",
+      "uuid": "afa98ca5-3fb6-4c1c-977d-8c63fdcedb0d",
       "net": "BAD_ARC",
       "layer": "F.Cu"
     }
@@ -86,27 +86,27 @@
       "NPTH_items": [],
       "boundary_items": [
         {
-          "uuid": "07152cf1-f6b4-41da-a8ad-c109a69c3f7b",
+          "uuid": "55ca2609-7b24-46b7-8f49-876e344c1a56",
           "kind": "track",
           "locked": false
         },
         {
-          "uuid": "d9e816fe-03f5-4980-8066-6a8ca7d9f3ed",
+          "uuid": "673bc819-c3ee-43ae-81b5-9e6f23512043",
           "kind": "track",
           "locked": false
         },
         {
-          "uuid": "fa33e13f-1bb6-427f-ab9c-165a24490bae",
+          "uuid": "e73e709a-1f64-4e3c-a49e-f7f60c4b298a",
           "kind": "track",
           "locked": false
         },
         {
-          "uuid": "a722e42d-a7e9-4c23-aa22-ab6899f60d5b",
+          "uuid": "e241ee43-6953-48d1-b1b0-56bb8a062a52",
           "kind": "via",
           "locked": false
         },
         {
-          "uuid": "9fb16554-eff3-49ff-b89d-dd47c4a0fe20",
+          "uuid": "5521f6b7-dbe5-41bb-af8b-09b6913952f6",
           "kind": "pad",
           "locked": false
         }
@@ -127,35 +127,35 @@
       ],
       "outline_mm": [
         [
+          19.83,
+          14.929584
+        ],
+        [
+          19.83,
+          15.070416
+        ],
+        [
           19.929584,
+          15.17
+        ],
+        [
+          20.070416,
+          15.17
+        ],
+        [
+          20.17,
+          15.070416
+        ],
+        [
+          20.17,
+          14.929584
+        ],
+        [
+          20.070416,
           14.83
         ],
         [
-          19.83,
-          14.929584
-        ],
-        [
-          19.83,
-          15.070416
-        ],
-        [
           19.929584,
-          15.17
-        ],
-        [
-          20.070416,
-          15.17
-        ],
-        [
-          20.17,
-          15.070416
-        ],
-        [
-          20.17,
-          14.929584
-        ],
-        [
-          20.070416,
           14.83
         ]
       ],

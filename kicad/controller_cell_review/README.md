@@ -2,6 +2,8 @@
 
 **Geometric routing checks pass. Electrical/system integration and production release remain held. This is not a standalone converter.**
 
+The [step 12 feedback value ECO](../../docs/step12/feedback_and_electrical_readiness.md) is mirrored here: RFBT1/RFBB1 are 94.2 kΩ / 10 kΩ, with unchanged copper/placement. All 55 component values are checked against the current full schematic; this does not close the cell's electrical integration holds.
+
 **Latest revision:** [strict 45° routing and copper-gap DRC](../../docs/step11/strict_45_and_slivers.md). The board and review plots here are updated: 530 straight segments, 110 conventional through-vias, zero native DRC findings/opens and zero extended geometry failures. The current gate-family centerline length is 172.178 mm. Earlier routing measurements are historical.
 
 The trial places U1 with its six MOSFETs on the same face, uses local gate/source pull-down connections, local capacitor returns, and reserved inner ground/input planes. It contains 55 components from the existing schematic; the full-board native project is preserved in `../layout_review`.

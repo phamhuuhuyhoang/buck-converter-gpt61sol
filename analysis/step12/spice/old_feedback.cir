@@ -1,0 +1,21 @@
+* old feedback equilibrium cross-check. NOT LM5143 controller model.
+* No mode recognition, switching, CPL dynamics, sequencing or startup is modeled.
+.param CASE=0 RTN=9417.0 RBN=1000.0 E=0.0007000000000000001 A0=1e9
+.param ST=if((CASE/1-2*floor(CASE/2))>=1,1,-1) SB=if((CASE/2-2*floor(CASE/4))>=1,1,-1)
+.param IB=if((CASE/4-2*floor(CASE/8))>=1,30n,-30n) DG=if((CASE/8-2*floor(CASE/16))>=1,2m,-2m)
+.param GG=if((CASE/16-2*floor(CASE/32))>=1,3m,-3m) SP=if((CASE/32-2*floor(CASE/64))>=1,2m,-2m)
+VG divider_return 0 {GG}
+VD agnd_ic divider_return {DG}
+VREF ref agnd_ic .6
+EA out 0 ref fb {A0}
+VS positive_sense out {SP}
+RT positive_sense fb {RTN*(1+E*ST)}
+RB fb divider_return {RBN*(1+E*SB)}
+IBIAS fb agnd_ic {IB}
+RL out 0 .01953125
+.step param CASE 0 63 1
+.dc VREF .594 .606 .012
+.meas DC vout_low FIND V(out) AT=.594
+.meas DC vout_high FIND V(out) AT=.606
+.save V(out) V(fb) V(ref) V(agnd_ic) V(divider_return)
+.end

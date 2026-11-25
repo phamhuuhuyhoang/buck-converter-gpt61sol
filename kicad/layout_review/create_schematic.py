@@ -3,6 +3,8 @@ from pathlib import Path
 import csv,json,re
 R=Path(__file__).resolve().parent
 source=(R.parent/'integrated_six_phase/create_integrated.py').read_text()
+# Step12 feedback-divider ECO; retain the older integration checkpoint unchanged.
+source=source.replace("'RFBT1','9.417k 0.01%'","'RFBT1','94.2k 0.01%'").replace("'RFBB1','1k 0.01%'","'RFBB1','10k 0.01%'")
 insert=r'''
 sh=new_sheet('bulk_interfaces',5,'Bulk capacitors and prototype power interfaces')
 st('BULK / INTERFACES | REVIEW DRAFT - EXTERNAL PROTECTION REQUIRED',15,13,2.5)

@@ -1,0 +1,37 @@
+{
+  "actual_exported_feedback_values": {
+    "RFBT1": "94.2k 0.01%",
+    "RFBB1": "10k 0.01%"
+  },
+  "actual_nominal_Rthevenin_ohm": 9040.307101727447,
+  "recognition_guidance_pass": true,
+  "conditional_static_corner_check_pass": true,
+  "SPICE_crosschecks": {
+    "old": {
+      "measurements_checked": 128,
+      "maximum_absolute_SPICE_error_V": 4.1659646754510504e-07,
+      "SPICE_output_range_V": [
+        6.15378236771,
+        6.34683990479
+      ],
+      "mode_detection_simulated": false
+    },
+    "proposed": {
+      "measurements_checked": 128,
+      "maximum_absolute_SPICE_error_V": 3.954937657368873e-07,
+      "SPICE_output_range_V": [
+        6.15301418304,
+        6.35121202469
+      ],
+      "mode_detection_simulated": false
+    }
+  },
+  "conditional_absolute_static_error_reserve_V": 0.10121189894451987,
+  "conditional_static_error_fraction": 0.01619390383112318,
+  "remaining_settling_dynamic_budget_V": 0.023788101055480126,
+  "remaining_ramp_dynamic_budget_V": 0.08628810105548013,
+  "recommended_next_control_screen_static_reserve_fraction": 0.017,
+  "control_screen_settling_budget_with_1p7percent_reserve_V": 0.01874999999999999,
+  "control_screen_ramp_budget_with_1p7percent_reserve_V": 0.08124999999999999,
+  "limitations": "Resistor temperature/aging and physical ground/sense allocations are unqualified. Servo is not an LM5143 model and does not test startup, mode detection, bias, current loop or CPL settling."
+}

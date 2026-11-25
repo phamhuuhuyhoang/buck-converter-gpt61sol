@@ -1,0 +1,18 @@
+{
+  "board": "kicad/controller_cell_review/controller_cell.kicad_pcb",
+  "changes": [
+    {
+      "reference": "RFBT1",
+      "old": "9.417k 0.01%",
+      "new": "94.2k 0.01%"
+    },
+    {
+      "reference": "RFBB1",
+      "old": "1k 0.01%",
+      "new": "10k 0.01%"
+    }
+  ],
+  "all_copper_zone_via_and_outline_blocks_unchanged": true,
+  "sha256_before": "ac4acc766a6e8ab0ba1dd259e3c91742efb57e0123058a924b2ad92897892d31",
+  "sha256_after": "7096a0e81509a62841d12485b3751b5f585b986c196a0deb23ca2e45c25bbc7f"
+}

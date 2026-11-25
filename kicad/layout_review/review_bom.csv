@@ -149,8 +149,8 @@ RPG5,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSI
 RCS6,10R PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
 CCS6,1n C0G PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
 RPG6,10k,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
-RFBT1,9.417k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
-RFBB1,1k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RFBT1,94.2k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
+RFBB1,10k 0.01%,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
 RCOMP1,15k PROV,Resistor_SMD:R_0603_1608Metric,Vishay candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,Yageo,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
 CCOMP1,22n PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD
 CHF1,470p PROV,Capacitor_SMD:C_0603_1608Metric,Murata candidate,TBD,EXACT PRIMARY MISSING / PROVISIONAL,TDK,TBD,NOT QUALIFIED; variant/pin/land-pattern validation required,HOLD

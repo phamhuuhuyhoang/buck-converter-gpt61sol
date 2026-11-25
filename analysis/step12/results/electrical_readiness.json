@@ -1,0 +1,60 @@
+{
+  "actual_sequencing_boundary": {
+    "controller_VIN": "VIN_PROTECTED",
+    "controller_VCCX": "AUX5",
+    "AUX_regulator_VIN": "VIN_RAW",
+    "VCCX_external_bias_survives_protected_bus_shutdown": true,
+    "sequencing_defect_closed": false
+  },
+  "manufacturer_inputs": {
+    "controller_internal_VCC_min_at100mA_V": 4.7,
+    "selected_HS_FET_Rds_characterized_gate_V": 4.5,
+    "recommended_external_VCCX_max_V": 5.25,
+    "absolute_maximum_not_a_design_target": true
+  },
+  "screen_assumptions": {
+    "AUX5_minimum_V": 5.062462957692764,
+    "AUX5_range_is_previous_conditional_divider_screen": true,
+    "diode_forward_drop_V": 0.45,
+    "bootstrap_charge_C": 5e-08,
+    "bootstrap_effective_capacitance_F": 2e-06,
+    "ripple_V": 0.02,
+    "driver_drop_V": 0.1,
+    "transient_allowance_V": 0.02,
+    "VCCX_switch_drop_V": 0.12,
+    "all_drops_effective_capacitance_and_load_bounds_qualified": false
+  },
+  "bias_screens": {
+    "existing_external_VCCX": {
+      "screened_minimum_HS_gate_V": 4.327462957692765,
+      "margin_over_4p5V_V": -0.1725370423072352,
+      "passes_4p5V_screen": false,
+      "apply_to_schematic": false
+    },
+    "internal_VCC_ground_VCCX": {
+      "screened_minimum_HS_gate_V": 4.085000000000001,
+      "margin_over_4p5V_V": -0.41499999999999915,
+      "passes_4p5V_screen": false,
+      "apply_to_schematic": false
+    },
+    "external_bootstrap_feed_from_current_AUX5": {
+      "screened_minimum_HS_gate_V": 4.447462957692765,
+      "margin_over_4p5V_V": -0.052537042307235104,
+      "passes_4p5V_screen": false,
+      "apply_to_schematic": false
+    }
+  },
+  "decisions": [
+    "Do not ground VCCX as an unqualified quick fix: the internal-bias gate-voltage screen is worse.",
+    "Do not raise AUX5 above5.25V while it feeds VCCX; absolute maximum ratings are not operating targets.",
+    "Do not simply move three local ground ties onto the existing shared AGND/COMP/SS nets.",
+    "Retain all bias/ground circuit nets until tracked gate-bias shutdown and the shared-control ground architecture pass their own calculations."
+  ],
+  "next_engineering_scope": [
+    "Separate raw-powered housekeeping requirements from a gate-bias rail that tracks protected-bus availability.",
+    "Design hardware bus-undervoltage inhibit, bounded VCCX discharge and controller VIN holdup as one sequenced subsystem.",
+    "Bound IC-to-divider, divider-to-output-negative and positive-sense errors separately using the new feedback budget.",
+    "Extract drive/return parasitics and rerun compensation/CPL studies with at least1.7% conditional static reserve."
+  ],
+  "status": "Feedback value ECO complete; bias, grounding, dynamic control and release gates remain OPEN."
+}

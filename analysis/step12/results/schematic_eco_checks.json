@@ -1,0 +1,17 @@
+{
+  "electrical_topology_unchanged": true,
+  "component_count_unchanged": 283,
+  "changed_values_only": {
+    "RFBB1": {
+      "old": "1k 0.01%",
+      "new": "10k 0.01%"
+    },
+    "RFBT1": {
+      "old": "9.417k 0.01%",
+      "new": "94.2k 0.01%"
+    }
+  },
+  "node_net_assignments_unchanged": 870,
+  "topology_sha256": "a4d572ab6bd5a96576a5ea5c295079770aca517b933d5154d3d8cfb53c966552",
+  "baseline_commit": "54c57e2"
+}

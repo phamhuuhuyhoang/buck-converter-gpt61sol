@@ -1,0 +1,107 @@
+{
+  "scope": "Feedback-divider value ECO and electrical readiness checkpoint; not a complete converter qualification.",
+  "feedback": {
+    "actual_exported_feedback_values": {
+      "RFBT1": "94.2k 0.01%",
+      "RFBB1": "10k 0.01%"
+    },
+    "actual_nominal_Rthevenin_ohm": 9040.307101727447,
+    "recognition_guidance_pass": true,
+    "conditional_static_corner_check_pass": true,
+    "SPICE_crosschecks": {
+      "old": {
+        "measurements_checked": 128,
+        "maximum_absolute_SPICE_error_V": 4.1659646754510504e-7,
+        "SPICE_output_range_V": [
+          6.15378236771,
+          6.34683990479
+        ],
+        "mode_detection_simulated": false
+      },
+      "proposed": {
+        "measurements_checked": 128,
+        "maximum_absolute_SPICE_error_V": 3.954937657368873e-7,
+        "SPICE_output_range_V": [
+          6.15301418304,
+          6.35121202469
+        ],
+        "mode_detection_simulated": false
+      }
+    },
+    "conditional_absolute_static_error_reserve_V": 0.10121189894451987,
+    "conditional_static_error_fraction": 0.01619390383112318,
+    "remaining_settling_dynamic_budget_V": 0.023788101055480126,
+    "remaining_ramp_dynamic_budget_V": 0.08628810105548013,
+    "recommended_next_control_screen_static_reserve_fraction": 0.017,
+    "control_screen_settling_budget_with_1p7percent_reserve_V": 0.01874999999999999,
+    "control_screen_ramp_budget_with_1p7percent_reserve_V": 0.08124999999999999,
+    "limitations": "Resistor temperature/aging and physical ground/sense allocations are unqualified. Servo is not an LM5143 model and does not test startup, mode detection, bias, current loop or CPL settling."
+  },
+  "schematic_eco": {
+    "electrical_topology_unchanged": true,
+    "component_count_unchanged": 283,
+    "changed_values_only": {
+      "RFBB1": {
+        "old": "1k 0.01%",
+        "new": "10k 0.01%"
+      },
+      "RFBT1": {
+        "old": "9.417k 0.01%",
+        "new": "94.2k 0.01%"
+      }
+    },
+    "node_net_assignments_unchanged": 870,
+    "topology_sha256": "a4d572ab6bd5a96576a5ea5c295079770aca517b933d5154d3d8cfb53c966552",
+    "baseline_commit": "54c57e2"
+  },
+  "layout_checks": [
+    {
+      "board": "kicad/layout_review/buck_integrated.kicad_pcb",
+      "board_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
+      "custom_rules_sha256": "2b8e7723d05b355a93355afa38d03f61ac214be24615a31233dd8255281ebbe9",
+      "native_DRC_findings": 0,
+      "open_connections": 0,
+      "schematic_parity": 0,
+      "off_45_segments": 0,
+      "track_arcs": 0,
+      "small_enclosed_gaps": 0,
+      "unanchored_small_islands": 0,
+      "exposed_acute_two_track_junctions": 0,
+      "acute_filled_copper_features": 0,
+      "power_pour_sense_bypasses": 0,
+      "footprints_unchanged": 287,
+      "vias_unchanged": 480,
+      "protected_sense_paths": 14,
+      "current_locked_segments": 29,
+      "short_segments_for_review": 715
+    },
+    {
+      "board": "kicad/controller_cell_review/controller_cell.kicad_pcb",
+      "board_sha256": "7096a0e81509a62841d12485b3751b5f585b986c196a0deb23ca2e45c25bbc7f",
+      "custom_rules_sha256": "2b8e7723d05b355a93355afa38d03f61ac214be24615a31233dd8255281ebbe9",
+      "native_DRC_findings": 0,
+      "open_connections": 0,
+      "schematic_parity": "subset only",
+      "off_45_segments": 0,
+      "track_arcs": 0,
+      "small_enclosed_gaps": 0,
+      "unanchored_small_islands": 0,
+      "exposed_acute_two_track_junctions": 0,
+      "acute_filled_copper_features": 0,
+      "power_pour_sense_bypasses": 0,
+      "footprints_unchanged": 55,
+      "vias_unchanged": 110,
+      "protected_sense_paths": 0,
+      "current_locked_segments": 0,
+      "short_segments_for_review": 102
+    }
+  ],
+  "component_value_checks": {
+    "full": 283,
+    "cell": 55
+  },
+  "source_schematic_sha256": "005b6da84838a57444ed7f6b23657bf10534ffce8b62cfc549fea4521f7d5b95",
+  "ERC_findings": 0,
+  "bias_and_ground_topology_changed": false,
+  "release": "HOLD"
+}

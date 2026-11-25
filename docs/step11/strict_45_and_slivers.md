@@ -1,5 +1,7 @@
 # Strict 45-degree routing and small-area copper-gap DRC
 
+The subsequent [step 12 feedback-value ECO](../step12/feedback_and_electrical_readiness.md) updates two resistor values and electrical checks while preserving this copper geometry. Use the step 12 verifier for the current combined gate.
+
 November 24, 2026. Both saved boards have been rerouted with exact horizontal,
 vertical or ±45-degree straight track segments. There are no free-angle track
 segments or track arcs. Rounded **zone** contours remain; this routing policy

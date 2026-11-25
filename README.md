@@ -2,6 +2,8 @@
 
 **Status: full-board layout rework; the revised two-phase cell passes geometric routing checks and awaits electrical/system verification. Not for fabrication, assembly or energizing.**
 
+The latest [electrical checkpoint](docs/step12/feedback_and_electrical_readiness.md) corrects the feedback divider to 94.2 kΩ / 10 kΩ, adds static-error/ground budgets and LTspice corner cross-checks, and synchronizes both PCB value sets without changing copper. Use `analysis/step12/verify.mjs` for the current combined electrical/layout gate. Bias sequencing, ground-domain integration and transient compliance remain open.
+
 The latest [strict 45° and copper-gap revision](docs/step11/strict_45_and_slivers.md) reroutes both boards with horizontal/vertical/45° straight segments, removes the GH3 triangular gap, and adds validated native direction rules plus a required area-based geometry DRC. Both boards pass native and extended checks. Updated boards and review plots remain in their existing project directories; run `analysis/step11/verify.mjs` for the current acceptance gate.
 
 The latest [native KiCad review project](kicad/layout_review/README.md) contains 283 electrical components on five sheets, 287 physical footprints including four non-BOM mounting holes, and a 200 × 140 mm eight-layer PCB. Native KiCad DRC reports zero findings, open connections or schematic/PCB parity issues, without exclusions. Read the [layout review and conditional worst-case analysis](docs/step6/layout_review.md) and actual saved ERC/DRC evidence before interpreting the routing. The review BOM records sourcing gaps; it has zero qualified dual-manufacturer pairs.

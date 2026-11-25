@@ -1,6 +1,6 @@
 {
   "board": "kicad/controller_cell_review/controller_cell.kicad_pcb",
-  "board_sha256": "ac4acc766a6e8ab0ba1dd259e3c91742efb57e0123058a924b2ad92897892d31",
+  "board_sha256": "7096a0e81509a62841d12485b3751b5f585b986c196a0deb23ca2e45c25bbc7f",
   "policy": {
     "straight_segment_directions_deg": [
       0,

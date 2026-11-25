@@ -1,0 +1,94 @@
+{
+  "scope": "Static divider/mode-recognition correction before a value-only ECO; not a full converter WCA.",
+  "manufacturer_limits": {
+    "source": "TI LM5143A-Q1 SNVSCC1, sections8.5/9.3.9",
+    "minimum_adjustable_divider_thevenin_ohm": 5000,
+    "VFB_reference_min_max_V": [
+      0.594,
+      0.606
+    ],
+    "FB_bias_current_max_magnitude_A": 3e-08,
+    "note": "Use the unconditional adjustable-divider guidance. The electrical-table detection row lists MODE=0 or RMODE=10k test conditions; primary interleaved behavior below5k is not inferred or simulated."
+  },
+  "resistor_assumptions": {
+    "initial_fraction_each": 0.0001,
+    "temperature_fraction_each": 0.0002,
+    "temperature_model": "2 ppm/C over up to100C deviation from25C is a selection target, not a qualified BOM guarantee.",
+    "aging_fraction_each": 0.0004,
+    "sum_bound_fraction_each": 0.0007000000000000001,
+    "exact_manufacturer_parts_not_qualified": true
+  },
+  "results": {
+    "old": {
+      "top_nom_ohm": 9417.0,
+      "bottom_nom_ohm": 1000.0,
+      "nominal_output_V": 6.2501999999999995,
+      "nominal_R_thevenin_ohm": 904.0030719016992,
+      "minimum_R_thevenin_ohm": 903.370269751368,
+      "adjustable_detection_screen_pass": false,
+      "divider_only_output_range_V": [
+        6.179589988546447,
+        6.3209796870425
+      ],
+      "with_allocated_ground_and_sense_range_V": [
+        6.153782337702038,
+        6.346840073112749
+      ],
+      "remaining_ground_and_sense_budget_V": 0.054020312957500316,
+      "conditional_static_window_pass": true
+    },
+    "proposed": {
+      "top_nom_ohm": 94200.0,
+      "bottom_nom_ohm": 10000.0,
+      "nominal_output_V": 6.252,
+      "nominal_R_thevenin_ohm": 9040.307101727447,
+      "minimum_R_thevenin_ohm": 9033.978886756238,
+      "adjustable_detection_screen_pass": true,
+      "divider_only_output_range_V": [
+        6.178827785934585,
+        6.325345504468387
+      ],
+      "with_allocated_ground_and_sense_range_V": [
+        6.153014143484301,
+        6.35121189894452
+      ],
+      "remaining_ground_and_sense_budget_V": 0.049654495531613385,
+      "conditional_static_window_pass": true
+    }
+  },
+  "ground_budget": {
+    "equation": "Vterminal=A*Vref+Ib*Rt+(Gdivider-Goutnegative)+A*(GIC-Gdivider)-Vpositive_sense_error",
+    "important": "A common shift of the IC and divider ground acts at unity gain. Their differential mismatch is multiplied by 1+Rt/Rb.",
+    "allocated_divider_to_output_negative_V": 0.003,
+    "allocated_IC_to_divider_V": 0.002,
+    "allocated_positive_sense_error_V": 0.002,
+    "allocations_not_extracted_or_measured": true,
+    "maximum_local_ground_mismatch_after_3mV_remote_and_2mV_positive_budget_V": 0.004285460223763281
+  },
+  "FB_parasitic_sensitivity": [
+    {
+      "FB_capacitance_assumed_F": 5e-12,
+      "divider_pole_Hz": 3521007.4458971326,
+      "additional_phase_lag_at10kHz_deg": 0.16272509031055502,
+      "additional_phase_lag_at20kHz_deg": 0.3254475555486938
+    },
+    {
+      "FB_capacitance_assumed_F": 2e-11,
+      "divider_pole_Hz": 880251.8614742832,
+      "additional_phase_lag_at10kHz_deg": 0.6508741120424537,
+      "additional_phase_lag_at20kHz_deg": 1.3015802804084167
+    },
+    {
+      "FB_capacitance_assumed_F": 1e-10,
+      "divider_pole_Hz": 176050.3722948566,
+      "additional_phase_lag_at10kHz_deg": 3.2510171357072752,
+      "additional_phase_lag_at20kHz_deg": 6.481234513502645
+    }
+  ],
+  "status": "PASS conditional static/mode-recognition screen for94.2k/10k; dynamic control, actual resistor lifecycle bounds and physical ground-error qualification remain OPEN.",
+  "observed_values_at_calculation_time": {
+    "RFBT1": "9.417k 0.01%",
+    "RFBB1": "1k 0.01%"
+  },
+  "baseline_commit": "54c57e2"
+}

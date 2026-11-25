@@ -1,0 +1,10 @@
+{
+  "board_sha256": "7096a0e81509a62841d12485b3751b5f585b986c196a0deb23ca2e45c25bbc7f",
+  "footprints_unchanged": 55,
+  "via_geometry_and_process_unchanged": 110,
+  "protected_path_components_preserved": 0,
+  "original_locked_segments_accounted_for": 0,
+  "current_locked_segments": 0,
+  "paths": [],
+  "qualification": "Endpoint/placement/process invariants; the separate filled-copper audit must also show no power-pour bypass of any sense leg."
+}

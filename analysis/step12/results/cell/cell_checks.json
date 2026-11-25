@@ -1,0 +1,892 @@
+{
+  "scope": "55-component isolated controller/two-phase geometry trial; not a standalone converter, full-system schematic parity, power/thermal rating or release.",
+  "board_sha256": "7096a0e81509a62841d12485b3751b5f585b986c196a0deb23ca2e45c25bbc7f",
+  "footprints": 55,
+  "pad_net_checks_against_original_schematic": 191,
+  "component_value_checks_against_original_schematic": 55,
+  "full_system_schematic_parity_claimed": false,
+  "through_vias": 110,
+  "HDI_vias": 0,
+  "via_in_pad": 0,
+  "filled_capped_vias": 0,
+  "minimum_pad_gap_mm": 0.12426406871193207,
+  "gate_family_length_old_phases1_2_mm": 281.39442646130897,
+  "gate_family_length_trial_mm": 172.1775499044952,
+  "gate_family_0p65mm_trunk_fraction": 0.8976696688515141,
+  "gate_net_metrics": {
+    "BG1": {
+      "length_mm": 23.761195872400055,
+      "wide_trunk_mm": 21.050535700620234,
+      "neck_mm": 2.7106601717798218,
+      "vias": 2
+    },
+    "GL1A": {
+      "length_mm": 6.719934700697015,
+      "wide_trunk_mm": 6.719934700697015,
+      "neck_mm": 0,
+      "vias": 1
+    },
+    "LOL1": {
+      "length_mm": 22.680813485483814,
+      "wide_trunk_mm": 18.945889244992063,
+      "neck_mm": 3.73492424049175,
+      "vias": 4
+    },
+    "GL1B": {
+      "length_mm": 6.719934700697015,
+      "wide_trunk_mm": 6.719934700697015,
+      "neck_mm": 0,
+      "vias": 1
+    },
+    "HOL2": {
+      "length_mm": 9.987920266670363,
+      "wide_trunk_mm": 8.884366876077088,
+      "neck_mm": 1.1035533905932737,
+      "vias": 2
+    },
+    "TG2": {
+      "length_mm": 3.884188309203678,
+      "wide_trunk_mm": 2.4841883092036783,
+      "neck_mm": 1.4,
+      "vias": 1
+    },
+    "LOL2": {
+      "length_mm": 21.686700935788387,
+      "wide_trunk_mm": 17.951776695296637,
+      "neck_mm": 3.7349242404917504,
+      "vias": 2
+    },
+    "BG2": {
+      "length_mm": 23.544722215136417,
+      "wide_trunk_mm": 20.834062043356592,
+      "neck_mm": 2.7106601717798213,
+      "vias": 3
+    },
+    "TG1": {
+      "length_mm": 2.6381727983645296,
+      "wide_trunk_mm": 1.417462120245875,
+      "neck_mm": 1.2207106781186545,
+      "vias": 1
+    },
+    "HOL1": {
+      "length_mm": 13.011752651028274,
+      "wide_trunk_mm": 12.008199846221437,
+      "neck_mm": 1.0035528048068363,
+      "vias": 2
+    },
+    "GH1": {
+      "length_mm": 8.147041481883562,
+      "wide_trunk_mm": 8.147041481883562,
+      "neck_mm": 0,
+      "vias": 1
+    },
+    "GH2": {
+      "length_mm": 6.875402098425712,
+      "wide_trunk_mm": 6.875402098425712,
+      "neck_mm": 0,
+      "vias": 1
+    },
+    "GL2A": {
+      "length_mm": 11.197753160002218,
+      "wide_trunk_mm": 11.197753160002218,
+      "neck_mm": 0,
+      "vias": 1
+    },
+    "GL2B": {
+      "length_mm": 11.322017228714145,
+      "wide_trunk_mm": 11.322017228714145,
+      "neck_mm": 0,
+      "vias": 2
+    }
+  },
+  "bootstrap_pad_spans": {
+    "phase1": {
+      "HB_to_boot_cap_pad_mm": 5.551407479189399,
+      "SW_to_boot_cap_pad_mm": 3.203221035145717
+    },
+    "phase2": {
+      "HB_to_boot_cap_pad_mm": 5.551407479189399,
+      "SW_to_boot_cap_pad_mm": 3.203221035145717
+    }
+  },
+  "reserved_plane_signal_tracks": 0,
+  "direct_power_copper_checks_passed": 10,
+  "acute_copper_features": 0,
+  "native_DRC_non_dangling_findings": 0,
+  "native_DRC_findings": {},
+  "unconnected_items": 0,
+  "unconnected_by_net": {},
+  "vias": [
+    {
+      "uuid": "0946d64e-1cfe-4e8a-a6ea-c27f6bc5614c",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "1f9797dd-8bda-40c4-b8f6-646130edafb1",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5500000000000028
+    },
+    {
+      "uuid": "4622beb9-9c21-44b4-afe2-d17542d7659f",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5500000000000028
+    },
+    {
+      "uuid": "4a898867-5595-412b-b25e-75c15b8b3abf",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.7249999999999985
+    },
+    {
+      "uuid": "53a08249-cb12-4208-8b42-031ca6c889cf",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5500000000000028
+    },
+    {
+      "uuid": "5d44ceb1-3302-4117-9080-110391346fe2",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "6ea5069b-fdcd-40f7-b7d6-bc0d84c90449",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "7fe2726b-2b3e-4580-9dc7-9a2f99e8cb5a",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5500000000000028
+    },
+    {
+      "uuid": "82a28961-260e-4ba9-b7a5-fc0588809977",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "8d114c32-85f9-41c0-8233-d8ce22579c78",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "bfba08e5-f71e-42f1-b909-21ff18a40e2c",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5500000000000028
+    },
+    {
+      "uuid": "dd862105-3bd6-47bb-988a-597e2b81665a",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "efaf3f86-a1dc-4526-b26c-2e9787e538c2",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5500000000000028
+    },
+    {
+      "uuid": "fdb10555-905d-4df1-942e-5984c916f076",
+      "net": "VIN_PROTECTED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.2439999999999969
+    },
+    {
+      "uuid": "080d0478-75b8-4a67-b4fe-5deb87fbc9a5",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "092c7ae3-9f58-468d-ab1d-0acad631269f",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "0f3a2656-6038-4f98-b965-8c3af30d5ba4",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "268b040f-3b5e-48b1-aa38-13287c931344",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "28e77a2b-d0d8-4bc5-910a-420c2d30eae3",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "2b5530cc-330c-4703-abf5-bc579ff73f31",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "2bf4e04f-1d8b-474f-910e-c048e1d6dc48",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "3204ea26-8bcd-460c-9ca9-03b3b2e77051",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.12426406871193207
+    },
+    {
+      "uuid": "3935fbdf-bb70-45c0-8879-9d373ba4e0b6",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "47887dca-d4d9-4e48-87dd-04e86343b7a7",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.7249999999999985
+    },
+    {
+      "uuid": "490d4616-86d4-4f78-b74a-9652ea460176",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "4fba6d56-1fc9-4452-9fb3-119d6ed44b73",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.12426406871193207
+    },
+    {
+      "uuid": "5820a24c-1603-4bc9-9d4d-da8519586ee6",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.30000000000000143
+    },
+    {
+      "uuid": "629105d9-4e72-46e1-bc5f-a27ebea20598",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "66ef1d94-9ee9-4a6f-b713-6960d12fdf0c",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "6c6853ba-b947-4eb9-8770-ea59658a5605",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "73f3fcda-2d91-4a43-92a1-f29740925db2",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "754aeab5-321e-4b22-8e1e-3eea1aa92f54",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.12426406871193207
+    },
+    {
+      "uuid": "7aa29a07-5929-4b3e-85c4-c0eb149c7350",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "812e4ba8-3622-49e2-9a24-9d9b3a507add",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "822a4d2f-575b-4b91-99a0-63770f7bb48e",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.30000000000000143
+    },
+    {
+      "uuid": "8325a3cc-1bf6-4dc3-b357-6601168143a7",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.12426406871193207
+    },
+    {
+      "uuid": "8c848be8-6c7d-4d39-a5b1-d92dbec7f096",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.7000000000000014
+    },
+    {
+      "uuid": "8c8e14b8-5bcc-4345-8d71-52f1adf78b3f",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.7000000000000014
+    },
+    {
+      "uuid": "97d09a19-fd79-49aa-802c-d1b9fb2bc8d2",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "9982fce8-4ec3-4fdd-b0b7-d0631491aa3c",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "a161ed9d-5de2-4e9e-a230-bec2fdd0631a",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "a27be828-70bb-49d9-a404-ec7da662c1e0",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "a9f8ec2e-46d6-46b3-b63b-c9cdf82f7d78",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "c176a275-4699-4943-895f-8e68becf65ca",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "c501e3f5-a657-438e-a292-46a763d71437",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "c5c6577a-4f26-452d-831b-4a6f1b89befc",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "c6486f2e-4370-4814-a398-85c6dd809887",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "cc8ad757-3f91-4c05-8c86-c7ff7f24589c",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "cffc1db3-ee9d-4ee8-b84c-1138ad2bb67a",
+      "net": "PGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.29999999999999966
+    },
+    {
+      "uuid": "e7d6ed0f-c695-4b0b-abf8-71f9f0afaf52",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "ec79ce80-d9d2-47d1-ac27-8e7c1fbc662b",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5499999999999993
+    },
+    {
+      "uuid": "fa734aaa-7c31-4b81-81f5-6100c99adfbb",
+      "net": "PGND",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.1439999999999969
+    },
+    {
+      "uuid": "22d3de24-f6d4-4bf4-bf79-70be32963896",
+      "net": "VDDA1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.5001736027394696
+    },
+    {
+      "uuid": "50f6c4df-3341-4cb7-8d67-a58744f9e826",
+      "net": "VDDA1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.5000000000000007
+    },
+    {
+      "uuid": "9608b497-624e-483b-9012-523d51ce3566",
+      "net": "VDDA1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.5043350575766137
+    },
+    {
+      "uuid": "ef7f1ad0-fbce-4997-99a4-65eefd539bb1",
+      "net": "VDDA1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 2.075
+    },
+    {
+      "uuid": "1b10ba6a-c185-4dc6-8010-65dbc10bb03e",
+      "net": "AGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.4254309064273469
+    },
+    {
+      "uuid": "6ff4e432-feb6-4902-a250-0820eee92206",
+      "net": "AGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.8000000000000014
+    },
+    {
+      "uuid": "af8dff4d-25e6-46c7-933d-e6ba3373aff4",
+      "net": "AGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.45911132253444514
+    },
+    {
+      "uuid": "c6a019e7-7166-4a19-93fb-14ffb75cc3fb",
+      "net": "AGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.5043350575766101
+    },
+    {
+      "uuid": "d244d979-9cda-4891-be39-ee4d03016aa3",
+      "net": "AGND",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.41151247353788317
+    },
+    {
+      "uuid": "501a9ec0-4bae-4765-b179-e0e3743b46aa",
+      "net": "BG1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.2000000000000015
+    },
+    {
+      "uuid": "f3e2e1d5-4eab-4e18-8000-db321ec31624",
+      "net": "BG1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.3615773105863951
+    },
+    {
+      "uuid": "c6f4a78d-f182-4740-b18e-731e05bb8aa9",
+      "net": "GL1A",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.18541219597368802
+    },
+    {
+      "uuid": "31639bc6-89ff-4648-976c-b482370b2f3d",
+      "net": "COMP_SHARED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 2.4850044883267217
+    },
+    {
+      "uuid": "9bc95e54-f2b9-4129-b90f-f452d9684460",
+      "net": "COMP_SHARED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.3357065751533768
+    },
+    {
+      "uuid": "fe506fbc-71d4-424d-bf68-cc0ed953463f",
+      "net": "COMP_SHARED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.5494931738181654
+    },
+    {
+      "uuid": "5a1fed0b-1d1e-4385-89c4-87f1e4757c7d",
+      "net": "LOL1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.35911132253444855
+    },
+    {
+      "uuid": "706c5732-b1c4-4dea-a00d-7b424110585a",
+      "net": "LOL1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.3591113225344418
+    },
+    {
+      "uuid": "71b75a27-ce66-4a55-9814-cf07266853a9",
+      "net": "LOL1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.6848857801796115
+    },
+    {
+      "uuid": "d542d270-7978-4426-9cc1-8c365363f6b4",
+      "net": "LOL1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.8272937708633551
+    },
+    {
+      "uuid": "e1af1183-55f4-46b4-8c26-94d04f071580",
+      "net": "GL1B",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.18541219597368802
+    },
+    {
+      "uuid": "22c65609-5928-403f-b7e7-787e092505e6",
+      "net": "SW1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.14399999999999552
+    },
+    {
+      "uuid": "cd106029-52d5-4787-8540-0d0b2f6c49ce",
+      "net": "SW1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.34330343736592794
+    },
+    {
+      "uuid": "43b446d0-f0f8-439d-80c0-674357e6b45c",
+      "net": "SS_SHARED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.7443913519676195
+    },
+    {
+      "uuid": "46521973-01f6-4dae-9024-43ed6ae9cf04",
+      "net": "SS_SHARED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.8749999999999971
+    },
+    {
+      "uuid": "9ad8efec-4425-46f9-8050-3963e2c6daf5",
+      "net": "SS_SHARED",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.37499999999999717
+    },
+    {
+      "uuid": "95c34713-f3e4-4df4-ab9b-0c46e4aaa5aa",
+      "net": "VOUTSNS2",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.42500000000000143
+    },
+    {
+      "uuid": "e3e6f353-a916-4996-9a9d-3a9ec22b8ea7",
+      "net": "VOUTSNS2",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.500173602739466
+    },
+    {
+      "uuid": "28df48e0-fcf0-4387-a550-7d5b1145b1f4",
+      "net": "AUX5",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.4577075979809586
+    },
+    {
+      "uuid": "a172ddf7-91b9-4113-b71d-7a15e9315604",
+      "net": "AUX5",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.5162413858657235
+    },
+    {
+      "uuid": "06bf0ee5-0032-49c7-8b52-42bcca45526c",
+      "net": "HOL2",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.4110731326663904
+    },
+    {
+      "uuid": "c19e1831-4fdf-4e7c-b772-9de904b45bae",
+      "net": "HOL2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.32499999999999785
+    },
+    {
+      "uuid": "df673ded-a65f-4e81-901f-1a6892f60845",
+      "net": "TG2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.42499999999999927
+    },
+    {
+      "uuid": "a4aed805-e275-4c77-925a-5fa9906eea57",
+      "net": "SW2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.40622577482985067
+    },
+    {
+      "uuid": "d8987ae3-9b06-4feb-9652-99496f7052f2",
+      "net": "SW2",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.14399999999999552
+    },
+    {
+      "uuid": "127f79a0-d985-4901-82ee-6d25facf2eac",
+      "net": "BOOST2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.2999999999999957
+    },
+    {
+      "uuid": "7cd7b6e0-00e3-4a0f-bd25-d41d69a87c70",
+      "net": "LOL2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.3250000000000014
+    },
+    {
+      "uuid": "a153040b-632a-40d5-9a98-37de8ee46c12",
+      "net": "LOL2",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.6848857801796115
+    },
+    {
+      "uuid": "2d3c9813-6df2-418a-85b2-2a2e3aec8bcf",
+      "net": "BG2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.4249999999999957
+    },
+    {
+      "uuid": "8debd893-18b3-46f5-81c0-675e6e3553d1",
+      "net": "BG2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.2000000000000015
+    },
+    {
+      "uuid": "f493e7ea-b8d4-4192-8572-fae1b0f3783b",
+      "net": "BG2",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.3591113225344418
+    },
+    {
+      "uuid": "1124d607-0096-4c8e-b66c-f84990c6285a",
+      "net": "VCC1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.8369316876853002
+    },
+    {
+      "uuid": "60aa523f-8654-4158-9129-608f64ea1eb7",
+      "net": "VCC1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.40622577482985667
+    },
+    {
+      "uuid": "f82d1009-72d5-4cd9-a419-746b2cd6ce09",
+      "net": "VCC1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.7400000000000005
+    },
+    {
+      "uuid": "bb16dc32-77a4-4282-b5ad-ed2bad1a33cf",
+      "net": "BOOST1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.2999999999999957
+    },
+    {
+      "uuid": "90cbcbe3-364c-45cc-8cdd-a19f747bfa5d",
+      "net": "TG1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.33569694847810594
+    },
+    {
+      "uuid": "e6e129d8-9c02-4bc2-9cf6-535116e0286f",
+      "net": "HOL1",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.32886898685565946
+    },
+    {
+      "uuid": "eb912fd6-f1f9-4dbc-aab9-c8593d61192a",
+      "net": "HOL1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.20062460986251957
+    },
+    {
+      "uuid": "141a98f9-8ce0-4be5-ad2b-6e85feea9599",
+      "net": "VOUTSNS1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.2439999999999969
+    },
+    {
+      "uuid": "ea4e49bc-777a-4cfe-97e4-66bfbda09d1f",
+      "net": "VOUTSNS1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.4249999999999979
+    },
+    {
+      "uuid": "6c5f318f-0222-4862-8a05-5526f858af2e",
+      "net": "FB6",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.8002840542332674
+    },
+    {
+      "uuid": "7a6f083d-78b5-4446-ae80-0a2c059fa332",
+      "net": "FB6",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.2439999999999969
+    },
+    {
+      "uuid": "186deb1b-b2b0-4456-b884-843af1e92100",
+      "net": "ENABLE6",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.3999999999999993
+    },
+    {
+      "uuid": "a515b9ea-0df6-456c-af6e-f6b5dad70f1b",
+      "net": "ENABLE6",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 1.877297636980302
+    },
+    {
+      "uuid": "946a89f4-815e-4c1d-8b78-a5b7b97749f0",
+      "net": "GH1",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.14399999999999552
+    },
+    {
+      "uuid": "624b8b88-c480-4476-994b-a9162dd998a7",
+      "net": "GH2",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.14399999999999552
+    },
+    {
+      "uuid": "4b1d8b78-15d7-40c5-abda-c05c72c2d6d7",
+      "net": "GL2A",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.24399999999999694
+    },
+    {
+      "uuid": "4dd546df-c88d-4707-9c00-d23b9402073b",
+      "net": "GL2B",
+      "land_mm": 0.8,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.34582169450880873
+    },
+    {
+      "uuid": "e85450a5-67d7-4a90-b8d6-f65c97416680",
+      "net": "GL2B",
+      "land_mm": 0.6,
+      "drill_mm": 0.3,
+      "minimum_pad_gap_mm": 0.24399999999999694
+    }
+  ],
+  "decision": "GEOMETRIC ROUTING PASSES. Replication/release HOLD: validate actual gate/return parasitics, bootstrap/bias, multi-controller grounds/remote feedback, transient/protection and current/thermal behavior before migrating the full board."
+}
