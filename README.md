@@ -2,6 +2,14 @@
 
 **Status: full-board layout rework; the revised two-phase cell passes geometric routing checks and awaits electrical/system verification. Not for fabrication, assembly or energizing.**
 
+The [latest analysis](docs/step14/load_ovp_and_vendor_controller.md) records the
+user's load OVP (7 V rising / about 1 µs / 8 V for 1 s / 6.25 V falling restart)
+and adds eight pin-mapped manufacturer-macro family-reference transient benches
+with ideal MOSFET switches. Their controller execution is **not complete**:
+TI's public LM5143 model is PSpice-encrypted and is not exact-part approved for
+the fitted LM5143A-Q1. Updated load-only fault simulations reach 7.4224 V in the
+isolated screen; they are not a full-controller or complete 8 V/1 s proof.
+
 The latest [manufacturing-review checkpoint](docs/step13/fabrication_review.md)
 enlarges the remaining small via drills/lands, retains strict45° routing and
 adds native drill/annulus rules with negative controls. A checked Gerber/drill/

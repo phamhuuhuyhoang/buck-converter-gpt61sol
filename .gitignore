@@ -3,6 +3,12 @@
 .DS_Store
 __pycache__/
 **/.ltspice-mcp/
+# Local vendor libraries and regenerable step14 simulator outputs.
+analysis/step14/vendor/
+analysis/step14/spice/sim_*.raw
+analysis/step14/spice/sim_*.log
+analysis/step14/spice/sim_*.op.raw
+analysis/step14/spice/*.db
 # Regenerable simulator outputs; author-written test decks and reports are tracked.
 analysis/step2/spice/*.raw
 analysis/step2/spice/*.log

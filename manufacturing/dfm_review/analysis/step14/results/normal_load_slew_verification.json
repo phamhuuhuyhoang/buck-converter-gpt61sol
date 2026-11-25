@@ -1,0 +1,10 @@
+{
+  "nominal_load_model_smoke_pass": true,
+  "saved_samples": 12296,
+  "finite_difference_window_ns": 100,
+  "maximum_observed_A_per_us": 3.5000610351585237,
+  "minimum_observed_A_per_us": -3.500061035160229,
+  "single_precision_and_solver_comparison_tolerance_A_per_us": 0.002,
+  "normal_state_equation_limit_A_per_us": 3.5,
+  "note": "Load-model test only. OVP interruption intentionally bypasses normal slew; this is not controller performance or physical-load qualification."
+}

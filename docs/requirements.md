@@ -1,4 +1,4 @@
-# Converter requirements baseline — revision 0.8
+# Converter requirements baseline — revision 0.9
 
 Updated November 24, 2026. This document and `requirements.json` define the current requirements. Git retains the earlier, stricter combined ±2% interpretation. The current baseline separates steady-state regulation and transient excursion.
 
@@ -27,6 +27,9 @@ Updated November 24, 2026. This document and `requirements.json` define the curr
 | R17 | Load behavior | Constant-power load: I=P/V within the operating voltage band |
 | R18 | Settling time | Return to and remain within 6.125–6.375 V within 100 us after each load ramp ends |
 | R19 | Repetition | Ramps every second; first-pass interpretation is alternating up/down ramp starts one second apart |
+| R20 | Load OVP response | Rising above **7 V** triggers complete power interruption after **approximately 1 µs**. Automatic restart when voltage falls below **6.25 V**. Threshold tolerance, guaranteed maximum delay and restart ramp/delay remain unspecified. |
+| R21 | Load OVP withstand | The **load's OVP circuit** can survive **8 V for 1 second**. This is one supplied withstand point, not a complete voltage/time SOA curve or a rating above 8 V. |
+| R22 | Controller transient model | Use the **manufacturer-provided controller SPICE model** for time-domain transient analysis. Ideal MOSFET models may be used to reduce run time; an authored controller proxy alone does not satisfy this requirement. |
 
 Input-cable interpretation: provisionally treat 12 in as the source-to-board distance, with each positive and return lead 12 in long (24 in total copper path). Gauge, routing, contact resistance and inductance remain unspecified. The 3 kW and 150 A limits apply to total supply output; other loads on the shared bus have not been allocated.
 
@@ -77,7 +80,7 @@ No 5 mV ripple allowance, 5 us controller response, 120 mF capacitance, 60 micro
 | O03a | Allowed heatsink/accessible-surface temperature, altitude and clearance | Natural-convection thermal design and derating | Installation and mechanical limits |
 | O03b | Mounting constraints, load connection and terminal/cable attachment | Assembly outline, busbars and mechanical stress | Interface drawing; shape otherwise remains free to optimize |
 | O04 | Startup/shutdown timing, prebias, enable/PGOOD, restart behavior | Sequencing and auxiliary circuit design | System sequencing requirements |
-| O05a | Fault voltage limits, current-limit range and hiccup/latch/retry policy | Independent OVP, high-side-short isolation, overload behavior | Load withstand limits and source protection coordination |
+| O05a | Load OVP threshold tolerances and maximum response time; full input withstand/isolation; restart ramp/delay; converter current-limit/latch/retry coordination | Independent OVP, high-side-short isolation, discharge and automatic restart behavior | Nominal rising7V/~1µs, falling6.25V restart and8V/1s load-OVP withstand are specified; tolerance/maximum-delay/input-capacitance bounds remain open |
 | O05b | Service life, EMC target and environmental conditions beyond ambient | Capacitor life, temperature margins and qualification plan | Application requirements; no compliance standard is presumed |
 | O06 | Whether controller-specific circuit/PCB variants satisfy the two-manufacturer requirement | Realistic implementation of R14 | Agree the allowed alternate strategy before calling any BOM line dual sourced |
 

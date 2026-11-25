@@ -17,9 +17,15 @@ qualified=sum(q['procurement_release']=='RELEASED' for q in rows)
 gates=read('analysis/step13/release_evidence.json')['gates']
 assert len({g['id'] for g in gates})==len(gates)
 for g in gates: assert (R/g['evidence']).is_file(),g['id']
-ready=all(g['passed'] for g in gates) and qualified==len(rows) and not missing_primary and not missing_alt and placement['machine_rotation_and_pickup_origin_approval'] and cam['approved_stackup'] and cam['independent_CAM_connectivity_extraction']
+requirements=read('docs/requirements.json')
+manufacturer_required='simulation_requirements' in requirements
+manufacturer_transient_pass=False
+if manufacturer_required:
+    manufacturer_transient_pass=read('analysis/step14/results/verification.json')['exact_controller_manufacturer_transient_requirement_satisfied']
+ready=all(g['passed'] for g in gates) and qualified==len(rows) and not missing_primary and not missing_alt and placement['machine_rotation_and_pickup_origin_approval'] and cam['approved_stackup'] and cam['independent_CAM_connectivity_extraction'] and (not manufacturer_required or manufacturer_transient_pass)
 out=dict(board_sha256=sha,CAD_geometry_and_connectivity_gate_pass=True,manufacturing_export_consistency_pass=True,
          fabrication_ready=ready,assembly_ready=ready,energizing_release=False,
+         manufacturer_controller_transient_required=manufacturer_required,manufacturer_controller_transient_requirement_pass=manufacturer_transient_pass,
          sourcing=dict(schematic_inventory_rows=len(rows),qualified_rows=qualified,missing_or_nonexact_primary_rows=len(missing_primary),missing_exact_alternate_rows=len(missing_alt),missing_primary_references=missing_primary),
          engineering_gates=gates,release='RELEASED' if ready else 'HOLD',
          note='The review bundle contains native CAM exports for inspection only. No fabrication/assembly order or2kW operation is authorized by this register.')

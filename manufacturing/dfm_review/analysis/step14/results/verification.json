@@ -1,0 +1,50 @@
+{
+  "load_fault_runs": {
+    "local_energy_load_ovp": {
+      "cases": 54,
+      "peak_range_V": [
+        6.57433080673,
+        7.42237520218
+      ],
+      "OVP_activated_cases": 11,
+      "maximum_peak_case": 45,
+      "cases_below8V": 54,
+      "energy_ceiling_check_pass": true,
+      "post_OVP_zero_current_check_pass": true,
+      "largest_increase_over_historical_always_on_load_V": 0.035322666169999906,
+      "controller_model_used": false,
+      "study_duration_s": 0.001
+    },
+    "local_energy_load_ovp_bleeder": {
+      "cases": 54,
+      "peak_range_V": [
+        6.57411575317,
+        7.42156839371
+      ],
+      "OVP_activated_cases": 11,
+      "maximum_peak_case": 45,
+      "cases_below8V": 54,
+      "energy_ceiling_check_pass": true,
+      "post_OVP_zero_current_check_pass": true,
+      "largest_increase_over_historical_always_on_load_V": 0.03451585770000065,
+      "controller_model_used": false,
+      "study_duration_s": 0.001
+    }
+  },
+  "PCB_and_schematic_electrical_ECO_applied": false,
+  "nominal_normal_load_slew_model_check": {
+    "nominal_load_model_smoke_pass": true,
+    "saved_samples": 12296,
+    "finite_difference_window_ns": 100,
+    "maximum_observed_A_per_us": 3.5000610351585237,
+    "minimum_observed_A_per_us": -3.500061035160229,
+    "single_precision_and_solver_comparison_tolerance_A_per_us": 0.002,
+    "normal_state_equation_limit_A_per_us": 3.5,
+    "note": "Load-model test only. OVP interruption intentionally bypasses normal slew; this is not controller performance or physical-load qualification."
+  },
+  "source_PCB_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "exact_controller_manufacturer_transient_requirement_satisfied": false,
+  "exact_controller_model_or_TI_equivalence_confirmed": false,
+  "note": "108 nominal-interface local-energy cases pass their isolated8V voltage screen. No claim of full-system8V/1s withstand, real controller behavior, worst-case trip timing, input isolation or restart qualification.",
+  "release": "HOLD"
+}

@@ -1,0 +1,32 @@
+{
+  "path": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step14/results/waveforms/sim_1795592675_8daaaced_transient_run0_20261124T234506_505016.csv",
+  "row_count": 12296,
+  "column_count": 2,
+  "columns": [
+    "time_s",
+    "I(VSENSE)"
+  ],
+  "signals": [
+    "I(VSENSE)"
+  ],
+  "analysis_type": "transient",
+  "n_steps": 1,
+  "window_used": [
+    9.501622820802253e-05,
+    0.00032999785714299954
+  ],
+  "complex_format": null,
+  "observations": [
+    {
+      "code": "export_written",
+      "kind": "coverage",
+      "detail": "Wrote 12296 row(s) x 2 column(s) for 1 step(s)."
+    },
+    {
+      "code": "window_applied",
+      "kind": "coverage",
+      "detail": "Exported the windowed range [9.501622820802253e-05, 0.00032999785714299954] (time_s); samples outside it were excluded."
+    }
+  ],
+  "archive_CSV_line_endings": "LF normalized; all numeric fields and rows unchanged"
+}

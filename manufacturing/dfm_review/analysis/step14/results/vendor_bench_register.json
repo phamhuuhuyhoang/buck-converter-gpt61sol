@@ -1,0 +1,895 @@
+{
+  "scope": "Pin-map a TI manufacturer macro into the actual six-phase circuit.\n\nIMPORTANT: available public model is encrypted LM5143 for PSpice, not the fitted\nLM5143A-Q1. These are unexecuted FAMILY REFERENCE benches, not a board validation.\nNo authored controller proxy is substituted for the vendor macro.",
+  "vendor_model_part": "LM5143",
+  "board_part": "LM5143A-Q1",
+  "exact_part_match": false,
+  "macro_instances": 3,
+  "manufacturer_interface_ports_per_instance": 41,
+  "physical_pin_mapping_checks": 123,
+  "pins": [
+    {
+      "instance": "U1",
+      "macro_port": "AGND",
+      "physical_pin": 35,
+      "schematic_net": "AGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "COMP1",
+      "physical_pin": 29,
+      "schematic_net": "COMP_SHARED",
+      "SPICE_node": "COMP_SHARED"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "COMP2",
+      "physical_pin": 2,
+      "schematic_net": "COMP_SHARED",
+      "SPICE_node": "COMP_SHARED"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "CS1",
+      "physical_pin": 27,
+      "schematic_net": "CSF1",
+      "SPICE_node": "CSF1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "CS2",
+      "physical_pin": 4,
+      "schematic_net": "CSF2",
+      "SPICE_node": "CSF2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "DEMB",
+      "physical_pin": 33,
+      "schematic_net": "CLK_A",
+      "SPICE_node": "CLK_A"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "DITH",
+      "physical_pin": 38,
+      "schematic_net": "VDDA1",
+      "SPICE_node": "VDDA1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "EN1",
+      "physical_pin": 31,
+      "schematic_net": "ENABLE6",
+      "SPICE_node": "ENABLE6"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "EN2",
+      "physical_pin": 40,
+      "schematic_net": "ENABLE6",
+      "SPICE_node": "ENABLE6"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "EP",
+      "physical_pin": 41,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "FB1",
+      "physical_pin": 28,
+      "schematic_net": "FB6",
+      "SPICE_node": "FB6"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "FB2",
+      "physical_pin": 3,
+      "schematic_net": "AGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "HB1",
+      "physical_pin": 20,
+      "schematic_net": "BOOST1",
+      "SPICE_node": "BOOST1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "HB2",
+      "physical_pin": 11,
+      "schematic_net": "BOOST2",
+      "SPICE_node": "BOOST2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "HO1",
+      "physical_pin": 22,
+      "schematic_net": "TG1",
+      "SPICE_node": "TG1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "HO2",
+      "physical_pin": 9,
+      "schematic_net": "TG2",
+      "SPICE_node": "TG2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "HOL1",
+      "physical_pin": 23,
+      "schematic_net": "HOL1",
+      "SPICE_node": "HOL1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "HOL2",
+      "physical_pin": 8,
+      "schematic_net": "HOL2",
+      "SPICE_node": "HOL2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "LO1",
+      "physical_pin": 18,
+      "schematic_net": "BG1",
+      "SPICE_node": "BG1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "LO2",
+      "physical_pin": 13,
+      "schematic_net": "BG2",
+      "SPICE_node": "BG2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "LOL1",
+      "physical_pin": 19,
+      "schematic_net": "LOL1",
+      "SPICE_node": "LOL1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "LOL2",
+      "physical_pin": 12,
+      "schematic_net": "LOL2",
+      "SPICE_node": "LOL2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "MODE",
+      "physical_pin": 34,
+      "schematic_net": "VDDA1",
+      "SPICE_node": "VDDA1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "PG1",
+      "physical_pin": 24,
+      "schematic_net": "PG1",
+      "SPICE_node": "PG1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "PG2",
+      "physical_pin": 7,
+      "schematic_net": "PG2",
+      "SPICE_node": "PG2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "PGND1",
+      "physical_pin": 17,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "PGND2",
+      "physical_pin": 14,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "RES",
+      "physical_pin": 32,
+      "schematic_net": "RES1",
+      "SPICE_node": "RES1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "RT",
+      "physical_pin": 37,
+      "schematic_net": "RT1",
+      "SPICE_node": "RT1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "SS1",
+      "physical_pin": 30,
+      "schematic_net": "SS_SHARED",
+      "SPICE_node": "SS_SHARED"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "SS2",
+      "physical_pin": 1,
+      "schematic_net": "SS_SHARED",
+      "SPICE_node": "SS_SHARED"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "SW1",
+      "physical_pin": 21,
+      "schematic_net": "SW1",
+      "SPICE_node": "SW1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "SW2",
+      "physical_pin": 10,
+      "schematic_net": "SW2",
+      "SPICE_node": "SW2"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "SYNCOUT",
+      "physical_pin": 39,
+      "schematic_net": "unconnected-(U1-SYNCOUT-Pad39)",
+      "SPICE_node": "SYNCOUT_UNUSED_1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "VCC1",
+      "physical_pin": 15,
+      "schematic_net": "VCC1",
+      "SPICE_node": "VCC1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "VCC2",
+      "physical_pin": 16,
+      "schematic_net": "VCC1",
+      "SPICE_node": "VCC1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "VCCX",
+      "physical_pin": 6,
+      "schematic_net": "AUX5",
+      "SPICE_node": "AUX5"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "VDDA",
+      "physical_pin": 36,
+      "schematic_net": "VDDA1",
+      "SPICE_node": "VDDA1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "VIN",
+      "physical_pin": 25,
+      "schematic_net": "VIN_PROTECTED",
+      "SPICE_node": "VIN_PROTECTED"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "VOUT1",
+      "physical_pin": 26,
+      "schematic_net": "VOUTSNS1",
+      "SPICE_node": "VOUTSNS1"
+    },
+    {
+      "instance": "U1",
+      "macro_port": "VOUT2",
+      "physical_pin": 5,
+      "schematic_net": "VOUTSNS2",
+      "SPICE_node": "VOUTSNS2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "AGND",
+      "physical_pin": 35,
+      "schematic_net": "AGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "COMP1",
+      "physical_pin": 29,
+      "schematic_net": "COMP_SHARED",
+      "SPICE_node": "COMP_SHARED"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "COMP2",
+      "physical_pin": 2,
+      "schematic_net": "COMP_SHARED",
+      "SPICE_node": "COMP_SHARED"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "CS1",
+      "physical_pin": 27,
+      "schematic_net": "CSF3",
+      "SPICE_node": "CSF3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "CS2",
+      "physical_pin": 4,
+      "schematic_net": "CSF4",
+      "SPICE_node": "CSF4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "DEMB",
+      "physical_pin": 33,
+      "schematic_net": "CLK_B",
+      "SPICE_node": "CLK_B"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "DITH",
+      "physical_pin": 38,
+      "schematic_net": "VDDA2",
+      "SPICE_node": "VDDA2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "EN1",
+      "physical_pin": 31,
+      "schematic_net": "ENABLE6",
+      "SPICE_node": "ENABLE6"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "EN2",
+      "physical_pin": 40,
+      "schematic_net": "ENABLE6",
+      "SPICE_node": "ENABLE6"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "EP",
+      "physical_pin": 41,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "FB1",
+      "physical_pin": 28,
+      "schematic_net": "VDDA2",
+      "SPICE_node": "VDDA2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "FB2",
+      "physical_pin": 3,
+      "schematic_net": "VDDA2",
+      "SPICE_node": "VDDA2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "HB1",
+      "physical_pin": 20,
+      "schematic_net": "BOOST3",
+      "SPICE_node": "BOOST3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "HB2",
+      "physical_pin": 11,
+      "schematic_net": "BOOST4",
+      "SPICE_node": "BOOST4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "HO1",
+      "physical_pin": 22,
+      "schematic_net": "TG3",
+      "SPICE_node": "TG3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "HO2",
+      "physical_pin": 9,
+      "schematic_net": "TG4",
+      "SPICE_node": "TG4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "HOL1",
+      "physical_pin": 23,
+      "schematic_net": "HOL3",
+      "SPICE_node": "HOL3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "HOL2",
+      "physical_pin": 8,
+      "schematic_net": "HOL4",
+      "SPICE_node": "HOL4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "LO1",
+      "physical_pin": 18,
+      "schematic_net": "BG3",
+      "SPICE_node": "BG3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "LO2",
+      "physical_pin": 13,
+      "schematic_net": "BG4",
+      "SPICE_node": "BG4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "LOL1",
+      "physical_pin": 19,
+      "schematic_net": "LOL3",
+      "SPICE_node": "LOL3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "LOL2",
+      "physical_pin": 12,
+      "schematic_net": "LOL4",
+      "SPICE_node": "LOL4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "MODE",
+      "physical_pin": 34,
+      "schematic_net": "VDDA2",
+      "SPICE_node": "VDDA2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "PG1",
+      "physical_pin": 24,
+      "schematic_net": "PG3",
+      "SPICE_node": "PG3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "PG2",
+      "physical_pin": 7,
+      "schematic_net": "PG4",
+      "SPICE_node": "PG4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "PGND1",
+      "physical_pin": 17,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "PGND2",
+      "physical_pin": 14,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "RES",
+      "physical_pin": 32,
+      "schematic_net": "RES2",
+      "SPICE_node": "RES2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "RT",
+      "physical_pin": 37,
+      "schematic_net": "RT2",
+      "SPICE_node": "RT2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "SS1",
+      "physical_pin": 30,
+      "schematic_net": "SS_SHARED",
+      "SPICE_node": "SS_SHARED"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "SS2",
+      "physical_pin": 1,
+      "schematic_net": "SS_SHARED",
+      "SPICE_node": "SS_SHARED"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "SW1",
+      "physical_pin": 21,
+      "schematic_net": "SW3",
+      "SPICE_node": "SW3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "SW2",
+      "physical_pin": 10,
+      "schematic_net": "SW4",
+      "SPICE_node": "SW4"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "SYNCOUT",
+      "physical_pin": 39,
+      "schematic_net": "unconnected-(U2-SYNCOUT-Pad39)",
+      "SPICE_node": "SYNCOUT_UNUSED_2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "VCC1",
+      "physical_pin": 15,
+      "schematic_net": "VCC2",
+      "SPICE_node": "VCC2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "VCC2",
+      "physical_pin": 16,
+      "schematic_net": "VCC2",
+      "SPICE_node": "VCC2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "VCCX",
+      "physical_pin": 6,
+      "schematic_net": "AUX5",
+      "SPICE_node": "AUX5"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "VDDA",
+      "physical_pin": 36,
+      "schematic_net": "VDDA2",
+      "SPICE_node": "VDDA2"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "VIN",
+      "physical_pin": 25,
+      "schematic_net": "VIN_PROTECTED",
+      "SPICE_node": "VIN_PROTECTED"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "VOUT1",
+      "physical_pin": 26,
+      "schematic_net": "VOUTSNS3",
+      "SPICE_node": "VOUTSNS3"
+    },
+    {
+      "instance": "U2",
+      "macro_port": "VOUT2",
+      "physical_pin": 5,
+      "schematic_net": "VOUTSNS4",
+      "SPICE_node": "VOUTSNS4"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "AGND",
+      "physical_pin": 35,
+      "schematic_net": "AGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "COMP1",
+      "physical_pin": 29,
+      "schematic_net": "COMP_SHARED",
+      "SPICE_node": "COMP_SHARED"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "COMP2",
+      "physical_pin": 2,
+      "schematic_net": "COMP_SHARED",
+      "SPICE_node": "COMP_SHARED"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "CS1",
+      "physical_pin": 27,
+      "schematic_net": "CSF5",
+      "SPICE_node": "CSF5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "CS2",
+      "physical_pin": 4,
+      "schematic_net": "CSF6",
+      "SPICE_node": "CSF6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "DEMB",
+      "physical_pin": 33,
+      "schematic_net": "CLK_C",
+      "SPICE_node": "CLK_C"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "DITH",
+      "physical_pin": 38,
+      "schematic_net": "VDDA3",
+      "SPICE_node": "VDDA3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "EN1",
+      "physical_pin": 31,
+      "schematic_net": "ENABLE6",
+      "SPICE_node": "ENABLE6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "EN2",
+      "physical_pin": 40,
+      "schematic_net": "ENABLE6",
+      "SPICE_node": "ENABLE6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "EP",
+      "physical_pin": 41,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "FB1",
+      "physical_pin": 28,
+      "schematic_net": "VDDA3",
+      "SPICE_node": "VDDA3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "FB2",
+      "physical_pin": 3,
+      "schematic_net": "VDDA3",
+      "SPICE_node": "VDDA3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "HB1",
+      "physical_pin": 20,
+      "schematic_net": "BOOST5",
+      "SPICE_node": "BOOST5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "HB2",
+      "physical_pin": 11,
+      "schematic_net": "BOOST6",
+      "SPICE_node": "BOOST6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "HO1",
+      "physical_pin": 22,
+      "schematic_net": "TG5",
+      "SPICE_node": "TG5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "HO2",
+      "physical_pin": 9,
+      "schematic_net": "TG6",
+      "SPICE_node": "TG6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "HOL1",
+      "physical_pin": 23,
+      "schematic_net": "HOL5",
+      "SPICE_node": "HOL5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "HOL2",
+      "physical_pin": 8,
+      "schematic_net": "HOL6",
+      "SPICE_node": "HOL6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "LO1",
+      "physical_pin": 18,
+      "schematic_net": "BG5",
+      "SPICE_node": "BG5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "LO2",
+      "physical_pin": 13,
+      "schematic_net": "BG6",
+      "SPICE_node": "BG6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "LOL1",
+      "physical_pin": 19,
+      "schematic_net": "LOL5",
+      "SPICE_node": "LOL5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "LOL2",
+      "physical_pin": 12,
+      "schematic_net": "LOL6",
+      "SPICE_node": "LOL6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "MODE",
+      "physical_pin": 34,
+      "schematic_net": "VDDA3",
+      "SPICE_node": "VDDA3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "PG1",
+      "physical_pin": 24,
+      "schematic_net": "PG5",
+      "SPICE_node": "PG5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "PG2",
+      "physical_pin": 7,
+      "schematic_net": "PG6",
+      "SPICE_node": "PG6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "PGND1",
+      "physical_pin": 17,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "PGND2",
+      "physical_pin": 14,
+      "schematic_net": "PGND",
+      "SPICE_node": "0"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "RES",
+      "physical_pin": 32,
+      "schematic_net": "RES3",
+      "SPICE_node": "RES3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "RT",
+      "physical_pin": 37,
+      "schematic_net": "RT3",
+      "SPICE_node": "RT3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "SS1",
+      "physical_pin": 30,
+      "schematic_net": "SS_SHARED",
+      "SPICE_node": "SS_SHARED"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "SS2",
+      "physical_pin": 1,
+      "schematic_net": "SS_SHARED",
+      "SPICE_node": "SS_SHARED"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "SW1",
+      "physical_pin": 21,
+      "schematic_net": "SW5",
+      "SPICE_node": "SW5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "SW2",
+      "physical_pin": 10,
+      "schematic_net": "SW6",
+      "SPICE_node": "SW6"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "SYNCOUT",
+      "physical_pin": 39,
+      "schematic_net": "unconnected-(U3-SYNCOUT-Pad39)",
+      "SPICE_node": "SYNCOUT_UNUSED_3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "VCC1",
+      "physical_pin": 15,
+      "schematic_net": "VCC3",
+      "SPICE_node": "VCC3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "VCC2",
+      "physical_pin": 16,
+      "schematic_net": "VCC3",
+      "SPICE_node": "VCC3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "VCCX",
+      "physical_pin": 6,
+      "schematic_net": "AUX5",
+      "SPICE_node": "AUX5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "VDDA",
+      "physical_pin": 36,
+      "schematic_net": "VDDA3",
+      "SPICE_node": "VDDA3"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "VIN",
+      "physical_pin": 25,
+      "schematic_net": "VIN_PROTECTED",
+      "SPICE_node": "VIN_PROTECTED"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "VOUT1",
+      "physical_pin": 26,
+      "schematic_net": "VOUTSNS5",
+      "SPICE_node": "VOUTSNS5"
+    },
+    {
+      "instance": "U3",
+      "macro_port": "VOUT2",
+      "physical_pin": 5,
+      "schematic_net": "VOUTSNS6",
+      "SPICE_node": "VOUTSNS6"
+    }
+  ],
+  "retained_schematic_passives": 124,
+  "generated_decks": [
+    "analysis/step14/spice/family_reference_startup_nom.cir",
+    "analysis/step14/spice/family_reference_up_low.cir",
+    "analysis/step14/spice/family_reference_up_nom.cir",
+    "analysis/step14/spice/family_reference_up_high.cir",
+    "analysis/step14/spice/family_reference_down_low.cir",
+    "analysis/step14/spice/family_reference_down_nom.cir",
+    "analysis/step14/spice/family_reference_down_high.cir",
+    "analysis/step14/spice/family_reference_repeat_nom.cir"
+  ],
+  "included_model_SHA256": "8ad6f77144e37653273995eec9abaef30c5a37ff2dd61b34611b2f9c98a63acf",
+  "manufacturer_model_executed": false,
+  "assumptions": [
+    "AGND andPGND idealized to0V; macro itself ties its ground pins internally.",
+    "Ideal22.5V/range bus and5.15V AUX plus ideal clocks/enable replace real bias/source/logic for this control study only.",
+    "Bulk capacitors lumped; ESR/DCR and lumped gate capacitance are conditional targets, not qualified part models.",
+    "Load disabled until80ms and ramped into service over1ms; startup load policy is an explicit study assumption.",
+    "OVP uses nominal7V/1us/6.25V behavior. Maximum delay/threshold tolerance and real restart ramp are not qualified.",
+    "MODE=0 is the vendor startup parameter; physicalMODE pins retain their actual VDDA straps.",
+    "Header synchronization coverage is contradictory; all6phase edges must be checked before interpreting multiphase transients."
+  ],
+  "release": "HOLD: public family model is not exact-part approved and compatible PSpice execution remains required."
+}

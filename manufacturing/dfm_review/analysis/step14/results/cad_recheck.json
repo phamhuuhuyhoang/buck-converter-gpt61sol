@@ -1,0 +1,15 @@
+{
+  "scope": "Optional CAD recheck during analysis-only change; no CAD source edit applied.",
+  "source_PCB_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "full_board_native_DRC_findings": 0,
+  "full_board_open_items": 0,
+  "full_board_schematic_parity": 0,
+  "cell_native_DRC_findings": 0,
+  "ERC_findings": 0,
+  "combined_recheck_completed": false,
+  "failure": "KiCad CLI SIGABRT while running the intentionally invalid direction regression fixture under a temporary directory. Production-board checks completed; no new full gate PASS is claimed.",
+  "previous_complete_gate_commit": "e98a48b",
+  "previous_complete_gate_artifacts_retained": true,
+  "node_REPL_attempt": "Managed execution requires a usable CODEX_CLI_PATH; ordinary CLI fallback reached the fixture failure.",
+  "release": "HOLD"
+}

@@ -22,6 +22,11 @@ for rel in ['docs/current_worst_case_analysis.md','docs/requirements.md','docs/r
 copy('kicad/layout_review/review_bom.csv','assembly/BOM_UNQUALIFIED.csv')
 copy('analysis/step13/README_NOT_FOR_FAB.md','README_NOT_FOR_FAB.md')
 copy('analysis/step13/FABRICATION_REVIEW_NOTES.md','FABRICATION_REVIEW_NOTES.md')
+if (R/'analysis/step14/results/verification.json').is_file():
+    for rel in ['docs/step14/load_ovp_and_vendor_controller.md','analysis/step14/results','analysis/step14/README.md','analysis/step14/record_load_interface.py','analysis/step14/fetch_ti_reference.py','analysis/step14/build_vendor_bench.py','analysis/step14/build_load_faults.py','analysis/step14/check_results.py']:
+        copy(rel)
+    for src in (R/'analysis/step14/spice').glob('*'):
+        if src.suffix in ['.cir','.inc']:copy(str(src.relative_to(R)))
 # Records bind all exported content to the exact design/settings used, including
 # the user's local project-settings snapshot. Do not stage the original .pro.
 source_files=['kicad/layout_review/buck_integrated.kicad_pcb','kicad/layout_review/buck_integrated.kicad_pro','kicad/layout_review/buck_integrated.kicad_dru']+[str(p.relative_to(R)) for p in (R/'kicad/layout_review').glob('*.kicad_sch')]

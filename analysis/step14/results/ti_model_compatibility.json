@@ -1,0 +1,12 @@
+{
+  "test": "LTspice parser compatibility of the unmodified TI LM5143 PSpice encrypted model",
+  "job_id": "sim_1795592384_bbe89f20",
+  "status": "failed",
+  "raw_output_generated": false,
+  "vendor_model_sha256": "8ad6f77144e37653273995eec9abaef30c5a37ff2dd61b34611b2f9c98a63acf",
+  "failure": "LTspice rejected the Cadence-encrypted body as device/directive syntax, including $CDNENCFINISH. No controller waveform was produced.",
+  "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795592384_bbe89f20.fail",
+  "encrypted_body_copied_into_report": false,
+  "controller_performance_result": false,
+  "required_resolution": "A compatible licensed PSpice engine plus TI confirmation of the model for the fitted LM5143A-Q1, or a manufacturer-provided exact-part model supported by the available simulator. The family model is not silently relabeled."
+}

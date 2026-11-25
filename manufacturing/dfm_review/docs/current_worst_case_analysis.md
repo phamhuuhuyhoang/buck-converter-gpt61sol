@@ -1,7 +1,7 @@
 # Current worst-case circuit analysis and acceptance limits
 
 November 24,2026. **Conditional engineering analysis; release HOLD.**
-Authoritative requirements remain `docs/requirements.md/.json`, revision0.8.
+Authoritative requirements remain `docs/requirements.md/.json`, revision 0.9.
 This index consolidates the current circuit rather than treating earlier
 architecture/ideal-controller results as present-device qualification.
 
@@ -92,13 +92,36 @@ RDS(on) characterization condition. It does **not** prove failure to turn on;
 it means the existing resistance/loss bound cannot be asserted at that bias.
 Grounding VCCX or raising its voltage without a new analysis is not a qualified fix.
 
-The new54-case isolated HS-short model gives output peaks6.5743–7.3871 V even
-with external source drive removed at fault inception. Local input energy is
-0.231–0.543 J. This model is deliberately incomplete: no other-phase energy or
-bench output capacitor remains, total impedance is screened and a generic diode
-is used. It establishes a protection risk, not a full-system maximum voltage.
-6.5 V is an illustrative screen, **not a user-approved load fault limit**.
-See `docs/step13/fabrication_review.md` and `analysis/step13/results/fault_energy_measured.csv`.
+The previous 54-case isolated HS-short model gave output peaks 6.5743–7.3871 V
+with the load still consuming power. The user has now specified load OVP above
+7 V, approximately 1 µs to complete interruption, 8 V/1 s OVP-circuit withstand,
+and automatic restart below 6.25 V. The updated load-OVP study gives a largest
+peak of **7.4224 V**, since the load stops absorbing energy. A separate, unplaced
+22 Ω discharge-resistor hypothesis gives 7.4216 V and an ideal worst-RC discharge
+estimate of 0.88685 s from 8 V to 6.25 V after complete source isolation.
+
+Both 54-case studies remain deliberately incomplete: external source drive is
+removed at fault inception, other-phase energy is omitted, impedance/capacitance
+are conditional and the diode is generic. They are not a complete 8 V/1 s fault
+demonstration. Threshold tolerances, guaranteed maximum activation delay and the
+physical input/disconnect/restart behavior remain open. No new discharge or
+protection component has been placed. See `docs/step14/load_ovp_and_vendor_controller.md`.
+
+## Required manufacturer-controller transient simulation
+
+The user now requires a manufacturer-provided controller macro; ideal MOSFETs
+may simplify the power stage. Eight six-phase family-reference PSpice decks have
+been prepared around TI's actual LM5143 macro, with 123 pin mappings traced to
+the exported schematic. They have not produced controller results: the model is
+encrypted for PSpice, LTspice rejects its encrypted body, and equivalence to the
+fitted LM5143A-Q1 is not established. No exact-part public transient model was
+found in the inspected TI product page; TI may be able to supply one separately.
+
+The public model header also excludes operating/shutdown currents and temperature
+dependence, ties grounds internally to 0 V, and contains conflicting synchronization
+coverage notes. A compatible, exact-part-approved model must be executed and
+checked before the manufacturer-controller requirement can pass. Authored load,
+averaged or ideal-controller results are not counted toward that requirement.
 
 ## Losses, cooling and density
 

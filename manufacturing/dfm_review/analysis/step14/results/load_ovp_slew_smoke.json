@@ -1,0 +1,54 @@
+{
+  "job_id": "sim_1795592675_8daaaced",
+  "status": "completed",
+  "sim_type": "Transient Analysis",
+  "duration": 5.358652749913745,
+  "step_count": 1,
+  "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step14/spice/sim_1795592675_8daaaced.raw",
+  "log_file": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step14/spice/sim_1795592675_8daaaced.log",
+  "signals": [
+    "time",
+    "V(blocked)",
+    "V(out)",
+    "I(VSENSE)"
+  ],
+  "warnings": [],
+  "observations": [],
+  "measurements": {
+    "initial_current": {
+      "values": [
+        32
+      ],
+      "at": 0.00009
+    },
+    "high_current": {
+      "values": [
+        288
+      ],
+      "at": 0.00024
+    },
+    "low_current": {
+      "values": [
+        32
+      ],
+      "at": 0.00038
+    },
+    "blocked_current": {
+      "values": [
+        0
+      ],
+      "at": 0.00043
+    },
+    "restarted_current": {
+      "values": [
+        32
+      ],
+      "at": 0.00054
+    }
+  },
+  "range": {
+    "time_start": 0,
+    "time_end": 0.0005499999999999999
+  },
+  "point_count": 45586
+}

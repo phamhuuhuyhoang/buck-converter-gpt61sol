@@ -2,7 +2,7 @@
   "scope": "UNRELEASED DFM REVIEW ONLY",
   "release": "HOLD",
   "fabrication_ready": false,
-  "source_base_commit": "bdfec1bb138e74f7a3f115814375b57da846fc38",
+  "source_base_commit": "e98a48b21c7f9960d29617643fbcca386c2bb7f7",
   "source_hashes": {
     "kicad/layout_review/aux_bias.kicad_sch": "c7db0510478779d09281e7edaf68d411f59d496c4a767f0cd348406c6c3c737e",
     "kicad/layout_review/buck_integrated.kicad_dru": "0284b6dd00ae25784dda8c17586376da5d0aaa7a7dd96bd10dd1c8c23b67c1e2",
@@ -23,8 +23,8 @@
       "sha256": "74602dd968ac4434c0e759cfd7ecdea8bb01f4b4f099defe8dfcb4d16d15dd82"
     },
     "README_NOT_FOR_FAB.md": {
-      "size_bytes": 2302,
-      "sha256": "ac99ef84070ab5a0db9dddf3b443dfa8e388c8b00e15e6951bd27d1b6fca73ea"
+      "size_bytes": 2551,
+      "sha256": "7c86afaf9c101c649d02d85121e4fee617598f0233df67f5ed057ef4a6095671"
     },
     "analysis/step11/results/full/contained_track_cleanup.json": {
       "size_bytes": 3635,
@@ -175,8 +175,8 @@
       "sha256": "92ad74ad387be31975dc4c00afd534d3555133939bc1a83421bff913c0a84887"
     },
     "analysis/step13/results/release_readiness.json": {
-      "size_bytes": 6239,
-      "sha256": "54e2d5153b4b3f24b57994186ebfe0d557635a53f083bd4725536f0075e99642"
+      "size_bytes": 6677,
+      "sha256": "b23d7e4fa22e2d84354f0cc7af4830fabc2568e2c56dc3d646c80e577a8404fc"
     },
     "analysis/step13/results/via_adoption.json": {
       "size_bytes": 4757,
@@ -193,6 +193,170 @@
     "analysis/step13/spice/local_energy_hs_short.cir": {
       "size_bytes": 3163,
       "sha256": "06f6b0a39cc1cb59156c7e76d67dad7411ac5cc1b851e305294358be131a7c34"
+    },
+    "analysis/step14/README.md": {
+      "size_bytes": 2609,
+      "sha256": "b72693c833449414246a1e7017849dd274c8f988cd4d0d9dc383997372384463"
+    },
+    "analysis/step14/build_load_faults.py": {
+      "size_bytes": 3786,
+      "sha256": "810560782ea4e33086fb9fb7587baaabf0c52ae649f6e7742cd1a5a21166a5e2"
+    },
+    "analysis/step14/build_vendor_bench.py": {
+      "size_bytes": 9087,
+      "sha256": "3867e36665faeeefe19050148d152352cb70c60df3d2a97a25c6de74b41f937c"
+    },
+    "analysis/step14/check_results.py": {
+      "size_bytes": 5019,
+      "sha256": "7aacb79d9f8c2e0cfbf8b795f9cd9ec5e8ccad56dc41218a8455c7ae3ba83b3a"
+    },
+    "analysis/step14/fetch_ti_reference.py": {
+      "size_bytes": 3228,
+      "sha256": "1837761126febd54b92bc07ac9d2d1867036cce9c0a5478eccf27fe1c83622a5"
+    },
+    "analysis/step14/record_load_interface.py": {
+      "size_bytes": 2576,
+      "sha256": "b34533cb6b37e0248498e1a7513e81528a1fba5fa4dd6e529b538e2c6a14be2f"
+    },
+    "analysis/step14/results/cad_recheck.json": {
+      "size_bytes": 834,
+      "sha256": "71bcc87522a556d3c251b0d18c2b61a7b0a8b9a57e4d580868e308e226b7ed19"
+    },
+    "analysis/step14/results/executed_load_sources.json": {
+      "size_bytes": 707,
+      "sha256": "2f5de78f8b4ffe80ed9a2dab52f9e37c4c2e240b879750d1499239e9e0927394"
+    },
+    "analysis/step14/results/load_fault_cases.csv": {
+      "size_bytes": 19135,
+      "sha256": "74b9c61d8c2e2bda008814aa58fd606fb5cce10781a4dc886a5fda93de412b59"
+    },
+    "analysis/step14/results/load_ovp_analysis.json": {
+      "size_bytes": 1578,
+      "sha256": "e16ed5d5cc2ab81ec3f7e41830608f304861e04747261667b7c076a7a746cddf"
+    },
+    "analysis/step14/results/load_ovp_slew_smoke.json": {
+      "size_bytes": 1079,
+      "sha256": "1ad042233f6ab596329bd390269c05bce680d066adda05b50762c7d37e4fe016"
+    },
+    "analysis/step14/results/load_ovp_smoke.json": {
+      "size_bytes": 1267,
+      "sha256": "98911555fd2be89affd469ccd6e9a9d4532afc358fcf25ce486247aba04d1e44"
+    },
+    "analysis/step14/results/local_energy_load_ovp_bleeder_ltspice.json": {
+      "size_bytes": 5157,
+      "sha256": "3925c4e9a75f53ed88b1a763cedc41e1df93f6ce323f8162992ce1a61c709d24"
+    },
+    "analysis/step14/results/local_energy_load_ovp_ltspice.json": {
+      "size_bytes": 5164,
+      "sha256": "bdfa570aeaf5fe0bd0f66d6c5893ac2d4f3fefc60264542b925ce4a9da942d89"
+    },
+    "analysis/step14/results/normal_load_slew_verification.json": {
+      "size_bytes": 482,
+      "sha256": "aae0d66cc46e1d38c6e8a9af59657d5cb7c7e295c98a14ae52d51c4f7848d73a"
+    },
+    "analysis/step14/results/slew_waveform_export.json": {
+      "size_bytes": 903,
+      "sha256": "04842f07685a6427ebaf9f0ba18b49d31268b4e5e541ea3075fd5baa0ec13be3"
+    },
+    "analysis/step14/results/ti_model_compatibility.json": {
+      "size_bytes": 877,
+      "sha256": "c094bb9d7bb480493b700a5b0581192624cd43eac881060aac530a4616fef7dc"
+    },
+    "analysis/step14/results/ti_model_provenance.json": {
+      "size_bytes": 2122,
+      "sha256": "54b559346f2f65250b86f0f151b9c632284e71e6a6030b1bfa2d88139ad31653"
+    },
+    "analysis/step14/results/vendor_bench_register.json": {
+      "size_bytes": 20762,
+      "sha256": "f9958162fc8eb57ddb2929f9b0bcb8bc894cf1bf4e1849ffa262324c258a70dd"
+    },
+    "analysis/step14/results/verification.json": {
+      "size_bytes": 2038,
+      "sha256": "c409dabc31b1adea62bd89713faf928763d3f05cff47c85073a75a2a393d58f7"
+    },
+    "analysis/step14/results/waveforms/sim_1795592219_e52b010a_transient_run0_20261124T234516_248886.html": {
+      "size_bytes": 485946,
+      "sha256": "f942528dbb3bd5f65f1527b4654d95594cad4ed3b9a8ab01fd334a5ff2a93505"
+    },
+    "analysis/step14/results/waveforms/sim_1795592675_8daaaced_transient_run0_20261124T234506_505016.csv": {
+      "size_bytes": 439730,
+      "sha256": "f83f7779a24e92648974ea7b502beb18dbdf96791e4816f05a3639f03c4113f0"
+    },
+    "analysis/step14/spice/family_reference_down_high.cir": {
+      "size_bytes": 7878,
+      "sha256": "c55e123e195a1294b4d8e1159673e157aeb02beabf510f57402f1922ca331737"
+    },
+    "analysis/step14/spice/family_reference_down_low.cir": {
+      "size_bytes": 7877,
+      "sha256": "bcf09ccf9d3249080482f13eb597e7a45aabd80b3e8232b0bec1eea03254252c"
+    },
+    "analysis/step14/spice/family_reference_down_nom.cir": {
+      "size_bytes": 7875,
+      "sha256": "fffe53a63458acd1d526e97e8111dd2d7d1469a2cf7eb2453c98c932e0f99cbd"
+    },
+    "analysis/step14/spice/family_reference_repeat_nom.cir": {
+      "size_bytes": 7931,
+      "sha256": "1e5bc56eed847b2aba05dab65238e0bb1356cf673a2444e81f2a7e65e3a09613"
+    },
+    "analysis/step14/spice/family_reference_startup_nom.cir": {
+      "size_bytes": 7873,
+      "sha256": "8931dbbc71473fbe5ad4fd715e659d119b7ef2bc35266f23ac29e59541a9dfb7"
+    },
+    "analysis/step14/spice/family_reference_up_high.cir": {
+      "size_bytes": 7876,
+      "sha256": "c01eebb382e21bb163de7ede3affac09076124de628782e3be3f4359e2ea0cb9"
+    },
+    "analysis/step14/spice/family_reference_up_low.cir": {
+      "size_bytes": 7875,
+      "sha256": "9d2878aa35538ddb77bf06dfaa9d669b258e2d28f4d517c0103868b5f7171740"
+    },
+    "analysis/step14/spice/family_reference_up_nom.cir": {
+      "size_bytes": 7873,
+      "sha256": "e2b2c6a0337b6fed2b0612091d49a057d7be61c15e22365aa43c3c6a49cd95c8"
+    },
+    "analysis/step14/spice/load_ovp.inc": {
+      "size_bytes": 1000,
+      "sha256": "ce30a8b677aa0fd38a50f556e33f3fa2c7c0ba472f556fa87ce03dadbef7e9ed"
+    },
+    "analysis/step14/spice/load_ovp_slew.inc": {
+      "size_bytes": 1106,
+      "sha256": "97671c2133f2aed105b1568015ede2b75c4edefae7b42f518100183e3e5d0b41"
+    },
+    "analysis/step14/spice/load_ovp_slew_smoke.cir": {
+      "size_bytes": 732,
+      "sha256": "4ccf6c05a5ddd2500a1c59e2934baeb9e9d575d3563625ff098fb198f0cb3ee9"
+    },
+    "analysis/step14/spice/load_ovp_smoke.cir": {
+      "size_bytes": 717,
+      "sha256": "c0de82df7130721a77ae9ad5ed3f50000f062bf231eb48f1e10793f3f57e3e9d"
+    },
+    "analysis/step14/spice/local_energy_load_ovp.cir": {
+      "size_bytes": 3197,
+      "sha256": "69c67f6f973bf7935946a3e4087766536e159a254f08db646cee4146c3afc536"
+    },
+    "analysis/step14/spice/local_energy_load_ovp_bleeder.cir": {
+      "size_bytes": 3213,
+      "sha256": "1be62b2442ea2d13149ea922e78a8e9bbb308ceb8196719ea098b9198181ee6d"
+    },
+    "analysis/step14/spice/sim_1795591953_ead7951d.cir": {
+      "size_bytes": 717,
+      "sha256": "c0de82df7130721a77ae9ad5ed3f50000f062bf231eb48f1e10793f3f57e3e9d"
+    },
+    "analysis/step14/spice/sim_1795592219_e52b010a.cir": {
+      "size_bytes": 3197,
+      "sha256": "69c67f6f973bf7935946a3e4087766536e159a254f08db646cee4146c3afc536"
+    },
+    "analysis/step14/spice/sim_1795592227_57dec5cb.cir": {
+      "size_bytes": 3213,
+      "sha256": "1be62b2442ea2d13149ea922e78a8e9bbb308ceb8196719ea098b9198181ee6d"
+    },
+    "analysis/step14/spice/sim_1795592675_8daaaced.cir": {
+      "size_bytes": 732,
+      "sha256": "4ccf6c05a5ddd2500a1c59e2934baeb9e9d575d3563625ff098fb198f0cb3ee9"
+    },
+    "analysis/step14/spice/ti_encryption_compatibility_probe.cir": {
+      "size_bytes": 7534,
+      "sha256": "9f998fb66a736c3e38fb238c42c9167f8a626f3d7baa099a4f074d974e891913"
     },
     "analysis/step4/results/selection.json": {
       "size_bytes": 4290,
@@ -251,16 +415,16 @@
       "sha256": "7d10c8c31df78b82ba0f0273b52b969854f94dba331133414075e490a9597c65"
     },
     "docs/current_worst_case_analysis.md": {
-      "size_bytes": 8708,
-      "sha256": "a7041b9b38f16ef315fa0b19baffdc911bacab0f6b8f709718e6eb0a782ff8a3"
+      "size_bytes": 10210,
+      "sha256": "7a0121457459ed1b35d4b8b95d0a72a21daafa168747dda56e2db617de4c37ce"
     },
     "docs/requirements.json": {
-      "size_bytes": 7913,
-      "sha256": "b230390c9ab3afb4b477c9c633165f19802311d341aeebe105fbbb0cb827c353"
+      "size_bytes": 9778,
+      "sha256": "09461965d0e382914852e0a821b58d30f20ea105ba42a8551e4805696cbad4c0"
     },
     "docs/requirements.md": {
-      "size_bytes": 14281,
-      "sha256": "2a2dde2f9aa053568ea8cbadd3b15b13b7f5c088618b359e1dc6a2cb8816c1f6"
+      "size_bytes": 15190,
+      "sha256": "47a6b523ccb3be00b703afb370aa958c68c9f588deb9478ede5e525a7749cb74"
     },
     "docs/step12/feedback_and_electrical_readiness.md": {
       "size_bytes": 10023,
@@ -269,6 +433,10 @@
     "docs/step13/fabrication_review.md": {
       "size_bytes": 9209,
       "sha256": "c5d415c3ae737546680dc12c4a0ebf05c0e335d1e46f557fe5c878b2f48d9678"
+    },
+    "docs/step14/load_ovp_and_vendor_controller.md": {
+      "size_bytes": 10257,
+      "sha256": "85e5559300646d72b88e4fe95195191ab086d01a668411aa292c8e48326869fb"
     },
     "docs/step5/controller_integration.md": {
       "size_bytes": 11106,

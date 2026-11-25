@@ -28,7 +28,7 @@
   "output_tolerance_includes_transients": false,
   "release_state": "HOLD",
   "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
-  "revision": "0.8",
+  "revision": "0.9",
   "revision_date": "2026-11-24",
   "input_source": "shared DC bus powered by a bench power supply",
   "output_measurement_location": "converter board output terminals; external distribution excluded",
@@ -55,7 +55,8 @@
     "load_profile.ramp_start_interval_s": "confirmed: ramps every second; alternating-direction/start-to-start interpretation documented",
     "load_profile.power_endpoints_W": "derived: 10-90% of 2kW is 200-1800W",
     "load_profile.nominal_power_ramp_W_per_s": "proposed nominal-equivalent waveform; actual I slew must be checked",
-    "efficiency_optimization": "User: continue design; do not worry about optimizing efficiency"
+    "efficiency_optimization": "User: continue design; do not worry about optimizing efficiency",
+    "load_profile.overvoltage_protection": "User specified nominal trip/delay, complete interruption,8V/1s OVP-circuit withstand and falling6.25V automatic restart."
   },
   "open_decisions": [
     {
@@ -81,7 +82,7 @@
     {
       "id": "O05",
       "topic": "qualification",
-      "needed": "service life, EMC/environmental targets and fault-response limits"
+      "needed": "Service life/EMC/environmental targets; load OVP threshold tolerances, guaranteed maximum trip delay, complete withstand envelope, load input isolation/capacitance and restart delay/ramp. Nominal7V rise/1us activation,8V for1s withstand and6.25V falling restart are now specified."
     }
   ],
   "requirements_gate": "partially baselined; bus stress and acceptance details open",
@@ -132,7 +133,28 @@
     "power_ramp_status": "proposed construction of test waveform from 3.5A/us at nominal voltage; original actual-current slew requirement is retained and must be checked",
     "actual_current_slew_limit_A_per_us": 3.5,
     "ideal_load_equation": "Iload(t)=Pcmd(t)/Vout(t) within the specified voltage operating band",
-    "startup_and_fault_load_behavior": "open; do not extend ideal P/V to zero voltage without an explicit physical load model"
+    "startup_and_fault_load_behavior": "User-defined OVP: rising>7V, approximately1us to complete power interruption, automatic restart below6.25V. OVP circuit withstand8V for1s. Startup, input capacitance, threshold/delay maxima and restart ramp remain open.",
+    "overvoltage_protection": {
+      "rising_trip_nominal_V": 7.0,
+      "trip_condition": "rising above7V",
+      "activation_delay_nominal_s": 1e-06,
+      "activation_delay_user_qualifier": "approximately",
+      "activation_delay_guaranteed_max_s": null,
+      "trip_threshold_tolerance_V": null,
+      "post_activation_behavior": "Complete interruption of power delivery is allowed. Analysis removes load current; physical input isolation topology is unspecified.",
+      "restart_falling_below_V": 6.25,
+      "restart_method": "automatic when OVP clears below6.25V",
+      "restart_delay_s": null,
+      "restart_ramp_or_inrush": null,
+      "withstand_point": {
+        "component_scope": "load OVP circuit",
+        "voltage_V": 8.0,
+        "duration_s": 1.0,
+        "complete_voltage_time_SOA_provided": false
+      },
+      "load_input_capacitance_F": null,
+      "status": "User-defined nominal behavior and one withstand point; not a converter-protection qualification."
+    }
   },
   "development_priorities": [
     "electrical correctness and datasheet layout structure",
@@ -140,5 +162,10 @@
     "thermal/current/mechanical verification",
     "qualified sourcing and production handoff"
   ],
-  "efficiency_optimization_status": "Deferred by user on 2026-11-24; no efficiency-driven topology/component search in this iteration. Previous targets retained as reference; no compliance claim."
+  "efficiency_optimization_status": "Deferred by user on 2026-11-24; no efficiency-driven topology/component search in this iteration. Previous targets retained as reference; no compliance claim.",
+  "simulation_requirements": {
+    "controller": "Use manufacturer-provided controller SPICE model for time-domain transient analysis.",
+    "ideal_MOSFET_models_permitted": true,
+    "interpretation": "Ideal power switches may simplify the MOSFET stage; an authored controller/averaged servo cannot satisfy the manufacturer-controller requirement."
+  }
 }

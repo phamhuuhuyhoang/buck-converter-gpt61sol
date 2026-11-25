@@ -5,6 +5,8 @@
   "fabrication_ready": false,
   "assembly_ready": false,
   "energizing_release": false,
+  "manufacturer_controller_transient_required": true,
+  "manufacturer_controller_transient_requirement_pass": false,
   "sourcing": {
     "schematic_inventory_rows": 283,
     "qualified_rows": 0,
@@ -198,8 +200,8 @@
       "id": "E02",
       "name": "Control and CPL transients",
       "passed": false,
-      "evidence": "docs/step5/controller_integration.md",
-      "remaining": "Previous64 TI-gain proxy cases failed allocated settling/voltage budgets. Rebuild against actual device bounds, new1.7% static reserve, tolerances and extracted parasitics; demonstrate100us settling."
+      "evidence": "docs/step14/load_ovp_and_vendor_controller.md",
+      "remaining": "Execute an exact-part-approved manufacturer controller model in a compatible simulator; verify six-phase synchronization, current sharing, actual load slew and100us settling with1.7% static reserve and physical tolerances/parasitics. Public LM5143 family model is PSpice-encrypted and not approved for the fitted LM5143A-Q1; prior64 authored proxies remain failed."
     },
     {
       "id": "E03",
@@ -212,8 +214,8 @@
       "id": "E04",
       "name": "Autonomous source and output fault protection",
       "passed": false,
-      "evidence": "analysis/step13/results/fault_energy_verification.json",
-      "remaining": "Specify allowable load fault voltage/duration, source stored energy and reverse-energy behavior. Design and verify local-energy protection, missing-clock response, SOA, latch/retry coordination and startup/prebias policy."
+      "evidence": "analysis/step14/results/verification.json",
+      "remaining": "Nominal load7V/approximately1us trip,8V for1s OVP-circuit withstand and6.25V automatic restart are defined. Bound threshold tolerances, maximum delay, input capacitance/isolation/restart ramp and source energy; implement/verify autonomous protection, input cutoff, discharge, SOA and retry/latch coordination. Updated isolated load-OVP cases are not a complete fault qualification."
     },
     {
       "id": "E05",

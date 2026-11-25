@@ -1,0 +1,16 @@
+* Nominal load-interface hysteresis, trip-delay and restart test; NOT controller validation.
+.include load_ovp.inc
+VOUT out 0 PWL(0 6.1 10u 6.1 11u 7.2 20u 7.2 21u 6.5 30u 6.5 31u 6.1 40u 6.1 41u 6.3 50u 6.3)
+VPOWER power 0 200
+VSENSE out load_in 0
+XLOAD load_in 0 power blocked CPL_OVP
+.tran 0 50u 0 5n uic
+.options plotwinsize=0 reltol=1e-6 vntol=1n abstol=1p
+.meas TRAN t_cross WHEN V(out)=7 RISE=1
+.meas TRAN t_block WHEN V(blocked)=.5 RISE=1
+.meas TRAN trip_to_block TRIG V(out) VAL=7 RISE=1 TARG V(blocked) VAL=.5 RISE=1
+.meas TRAN held_off_at6p5 FIND I(VSENSE) AT=25u
+.meas TRAN restarted_below6p25 FIND I(VSENSE) AT=35u
+.meas TRAN remains_on_at6p3 FIND I(VSENSE) AT=45u
+.save V(out) V(blocked) I(VSENSE)
+.end

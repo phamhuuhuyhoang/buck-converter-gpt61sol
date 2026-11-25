@@ -1,0 +1,15 @@
+* Load-model-only check: actual normal current slew, OVP hold and automatic reset.
+.include load_ovp_slew.inc
+VOUT out 0 PWL(0 6.25 400u 6.25 401u 7.25 410u 7.25 411u 6.5 450u 6.5 451u 6 480u 6 481u 6.25 550u 6.25)
+VPOWER power 0 PWL(0 200 100u 200 173.142857143u 1800 250u 1800 323.142857143u 200 550u 200)
+VSENSE out load_in 0
+XLOAD load_in 0 power blocked CPL_OVP_SLEW
+.tran 0 550u 0 20n uic
+.options plotwinsize=0 reltol=1e-6 vntol=1n abstol=1p
+.meas TRAN initial_current FIND I(VSENSE) AT=90u
+.meas TRAN high_current FIND I(VSENSE) AT=240u
+.meas TRAN low_current FIND I(VSENSE) AT=380u
+.meas TRAN blocked_current FIND I(VSENSE) AT=430u
+.meas TRAN restarted_current FIND I(VSENSE) AT=540u
+.save V(out) V(blocked) I(VSENSE)
+.end

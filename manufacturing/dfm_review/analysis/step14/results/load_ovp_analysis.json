@@ -1,0 +1,28 @@
+{
+  "scope": "Update the isolated local-energy study with the user's load OVP behavior.\nThese decks contain an authored LOAD model, no converter controller model.",
+  "load_OVP_behavior_smoke_pass": true,
+  "smoke_trip_to_block_s": 1.00181830393e-06,
+  "cases_per_fault_deck": 54,
+  "load_withstand_voltage_V": 8,
+  "load_withstand_duration_s": 1,
+  "proposed_bleeder": {
+    "placed_in_schematic_or_PCB": false,
+    "nominal_ohm": 22.0,
+    "tolerance_fraction": 0.05,
+    "rated_power_selection_target_W": 5,
+    "output_bank_maximum_assumed_F": 0.15552,
+    "source_fully_isolated_assumption": true,
+    "discharge_8_to6p25_worst_RC_s": 0.8868477922899417,
+    "continuous_loss_at6p25_worst_W": 1.869019138755981,
+    "maximum_initial_dissipation_at8V_W": 3.062200956937799,
+    "energy_removed_8_to6p25_J": 1.9391399999999999,
+    "existing_divider_only_RC_time_8_to6p25_s": 4000.412985134715,
+    "caveats": [
+      "This is an engineering discharge target, not a new user-specified deadline below6.25V.",
+      "Requires complete source isolation, no ongoing injected energy, bounded total external capacitance and a real resistor thermal/life qualification.",
+      "A permanent bleed cannot hold the output below8V if a failed high-side remains supplied.",
+      "Only one withstand point for the load OVP circuit was supplied; no rating above8V or indefinite rating at intermediate fault voltages is inferred."
+    ]
+  },
+  "release": "HOLD. Nominal load behavior modeled; converter protection, tolerances, exact controller model and full fault bounds remain open."
+}

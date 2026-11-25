@@ -7,6 +7,9 @@ The current engineering release register is
 
 Start with `docs/current_worst_case_analysis.md`,
 `docs/step13/fabrication_review.md` and `FABRICATION_REVIEW_NOTES.md`.
+The latest load OVP and unresolved manufacturer-controller simulation requirement
+are in `docs/step14/load_ovp_and_vendor_controller.md`. The family-reference decks
+are unexecuted; their TI library/signature remain local and are fetched separately.
 Open `kicad/layout_review/buck_integrated.kicad_pro` in KiCad10 for native review.
 The five-sheet schematic PDF is alongside it. Layout plots are in `drawings`.
 
