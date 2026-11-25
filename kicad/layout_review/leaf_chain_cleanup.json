@@ -1,16 +1,8 @@
 {
   "removed": [
     {
-      "uuid": "6f0b581c-c15f-4e37-8a93-e3c4cf2a25df",
-      "net": "GH1"
-    },
-    {
-      "uuid": "20990bfe-eea6-491c-9b12-40d685d29eed",
-      "net": "GH3"
-    },
-    {
-      "uuid": "b37b3853-fb88-496f-892d-697bdc58574c",
-      "net": "GH3"
+      "uuid": "8f488485-d038-47f3-a96d-b088ce146010",
+      "net": "CLK_B"
     }
   ],
   "preserved_neighbor_connectivity_and_pad_via_anchors": true,

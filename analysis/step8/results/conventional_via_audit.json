@@ -1,15 +1,15 @@
 {
-  "board_sha256": "b33a63de4fd1505e35694be2dd339c86537a9476d0d38b272339bd2ed704c40d",
-  "through_vias": 482,
+  "board_sha256": "66509b9194bb21353326a267597d3a146db01563273fc5b4fc84e5fd6e24c144",
+  "through_vias": 480,
   "micro_blind_buried_vias": 0,
   "via_in_pad_count": 0,
   "filled_or_capped_vias": 0,
   "all_tented": true,
   "minimum_land_to_pad_bbox_clearance_mm": 0.11533687531930037,
   "drill_counts_mm": {
-    "0.3": 366,
+    "0.3": 365,
     "0.35": 72,
-    "0.2": 14,
+    "0.2": 13,
     "0.4": 30
   },
   "method": "Exact circular pads and conservative other component copper bounding boxes on both outer faces; native DRC separately enforces exact pad shapes and different-net clearance. Tenting is solder mask, not copper capping.",
@@ -3309,15 +3309,6 @@
       "minimum_pad_bbox_clearance_mm": 0.2711829829397961
     },
     {
-      "uuid": "29614c65-be07-4f2b-8096-4942e7f36420",
-      "net": "CLK_B",
-      "x_mm": 93.9905,
-      "y_mm": 64.1934,
-      "diameter_mm": 0.6,
-      "drill_mm": 0.3,
-      "minimum_pad_bbox_clearance_mm": 0.2414700453395317
-    },
-    {
       "uuid": "680c0768-b1aa-4839-aacd-a53336b5c088",
       "net": "CLK_B",
       "x_mm": 79.8553,
@@ -3892,15 +3883,6 @@
       "diameter_mm": 0.6,
       "drill_mm": 0.3,
       "minimum_pad_bbox_clearance_mm": 0.9083045973594521
-    },
-    {
-      "uuid": "761572e9-3ef0-44dc-9e6f-dc3d0bf342f9",
-      "net": "AUX5",
-      "x_mm": 33.9,
-      "y_mm": 70.2,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.5749999999999972
     },
     {
       "uuid": "b958f252-c1cd-4f9e-90af-f9a36803955d",

@@ -1,0 +1,30 @@
+[
+  {
+    "net": "AGND",
+    "start_mm": [
+      39.45,
+      62.849999
+    ],
+    "end_mm": [
+      40.0,
+      63.4
+    ],
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "reason": "Retain one physical branch leg after removing duplicate overlapping legs; native DRC required."
+  },
+  {
+    "net": "AUX5",
+    "start_mm": [
+      49.65,
+      70.125
+    ],
+    "end_mm": [
+      49.0,
+      70.4
+    ],
+    "width_mm": 0.2,
+    "layer": "B.Cu",
+    "reason": "Retain one physical branch leg after removing duplicate overlapping legs; native DRC required."
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "scope": "Routing geometry only; fabrication and energizing remain on HOLD.",
+  "native_fixture_types": {
+    "track_dangling": 2
+  },
+  "native_warning_coverage": "Native angle/short-segment rules did not detect these fixtures in the installed KiCad. The independent --check audit is mandatory and regression-tested.",
+  "boards": [
+    {
+      "board": "kicad/layout_review/buck_integrated.kicad_pcb",
+      "sha256": "66509b9194bb21353326a267597d3a146db01563273fc5b4fc84e5fd6e24c144",
+      "native_violations": 0,
+      "open_connections": 0,
+      "simplifiable_segments": 0,
+      "acute_junctions_outside_lands": 0,
+      "short_segments_for_review": 40,
+      "constrained_local_candidates": 277
+    },
+    {
+      "board": "kicad/controller_cell_review/controller_cell.kicad_pcb",
+      "sha256": "2e7b48a45f6c93e830b5ca38f924657c9755ad68a24d4b3ea8fee47047394db8",
+      "native_violations": 0,
+      "open_connections": 0,
+      "simplifiable_segments": 0,
+      "acute_junctions_outside_lands": 0,
+      "short_segments_for_review": 2,
+      "constrained_local_candidates": 37
+    }
+  ]
+}

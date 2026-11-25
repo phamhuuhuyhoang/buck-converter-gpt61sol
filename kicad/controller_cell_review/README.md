@@ -2,6 +2,8 @@
 
 **Geometric routing checks pass. Electrical/system integration and production release remain held. This is not a standalone converter.**
 
+**Latest routing cleanup:** [step 10 report and required verifier](../../docs/step10/routing_quality.md). The board and review plots here are updated: 318 straight segments, 110 conventional through-vias, zero native DRC findings/opens and zero independent routing-gate failures. Earlier step 9 gate-length measurements are historical; the current measured gate-family length is 167.394 mm.
+
 The trial places U1 with its six MOSFETs on the same face, uses local gate/source pull-down connections, local capacitor returns, and reserved inner ground/input planes. It contains 55 components from the existing schematic; the full-board native project is preserved in `../layout_review`.
 
 - [Audit, measured comparison, conditional calculations and remaining gates](../../docs/step9/layout_rework.md).

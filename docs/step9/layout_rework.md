@@ -1,5 +1,7 @@
 # TI layout audit and revised controller cell
 
+The subsequent [step 10 routing-quality revision](../step10/routing_quality.md) updates both saved boards and drawings. Numerical routing measurements below describe the step 9 checkpoint; current checks and hashes are in step 10. Electrical/system holds below remain applicable.
+
 November 24, 2026. **The revised two-phase cell passes geometric routing checks: zero native DRC findings, zero open connections and ten direct power-copper checks.** Full-board integration, electrical performance and manufacturing release remain held.
 
 The user directed continued design without efficiency optimization. Requirements revision 0.8 records that priority. Earlier efficiency targets remain reference values; correctness work proceeds independently of efficiency-driven optimization. Loss calculations remain necessary for thermal sizing.

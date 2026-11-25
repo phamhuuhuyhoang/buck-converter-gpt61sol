@@ -1,0 +1,335 @@
+{
+  "electrical_schematic_items": 283,
+  "PCB_footprints": 287,
+  "non_BOM_mounting_holes": 4,
+  "physical_pad_net_checks": 892,
+  "footprint_pin_sets_match_schematic": true,
+  "all_component_paths_match_schematic": true,
+  "output_bank_polarity_convention_checked": true,
+  "six_quiet_negative_sense_nets_checked": true,
+  "terminal_feedback_boundary_checked": true,
+  "external_power_boundaries_distinct": true,
+  "schematic_sheets": 5,
+  "ERC_violations": 0,
+  "copper_layers": 8,
+  "segments_and_vias": 2378,
+  "zones": 46,
+  "microvias": 0,
+  "microvia_layer_pairs": {},
+  "track_length_mm_by_width": {
+    "0.25": 125.90231801992493,
+    "0.2": 3444.6116722186957,
+    "0.15": 2236.477975631486
+  },
+  "gate_route_metrics": {
+    "TG3": {
+      "length_mm": 10.06290583210439,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 1
+    },
+    "GH3": {
+      "length_mm": 23.843397835559216,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 3
+    },
+    "LOL1": {
+      "length_mm": 44.00858243995602,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 4
+    },
+    "GL1A": {
+      "length_mm": 10.269548277427052,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "BOOST2": {
+      "length_mm": 22.167919367380158,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 1
+    },
+    "GH5": {
+      "length_mm": 27.47158176737211,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "GL5B": {
+      "length_mm": 10.281658564068271,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "LOL5": {
+      "length_mm": 34.75754943349742,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 1
+    },
+    "BG2": {
+      "length_mm": 25.95961514567908,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 2
+    },
+    "GL2B": {
+      "length_mm": 10.112717206135889,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "BG5": {
+      "length_mm": 31.604599606854496,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 2
+    },
+    "GL5A": {
+      "length_mm": 10.490405918645278,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "HOL4": {
+      "length_mm": 12.05063391309978,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 1
+    },
+    "GH4": {
+      "length_mm": 26.56985885800242,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 3
+    },
+    "BG4": {
+      "length_mm": 26.03732906699497,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 2
+    },
+    "GL4A": {
+      "length_mm": 10.444961520129521,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "HOL5": {
+      "length_mm": 11.133410229378544,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "BOOST4": {
+      "length_mm": 23.17871185190221,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 4
+    },
+    "LOL6": {
+      "length_mm": 28.737429291082382,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "GL6B": {
+      "length_mm": 10.28165856406827,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "TG4": {
+      "length_mm": 14.369692573080734,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "GH2": {
+      "length_mm": 33.224979850018556,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 5
+    },
+    "HOL6": {
+      "length_mm": 9.945207356450222,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "GH6": {
+      "length_mm": 30.109801884175063,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 5
+    },
+    "GL2A": {
+      "length_mm": 10.269548277427052,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "BG1": {
+      "length_mm": 31.333600145326304,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 2
+    },
+    "GL1B": {
+      "length_mm": 10.272636950435631,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "BOOST6": {
+      "length_mm": 26.022675951046875,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 4
+    },
+    "GL6A": {
+      "length_mm": 10.269548277427052,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "HOL1": {
+      "length_mm": 11.914203206752129,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 1
+    },
+    "GH1": {
+      "length_mm": 28.650807843072158,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 6
+    },
+    "BG3": {
+      "length_mm": 31.642315256238607,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 1
+    },
+    "GL3A": {
+      "length_mm": 10.444961520129521,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "BOOST1": {
+      "length_mm": 28.073937110454843,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 3
+    },
+    "BG6": {
+      "length_mm": 28.979864912111292,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 2
+    },
+    "HOL3": {
+      "length_mm": 11.133410229378544,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "LOL3": {
+      "length_mm": 35.334319481390295,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 3
+    },
+    "BOOST5": {
+      "length_mm": 31.892310298172845,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "GL3B": {
+      "length_mm": 10.281658564068271,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "LOL2": {
+      "length_mm": 29.09966978536573,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 2
+    },
+    "GL4B": {
+      "length_mm": 10.28165856406827,
+      "min_width_mm": 0.2,
+      "max_width_mm": 0.2,
+      "vias": 0
+    },
+    "LOL4": {
+      "length_mm": 29.122831592923696,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.2,
+      "vias": 3
+    },
+    "TG1": {
+      "length_mm": 16.24210689603317,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "TG5": {
+      "length_mm": 16.24210689603317,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "BOOST3": {
+      "length_mm": 26.418937616290066,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    },
+    "TG6": {
+      "length_mm": 13.58019550887165,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 3
+    },
+    "TG2": {
+      "length_mm": 4.75123060867414,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 1
+    },
+    "HOL2": {
+      "length_mm": 9.794256874886655,
+      "min_width_mm": 0.15,
+      "max_width_mm": 0.15,
+      "vias": 2
+    }
+  },
+  "DRC_exclusions_count": 0,
+  "DRC_violations_by_type": {},
+  "DRC_unconnected_items": 0,
+  "DRC_schematic_parity_count": 0,
+  "release": "HOLD",
+  "qualification": "No gate-loop/current/thermal/transient/source/EMI or manufacturing qualification is implied by geometric/parity checks.",
+  "conventional_via_audit": {
+    "board_sha256": "66509b9194bb21353326a267597d3a146db01563273fc5b4fc84e5fd6e24c144",
+    "through_vias": 480,
+    "micro_blind_buried_vias": 0,
+    "via_in_pad_count": 0,
+    "filled_or_capped_vias": 0,
+    "all_tented": true,
+    "minimum_land_to_pad_bbox_clearance_mm": 0.11533687531930037,
+    "drill_counts_mm": {
+      "0.3": 365,
+      "0.35": 72,
+      "0.2": 13,
+      "0.4": 30
+    }
+  }
+}

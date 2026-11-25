@@ -1,0 +1,20 @@
+[
+  {
+    "uuid": "29614c65-be07-4f2b-8096-4942e7f36420",
+    "net": "CLK_B",
+    "position_mm": [
+      93.9905,
+      64.1934
+    ],
+    "reason": "Native DRC reports single-layer contact after redundant land-entry copper was removed."
+  },
+  {
+    "uuid": "761572e9-3ef0-44dc-9e6f-dc3d0bf342f9",
+    "net": "AUX5",
+    "position_mm": [
+      33.9,
+      70.2
+    ],
+    "reason": "Native DRC reports single-layer contact after redundant land-entry copper was removed."
+  }
+]

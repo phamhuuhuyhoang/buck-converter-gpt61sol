@@ -1,0 +1,761 @@
+{
+  "board": "kicad/controller_cell_review/controller_cell.kicad_pcb",
+  "board_sha256": "2e7b48a45f6c93e830b5ca38f924657c9755ad68a24d4b3ea8fee47047394db8",
+  "before_sha256": "301fdd373527037927ddde9db16f360344c0dab078f252526296c7ec3d2d09b5",
+  "applied": true,
+  "policy": {
+    "maximum_shortcut_deviation_mm": 0.5,
+    "foreign_copper_clearance_mm": 0.150001,
+    "NPTH_clearance_mm": 0.250001,
+    "preserve_all_external_same_net_contacts": true,
+    "preserve_locked_tracks_vias_width_layer": true,
+    "native_DRC_and_power_continuity_required": true
+  },
+  "chains_scanned": 213,
+  "simplifiable_chains": 1,
+  "removable_segments": 1,
+  "length_saved_mm": 0.03174484921703115,
+  "remaining_straight_segments": 318,
+  "short_segments_below_0p25mm": 2,
+  "locked_segments_preserved": 0,
+  "vias_preserved": 110,
+  "rejected": {},
+  "changes": [
+    {
+      "net": "SS_SHARED",
+      "layer": "In3.Cu",
+      "width_mm": 0.2,
+      "old_tracks": [
+        {
+          "uuid": "26360742-a844-4f72-ba9f-0c1ed25c915d",
+          "net": "SS_SHARED",
+          "layer": "In3.Cu",
+          "start_mm": [
+            35.0,
+            24.4
+          ],
+          "end_mm": [
+            36.9,
+            24.9
+          ],
+          "width_mm": 0.2
+        },
+        {
+          "uuid": "ddf2f8ff-1d1f-442a-a9f6-ae38c6753645",
+          "net": "SS_SHARED",
+          "layer": "In3.Cu",
+          "start_mm": [
+            36.9,
+            24.9
+          ],
+          "end_mm": [
+            43.55,
+            25.25
+          ],
+          "width_mm": 0.2
+        },
+        {
+          "uuid": "f9e06373-84f1-4d36-9e7c-d047f703046f",
+          "net": "SS_SHARED",
+          "layer": "In3.Cu",
+          "start_mm": [
+            43.55,
+            25.25
+          ],
+          "end_mm": [
+            44.05,
+            25.25
+          ],
+          "width_mm": 0.2
+        },
+        {
+          "uuid": "d1a9d492-7f15-4a1a-bfd6-9dd83beeb97f",
+          "net": "SS_SHARED",
+          "layer": "In3.Cu",
+          "start_mm": [
+            44.05,
+            25.25
+          ],
+          "end_mm": [
+            45.0,
+            24.4
+          ],
+          "width_mm": 0.2
+        }
+      ],
+      "new_polyline_mm": [
+        [
+          35.0,
+          24.4
+        ],
+        [
+          43.55,
+          25.25
+        ],
+        [
+          44.05,
+          25.25
+        ],
+        [
+          45.0,
+          24.4
+        ]
+      ],
+      "segments_removed": 1,
+      "length_saved_mm": 0.03174484921703115,
+      "shortcuts": [
+        {
+          "old_start_index": 0,
+          "old_end_index": 2,
+          "max_deviation_mm": 0.30958499908093423
+        }
+      ]
+    }
+  ],
+  "constrained_local_candidates": [
+    {
+      "net": "AGND",
+      "layer": "F.Cu",
+      "corner_mm": [
+        36.45,
+        26.75
+      ],
+      "foreign_obstacles": [
+        "b31e51ff-635c-48f5-9237-0d6c75b8975a",
+        "ddfd2d55-91ec-4da7-9815-431e6c94b842"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "BG1",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        41.5,
+        33.05
+      ],
+      "foreign_obstacles": [
+        "8c848be8-6c7d-4d39-a5b1-d92dbec7f096"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "BG1",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        40.35,
+        34.55
+      ],
+      "foreign_obstacles": [
+        "8c848be8-6c7d-4d39-a5b1-d92dbec7f096"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "COMP_SHARED",
+      "layer": "F.Cu",
+      "corner_mm": [
+        43.55,
+        26.25
+      ],
+      "foreign_obstacles": [
+        "3d42141e-5512-48b8-8e52-de87cecec5c4"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "COMP_SHARED",
+      "layer": "F.Cu",
+      "corner_mm": [
+        44.45,
+        15.7
+      ],
+      "foreign_obstacles": [
+        "2b01b5ea-a5d9-468c-a5a4-b9a160402311",
+        "7c4e25a9-0bc7-4b01-950d-64348a472841",
+        "e955dcbd-a4ac-41c5-ba93-2976c28d698a"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "COMP_SHARED",
+      "layer": "F.Cu",
+      "corner_mm": [
+        36.45,
+        26.25
+      ],
+      "foreign_obstacles": [
+        "75f44826-0895-44df-9cd1-b16a469af886"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "CSF1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        45.65,
+        24.35
+      ],
+      "foreign_obstacles": [
+        "43b446d0-f0f8-439d-80c0-674357e6b45c",
+        "7a6f083d-78b5-4446-ae80-0a2c059fa332",
+        "9bc95e54-f2b9-4129-b90f-f452d9684460"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "CSF1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        45.1,
+        26.8
+      ],
+      "foreign_obstacles": [
+        "d46bf4e6-25d0-49d7-b827-71d787bd9a4c",
+        "33c6d643-5709-4721-99d8-44aae61e9ceb",
+        "7a6f083d-78b5-4446-ae80-0a2c059fa332"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "LOL1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        41.75,
+        31.25
+      ],
+      "foreign_obstacles": [
+        "18179c14-0284-4046-aa01-40cb6ec70651"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "SW1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        45.8,
+        31.0
+      ],
+      "foreign_obstacles": [
+        "c282ac86-0a6f-4663-ac2e-c260036ddf76"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "SW1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        44.65,
+        30.75
+      ],
+      "foreign_obstacles": [],
+      "lost_contacts": [
+        "148e0721-3075-4564-aa2f-6be11a63e733"
+      ],
+      "new_contacts": []
+    },
+    {
+      "net": "SS_SHARED",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        44.05,
+        25.25
+      ],
+      "foreign_obstacles": [
+        "6c5f318f-0222-4862-8a05-5526f858af2e"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "CSF2",
+      "layer": "F.Cu",
+      "corner_mm": [
+        34.9,
+        26.8
+      ],
+      "foreign_obstacles": [
+        "217ef962-c73d-4924-8578-8895c762b97a",
+        "c6a019e7-7166-4a19-93fb-14ffb75cc3fb",
+        "6aef2ae2-ea3a-44ea-8d33-e27e9845c6f8"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL2",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        36.025,
+        29.875
+      ],
+      "foreign_obstacles": [
+        "df673ded-a65f-4e81-901f-1a6892f60845"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL2",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        35.375,
+        30.6
+      ],
+      "foreign_obstacles": [
+        "df673ded-a65f-4e81-901f-1a6892f60845"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL2",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        33.725,
+        30.2
+      ],
+      "foreign_obstacles": [
+        "624b8b88-c480-4476-994b-a9162dd998a7"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "BOOST2",
+      "layer": "B.Cu",
+      "corner_mm": [
+        31.7,
+        35.9
+      ],
+      "foreign_obstacles": [
+        "966a473c-a18f-4ac8-b394-869c82eda4da",
+        "1ef57239-ae8e-4585-8803-05cdd5beb45f"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "LOL2",
+      "layer": "F.Cu",
+      "corner_mm": [
+        38.25,
+        31.25
+      ],
+      "foreign_obstacles": [
+        "c3238b0f-d576-43ea-9622-fc6430a377a4"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "BG2",
+      "layer": "In4.Cu",
+      "corner_mm": [
+        35.9,
+        33.35
+      ],
+      "foreign_obstacles": [
+        "a153040b-632a-40d5-9a98-37de8ee46c12",
+        "85f6c5d0-19b0-4370-aa11-bd13e7206ea0",
+        "127f79a0-d985-4901-82ee-6d25facf2eac"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "BG2",
+      "layer": "In4.Cu",
+      "corner_mm": [
+        35.3,
+        34.75
+      ],
+      "foreign_obstacles": [
+        "127f79a0-d985-4901-82ee-6d25facf2eac"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "VCC1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        39.75,
+        34.3
+      ],
+      "foreign_obstacles": [
+        "8c8e14b8-5bcc-4345-8d71-52f1adf78b3f"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "VCC1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        42.65,
+        37.15
+      ],
+      "foreign_obstacles": [
+        "f3e2e1d5-4eab-4e18-8000-db321ec31624"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "VCC1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        45.15,
+        36.55
+      ],
+      "foreign_obstacles": [
+        "3935fbdf-bb70-45c0-8879-9d373ba4e0b6",
+        "e95d5a91-94f6-4d51-a08d-b3be3c7b131b"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        43.449999,
+        29.25
+      ],
+      "foreign_obstacles": [
+        "dbfed41a-aaa9-4057-ae8c-7acb6592caca"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        43.175,
+        29.625
+      ],
+      "foreign_obstacles": [
+        "90cbcbe3-364c-45cc-8cdd-a19f747bfa5d"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        43.35,
+        30.375
+      ],
+      "foreign_obstacles": [
+        "90cbcbe3-364c-45cc-8cdd-a19f747bfa5d"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        43.925,
+        30.725
+      ],
+      "foreign_obstacles": [
+        "90cbcbe3-364c-45cc-8cdd-a19f747bfa5d"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        45.4,
+        29.65
+      ],
+      "foreign_obstacles": [
+        "946a89f4-815e-4c1d-8b78-a5b7b97749f0"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "corner_mm": [
+        46.275,
+        29.3
+      ],
+      "foreign_obstacles": [
+        "22c65609-5928-403f-b7e7-787e092505e6"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "FB6",
+      "layer": "F.Cu",
+      "corner_mm": [
+        43.55,
+        26.75
+      ],
+      "foreign_obstacles": [
+        "7196bb4b-b98a-401e-b99e-0f4d2be4e65f",
+        "44fc8c0a-20cb-47ba-84ed-23e6655e6106"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "RES1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        41.75,
+        24.45
+      ],
+      "foreign_obstacles": [
+        "f975c168-aeb3-4dec-9d99-8940e4d9a0d5"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "RT1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        36.35,
+        22.35
+      ],
+      "foreign_obstacles": [
+        "9608b497-624e-483b-9012-523d51ce3566"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "RT1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        38.8,
+        22.9
+      ],
+      "foreign_obstacles": [
+        "9608b497-624e-483b-9012-523d51ce3566"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "GH1",
+      "layer": "B.Cu",
+      "corner_mm": [
+        48.3,
+        27.5
+      ],
+      "foreign_obstacles": [
+        "a34044d5-99b6-412d-b779-981bdffea96e"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "GH2",
+      "layer": "B.Cu",
+      "corner_mm": [
+        33.9,
+        29.825
+      ],
+      "foreign_obstacles": [
+        "df673ded-a65f-4e81-901f-1a6892f60845"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "GL2A",
+      "layer": "F.Cu",
+      "corner_mm": [
+        34.95,
+        41.2
+      ],
+      "foreign_obstacles": [
+        "a9f8ec2e-46d6-46b3-b63b-c9cdf82f7d78",
+        "66ef1d94-9ee9-4a6f-b713-6960d12fdf0c",
+        "53c873fb-809d-462c-8ee3-9760c5729d30"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "GL2B",
+      "layer": "F.Cu",
+      "corner_mm": [
+        34.95,
+        48.7
+      ],
+      "foreign_obstacles": [
+        "f9ff29a3-9816-4cc1-88ca-9a4d8c1b03e3",
+        "a27be828-70bb-49d9-a404-ec7da662c1e0"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    }
+  ],
+  "limitations": "Local 0.15 mm corridor straightening, not global rerouting. Retained candidates have obstacle/contact constraints. Native angle/length warnings and visual review supplement this audit; no electrical or thermal qualification.",
+  "short_segment_review": [
+    {
+      "uuid": "24fc21f0-c8f5-41a3-91e1-839537a11db6",
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "start_mm": [
+        43.225,
+        29.45
+      ],
+      "end_mm": [
+        43.175,
+        29.625
+      ],
+      "width_mm": 0.65,
+      "length_mm": 0.18200274723201296,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
+      "uuid": "fdbca9da-f1aa-4596-a7c5-6e686fa71b0e",
+      "net": "HOL1",
+      "layer": "In3.Cu",
+      "start_mm": [
+        43.75,
+        30.675
+      ],
+      "end_mm": [
+        43.925,
+        30.725
+      ],
+      "width_mm": 0.65,
+      "length_mm": 0.18200274723201296,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    }
+  ],
+  "short_pad_via_approaches": [],
+  "acute_two_track_junctions": [
+    {
+      "position_mm": [
+        46.825,
+        16.5
+      ],
+      "net": "AGND",
+      "layer": "F.Cu",
+      "angle_deg": 39.68439292364361,
+      "tracks": [
+        "08f20646-d953-46a1-9603-184d2614b662",
+        "1be436fb-6302-497f-b598-a6a52b53d0a3"
+      ]
+    },
+    {
+      "position_mm": [
+        35.0,
+        21.175
+      ],
+      "net": "AGND",
+      "layer": "F.Cu",
+      "angle_deg": 72.28600803312762,
+      "tracks": [
+        "12f4db4f-a43e-40f0-90c0-146be7977579",
+        "d170f17d-2c23-407f-949c-489ffe4c816b"
+      ]
+    },
+    {
+      "position_mm": [
+        40.25,
+        25.1
+      ],
+      "net": "AGND",
+      "layer": "F.Cu",
+      "angle_deg": 4.085616779974799,
+      "tracks": [
+        "935c0c41-380a-4ae5-8e11-ebd2f5b69058",
+        "feb40566-948a-4bf5-b6e9-c9c6ad229e83"
+      ]
+    },
+    {
+      "position_mm": [
+        40.25,
+        23.7
+      ],
+      "net": "AGND",
+      "layer": "B.Cu",
+      "angle_deg": 60.59657576446198,
+      "tracks": [
+        "570514ec-2bee-4544-ad01-7c8e24363a8b",
+        "a0b52cfb-f8de-4c7d-a11d-899f0b593c34"
+      ]
+    },
+    {
+      "position_mm": [
+        35.0,
+        26.0
+      ],
+      "net": "AGND",
+      "layer": "B.Cu",
+      "angle_deg": 40.91438322002512,
+      "tracks": [
+        "9ac2509f-a2cc-4225-8949-c9fcb59d0432",
+        "da36238f-f543-4225-9e88-8738228d0f54"
+      ]
+    },
+    {
+      "position_mm": [
+        45.0,
+        25.2
+      ],
+      "net": "COMP_SHARED",
+      "layer": "In4.Cu",
+      "angle_deg": 40.91438322002512,
+      "tracks": [
+        "a9024d98-d257-4186-a9b2-80757b8dabfd",
+        "fb2eade2-d496-4f68-bd2e-db8d774cec6a"
+      ]
+    },
+    {
+      "position_mm": [
+        48.225,
+        20.0
+      ],
+      "net": "CSF1",
+      "layer": "F.Cu",
+      "angle_deg": 89.33237246006895,
+      "tracks": [
+        "2b813a84-b83e-4ff3-b76a-5e6c33a1a4e6",
+        "39acd08f-5807-40c6-85f3-b104cd62a471"
+      ]
+    },
+    {
+      "position_mm": [
+        31.775,
+        20.0
+      ],
+      "net": "CSF2",
+      "layer": "F.Cu",
+      "angle_deg": 88.79679761615014,
+      "tracks": [
+        "1d71942e-3f11-4ced-be77-dfd0e4a55aa0",
+        "979eacba-3b8f-4630-8a38-729c1b2ae562"
+      ]
+    }
+  ]
+}

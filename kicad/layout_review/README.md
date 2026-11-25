@@ -2,6 +2,8 @@
 
 **Routed engineering review draft. Not for fabrication, assembly or energizing.**
 
+**Latest routing cleanup:** [step 10 report and required verifier](../../docs/step10/routing_quality.md). The native board and all copper/placement review plots here are updated. Run the independent routing gate as well as native DRC; native angle/length warnings alone do not cover the demonstrated zigzag cases.
+
 **Subsequent datasheet audit requires layout rework.** This preserves the full-board geometric checkpoint; it is not accepted as TI-compliant placement/routing. See [the audit and controller-cell trial](../../docs/step9/layout_rework.md).
 
 Open `buck_integrated.kicad_pro` in KiCad 10. The five-sheet schematic has 283 electrical items, all represented on the 200 × 140 mm eight-layer board. Four mounting holes are additional non-BOM features. Custom footprints and simplified maximum-envelope models are local; standard footprints/models use installed KiCad 10 libraries.

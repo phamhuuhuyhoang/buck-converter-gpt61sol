@@ -1,0 +1,17 @@
+{
+  "full": {
+    "footprints_unchanged": 287,
+    "locked_tracks_unchanged": 16,
+    "remaining_vias_geometry_and_process_unchanged": 480,
+    "removed_redundant_signal_vias": [
+      "29614c65-be07-4f2b-8096-4942e7f36420",
+      "761572e9-3ef0-44dc-9e6f-dc3d0bf342f9"
+    ]
+  },
+  "cell": {
+    "footprints_unchanged": 55,
+    "locked_tracks_unchanged": 0,
+    "remaining_vias_geometry_and_process_unchanged": 110,
+    "removed_redundant_signal_vias": []
+  }
+}

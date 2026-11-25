@@ -1,0 +1,160 @@
+{
+  "repaired": [
+    {
+      "position_mm": [
+        99.85,
+        66.75
+      ],
+      "net": "GH3",
+      "layer": "F.Cu",
+      "angle_deg": 17.43228860057934,
+      "tracks": [
+        "5c146d52-2140-4f7b-8d82-de64978066b5",
+        "add86bfc-f02e-47c7-9031-9bf5ac47ab3a"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        101.35,
+        66.2
+      ],
+      "new_end_mm": [
+        100.825,
+        66.0
+      ]
+    },
+    {
+      "position_mm": [
+        102.0,
+        72.35
+      ],
+      "net": "BOOST4",
+      "layer": "In1.Cu",
+      "angle_deg": 72.68894933901423,
+      "tracks": [
+        "515040cf-806e-4dc2-9b09-8096819122f1",
+        "ba300ff9-c378-4eab-850e-c6d6a503cde9"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        102.6,
+        75.0
+      ],
+      "new_end_mm": [
+        101.05,
+        72.9
+      ]
+    },
+    {
+      "position_mm": [
+        99.8,
+        67.3
+      ],
+      "net": "VOUTSNS3",
+      "layer": "In6.Cu",
+      "angle_deg": 1.2074182697257333e-06,
+      "tracks": [
+        "42589eb3-f7f7-4b85-942d-15f160cc7a7a",
+        "ffe47b12-59c4-46ea-94ff-91d88a483ab0"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        99.85,
+        67.25
+      ],
+      "new_end_mm": [
+        99.85,
+        67.25
+      ]
+    },
+    {
+      "position_mm": [
+        39.45,
+        62.85
+      ],
+      "net": "AGND",
+      "layer": "B.Cu",
+      "angle_deg": 1.2074182697257333e-06,
+      "tracks": [
+        "4103788e-698d-4039-806b-39e78b94517f",
+        "5db22611-e5eb-43fe-8cff-1e0af770c286"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        40.0,
+        63.4
+      ],
+      "new_end_mm": [
+        40.0,
+        63.4
+      ]
+    },
+    {
+      "position_mm": [
+        158.5,
+        66.7
+      ],
+      "net": "AGND",
+      "layer": "In3.Cu",
+      "angle_deg": 3.731396999160402,
+      "tracks": [
+        "33b8cc75-6fa7-4987-924a-ce1f8b18563b",
+        "7f5f7fc0-6c5d-405b-9b9b-dbb0a78269ee"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        158.4,
+        66.3
+      ],
+      "new_end_mm": [
+        158.4,
+        66.15
+      ]
+    },
+    {
+      "position_mm": [
+        98.75,
+        67.1
+      ],
+      "net": "AGND",
+      "layer": "In6.Cu",
+      "angle_deg": 0.0,
+      "tracks": [
+        "bda744ca-51cb-4886-9d9b-32548e0a8138",
+        "fe6acd1a-c55b-4d07-b64a-45969b892336"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        98.75,
+        67.1
+      ],
+      "new_end_mm": [
+        98.75,
+        67.1
+      ]
+    },
+    {
+      "position_mm": [
+        49.65,
+        70.1
+      ],
+      "net": "AUX5",
+      "layer": "B.Cu",
+      "angle_deg": 0.0,
+      "tracks": [
+        "207c0089-3707-435e-b4a5-6e2e4396c896",
+        "e021bdec-86b7-44fd-8143-8d7b2b39eef4"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        49.0,
+        70.4
+      ],
+      "new_end_mm": [
+        49.0,
+        70.4
+      ]
+    }
+  ],
+  "held": [],
+  "native_DRC_and_power_audit_required": true
+}

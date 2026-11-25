@@ -6,3 +6,14 @@
 (rule "Via lands outside component pads"
   (condition "A.Type == 'Via' && B.Type == 'Pad'")
   (constraint physical_clearance (min 0.10mm)))
+
+# Routing-review policy; these thresholds are not fabricator limitations.
+(rule "Review acute track junctions"
+  (condition "A.Type == 'Track' && B.Type == 'Track'")
+  (constraint track_angle (min 90deg))
+  (severity warning))
+
+(rule "Review short track segments"
+  (condition "A.Type == 'Track'")
+  (constraint track_segment_length (min 0.25mm))
+  (severity warning))

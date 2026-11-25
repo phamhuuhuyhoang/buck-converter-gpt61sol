@@ -1,0 +1,11 @@
+{
+  "fixture_directory": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-routing-test-1v796pt4",
+  "legal_135_degree_zigzag_detected_and_removed": true,
+  "locked_segments_preserved": true,
+  "foreign_obstacle_blocks_shortcut": true,
+  "branch_junction_preserved": true,
+  "native_rule_fixture_board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-routing-test-1v796pt4/native.kicad_pcb",
+  "native_fixture_note": "Contains intentional dangling tracks and acute corner; native reports are expected to contain these types.",
+  "custom_acute_corner_detected": true,
+  "duplicate_branch_leg_retained": true
+}

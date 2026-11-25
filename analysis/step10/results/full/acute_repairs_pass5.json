@@ -1,0 +1,50 @@
+{
+  "repaired": [
+    {
+      "position_mm": [
+        99.85,
+        67.25
+      ],
+      "net": "VOUTSNS3",
+      "layer": "In6.Cu",
+      "angle_deg": 0.0,
+      "tracks": [
+        "dd220f70-3b55-4b38-85a2-862438e4b057",
+        "f49e3a3d-5649-43dd-81a8-502581651a7b"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        100.4,
+        67.25
+      ],
+      "new_end_mm": [
+        100.4,
+        67.25
+      ]
+    },
+    {
+      "position_mm": [
+        158.4,
+        66.3
+      ],
+      "net": "AGND",
+      "layer": "In3.Cu",
+      "angle_deg": 5.4403320310056165,
+      "tracks": [
+        "3f85ccec-7b96-4e85-9c49-abad009f0df8",
+        "8e2aa8f5-bb8c-45fb-ae86-513e82ebef06"
+      ],
+      "junction_inside_same_net_land": [],
+      "new_start_mm": [
+        158.65,
+        65.9
+      ],
+      "new_end_mm": [
+        158.9,
+        65.3
+      ]
+    }
+  ],
+  "held": [],
+  "native_DRC_and_power_audit_required": true
+}

@@ -1,6 +1,6 @@
 {
   "scope": "55-component isolated controller/two-phase geometry trial; not a standalone converter, full-system schematic parity, power/thermal rating or release.",
-  "board_sha256": "d42ecb8e437c3312d53a52df8399f8382096f33f9cc4d7c48a5036bc78833b51",
+  "board_sha256": "2e7b48a45f6c93e830b5ca38f924657c9755ad68a24d4b3ea8fee47047394db8",
   "footprints": 55,
   "pad_net_checks_against_original_schematic": 191,
   "full_system_schematic_parity_claimed": false,
@@ -9,91 +9,91 @@
   "via_in_pad": 0,
   "filled_capped_vias": 0,
   "minimum_pad_gap_mm": 0.12426406871193207,
-  "gate_family_length_old_phases1_2_mm": 283.0906706020632,
-  "gate_family_length_trial_mm": 171.10692262828442,
-  "gate_family_0p65mm_trunk_fraction": 0.9024481328515623,
+  "gate_family_length_old_phases1_2_mm": 275.90350350718955,
+  "gate_family_length_trial_mm": 167.39397937595737,
+  "gate_family_0p65mm_trunk_fraction": 0.8996662879390106,
   "gate_net_metrics": {
     "BG1": {
-      "length_mm": 23.64929480497266,
-      "wide_trunk_mm": 21.303048327204948,
-      "neck_mm": 2.346246477767713,
+      "length_mm": 23.460343325554724,
+      "wide_trunk_mm": 20.94588513341869,
+      "neck_mm": 2.5144581921360314,
       "vias": 2
     },
     "GL1A": {
-      "length_mm": 6.683682963838855,
-      "wide_trunk_mm": 6.683682963838855,
+      "length_mm": 6.370299368506435,
+      "wide_trunk_mm": 6.370299368506435,
       "neck_mm": 0,
       "vias": 1
     },
     "LOL1": {
-      "length_mm": 22.533449322669654,
-      "wide_trunk_mm": 18.95624458405139,
+      "length_mm": 21.90615869693191,
+      "wide_trunk_mm": 18.328953958313647,
       "neck_mm": 3.5772047386182653,
       "vias": 4
     },
     "GL1B": {
-      "length_mm": 6.683682963838855,
-      "wide_trunk_mm": 6.683682963838855,
+      "length_mm": 6.370299368506435,
+      "wide_trunk_mm": 6.370299368506435,
       "neck_mm": 0,
       "vias": 1
     },
     "HOL2": {
-      "length_mm": 9.405950331592495,
-      "wide_trunk_mm": 8.341168824543143,
-      "neck_mm": 1.06478150704935,
+      "length_mm": 9.640712301708488,
+      "wide_trunk_mm": 8.609935895304071,
+      "neck_mm": 1.0307764064044151,
       "vias": 2
     },
     "TG2": {
-      "length_mm": 4.09350288425444,
-      "wide_trunk_mm": 2.6935028842544404,
+      "length_mm": 3.858319207024272,
+      "wide_trunk_mm": 2.458319207024272,
       "neck_mm": 1.4,
       "vias": 1
     },
     "LOL2": {
-      "length_mm": 21.518626094855573,
-      "wide_trunk_mm": 17.941421356237306,
+      "length_mm": 21.48369758981963,
+      "wide_trunk_mm": 17.906492851201364,
       "neck_mm": 3.5772047386182653,
       "vias": 2
     },
     "BG2": {
-      "length_mm": 23.447465808649696,
-      "wide_trunk_mm": 21.101219330881975,
-      "neck_mm": 2.346246477767713,
+      "length_mm": 22.97883689992973,
+      "wide_trunk_mm": 20.4643787077937,
+      "neck_mm": 2.5144581921360314,
       "vias": 3
     },
     "TG1": {
-      "length_mm": 2.857106781186548,
-      "wide_trunk_mm": 1.4571067811865475,
-      "neck_mm": 1.4,
+      "length_mm": 2.510859904689405,
+      "wide_trunk_mm": 1.3098186897429736,
+      "neck_mm": 1.2010412149464313,
       "vias": 1
     },
     "HOL1": {
-      "length_mm": 12.474406961159938,
-      "wide_trunk_mm": 11.49429111656884,
+      "length_mm": 12.696482174151205,
+      "wide_trunk_mm": 11.716366329560111,
       "neck_mm": 0.9801158445910949,
       "vias": 2
     },
     "GH1": {
-      "length_mm": 8.092486584840474,
-      "wide_trunk_mm": 8.092486584840474,
+      "length_mm": 7.9130198277213,
+      "wide_trunk_mm": 7.9130198277213,
       "neck_mm": 0,
       "vias": 1
     },
     "GH2": {
-      "length_mm": 6.905786649052091,
-      "wide_trunk_mm": 6.905786649052091,
+      "length_mm": 6.648235107908335,
+      "wide_trunk_mm": 6.648235107908335,
       "neck_mm": 0,
       "vias": 1
     },
     "GL2A": {
-      "length_mm": 11.360029560567911,
-      "wide_trunk_mm": 11.360029560567911,
+      "length_mm": 10.741520502593886,
+      "wide_trunk_mm": 10.741520502593886,
       "neck_mm": 0,
       "vias": 1
     },
     "GL2B": {
-      "length_mm": 11.401450916805219,
-      "wide_trunk_mm": 11.401450916805219,
+      "length_mm": 10.815195100911641,
+      "wide_trunk_mm": 10.815195100911641,
       "neck_mm": 0,
       "vias": 2
     }
