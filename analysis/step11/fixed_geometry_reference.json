@@ -3,7 +3,7 @@
     "footprints_count": 287,
     "footprints_sha256": "2a54b9bf7b7b82a888b56f113b17202dd4e9ad44b5a370367aa633322d94219b",
     "vias_count": 480,
-    "vias_sha256": "8a7798b2b040c1df2e958c6ba9941f95a107317eefbddcd4b0e814799ba6bd93",
+    "vias_sha256": "15022defd9a62eafcd52d6652fe25a8ddaf642e8b6d0fa1cc76c11e27cadf067",
     "locked_tracks": {
       "04eb310e-5a76-4242-9c37-f41f77694b00": {
         "end": [
@@ -216,7 +216,13 @@
     },
     "baseline_commit": "1707b0f",
     "baseline_board": "kicad/layout_review/buck_integrated.kicad_pcb",
-    "baseline_board_sha256": "66509b9194bb21353326a267597d3a146db01563273fc5b4fc84e5fd6e24c144"
+    "baseline_board_sha256": "66509b9194bb21353326a267597d3a146db01563273fc5b4fc84e5fd6e24c144",
+    "via_geometry_ECO": {
+      "baseline_commit": "bdfec1b",
+      "old_vias_sha256": "8a7798b2b040c1df2e958c6ba9941f95a107317eefbddcd4b0e814799ba6bd93",
+      "proof": "analysis/step13/results/via_adoption.json",
+      "scope": "Exactly thirteen 0.20/0.45 mm through vias become 0.25/0.55 mm; every other via property and all via positions remain identical."
+    }
   },
   "cell": {
     "footprints_count": 55,

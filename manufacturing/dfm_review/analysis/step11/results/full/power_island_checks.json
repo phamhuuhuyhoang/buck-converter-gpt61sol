@@ -1,0 +1,704 @@
+{
+  "paths": [
+    {
+      "path": "phase 1 switch plate",
+      "net": "SW1",
+      "layer": "F.Cu",
+      "terminals": [
+        "L1:1",
+        "QH1:1",
+        "QH1:2",
+        "QH1:3",
+        "QLA1:5",
+        "QLB1:5"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        55.42161779344,
+        0.96938887168,
+        0.9442105762685,
+        0.96938887168,
+        12.860218252181,
+        17.267048013586
+      ]
+    },
+    {
+      "path": "phase 1 inductor output to shunt",
+      "net": "CS1_KELVIN",
+      "layer": "F.Cu",
+      "terminals": [
+        "L1:2",
+        "RSA1:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        63.4472109671925,
+        20.709753098291
+      ]
+    },
+    {
+      "path": "phase 1 series shunt bridge",
+      "net": "Net-(RSA1-Pad2)",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSA1:2",
+        "RSB1:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        25.879506196582,
+        25.879506196582
+      ]
+    },
+    {
+      "path": "phase 1 post-shunt collector",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSB1:2",
+        "JOUTP1:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        20.709753098291,
+        112.98109632729
+      ]
+    },
+    {
+      "path": "phase 1 low-side A return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLA1:1",
+        "QLA1:2",
+        "QLA1:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 1 low-side B return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLB1:1",
+        "QLB1:2",
+        "QLB1:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 2 switch plate",
+      "net": "SW2",
+      "layer": "F.Cu",
+      "terminals": [
+        "L2:1",
+        "QH2:1",
+        "QH2:2",
+        "QH2:3",
+        "QLA2:5",
+        "QLB2:5"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        55.4216051933415,
+        0.96938887168,
+        0.96938887168,
+        0.96938887168,
+        12.860286157182,
+        17.1133049221185
+      ]
+    },
+    {
+      "path": "phase 2 inductor output to shunt",
+      "net": "CS2_KELVIN",
+      "layer": "F.Cu",
+      "terminals": [
+        "L2:2",
+        "RSA2:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        63.4472362265695,
+        20.708101104475
+      ]
+    },
+    {
+      "path": "phase 2 series shunt bridge",
+      "net": "Net-(RSA2-Pad2)",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSA2:2",
+        "RSB2:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        25.718641875792,
+        25.879506196582
+      ]
+    },
+    {
+      "path": "phase 2 post-shunt collector",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSB2:2",
+        "JOUTP2:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        20.709753098291,
+        112.98109632729
+      ]
+    },
+    {
+      "path": "phase 2 low-side A return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLA2:1",
+        "QLA2:2",
+        "QLA2:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.928515073134,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 2 low-side B return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLB2:1",
+        "QLB2:2",
+        "QLB2:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 3 switch plate",
+      "net": "SW3",
+      "layer": "F.Cu",
+      "terminals": [
+        "L3:1",
+        "QH3:1",
+        "QH3:2",
+        "QH3:3",
+        "QLA3:5",
+        "QLB3:5"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        55.42161779344,
+        0.96938887168,
+        0.96938887168,
+        0.96938887168,
+        12.8491951577065,
+        17.267048013586
+      ]
+    },
+    {
+      "path": "phase 3 inductor output to shunt",
+      "net": "CS3_KELVIN",
+      "layer": "F.Cu",
+      "terminals": [
+        "L3:2",
+        "RSA3:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        63.447246490377,
+        20.709753098291
+      ]
+    },
+    {
+      "path": "phase 3 series shunt bridge",
+      "net": "Net-(RSA3-Pad2)",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSA3:2",
+        "RSB3:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        25.879506196582,
+        25.879506196582
+      ]
+    },
+    {
+      "path": "phase 3 post-shunt collector",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSB3:2",
+        "JOUTP1:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        20.709753098291,
+        112.98109632729
+      ]
+    },
+    {
+      "path": "phase 3 low-side A return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLA3:1",
+        "QLA3:2",
+        "QLA3:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 3 low-side B return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLB3:1",
+        "QLB3:2",
+        "QLB3:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 4 switch plate",
+      "net": "SW4",
+      "layer": "F.Cu",
+      "terminals": [
+        "L4:1",
+        "QH4:1",
+        "QH4:2",
+        "QH4:3",
+        "QLA4:5",
+        "QLB4:5"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        55.4216051933415,
+        0.96938887168,
+        0.96938887168,
+        0.96938887168,
+        12.860286157182,
+        17.267048013586
+      ]
+    },
+    {
+      "path": "phase 4 inductor output to shunt",
+      "net": "CS4_KELVIN",
+      "layer": "F.Cu",
+      "terminals": [
+        "L4:2",
+        "RSA4:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        63.4456224840465,
+        20.709753098291
+      ]
+    },
+    {
+      "path": "phase 4 series shunt bridge",
+      "net": "Net-(RSA4-Pad2)",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSA4:2",
+        "RSB4:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        25.879506196582,
+        25.879506196582
+      ]
+    },
+    {
+      "path": "phase 4 post-shunt collector",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSB4:2",
+        "JOUTP2:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        20.709753098291,
+        112.98109632729
+      ]
+    },
+    {
+      "path": "phase 4 low-side A return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLA4:1",
+        "QLA4:2",
+        "QLA4:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.9647066269105
+      ]
+    },
+    {
+      "path": "phase 4 low-side B return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLB4:1",
+        "QLB4:2",
+        "QLB4:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 5 switch plate",
+      "net": "SW5",
+      "layer": "F.Cu",
+      "terminals": [
+        "L5:1",
+        "QH5:1",
+        "QH5:2",
+        "QH5:3",
+        "QLA5:5",
+        "QLB5:5"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        55.42161779344,
+        0.96938887168,
+        0.960180785645,
+        0.96938887168,
+        12.860218252181,
+        17.267048013586
+      ]
+    },
+    {
+      "path": "phase 5 inductor output to shunt",
+      "net": "CS5_KELVIN",
+      "layer": "F.Cu",
+      "terminals": [
+        "L5:2",
+        "RSA5:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        63.4472109671925,
+        20.709753098291
+      ]
+    },
+    {
+      "path": "phase 5 series shunt bridge",
+      "net": "Net-(RSA5-Pad2)",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSA5:2",
+        "RSB5:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        25.879506196582,
+        25.879506196582
+      ]
+    },
+    {
+      "path": "phase 5 post-shunt collector",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSB5:2",
+        "JOUTP1:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        20.709753098291,
+        112.98109632729
+      ]
+    },
+    {
+      "path": "phase 5 low-side A return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLA5:1",
+        "QLA5:2",
+        "QLA5:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.9620968850375
+      ]
+    },
+    {
+      "path": "phase 5 low-side B return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLB5:1",
+        "QLB5:2",
+        "QLB5:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 6 switch plate",
+      "net": "SW6",
+      "layer": "F.Cu",
+      "terminals": [
+        "L6:1",
+        "QH6:1",
+        "QH6:2",
+        "QH6:3",
+        "QLA6:5",
+        "QLB6:5"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        55.4216051933415,
+        0.96938887168,
+        0.96938887168,
+        0.960828738313,
+        12.860286157182,
+        17.267048013586
+      ]
+    },
+    {
+      "path": "phase 6 inductor output to shunt",
+      "net": "CS6_KELVIN",
+      "layer": "F.Cu",
+      "terminals": [
+        "L6:2",
+        "RSA6:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        63.4456224840465,
+        20.704938801545
+      ]
+    },
+    {
+      "path": "phase 6 series shunt bridge",
+      "net": "Net-(RSA6-Pad2)",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSA6:2",
+        "RSB6:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        25.822847246293,
+        25.849083803302
+      ]
+    },
+    {
+      "path": "phase 6 post-shunt collector",
+      "net": "VOUT",
+      "layer": "F.Cu",
+      "terminals": [
+        "RSB6:2",
+        "JOUTP2:1"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        20.6824265823485,
+        112.98109632729
+      ]
+    },
+    {
+      "path": "phase 6 low-side A return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLA6:1",
+        "QLA6:2",
+        "QLA6:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.9444765483215,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "phase 6 low-side B return",
+      "net": "PGND",
+      "layer": "F.Cu",
+      "terminals": [
+        "QLB6:1",
+        "QLB6:2",
+        "QLB6:3"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        0.96938887168,
+        0.96938887168,
+        0.96938887168
+      ]
+    },
+    {
+      "path": "back return collector",
+      "net": "PGND",
+      "layer": "B.Cu",
+      "terminals": [
+        "JIN2:1",
+        "JOUTN1:1",
+        "JOUTN2:1",
+        "COUT1:2",
+        "COUT2:2",
+        "COUT3:2",
+        "COUT4:2",
+        "COUT5:2",
+        "COUT6:2",
+        "COUT7:2",
+        "COUT8:2",
+        "COUT9:2",
+        "COUT10:2",
+        "COUT11:2",
+        "COUT12:2",
+        "COUT13:2",
+        "COUT14:2",
+        "COUT15:2",
+        "COUT16:2",
+        "COUT17:2",
+        "COUT18:2",
+        "COUT19:2",
+        "COUT20:2",
+        "COUT21:2",
+        "COUT22:2",
+        "COUT23:2",
+        "COUT24:2",
+        "COUT25:2",
+        "COUT26:2",
+        "COUT27:2",
+        "COUT28:2",
+        "COUT29:2",
+        "COUT30:2",
+        "COUT31:2",
+        "COUT32:2",
+        "COUT33:2",
+        "COUT34:2",
+        "COUT35:2",
+        "COUT36:2",
+        "COUT37:2",
+        "COUT38:2",
+        "COUT39:2",
+        "COUT40:2",
+        "COUT41:2",
+        "COUT42:2",
+        "COUT43:2",
+        "COUT44:2",
+        "COUT45:2",
+        "COUT46:2",
+        "COUT47:2",
+        "COUT48:2"
+      ],
+      "one_filled_island": true,
+      "contact_overlap_mm2": [
+        111.3841166964875,
+        58.557452894546,
+        58.557452979817,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444201574,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444201574,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444201574,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444140769,
+        3.121444201574
+      ]
+    },
+    {
+      "path": "multilayer input collection without track-only links",
+      "net": "VIN_PROTECTED",
+      "layer": "F.Cu + In2.Cu + B.Cu through pads/vias",
+      "terminals_checked": 37,
+      "one_filled_island": true,
+      "missing_terminals": [],
+      "narrow_tracks_excluded_from_graph": true
+    }
+  ],
+  "failed_paths": [],
+  "input_stitching_vias_verified": 4,
+  "qualification": "Geometric filled-island continuity only; pad/via and current/thermal ratings remain unqualified."
+}

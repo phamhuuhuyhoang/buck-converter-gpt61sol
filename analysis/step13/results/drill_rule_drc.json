@@ -1,0 +1,112 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-24T21:35:08",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.3",
+    "schematic_parity": [],
+    "source": "drill_rules.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Annular width (rule 'Conventional via nominal annulus' min annular width 0.1500 mm; actual 0.1000 mm)",
+            "items": [
+                {
+                    "description": "Via [BAD_RING] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 10.0
+                    },
+                    "uuid": "d894817d-8056-4241-bae7-5d02c151b21a"
+                }
+            ],
+            "severity": "error",
+            "type": "annular_width"
+        },
+        {
+            "description": "Hole size out of range (rule 'Conventional via drill floor' min hole 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [BAD_DRILL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 10.0
+                    },
+                    "uuid": "508ba4d6-114e-4570-8092-9ece767f2186"
+                }
+            ],
+            "severity": "error",
+            "type": "drill_out_of_range"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [BAD_DRILL] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 10.0
+                    },
+                    "uuid": "508ba4d6-114e-4570-8092-9ece767f2186"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [BAD_RING] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 10.0
+                    },
+                    "uuid": "d894817d-8056-4241-bae7-5d02c151b21a"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GOOD_VIA] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 10.0
+                    },
+                    "uuid": "d8cb6998-59f6-463e-b003-dc5ad93105dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        }
+    ]
+}

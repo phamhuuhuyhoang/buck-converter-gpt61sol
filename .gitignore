@@ -2,6 +2,7 @@
 *-backups/
 .DS_Store
 __pycache__/
+**/.ltspice-mcp/
 # Regenerable simulator outputs; author-written test decks and reports are tracked.
 analysis/step2/spice/*.raw
 analysis/step2/spice/*.log

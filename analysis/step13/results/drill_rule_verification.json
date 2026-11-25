@@ -1,0 +1,6 @@
+{
+  "negative_drill_detected": true,
+  "negative_annulus_detected": true,
+  "legal_0p25_0p55_via_pass": true,
+  "fixture_dangling_warnings_expected": 3
+}

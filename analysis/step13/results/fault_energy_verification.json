@@ -1,0 +1,14 @@
+{
+  "cases": 54,
+  "peak_output_range_V": [
+    6.57433128357,
+    7.38705253601
+  ],
+  "cases_above_illustrative6p5V": 54,
+  "energy_measurements_match_analytic": true,
+  "all_peaks_below_lossless_energy_ceiling": true,
+  "worst_case_index": 45,
+  "simulator_warnings": [],
+  "observations": [],
+  "release": "HOLD; illustrative6.5V is not a user-approved fault limit; this screen excludes other-phase/source energy and is not a complete fault bound."
+}

@@ -1,0 +1,18 @@
+{
+  "board_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "native_exports_consistent": true,
+  "IPC_electrical_pad_records": 892,
+  "IPC_via_records": 480,
+  "IPC_NPTH_records": 4,
+  "IPC_reference_pin_net_X_Y_roundtrip": true,
+  "IPC_coordinate_quantization_tolerance_mm": 0.00255,
+  "gerber_files": 15,
+  "copper_layers": 8,
+  "PTH_drill_hits": 618,
+  "NPTH_drill_hits": 4,
+  "all_drill_tool_sizes_and_coordinates_match_PCB": true,
+  "Excellon_coordinate_quantization_tolerance_mm": 0.00051,
+  "approved_stackup": false,
+  "independent_CAM_connectivity_extraction": false,
+  "limitations": "Native job file contains implicit KiCad default FR4/Cu construction, not an approved stackup. CAD round-trip checks do not prove etched Gerber connectivity or board-house capability. Aliases are reversible using assembly/ipcd356_*_aliases.csv."
+}

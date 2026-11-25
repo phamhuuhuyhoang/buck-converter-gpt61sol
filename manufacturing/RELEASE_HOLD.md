@@ -1,8 +1,16 @@
 # Manufacturing release HOLD
 
-This directory contains **no manufacturable fabrication or assembly set**.
+This directory contains a **DFM engineering-review export set, not a released
+fabrication or assembly set**. See `dfm_review/README_NOT_FOR_FAB.md`, the latest
+[checkpoint](../docs/step13/fabrication_review.md) and
+[consolidated worst-case analysis](../docs/current_worst_case_analysis.md).
 
-The requested final manufacturing package is outstanding. The analytical feasibility gate has not passed. The latest project is a populated and routed electrical PCB review draft. Review PDFs are not fabrication or assembly instructions.
+The requested fabrication-ready converter remains outstanding. Native Gerbers,
+drills, IPC-D-356 with alias maps, placement registers and drawings are now
+available for review. Electrical/protection, thermal/mechanical, exact sourcing,
+stackup/footprint and assembly acceptance remain unresolved. Historical entries
+below describe earlier checkpoints and are superseded by the current register
+in `analysis/step13/results/release_readiness.json`.
 
 Do not order parts from `sourcing/candidates.csv`: it is an incomplete sourcing register, not a BOM or qualified AVL. Independent manufacturers are not established by naming two distributors. All populated parts, fitted mechanical items and alternate controller configurations need exact approved selections and qualification evidence.
 

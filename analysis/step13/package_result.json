@@ -1,0 +1,9 @@
+{
+  "archive": "manufacturing/buck_2kw_DFM_REVIEW_NOT_FOR_FAB.zip",
+  "size_bytes": 5913832,
+  "sha256": "cad81050cf163df6245a57fcad5a425fb40d91881e2f4aaafda9ad182445f6d4",
+  "content_files": 128,
+  "source_PCB_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "release": "HOLD",
+  "zip_integrity_pass": true
+}

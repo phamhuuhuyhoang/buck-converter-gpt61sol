@@ -1,7 +1,7 @@
 {
   "board": "kicad/layout_review/buck_integrated.kicad_pcb",
-  "board_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
-  "before_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
+  "board_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "before_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
   "applied": false,
   "policy": {
     "maximum_shortcut_deviation_mm": 0.5,
@@ -13,10 +13,10 @@
   },
   "chains_scanned": 953,
   "simplifiable_chains": 619,
-  "removable_segments": 1218,
-  "length_saved_mm": 49.95560830918685,
-  "remaining_straight_segments": 3076,
-  "short_segments_below_0p25mm": 715,
+  "removable_segments": 1223,
+  "length_saved_mm": 50.129216882996964,
+  "remaining_straight_segments": 3087,
+  "short_segments_below_0p25mm": 722,
   "locked_segments_preserved": 29,
   "vias_preserved": 480,
   "rejected": {},
@@ -20802,12 +20802,26 @@
           "width_mm": 0.15
         },
         {
-          "uuid": "c357a70e-3882-4dd9-a6db-1c509bebdc3a",
+          "uuid": "81b492f7-20ec-4fe4-a043-2902edf34c78",
           "net": "SW1",
           "layer": "F.Cu",
           "start_mm": [
             37.8,
             67.1
+          ],
+          "end_mm": [
+            37.8,
+            67.8
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "6f72fa09-535a-40de-9516-509fdb052e5e",
+          "net": "SW1",
+          "layer": "F.Cu",
+          "start_mm": [
+            37.8,
+            67.8
           ],
           "end_mm": [
             38.5,
@@ -20939,7 +20953,15 @@
         ],
         [
           37.8,
+          66.7
+        ],
+        [
+          37.8,
           67.1
+        ],
+        [
+          37.8,
+          67.8
         ],
         [
           38.5,
@@ -20962,32 +20984,27 @@
           73.6
         ]
       ],
-      "segments_removed": 5,
-      "length_saved_mm": 0.06902311980228033,
+      "segments_removed": 4,
+      "length_saved_mm": 0.0690231198022794,
       "shortcuts": [
         {
-          "old_start_index": 1,
-          "old_end_index": 3,
-          "max_deviation_mm": 0.0
-        },
-        {
-          "old_start_index": 4,
-          "old_end_index": 6,
+          "old_start_index": 5,
+          "old_end_index": 7,
           "max_deviation_mm": 0.08219949365267619
         },
         {
-          "old_start_index": 6,
-          "old_end_index": 8,
+          "old_start_index": 7,
+          "old_end_index": 9,
           "max_deviation_mm": 0.0
         },
         {
-          "old_start_index": 8,
-          "old_end_index": 10,
+          "old_start_index": 9,
+          "old_end_index": 11,
           "max_deviation_mm": 0.05570860145311279
         },
         {
-          "old_start_index": 10,
-          "old_end_index": 12,
+          "old_start_index": 11,
+          "old_end_index": 13,
           "max_deviation_mm": 0.03344823658112747
         }
       ]
@@ -45501,12 +45518,26 @@
           "width_mm": 0.15
         },
         {
-          "uuid": "a7c8a65b-3ae4-4ff4-9928-4e9ea55599a6",
+          "uuid": "3d596a88-42a0-4dc9-b278-d592bc8d0ba8",
           "net": "COMP_SHARED",
           "layer": "F.Cu",
           "start_mm": [
             145.95,
             67.45
+          ],
+          "end_mm": [
+            145.95,
+            67.7
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "2c8b5790-7e1f-4022-98a6-5e34790feae0",
+          "net": "COMP_SHARED",
+          "layer": "F.Cu",
+          "start_mm": [
+            145.95,
+            67.7
           ],
           "end_mm": [
             145.7,
@@ -45535,6 +45566,10 @@
           67.2
         ],
         [
+          145.95,
+          67.7
+        ],
+        [
           145.7,
           67.7
         ],
@@ -45544,12 +45579,12 @@
         ]
       ],
       "segments_removed": 2,
-      "length_saved_mm": 0.16944292753081955,
+      "length_saved_mm": 0.3128414984881561,
       "shortcuts": [
         {
           "old_start_index": 0,
           "old_end_index": 3,
-          "max_deviation_mm": 0.20972753119919205
+          "max_deviation_mm": 0.24670691627638633
         }
       ]
     },
@@ -52068,12 +52103,82 @@
           "width_mm": 0.15
         },
         {
-          "uuid": "8a5d205d-91e2-447b-a04e-4c2d76932709",
+          "uuid": "7f652f61-3349-440d-95cc-a92873dd37d6",
           "net": "PG1",
           "layer": "In6.Cu",
           "start_mm": [
             37.85,
             68.85
+          ],
+          "end_mm": [
+            37.85,
+            67.125
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "a6df23d5-6ebb-4816-8422-c0ff1b3500d0",
+          "net": "PG1",
+          "layer": "In6.Cu",
+          "start_mm": [
+            37.85,
+            67.125
+          ],
+          "end_mm": [
+            37.825,
+            67.1
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "dc8185c2-bcbd-4420-b235-285507d0567a",
+          "net": "PG1",
+          "layer": "In6.Cu",
+          "start_mm": [
+            37.825,
+            67.1
+          ],
+          "end_mm": [
+            37.825,
+            67.075
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "cdc4d077-3e7a-441d-adc6-0eb36d1bb71e",
+          "net": "PG1",
+          "layer": "In6.Cu",
+          "start_mm": [
+            37.825,
+            67.075
+          ],
+          "end_mm": [
+            37.8,
+            67.05
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "678c6d4e-3ece-43b4-a39f-3e0716cd9b31",
+          "net": "PG1",
+          "layer": "In6.Cu",
+          "start_mm": [
+            37.8,
+            67.05
+          ],
+          "end_mm": [
+            37.8,
+            66.65
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "974f8ac6-a0e9-44cb-a2ed-addf43950d84",
+          "net": "PG1",
+          "layer": "In6.Cu",
+          "start_mm": [
+            37.8,
+            66.65
           ],
           "end_mm": [
             37.85,
@@ -52187,6 +52292,18 @@
         ],
         [
           37.85,
+          68.85
+        ],
+        [
+          37.8,
+          67.05
+        ],
+        [
+          37.8,
+          66.65
+        ],
+        [
+          37.85,
           66.4
         ],
         [
@@ -52202,27 +52319,32 @@
           64.4
         ]
       ],
-      "segments_removed": 5,
-      "length_saved_mm": 0.0493215217841994,
+      "segments_removed": 7,
+      "length_saved_mm": 0.06488686369630321,
       "shortcuts": [
         {
-          "old_start_index": 0,
-          "old_end_index": 3,
-          "max_deviation_mm": 0.04899020293901706
+          "old_start_index": 1,
+          "old_end_index": 5,
+          "max_deviation_mm": 0.0478981909896086
         },
         {
-          "old_start_index": 3,
-          "old_end_index": 5,
+          "old_start_index": 6,
+          "old_end_index": 8,
+          "max_deviation_mm": 0.03922322702763388
+        },
+        {
+          "old_start_index": 8,
+          "old_end_index": 10,
           "max_deviation_mm": 0.0
         },
         {
-          "old_start_index": 5,
-          "old_end_index": 7,
+          "old_start_index": 10,
+          "old_end_index": 12,
           "max_deviation_mm": 0.0727606875108999
         },
         {
-          "old_start_index": 7,
-          "old_end_index": 9,
+          "old_start_index": 12,
+          "old_end_index": 14,
           "max_deviation_mm": 0.0
         }
       ]
@@ -52780,12 +52902,68 @@
           "width_mm": 0.15
         },
         {
-          "uuid": "a3e6fb5d-4ce0-45fa-9a1d-f9e2ad1b5aa0",
+          "uuid": "623afc19-98c4-4767-a554-3d312ec2eb3d",
           "net": "RES1",
           "layer": "In1.Cu",
           "start_mm": [
             38.4125,
             66.0875
+          ],
+          "end_mm": [
+            38.05,
+            66.45
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "14d7e108-abc4-4826-b5d6-281ab2bf714e",
+          "net": "RES1",
+          "layer": "In1.Cu",
+          "start_mm": [
+            38.05,
+            66.45
+          ],
+          "end_mm": [
+            38.025,
+            66.45
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "270d2080-b96c-4c29-8482-816caebfa038",
+          "net": "RES1",
+          "layer": "In1.Cu",
+          "start_mm": [
+            38.025,
+            66.45
+          ],
+          "end_mm": [
+            36.525,
+            67.95
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "be3da82c-171d-4c11-84ef-2de2978ede2b",
+          "net": "RES1",
+          "layer": "In1.Cu",
+          "start_mm": [
+            36.525,
+            67.95
+          ],
+          "end_mm": [
+            36.525,
+            67.975
+          ],
+          "width_mm": 0.15
+        },
+        {
+          "uuid": "439bc857-28a4-4d3a-b8b1-e7e2002c2ace",
+          "net": "RES1",
+          "layer": "In1.Cu",
+          "start_mm": [
+            36.525,
+            67.975
           ],
           "end_mm": [
             36.5,
@@ -52906,8 +53084,8 @@
           71.6
         ]
       ],
-      "segments_removed": 6,
-      "length_saved_mm": 0.08312029470584542,
+      "segments_removed": 10,
+      "length_saved_mm": 0.09776495564652048,
       "shortcuts": [
         {
           "old_start_index": 0,
@@ -52921,12 +53099,12 @@
         },
         {
           "old_start_index": 6,
-          "old_end_index": 10,
+          "old_end_index": 14,
           "max_deviation_mm": 0.12170917250277767
         },
         {
-          "old_start_index": 12,
-          "old_end_index": 14,
+          "old_start_index": 16,
+          "old_end_index": 18,
           "max_deviation_mm": 0.0
         }
       ]
@@ -54847,8 +55025,8 @@
         70.85
       ],
       "foreign_obstacles": [
-        "06fb2513-b56f-4962-a953-35db15d40212",
-        "213dd0e5-7b50-4193-b7de-5f2c46ee386f"
+        "213dd0e5-7b50-4193-b7de-5f2c46ee386f",
+        "06fb2513-b56f-4962-a953-35db15d40212"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -54900,8 +55078,8 @@
         69.25
       ],
       "foreign_obstacles": [
-        "627be30d-fb38-4e16-ae6d-535b79aa2abf",
-        "a110754d-a43b-428e-9cde-2ebe19de6b66"
+        "a110754d-a43b-428e-9cde-2ebe19de6b66",
+        "627be30d-fb38-4e16-ae6d-535b79aa2abf"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -54941,8 +55119,8 @@
       ],
       "foreign_obstacles": [
         "a8dd9f86-df43-46b7-be02-037fffa04315",
-        "8da68595-2b8e-44ba-af73-364f885832a1",
-        "1aa04863-593a-41e2-871c-4120cfb1983e"
+        "1aa04863-593a-41e2-871c-4120cfb1983e",
+        "8da68595-2b8e-44ba-af73-364f885832a1"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -54961,6 +55139,19 @@
       "new_contacts": []
     },
     {
+      "net": "SW1",
+      "layer": "F.Cu",
+      "corner_mm": [
+        37.8,
+        67.1
+      ],
+      "foreign_obstacles": [
+        "c98dc1c8-deb3-43df-a977-17355974a5b1"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
       "net": "CSF3",
       "layer": "B.Cu",
       "corner_mm": [
@@ -54968,8 +55159,8 @@
         69.25
       ],
       "foreign_obstacles": [
-        "c35b83d5-1e9d-4e6b-998a-3ac799553409",
-        "2f0586f6-d87d-420e-b460-c4a5d7bcddac"
+        "2f0586f6-d87d-420e-b460-c4a5d7bcddac",
+        "c35b83d5-1e9d-4e6b-998a-3ac799553409"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -54996,8 +55187,8 @@
         73.5
       ],
       "foreign_obstacles": [
-        "3339d093-a8b1-4012-b779-c0d186677937",
         "43a04954-0253-4176-8f51-77d8e8fd752e",
+        "3339d093-a8b1-4012-b779-c0d186677937",
         "75ccc597-1f4e-410f-bd6b-6472d77a4dd8"
       ],
       "lost_contacts": [],
@@ -55051,8 +55242,8 @@
         69.25
       ],
       "foreign_obstacles": [
-        "fa392035-0e71-43b3-ac55-9835ed02ad3a",
-        "038bd76b-1162-4f2b-bb1d-2fbd9d71f149"
+        "038bd76b-1162-4f2b-bb1d-2fbd9d71f149",
+        "fa392035-0e71-43b3-ac55-9835ed02ad3a"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55079,8 +55270,8 @@
         69.25
       ],
       "foreign_obstacles": [
-        "9a04db49-0bd4-4186-9471-4fa50a4e512a",
-        "0d6cc26a-4b41-4dfc-bba8-bafa5caa3cb8"
+        "0d6cc26a-4b41-4dfc-bba8-bafa5caa3cb8",
+        "9a04db49-0bd4-4186-9471-4fa50a4e512a"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55252,8 +55443,8 @@
         65.45
       ],
       "foreign_obstacles": [
-        "11241f2a-6b13-46e2-a125-e023b5969a30",
-        "26293a54-5312-42a8-ba0f-172c8ae81352"
+        "26293a54-5312-42a8-ba0f-172c8ae81352",
+        "11241f2a-6b13-46e2-a125-e023b5969a30"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55300,6 +55491,19 @@
     },
     {
       "net": "COMP_SHARED",
+      "layer": "F.Cu",
+      "corner_mm": [
+        145.7,
+        67.7
+      ],
+      "foreign_obstacles": [
+        "031c3592-5ea0-4de7-8468-7b4d052cbe21"
+      ],
+      "lost_contacts": [],
+      "new_contacts": []
+    },
+    {
+      "net": "COMP_SHARED",
       "layer": "B.Cu",
       "corner_mm": [
         53.825,
@@ -55332,8 +55536,8 @@
         70.75
       ],
       "foreign_obstacles": [
-        "5bf9fd02-4a14-4c76-b5e9-8c7f515112ee",
-        "f8232cc3-3d91-49d6-bfef-a493a82a39b1"
+        "f8232cc3-3d91-49d6-bfef-a493a82a39b1",
+        "5bf9fd02-4a14-4c76-b5e9-8c7f515112ee"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55387,8 +55591,8 @@
         70.75
       ],
       "foreign_obstacles": [
-        "b54ef269-e8a4-451a-8b3a-dd8cc6bf30a6",
-        "1b3e0487-0e8f-4a5e-8fce-007180b3c539"
+        "1b3e0487-0e8f-4a5e-8fce-007180b3c539",
+        "b54ef269-e8a4-451a-8b3a-dd8cc6bf30a6"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -55414,8 +55618,8 @@
         70.75
       ],
       "foreign_obstacles": [
-        "2babd51d-50d7-42c0-8fab-407d45063a0c",
-        "6237e043-7ae6-4985-b105-f12601271094"
+        "6237e043-7ae6-4985-b105-f12601271094",
+        "2babd51d-50d7-42c0-8fab-407d45063a0c"
       ],
       "lost_contacts": [],
       "new_contacts": []
@@ -61785,8 +61989,8 @@
       "length_mm": 0.0245,
       "locked": false,
       "land_contacts": [
-        "91f0e735-afe1-4584-9481-44a1d0b069d5",
-        "e4d27c2d-b00b-4254-90d1-485cf6e140cd"
+        "e4d27c2d-b00b-4254-90d1-485cf6e140cd",
+        "91f0e735-afe1-4584-9481-44a1d0b069d5"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -61826,8 +62030,8 @@
       "length_mm": 0.030688434303496163,
       "locked": false,
       "land_contacts": [
-        "91f0e735-afe1-4584-9481-44a1d0b069d5",
-        "e4d27c2d-b00b-4254-90d1-485cf6e140cd"
+        "e4d27c2d-b00b-4254-90d1-485cf6e140cd",
+        "91f0e735-afe1-4584-9481-44a1d0b069d5"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -61847,8 +62051,8 @@
       "length_mm": 0.21213203435596428,
       "locked": false,
       "land_contacts": [
-        "91f0e735-afe1-4584-9481-44a1d0b069d5",
-        "e4d27c2d-b00b-4254-90d1-485cf6e140cd"
+        "e4d27c2d-b00b-4254-90d1-485cf6e140cd",
+        "91f0e735-afe1-4584-9481-44a1d0b069d5"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -64698,8 +64902,8 @@
       "length_mm": 0.0245,
       "locked": false,
       "land_contacts": [
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
-        "5e836046-71d6-4b50-875c-73f7042df9ab"
+        "5e836046-71d6-4b50-875c-73f7042df9ab",
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -64719,8 +64923,8 @@
       "length_mm": 0.21213203435596428,
       "locked": false,
       "land_contacts": [
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
-        "5e836046-71d6-4b50-875c-73f7042df9ab"
+        "5e836046-71d6-4b50-875c-73f7042df9ab",
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -68090,6 +68294,42 @@
       "review_reason": "pad/via escape or entry"
     },
     {
+      "uuid": "974f8ac6-a0e9-44cb-a2ed-addf43950d84",
+      "net": "PG1",
+      "layer": "In6.Cu",
+      "start_mm": [
+        37.8,
+        66.65
+      ],
+      "end_mm": [
+        37.85,
+        66.6
+      ],
+      "width_mm": 0.15,
+      "length_mm": 0.07071067811865477,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
+      "uuid": "a6df23d5-6ebb-4816-8422-c0ff1b3500d0",
+      "net": "PG1",
+      "layer": "In6.Cu",
+      "start_mm": [
+        37.85,
+        67.125
+      ],
+      "end_mm": [
+        37.825,
+        67.1
+      ],
+      "width_mm": 0.15,
+      "length_mm": 0.03535533905932738,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
       "uuid": "b67535d0-6611-4f06-804a-befbb306b223",
       "net": "PG1",
       "layer": "In6.Cu",
@@ -68108,6 +68348,24 @@
       "review_reason": "junction/obstacle constrained segment; see candidate details"
     },
     {
+      "uuid": "cdc4d077-3e7a-441d-adc6-0eb36d1bb71e",
+      "net": "PG1",
+      "layer": "In6.Cu",
+      "start_mm": [
+        37.825,
+        67.075
+      ],
+      "end_mm": [
+        37.8,
+        67.05
+      ],
+      "width_mm": 0.15,
+      "length_mm": 0.03535533905932738,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
       "uuid": "d71614f3-267a-4e38-9b95-6e45538da191",
       "net": "PG1",
       "layer": "In6.Cu",
@@ -68121,6 +68379,24 @@
       ],
       "width_mm": 0.15,
       "length_mm": 0.15,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
+      "uuid": "dc8185c2-bcbd-4420-b235-285507d0567a",
+      "net": "PG1",
+      "layer": "In6.Cu",
+      "start_mm": [
+        37.825,
+        67.1
+      ],
+      "end_mm": [
+        37.825,
+        67.075
+      ],
+      "width_mm": 0.15,
+      "length_mm": 0.025,
       "locked": false,
       "land_contacts": [],
       "review_reason": "junction/obstacle constrained segment; see candidate details"
@@ -68234,6 +68510,42 @@
       "review_reason": "junction/obstacle constrained segment; see candidate details"
     },
     {
+      "uuid": "14d7e108-abc4-4826-b5d6-281ab2bf714e",
+      "net": "RES1",
+      "layer": "In1.Cu",
+      "start_mm": [
+        38.05,
+        66.45
+      ],
+      "end_mm": [
+        38.025,
+        66.45
+      ],
+      "width_mm": 0.15,
+      "length_mm": 0.025,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
+      "uuid": "439bc857-28a4-4d3a-b8b1-e7e2002c2ace",
+      "net": "RES1",
+      "layer": "In1.Cu",
+      "start_mm": [
+        36.525,
+        67.975
+      ],
+      "end_mm": [
+        36.5,
+        68.0
+      ],
+      "width_mm": 0.15,
+      "length_mm": 0.03535533905932738,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
       "uuid": "ba1b5cdb-1e01-4880-91f5-d16e1f673057",
       "net": "RES1",
       "layer": "In1.Cu",
@@ -68247,6 +68559,24 @@
       ],
       "width_mm": 0.15,
       "length_mm": 0.05,
+      "locked": false,
+      "land_contacts": [],
+      "review_reason": "junction/obstacle constrained segment; see candidate details"
+    },
+    {
+      "uuid": "be3da82c-171d-4c11-84ef-2de2978ede2b",
+      "net": "RES1",
+      "layer": "In1.Cu",
+      "start_mm": [
+        36.525,
+        67.95
+      ],
+      "end_mm": [
+        36.525,
+        67.975
+      ],
+      "width_mm": 0.15,
+      "length_mm": 0.025,
       "locked": false,
       "land_contacts": [],
       "review_reason": "junction/obstacle constrained segment; see candidate details"
@@ -68439,8 +68769,8 @@
       "length_mm": 0.0005,
       "locked": false,
       "land_contacts": [
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
-        "0d53a43c-5d02-44b1-928a-a0431563006a"
+        "0d53a43c-5d02-44b1-928a-a0431563006a",
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -68460,8 +68790,8 @@
       "length_mm": 0.2467802666341051,
       "locked": false,
       "land_contacts": [
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
-        "0d53a43c-5d02-44b1-928a-a0431563006a"
+        "0d53a43c-5d02-44b1-928a-a0431563006a",
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -71518,8 +71848,8 @@
       "length_mm": 0.0245,
       "locked": false,
       "land_contacts": [
-        "91f0e735-afe1-4584-9481-44a1d0b069d5",
-        "e4d27c2d-b00b-4254-90d1-485cf6e140cd"
+        "e4d27c2d-b00b-4254-90d1-485cf6e140cd",
+        "91f0e735-afe1-4584-9481-44a1d0b069d5"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -71559,8 +71889,8 @@
       "length_mm": 0.030688434303496163,
       "locked": false,
       "land_contacts": [
-        "91f0e735-afe1-4584-9481-44a1d0b069d5",
-        "e4d27c2d-b00b-4254-90d1-485cf6e140cd"
+        "e4d27c2d-b00b-4254-90d1-485cf6e140cd",
+        "91f0e735-afe1-4584-9481-44a1d0b069d5"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -71580,8 +71910,8 @@
       "length_mm": 0.21213203435596428,
       "locked": false,
       "land_contacts": [
-        "91f0e735-afe1-4584-9481-44a1d0b069d5",
-        "e4d27c2d-b00b-4254-90d1-485cf6e140cd"
+        "e4d27c2d-b00b-4254-90d1-485cf6e140cd",
+        "91f0e735-afe1-4584-9481-44a1d0b069d5"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -72541,8 +72871,8 @@
       "length_mm": 0.0245,
       "locked": false,
       "land_contacts": [
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
-        "5e836046-71d6-4b50-875c-73f7042df9ab"
+        "5e836046-71d6-4b50-875c-73f7042df9ab",
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -72562,8 +72892,8 @@
       "length_mm": 0.21213203435596428,
       "locked": false,
       "land_contacts": [
-        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c",
-        "5e836046-71d6-4b50-875c-73f7042df9ab"
+        "5e836046-71d6-4b50-875c-73f7042df9ab",
+        "8e4dd291-fb38-4a66-99e3-1bc22d00fa8c"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -73906,8 +74236,8 @@
       "length_mm": 0.0005,
       "locked": false,
       "land_contacts": [
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
-        "0d53a43c-5d02-44b1-928a-a0431563006a"
+        "0d53a43c-5d02-44b1-928a-a0431563006a",
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -73927,8 +74257,8 @@
       "length_mm": 0.2467802666341051,
       "locked": false,
       "land_contacts": [
-        "5e70b221-bb1d-45da-9553-53db3dbf68e3",
-        "0d53a43c-5d02-44b1-928a-a0431563006a"
+        "0d53a43c-5d02-44b1-928a-a0431563006a",
+        "5e70b221-bb1d-45da-9553-53db3dbf68e3"
       ],
       "review_reason": "pad/via escape or entry"
     },

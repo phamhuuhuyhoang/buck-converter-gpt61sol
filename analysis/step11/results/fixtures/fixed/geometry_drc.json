@@ -1,6 +1,6 @@
 {
-  "board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-z0d9vfzm/after.kicad_pcb",
-  "board_sha256": "6bab860b37abef740a6ecb3d6fb06b48104fec480efd93c680abad7b926e9000",
+  "board": "/var/folders/cp/hx9fz4ld6_nfrpmc0kkgd6140000gn/T/buck-strict45-test-o1_6lq89/after.kicad_pcb",
+  "board_sha256": "5a6bb06ac4435ed30f930841fcc3333f556e79208a3c9907ae60054a45bb961a",
   "policy": {
     "straight_segment_directions_deg": [
       0,
@@ -38,35 +38,35 @@
       ],
       "outline_mm": [
         [
-          19.83,
-          14.929584
-        ],
-        [
-          19.83,
-          15.070416
-        ],
-        [
           19.929584,
-          15.17
-        ],
-        [
-          20.070416,
-          15.17
-        ],
-        [
-          20.17,
-          15.070416
-        ],
-        [
-          20.17,
-          14.929584
-        ],
-        [
-          20.070416,
           14.83
         ],
         [
+          19.83,
+          14.929584
+        ],
+        [
+          19.83,
+          15.070416
+        ],
+        [
           19.929584,
+          15.17
+        ],
+        [
+          20.070416,
+          15.17
+        ],
+        [
+          20.17,
+          15.070416
+        ],
+        [
+          20.17,
+          14.929584
+        ],
+        [
+          20.070416,
           14.83
         ]
       ],

@@ -1,0 +1,115 @@
+{
+  "selected_stage": {
+    "phases": 6,
+    "fs_nominal_Hz": 125000,
+    "inductor": "74437625200122",
+    "HS": "CSD18540Q5B",
+    "HS_per_phase": 1,
+    "LS": "CSD18510Q5B",
+    "LS_per_phase": 2,
+    "sense_ohm": 0.0006,
+    "sense_implementation": "Two CSS2H-3920R-L300F in series per phase"
+  },
+  "authorization": "User reviewed reports and requested proceeding with best-ranked candidate; schematic development authorized, no relaxed performance or manufacturing release inferred",
+  "historical_best_ranked_eta50": 0.955392740258458,
+  "updated_conditional_loss_screen": [
+    {
+      "load_fraction": 0.1,
+      "efficiency_target": 0.9,
+      "loss_W": 19.25036127218351,
+      "eta": 0.9121991810618475,
+      "terms": {
+        "fet_conduction_W": 3.822072346930652,
+        "switching_overlap_W": 2.1618367346938774,
+        "gate_drive_and_bias_conversion_W": 0.99,
+        "reverse_recovery_W": 2.21658525,
+        "Coss_screen_W": 3.3221468671874996,
+        "inductor_copper_W": 0.45961588789824015,
+        "sense_shunts_W": 0.8404890569613552,
+        "core_loss_screen_W": 2.144793001110237,
+        "output_distribution_W": 0.1279466888796335,
+        "controller_auxiliary_W": 1.1400000000000001,
+        "capacitor_screen_W": 2,
+        "input_distribution_W": 0.024875438522014813
+      }
+    },
+    {
+      "load_fraction": 0.2,
+      "efficiency_target": 0.94,
+      "loss_W": 23.832950986505523,
+      "eta": 0.9437680554779132,
+      "terms": {
+        "fet_conduction_W": 5.291192356203355,
+        "switching_overlap_W": 4.323673469387755,
+        "gate_drive_and_bias_conversion_W": 0.99,
+        "reverse_recovery_W": 2.21658525,
+        "Coss_screen_W": 3.3221468671874996,
+        "inductor_copper_W": 0.6362820616908933,
+        "sense_shunts_W": 1.1635544463824299,
+        "core_loss_screen_W": 2.144793001110237,
+        "output_distribution_W": 0.511786755518534,
+        "controller_auxiliary_W": 1.1400000000000001,
+        "capacitor_screen_W": 2,
+        "input_distribution_W": 0.09293677902481845
+      }
+    },
+    {
+      "load_fraction": 0.5,
+      "efficiency_target": 0.96,
+      "loss_W": 47.261425131410384,
+      "eta": 0.9548714160597676,
+      "terms": {
+        "fet_conduction_W": 15.575032421112272,
+        "switching_overlap_W": 10.809183673469388,
+        "gate_drive_and_bias_conversion_W": 0.99,
+        "reverse_recovery_W": 2.21658525,
+        "Coss_screen_W": 3.3221468671874996,
+        "inductor_copper_W": 1.8729452782394647,
+        "sense_shunts_W": 3.4250121723299514,
+        "core_loss_screen_W": 2.144793001110237,
+        "output_distribution_W": 3.1986672219908368,
+        "controller_auxiliary_W": 1.1400000000000001,
+        "capacitor_screen_W": 2,
+        "input_distribution_W": 0.5670592459707355
+      }
+    },
+    {
+      "load_fraction": 1,
+      "efficiency_target": 0.91,
+      "loss_W": 118.66186355595183,
+      "eta": 0.9439920708457035,
+      "terms": {
+        "fet_conduction_W": 55.43452009916915,
+        "switching_overlap_W": 18.789795918367346,
+        "gate_drive_and_bias_conversion_W": 0.99,
+        "reverse_recovery_W": 1.9265647500000003,
+        "Coss_screen_W": 2.6971474921875007,
+        "inductor_copper_W": 6.249488437748417,
+        "sense_shunts_W": 11.428296501136188,
+        "core_loss_screen_W": 2.144793001110237,
+        "output_distribution_W": 12.794668887963347,
+        "controller_auxiliary_W": 1.1400000000000001,
+        "capacitor_screen_W": 2,
+        "input_distribution_W": 3.066588468269644
+      }
+    }
+  ],
+  "protection": {
+    "ADI_LTC3890_float": {
+      "earliest_A": 103.55987055016182,
+      "latest_A": 146.04810996563577,
+      "latest_plus_assumed250ns_A": 155.0045831799215,
+      "hot_inductance_SOA_filter_delay_verified": false
+    },
+    "TI_LM5143A": {
+      "earliest_A": 106.79611650485438,
+      "latest_A": 140.89347079037802,
+      "latest_plus_assumed250ns_A": 149.84994400466374,
+      "hot_inductance_SOA_filter_delay_verified": false
+    }
+  },
+  "driver_charge_current_bound_per_dual_A": 0.05807999999999999,
+  "ADI_LDO_50mA_screen_pass": false,
+  "driver_status": "TI LM5143A-Q1 preferred bias-capacity path; LTC3890 functional model only until gate-bias shortfall and accuracy are resolved",
+  "manufacturing_status": "HOLD"
+}

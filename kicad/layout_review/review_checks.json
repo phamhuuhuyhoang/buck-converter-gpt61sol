@@ -13,14 +13,14 @@
   "schematic_sheets": 5,
   "ERC_violations": 0,
   "copper_layers": 8,
-  "segments_and_vias": 3556,
+  "segments_and_vias": 3567,
   "zones": 46,
   "microvias": 0,
   "microvia_layer_pairs": {},
   "track_length_mm_by_width": {
     "0.25": 129.5187230617972,
     "0.2": 3452.8760914564473,
-    "0.15": 2258.0804463578866
+    "0.15": 2258.69300949081
   },
   "gate_route_metrics": {
     "TG3": {
@@ -319,17 +319,17 @@
   "release": "HOLD",
   "qualification": "No gate-loop/current/thermal/transient/source/EMI or manufacturing qualification is implied by geometric/parity checks.",
   "conventional_via_audit": {
-    "board_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
+    "board_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
     "through_vias": 480,
     "micro_blind_buried_vias": 0,
     "via_in_pad_count": 0,
     "filled_or_capped_vias": 0,
     "all_tented": true,
-    "minimum_land_to_pad_bbox_clearance_mm": 0.11533687531930037,
+    "minimum_land_to_pad_bbox_clearance_mm": 0.1076999999999998,
     "drill_counts_mm": {
       "0.3": 365,
       "0.35": 72,
-      "0.2": 13,
+      "0.25": 13,
       "0.4": 30
     }
   }

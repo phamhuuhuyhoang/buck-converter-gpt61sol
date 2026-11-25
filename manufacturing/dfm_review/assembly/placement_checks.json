@@ -1,0 +1,20 @@
+{
+  "source_PCB_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "native_position_rows": 281,
+  "SMT_rows": 214,
+  "THT_rows": 61,
+  "power_interface_landing_rows": 6,
+  "excluded_position_references": [
+    "JAUX1",
+    "JAUX2",
+    "MH1",
+    "MH2",
+    "MH3",
+    "MH4"
+  ],
+  "all_position_values_X_Y_rotations_sides_match_PCB": true,
+  "reference_alias_count": 46,
+  "net_alias_count": 25,
+  "machine_rotation_and_pickup_origin_approval": false,
+  "note": "CAD placements verified; machine-specific angle/bottom-side transform and pickup origins remain unqualified. Power landing pads have no selected fitted hardware. ExcludedJAUX1/2 are bare AUX test pads; mounting holes are not placed parts."
+}

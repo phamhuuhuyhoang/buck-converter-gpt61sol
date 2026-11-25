@@ -1,0 +1,107 @@
+{
+  "board": "kicad/layout_review/buck_integrated.kicad_pcb",
+  "board_sha256": "e814cbb696764164d0471efd9f1b79241f995a88766c6df56a1ec4471a464fae",
+  "rerouted_tracks": 2,
+  "failed_tracks": [],
+  "changes": [
+    {
+      "old": {
+        "uuid": "cc9465e0-4461-46df-aa3c-675123af1385",
+        "net": "BG3",
+        "layer": "B.Cu",
+        "start_mm": [
+          97.75,
+          73.55
+        ],
+        "end_mm": [
+          96.5,
+          75.65
+        ],
+        "width_mm": 0.15,
+        "locked": false,
+        "was_arc": false
+      },
+      "new_uuids": [
+        "008ab2df-f2c7-4116-8195-e9137c7da5cd",
+        "d3fe1489-a3b9-4cbd-8d4c-955f717522ef",
+        "6328d627-8878-41b4-949f-719d64f6c248"
+      ],
+      "polyline_mm": [
+        [
+          97.75,
+          73.55
+        ],
+        [
+          97.125,
+          74.175
+        ],
+        [
+          97.125,
+          75.025
+        ],
+        [
+          96.5,
+          75.65
+        ]
+      ]
+    },
+    {
+      "old": {
+        "uuid": "302d6640-b27c-4690-9a1a-6d9dc2b1c821",
+        "net": "GH1",
+        "layer": "F.Cu",
+        "start_mm": [
+          39.85,
+          64.75
+        ],
+        "end_mm": [
+          40.0,
+          66.5
+        ],
+        "width_mm": 0.15,
+        "locked": false,
+        "was_arc": false
+      },
+      "new_uuids": [
+        "00f4eb5c-6cf9-41ec-befe-f6477558ab0f",
+        "e29b9f79-5279-487d-9f85-31fe840ecc79",
+        "440f9600-82d8-4a7f-b708-f134b4c5322b",
+        "f2c31586-b154-497b-8d50-d3df07e354f1",
+        "72fa4df7-1a60-4204-bdbc-4e59401fd0d5",
+        "c686da14-db7c-40d5-a75e-0df7aef4760c"
+      ],
+      "polyline_mm": [
+        [
+          39.85,
+          64.75
+        ],
+        [
+          39.85,
+          65.4
+        ],
+        [
+          39.9,
+          65.45
+        ],
+        [
+          39.9,
+          65.5
+        ],
+        [
+          39.95,
+          65.55
+        ],
+        [
+          39.95,
+          66.45
+        ],
+        [
+          40.0,
+          66.5
+        ]
+      ]
+    }
+  ],
+  "locked_measurement_endpoints_preserved": true,
+  "native_DRC_Kelvin_and_power_validation_required": true
+}

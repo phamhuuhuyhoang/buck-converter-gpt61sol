@@ -1,0 +1,92 @@
+[
+  {
+    "zone": "",
+    "net": "PGND",
+    "layer": "In1.Cu",
+    "position_mm": [
+      36.342357,
+      86.127523
+    ],
+    "geometric_angle_deg": 44.99999243330887,
+    "adjacent_lengths_mm": [
+      23.107143,
+      5.35428679335661
+    ],
+    "hole_boundary": false,
+    "copper_convex": true,
+    "copper_interior_angle_deg": 44.99999243330887,
+    "radius_mm": 0.35
+  },
+  {
+    "zone": "",
+    "net": "PGND",
+    "layer": "In1.Cu",
+    "position_mm": [
+      161.732803,
+      72.927523
+    ],
+    "geometric_angle_deg": 45.0,
+    "adjacent_lengths_mm": [
+      2.916696999999999,
+      0.3267130313929925
+    ],
+    "hole_boundary": false,
+    "copper_convex": true,
+    "copper_interior_angle_deg": 45.0,
+    "radius_mm": 0.35
+  },
+  {
+    "zone": "PWR_R1 input plane with bulk extensions",
+    "net": "VIN_PROTECTED",
+    "layer": "In2.Cu",
+    "position_mm": [
+      159.401979,
+      65.120942
+    ],
+    "geometric_angle_deg": 45.00000000000702,
+    "adjacent_lengths_mm": [
+      0.16416615296094053,
+      2.0975210000000004
+    ],
+    "hole_boundary": false,
+    "copper_convex": true,
+    "copper_interior_angle_deg": 45.00000000000702,
+    "radius_mm": 0.35
+  },
+  {
+    "zone": "",
+    "net": "AGND",
+    "layer": "In6.Cu",
+    "position_mm": [
+      153.561981,
+      68.698346
+    ],
+    "geometric_angle_deg": 44.999999999993925,
+    "adjacent_lengths_mm": [
+      5.884008999999992,
+      0.09451189237339827
+    ],
+    "hole_boundary": false,
+    "copper_convex": true,
+    "copper_interior_angle_deg": 44.999999999993925,
+    "radius_mm": 0.2
+  },
+  {
+    "zone": "",
+    "net": "AGND",
+    "layer": "In6.Cu",
+    "position_mm": [
+      41.771896,
+      76.027525
+    ],
+    "geometric_angle_deg": 44.99999999999894,
+    "adjacent_lengths_mm": [
+      5.877604000000005,
+      0.2728795779277024
+    ],
+    "hole_boundary": false,
+    "copper_convex": true,
+    "copper_interior_angle_deg": 44.99999999999894,
+    "radius_mm": 0.2
+  }
+]

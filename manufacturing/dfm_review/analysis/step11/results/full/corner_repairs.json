@@ -1,0 +1,174 @@
+{
+  "repairs": [
+    {
+      "position_mm": [
+        95.8,
+        72.8
+      ],
+      "net": "BOOST4",
+      "layer": "In1.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "0629a8e8-c2b7-469b-8a19-c94da8016862",
+        "83de24c9-4b5b-4914-b0fc-5fc03ec8b5fa"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          95.8,
+          73.5
+        ],
+        [
+          95.9,
+          73.4
+        ],
+        [
+          95.9,
+          72.9
+        ]
+      ]
+    },
+    {
+      "position_mm": [
+        41.15,
+        74.1
+      ],
+      "net": "BG1",
+      "layer": "In5.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "1c4bc4e7-42fc-4a5f-842f-fef70e5ffc1d",
+        "43abeca5-8af9-44e5-9924-3d208310495e"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          41.05,
+          74.2
+        ],
+        [
+          41.1,
+          74.15
+        ],
+        [
+          41.15,
+          74.15
+        ]
+      ]
+    },
+    {
+      "position_mm": [
+        48.2,
+        65.05
+      ],
+      "net": "CSF1",
+      "layer": "In6.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "6a0532b4-ae2b-4b7e-9fc3-8d8ef1393c5d",
+        "c75145d9-c875-46ef-8def-bc2bed182343"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          48.35,
+          65.2
+        ],
+        [
+          48.2,
+          65.35
+        ],
+        [
+          48.2,
+          65.4
+        ]
+      ]
+    },
+    {
+      "position_mm": [
+        171.125,
+        75.2999
+      ],
+      "net": "BG6",
+      "layer": "F.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "6da78251-a586-4972-ab3a-4bf9774f9054",
+        "a2249d29-cd16-481e-8aaf-d352508ed306"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          168.5432,
+          77.8817
+        ],
+        [
+          171.1249,
+          75.3
+        ],
+        [
+          171.1249,
+          75.2999
+        ]
+      ]
+    },
+    {
+      "position_mm": [
+        147.5,
+        71.5
+      ],
+      "net": "ENABLE6",
+      "layer": "In2.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "745d3400-9f38-4d1f-a16f-524ea33e4a3e",
+        "bf2041a6-70f7-4338-8213-2824a14c4896"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          147.65,
+          71.5
+        ],
+        [
+          147.6,
+          71.55
+        ],
+        [
+          147.55,
+          71.55
+        ]
+      ]
+    },
+    {
+      "position_mm": [
+        76.1,
+        79.35
+      ],
+      "net": "SS_SHARED",
+      "layer": "B.Cu",
+      "angle_deg": 45.00000000000001,
+      "tracks": [
+        "14f92235-02ef-4ae0-b61c-8aac13e2fd6e",
+        "5d569e9d-37ac-4242-a3fc-d67932bad761"
+      ],
+      "junction_inside_same_net_land": [],
+      "polyline_mm": [
+        [
+          76.35,
+          79.6
+        ],
+        [
+          76.125,
+          79.375
+        ],
+        [
+          76.1,
+          79.375
+        ]
+      ]
+    }
+  ],
+  "held": [],
+  "native_DRC_required": true
+}

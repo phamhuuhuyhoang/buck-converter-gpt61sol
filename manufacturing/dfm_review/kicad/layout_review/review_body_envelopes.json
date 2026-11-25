@@ -1,0 +1,51 @@
+{
+  "TI_Q5B_5x6": {
+    "shape": "box",
+    "width_mm": 6.1,
+    "depth_mm": 5.1,
+    "height_mm": 1.05,
+    "status": "REVIEW ENVELOPE ONLY"
+  },
+  "TI_RHA0040N": {
+    "shape": "box",
+    "width_mm": 6.1,
+    "depth_mm": 6.1,
+    "height_mm": 1,
+    "status": "REVIEW ENVELOPE ONLY"
+  },
+  "TI_RPE0009B": {
+    "shape": "box",
+    "width_mm": 2.1,
+    "depth_mm": 2.1,
+    "height_mm": 1,
+    "status": "REVIEW ENVELOPE ONLY"
+  },
+  "WE_HCFT_2520_74437625200122": {
+    "shape": "box",
+    "width_mm": 26,
+    "depth_mm": 21.6,
+    "height_mm": 22.75,
+    "status": "REVIEW ENVELOPE ONLY"
+  },
+  "CSS2H_3920_Kelvin": {
+    "shape": "box",
+    "width_mm": 10.3,
+    "depth_mm": 5.5,
+    "height_mm": 1.82,
+    "status": "REVIEW ENVELOPE ONLY"
+  },
+  "CP_D10_P5_H21p5": {
+    "shape": "cylinder",
+    "width_mm": 10.5,
+    "depth_mm": 10.5,
+    "height_mm": 21.5,
+    "status": "REVIEW ENVELOPE ONLY"
+  },
+  "Aux_L_6x6_PROVISIONAL": {
+    "shape": "box",
+    "width_mm": 6,
+    "depth_mm": 6,
+    "height_mm": 3,
+    "status": "REVIEW ENVELOPE ONLY"
+  }
+}

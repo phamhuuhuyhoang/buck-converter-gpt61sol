@@ -1,15 +1,15 @@
 {
-  "board_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
+  "board_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
   "through_vias": 480,
   "micro_blind_buried_vias": 0,
   "via_in_pad_count": 0,
   "filled_or_capped_vias": 0,
   "all_tented": true,
-  "minimum_land_to_pad_bbox_clearance_mm": 0.11533687531930037,
+  "minimum_land_to_pad_bbox_clearance_mm": 0.1076999999999998,
   "drill_counts_mm": {
     "0.3": 365,
     "0.35": 72,
-    "0.2": 13,
+    "0.25": 13,
     "0.4": 30
   },
   "method": "Exact circular pads and conservative other component copper bounding boxes on both outer faces; native DRC separately enforces exact pad shapes and different-net clearance. Tenting is solder mask, not copper capping.",
@@ -712,9 +712,9 @@
       "net": "PGND",
       "x_mm": 26.5478,
       "y_mm": 96.4109,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.2227999999999973
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.1727999999999973
     },
     {
       "uuid": "b7d40bfe-d153-4c05-bb9e-6ef3365b0b72",
@@ -928,9 +928,9 @@
       "net": "PGND",
       "x_mm": 20.7728,
       "y_mm": 87.0444,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.230600000000004
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.18060000000000398
     },
     {
       "uuid": "f470da02-353b-44cf-a232-ea3b39761e36",
@@ -1567,18 +1567,18 @@
       "net": "LOL1",
       "x_mm": 33.4,
       "y_mm": 69.4,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 1.15
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 1.1
     },
     {
       "uuid": "5f7af885-5d4a-4644-8d37-69394017d0a4",
       "net": "LOL1",
       "x_mm": 36.0,
       "y_mm": 75.1,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.3461829829397952
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.29618298293979517
     },
     {
       "uuid": "78157484-b0a3-4268-a3ee-e4189a0963a9",
@@ -3142,9 +3142,9 @@
       "net": "POR_N",
       "x_mm": 26.5478,
       "y_mm": 94.3492,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.2227999999999973
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.1727999999999973
     },
     {
       "uuid": "ef965c8f-2a8a-4cfe-9787-8317c81973d2",
@@ -3169,9 +3169,9 @@
       "net": "POR_H",
       "x_mm": 26.5478,
       "y_mm": 98.053,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.2227999999999973
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.1727999999999973
     },
     {
       "uuid": "0a9348cc-4e5b-4f21-88e3-afa6ab337352",
@@ -3403,9 +3403,9 @@
       "net": "AGND",
       "x_mm": 145.5,
       "y_mm": 67.2,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.7149999999999977
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.6649999999999977
     },
     {
       "uuid": "0b66d2af-0443-4a1f-bc15-4c2a4da19132",
@@ -3421,9 +3421,9 @@
       "net": "AGND",
       "x_mm": 141.1,
       "y_mm": 65.2,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.2661578157782061
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.21615781577820609
     },
     {
       "uuid": "157af50f-2d78-4ca5-9ac3-f9735670869e",
@@ -3448,18 +3448,18 @@
       "net": "AGND",
       "x_mm": 94.7,
       "y_mm": 63.9,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.6189999999999941
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.5689999999999941
     },
     {
       "uuid": "7582e082-9be1-4904-b079-a7f921a0004f",
       "net": "AGND",
       "x_mm": 53.0661,
       "y_mm": 80.7911,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.22389999999999474
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.17389999999999473
     },
     {
       "uuid": "8b7e30c0-d2fe-409a-a138-d175ff6efc9c",
@@ -3547,9 +3547,9 @@
       "net": "RUN_CMD",
       "x_mm": 130.825,
       "y_mm": 87.0444,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.230600000000004
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.18060000000000398
     },
     {
       "uuid": "06a0fdbf-a33f-46c1-95dd-91c34db0c45d",
@@ -3610,9 +3610,9 @@
       "net": "CLOCK_STARTED",
       "x_mm": 129.9157,
       "y_mm": 98.8827,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.1576999999999998
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.1076999999999998
     },
     {
       "uuid": "16f7b086-57a1-49d3-a766-575cb1e5e3a6",
@@ -4303,9 +4303,9 @@
       "net": "VDDA1",
       "x_mm": 38.3,
       "y_mm": 66.9,
-      "diameter_mm": 0.45,
-      "drill_mm": 0.2,
-      "minimum_pad_bbox_clearance_mm": 0.4150000000000006
+      "diameter_mm": 0.55,
+      "drill_mm": 0.25,
+      "minimum_pad_bbox_clearance_mm": 0.36500000000000055
     },
     {
       "uuid": "eacbf095-72c6-48c6-b458-e3434ae539e8",

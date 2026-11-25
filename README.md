@@ -2,7 +2,17 @@
 
 **Status: full-board layout rework; the revised two-phase cell passes geometric routing checks and awaits electrical/system verification. Not for fabrication, assembly or energizing.**
 
-The latest [electrical checkpoint](docs/step12/feedback_and_electrical_readiness.md) corrects the feedback divider to 94.2 kΩ / 10 kΩ, adds static-error/ground budgets and LTspice corner cross-checks, and synchronizes both PCB value sets without changing copper. Use `analysis/step12/verify.mjs` for the current combined electrical/layout gate. Bias sequencing, ground-domain integration and transient compliance remain open.
+The latest [manufacturing-review checkpoint](docs/step13/fabrication_review.md)
+enlarges the remaining small via drills/lands, retains strict45° routing and
+adds native drill/annulus rules with negative controls. A checked Gerber/drill/
+IPC-D-356/placement review package is in `manufacturing/dfm_review`; it is not a
+fabrication release. New54-case fault-energy simulations expose output
+overvoltage after ideal source interruption. The [current worst-case analysis](docs/current_worst_case_analysis.md)
+consolidates the actual circuit, conditional results and seven remaining engineering gates.
+Use `analysis/step13/verify.mjs` for the current combined gate; its separate
+engineering-release check correctly refuses this unresolved design.
+
+The [feedback electrical checkpoint](docs/step12/feedback_and_electrical_readiness.md) corrects the feedback divider to 94.2 kΩ / 10 kΩ, adds static-error/ground budgets and LTspice corner cross-checks, and synchronizes both PCB value sets. Step12's value-only copper invariant records that historical ECO; step13 deliberately changes via lands and four routes. Bias sequencing, ground-domain integration and transient compliance remain open.
 
 The latest [strict 45° and copper-gap revision](docs/step11/strict_45_and_slivers.md) reroutes both boards with horizontal/vertical/45° straight segments, removes the GH3 triangular gap, and adds validated native direction rules plus a required area-based geometry DRC. Both boards pass native and extended checks. Updated boards and review plots remain in their existing project directories; run `analysis/step11/verify.mjs` for the current acceptance gate.
 

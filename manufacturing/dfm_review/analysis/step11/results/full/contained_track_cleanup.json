@@ -1,0 +1,128 @@
+[
+  {
+    "removed_uuid": "be9c883b-6fce-42c9-9349-3b61f793e9a1",
+    "covered_by_uuid": "be29655b-6b26-4981-85b1-332fd904ea97",
+    "net": "PGND",
+    "layer": "F.Cu"
+  },
+  {
+    "removed_uuid": "06e3b4dc-585e-4e5f-bcca-9b65f86f0254",
+    "covered_by_uuid": "6d2ec6c8-66f5-461d-a7d7-0dd05d645223",
+    "net": "PGND",
+    "layer": "B.Cu"
+  },
+  {
+    "removed_uuid": "3b4e4e93-ea98-4e53-b088-8c6ca0a3888f",
+    "covered_by_uuid": "d9d2c6ee-711a-47ff-a4c5-2e7ddad9bc7e",
+    "net": "PGND",
+    "layer": "B.Cu"
+  },
+  {
+    "removed_uuid": "442af83c-9f98-4250-bc5c-5a550e0531fc",
+    "covered_by_uuid": "1ab68ef0-77aa-4430-a52e-ac9638746806",
+    "net": "PGND",
+    "layer": "B.Cu"
+  },
+  {
+    "removed_uuid": "5b2d56fc-f211-48a7-9d54-4af8e58fc541",
+    "covered_by_uuid": "615953ef-2a73-43c9-81b8-96d69e54dbfc",
+    "net": "PGND",
+    "layer": "B.Cu"
+  },
+  {
+    "removed_uuid": "728b1c99-f0a8-44d2-a36e-6d5bdf80db14",
+    "covered_by_uuid": "f3414f11-1a20-43da-bea8-51511d9a8fd7",
+    "net": "PGND",
+    "layer": "B.Cu"
+  },
+  {
+    "removed_uuid": "31de2577-b3fc-40a5-920c-7f4d4a6a9322",
+    "covered_by_uuid": "458d4f91-8284-4ff4-86fc-8df95e38a817",
+    "net": "VCC3",
+    "layer": "In2.Cu"
+  },
+  {
+    "removed_uuid": "86be43e5-1bb4-403d-85f9-b997267e6b10",
+    "covered_by_uuid": "0afef516-a8d3-4fac-81ff-d5e83e56a1e5",
+    "net": "CSF3",
+    "layer": "In3.Cu"
+  },
+  {
+    "removed_uuid": "e3adc894-44bd-40e0-80f6-362678dce937",
+    "covered_by_uuid": "b6750c09-4c47-47c3-8d71-de911b6fff8e",
+    "net": "VOUTSNS5",
+    "layer": "In5.Cu"
+  },
+  {
+    "removed_uuid": "25bb6443-e512-4ee6-acb8-3a9e5190f4c9",
+    "covered_by_uuid": "26d86bf8-195a-412b-8b28-8a757d6ece89",
+    "net": "VOUTSNS3",
+    "layer": "In6.Cu"
+  },
+  {
+    "removed_uuid": "8f2067fb-b34a-41f2-b774-5d250765f92e",
+    "covered_by_uuid": "ab0a043b-7245-4810-8ce7-498fd181c4bd",
+    "net": "CLK_B",
+    "layer": "In5.Cu"
+  },
+  {
+    "removed_uuid": "105f9d99-a788-4a59-9829-f3c83701d62a",
+    "covered_by_uuid": "fe4fc13c-c883-45b5-82a1-4c2db75b7f8b",
+    "net": "AGND",
+    "layer": "B.Cu"
+  },
+  {
+    "removed_uuid": "e5893f04-6d88-4c2e-bed2-d2b2f627a72f",
+    "covered_by_uuid": "b9d04473-0867-4f60-b7f6-954d0aa50b11",
+    "net": "AGND",
+    "layer": "In6.Cu"
+  },
+  {
+    "removed_uuid": "0c1057af-a626-4642-a5e5-5c79d673a287",
+    "covered_by_uuid": "31e8a4a7-35b5-4f45-9636-05c6362a3f4b",
+    "net": "RUN_CMD",
+    "layer": "In4.Cu"
+  },
+  {
+    "removed_uuid": "6cd98e8e-8f5b-4e46-8131-9fd74fa2d9f1",
+    "covered_by_uuid": "9207c1a5-cb71-48bc-bdb8-dfbc33f47bc4",
+    "net": "AUX5",
+    "layer": "In2.Cu"
+  },
+  {
+    "removed_uuid": "852a2c04-3b9d-403e-8e8a-afc6a50401a3",
+    "covered_by_uuid": "138011cd-cc14-42a5-a572-01cb2fdeef56",
+    "net": "AUX5",
+    "layer": "In5.Cu"
+  },
+  {
+    "removed_uuid": "ad07147d-04cc-429f-9024-ce7317530f22",
+    "covered_by_uuid": "cdc4ccd5-2166-4416-9715-2d24ba06e673",
+    "net": "PG1",
+    "layer": "In6.Cu"
+  },
+  {
+    "removed_uuid": "38bde810-3517-4775-a122-6666e1599259",
+    "covered_by_uuid": "9e56fd2e-1253-4060-b253-cc51148b26b4",
+    "net": "PG2",
+    "layer": "In6.Cu"
+  },
+  {
+    "removed_uuid": "c3a782a2-0d39-4354-9384-0767826c0fde",
+    "covered_by_uuid": "b88fcef4-8351-4813-b693-eedf4142717a",
+    "net": "RES1",
+    "layer": "In1.Cu"
+  },
+  {
+    "removed_uuid": "5658c8ae-4a68-480f-a3b0-ecc30de5f073",
+    "covered_by_uuid": "07e8a35c-187b-49f6-9da3-01d7f882e0a1",
+    "net": "ENABLE6",
+    "layer": "In2.Cu"
+  },
+  {
+    "removed_uuid": "223376a4-37b3-4958-b325-f219b40b8d18",
+    "covered_by_uuid": "3ca1a21f-f897-4924-b4f9-2ebb4f1e1f39",
+    "net": "RES3",
+    "layer": "In3.Cu"
+  }
+]

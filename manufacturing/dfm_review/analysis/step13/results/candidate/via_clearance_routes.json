@@ -1,0 +1,177 @@
+{
+  "changes": [
+    {
+      "original_uuid": "a7c8a65b-3ae4-4ff4-9928-4e9ea55599a6",
+      "net": "COMP_SHARED",
+      "layer": "F.Cu",
+      "original_endpoints_nm": [
+        [
+          145950000,
+          67450000
+        ],
+        [
+          145700000,
+          67700000
+        ]
+      ],
+      "width_nm": 150000,
+      "replacement_uuids": [
+        "3d596a88-42a0-4dc9-b278-d592bc8d0ba8",
+        "2c8b5790-7e1f-4022-98a6-5e34790feae0"
+      ],
+      "polyline_mm": [
+        [
+          145.95,
+          67.45
+        ],
+        [
+          145.95,
+          67.7
+        ],
+        [
+          145.7,
+          67.7
+        ]
+      ]
+    },
+    {
+      "original_uuid": "8a5d205d-91e2-447b-a04e-4c2d76932709",
+      "net": "PG1",
+      "layer": "In6.Cu",
+      "original_endpoints_nm": [
+        [
+          37850000,
+          68850000
+        ],
+        [
+          37850000,
+          66600000
+        ]
+      ],
+      "width_nm": 150000,
+      "replacement_uuids": [
+        "7f652f61-3349-440d-95cc-a92873dd37d6",
+        "a6df23d5-6ebb-4816-8422-c0ff1b3500d0",
+        "dc8185c2-bcbd-4420-b235-285507d0567a",
+        "cdc4d077-3e7a-441d-adc6-0eb36d1bb71e",
+        "678c6d4e-3ece-43b4-a39f-3e0716cd9b31",
+        "974f8ac6-a0e9-44cb-a2ed-addf43950d84"
+      ],
+      "polyline_mm": [
+        [
+          37.85,
+          68.85
+        ],
+        [
+          37.85,
+          67.125
+        ],
+        [
+          37.825,
+          67.1
+        ],
+        [
+          37.825,
+          67.075
+        ],
+        [
+          37.8,
+          67.05
+        ],
+        [
+          37.8,
+          66.65
+        ],
+        [
+          37.85,
+          66.6
+        ]
+      ]
+    },
+    {
+      "original_uuid": "a3e6fb5d-4ce0-45fa-9a1d-f9e2ad1b5aa0",
+      "net": "RES1",
+      "layer": "In1.Cu",
+      "original_endpoints_nm": [
+        [
+          38412500,
+          66087500
+        ],
+        [
+          36500000,
+          68000000
+        ]
+      ],
+      "width_nm": 150000,
+      "replacement_uuids": [
+        "623afc19-98c4-4767-a554-3d312ec2eb3d",
+        "14d7e108-abc4-4826-b5d6-281ab2bf714e",
+        "270d2080-b96c-4c29-8482-816caebfa038",
+        "be3da82c-171d-4c11-84ef-2de2978ede2b",
+        "439bc857-28a4-4d3a-b8b1-e7e2002c2ace"
+      ],
+      "polyline_mm": [
+        [
+          38.4125,
+          66.0875
+        ],
+        [
+          38.05,
+          66.45
+        ],
+        [
+          38.025,
+          66.45
+        ],
+        [
+          36.525,
+          67.95
+        ],
+        [
+          36.525,
+          67.975
+        ],
+        [
+          36.5,
+          68.0
+        ]
+      ]
+    },
+    {
+      "original_uuid": "c357a70e-3882-4dd9-a6db-1c509bebdc3a",
+      "net": "SW1",
+      "layer": "F.Cu",
+      "original_endpoints_nm": [
+        [
+          37800000,
+          67100000
+        ],
+        [
+          38500000,
+          67800000
+        ]
+      ],
+      "width_nm": 150000,
+      "replacement_uuids": [
+        "81b492f7-20ec-4fe4-a043-2902edf34c78",
+        "6f72fa09-535a-40de-9516-509fdb052e5e"
+      ],
+      "polyline_mm": [
+        [
+          37.8,
+          67.1
+        ],
+        [
+          37.8,
+          67.8
+        ],
+        [
+          38.5,
+          67.8
+        ]
+      ]
+    }
+  ],
+  "board_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "native_DRC_and_extended_geometry_required": true
+}

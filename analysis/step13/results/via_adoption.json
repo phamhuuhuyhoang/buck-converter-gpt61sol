@@ -1,0 +1,153 @@
+{
+  "baseline_commit": "bdfec1b",
+  "source_board": "kicad/layout_review/buck_integrated.kicad_pcb",
+  "baseline_sha256": "a375db059a68242496e78332e9ec4d1287f1b4fed512d60bf2cab31364830f8c",
+  "candidate_sha256": "f476fc694b6021a166eda65522e2f8903ec7c041184fa2562f918ac7bcfa3ad7",
+  "candidate_path": "/tmp/buck_drill_candidate.kicad_pcb",
+  "changes": [
+    {
+      "uuid": "b670e3ed-aa93-4c9f-b42a-89b2a551946e",
+      "net": "PGND",
+      "x_nm": 26547800,
+      "y_nm": 96410900,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "f11814db-60c7-4c75-8fc6-f9e799e706c4",
+      "net": "PGND",
+      "x_nm": 20772800,
+      "y_nm": 87044400,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "0d45620d-144e-41c0-9143-503a2ac588d7",
+      "net": "LOL1",
+      "x_nm": 33400000,
+      "y_nm": 69400000,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "5f7af885-5d4a-4644-8d37-69394017d0a4",
+      "net": "LOL1",
+      "x_nm": 36000000,
+      "y_nm": 75100000,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "b06653ee-3f7e-4eb2-8762-0e16fb071f10",
+      "net": "POR_N",
+      "x_nm": 26547800,
+      "y_nm": 94349200,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "8057f888-d15d-46c5-b286-23b68ccc7388",
+      "net": "POR_H",
+      "x_nm": 26547800,
+      "y_nm": 98053000,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "031c3592-5ea0-4de7-8468-7b4d052cbe21",
+      "net": "AGND",
+      "x_nm": 145500000,
+      "y_nm": 67200000,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "12028681-8147-443e-b061-02d64112beaf",
+      "net": "AGND",
+      "x_nm": 141100000,
+      "y_nm": 65200000,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "2e00e76e-6f8d-4077-949b-7f5f16d29a5a",
+      "net": "AGND",
+      "x_nm": 94700000,
+      "y_nm": 63900000,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "7582e082-9be1-4904-b079-a7f921a0004f",
+      "net": "AGND",
+      "x_nm": 53066100,
+      "y_nm": 80791100,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "74246169-63b1-4945-8a7f-4219bfa65f84",
+      "net": "RUN_CMD",
+      "x_nm": 130825000,
+      "y_nm": 87044400,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "ed826c0e-db5e-43a1-9c15-1100e7d49f1c",
+      "net": "CLOCK_STARTED",
+      "x_nm": 129915700,
+      "y_nm": 98882700,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    },
+    {
+      "uuid": "c98dc1c8-deb3-43df-a977-17355974a5b1",
+      "net": "VDDA1",
+      "x_nm": 38300000,
+      "y_nm": 66900000,
+      "old_drill_mm": 0.2,
+      "old_diameter_mm": 0.45,
+      "new_drill_mm": 0.25,
+      "new_diameter_mm": 0.55
+    }
+  ],
+  "footprints_tracks_outline_unchanged": true,
+  "all_via_centres_nets_layers_and_process_flags_unchanged": true,
+  "nominal_maximum_via_aspect_ratio_before": 10,
+  "nominal_maximum_via_aspect_ratio_after": 8,
+  "changed_via_nominal_annulus_before_mm": 0.125,
+  "changed_via_nominal_annulus_after_mm": 0.15,
+  "fabricator": "PCBWay published conventional-process capability comparison; not an accepted order or stackup",
+  "limits": "Finished-hole versus tool diameter, plating, thickness tolerance and annular registration require fabricator confirmation. No current-capacity or electrical qualification is implied.",
+  "adopted_board_sha256": "b197f52f734691a4260a7abb42aea29b42c98e4e0c29e234272463ffb5129ace",
+  "exact_via_property_comparison_pass": true,
+  "component_pad_placement_and_locked_paths_unchanged": true,
+  "routing_proof": "analysis/step13/results/candidate/via_clearance_routes.json",
+  "footprint_geometry_sha256": "2a54b9bf7b7b82a888b56f113b17202dd4e9ad44b5a370367aa633322d94219b",
+  "updated_via_geometry_sha256": "15022defd9a62eafcd52d6652fe25a8ddaf642e8b6d0fa1cc76c11e27cadf067"
+}

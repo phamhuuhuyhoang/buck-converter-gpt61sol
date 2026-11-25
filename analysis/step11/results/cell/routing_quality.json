@@ -9970,8 +9970,8 @@
       "length_mm": 0.2,
       "locked": false,
       "land_contacts": [
-        "c6f4a78d-f182-4740-b18e-731e05bb8aa9",
-        "4130556d-b9ef-469e-a29d-8655e1db6420"
+        "4130556d-b9ef-469e-a29d-8655e1db6420",
+        "c6f4a78d-f182-4740-b18e-731e05bb8aa9"
       ],
       "review_reason": "pad/via escape or entry"
     },
@@ -11812,8 +11812,8 @@
       "length_mm": 0.2,
       "locked": false,
       "land_contacts": [
-        "c6f4a78d-f182-4740-b18e-731e05bb8aa9",
-        "4130556d-b9ef-469e-a29d-8655e1db6420"
+        "4130556d-b9ef-469e-a29d-8655e1db6420",
+        "c6f4a78d-f182-4740-b18e-731e05bb8aa9"
       ],
       "review_reason": "pad/via escape or entry"
     },

@@ -1,0 +1,31 @@
+{
+  "scope": "Before-placement HS-short energy screen and executable LTspice cases.\n\nNo claim of full-converter fault qualification: the bench supply is disconnected\nat fault inception, other phases contribute no energy, and parasitics are a\nparameter screen. This asks whether local stored energy can still overvolt the\noutput after ideal source interruption. It does not design an OVP circuit.",
+  "cases": 54,
+  "initial_output_V": 6.4375,
+  "constant_power_load_W": 200,
+  "input_energy_range_J": [
+    0.23118777000000004,
+    0.5425108649999999
+  ],
+  "energy_to_raise_output_to6p5V_range_J": [
+    0.026827200000000002,
+    0.06287625
+  ],
+  "ideal_active_supply_energy_3kW_10us_J": 0.03,
+  "bench_output_capacitor_energy_J": null,
+  "assumptions": [
+    "Input six220uF bulk caps +/-20%; maximum includes24x10uF MLCC at +20%. No MLCC credited at minimum.",
+    "Output48x2700uF: minimum includes0.8 tolerance,0.8 cold factor,0.8 life factor; intermediate0.8 tolerance; maximum1.2 tolerance. Cold/life factors are selection targets, not qualified guarantees.",
+    "Series resistance sweep0.6/3/10mohm; includes a screen at nominal shunt resistance alone, not extracted total impedance.",
+    "No active source or bench output capacitance remains in this model. Supply3kW/150A limits and10us disable do not bound stored charge.",
+    "6.5V is an illustrative fault-screen level, NOT a user-approved maximum fault voltage or OVP threshold."
+  ],
+  "manufacturer_shutdown_findings": {
+    "EN_low_with_external_SYNC_is_not_low_IQ_shutdown": true,
+    "source": "TI LM5143A-Q1 SNVSCC1 pin descriptions EN1/EN2 and section9.3.3",
+    "VIN_greater_than_VCCX_required_all_conditions": true,
+    "present_circuit_cannot_claim_7uA_VIN_current_during_fault_while_SYNC_remains": true
+  },
+  "before_placement_decision": "Do not size VIN holdup using the7uA shutdown limit unless SYNC is positively stopped. Design gated/discharged VCCX, hardware EN inhibit and SYNC inhibition together.",
+  "release": "HOLD: fault voltage/duration acceptance, protection topology, device SOA and bounded timing are not established."
+}

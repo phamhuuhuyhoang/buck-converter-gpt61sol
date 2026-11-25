@@ -3,6 +3,16 @@
 (rule "Conventional through vias only"
   (constraint disallow micro_via blind_via buried_via))
 
+# PCBWay published conventional-process comparison: 0.25 mm at nominal 2.0 mm.
+# Finished hole/tool sizes, plating and thickness tolerance still need DFM signoff.
+(rule "Conventional via drill floor"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.25mm)))
+
+(rule "Conventional via nominal annulus"
+  (condition "A.Type == 'Via'")
+  (constraint annular_width (min 0.15mm)))
+
 (rule "Via lands outside component pads"
   (condition "A.Type == 'Via' && B.Type == 'Pad'")
   (constraint physical_clearance (min 0.10mm)))

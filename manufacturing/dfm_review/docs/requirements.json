@@ -1,0 +1,144 @@
+{
+  "input_V": [
+    20.925,
+    22.5,
+    24.075
+  ],
+  "output_nominal_V": 6.25,
+  "output_tolerance_fraction": 0.02,
+  "output_maximum_W": 2000,
+  "load_slew_A_per_us": 3.5,
+  "load_fraction_endpoints": [
+    0.1,
+    0.9
+  ],
+  "ambient_C": [
+    -10,
+    40
+  ],
+  "cooling": "natural convection",
+  "density_W_per_in3": 42.25,
+  "efficiency_targets": {
+    "0.1": 0.9,
+    "0.2": 0.94,
+    "0.5": 0.96,
+    "1.0": 0.91
+  },
+  "sources": "two independent manufacturers per component; compatibility and implementation variants require qualification",
+  "output_tolerance_includes_transients": false,
+  "release_state": "HOLD",
+  "installation": "open, unobstructed room air; vertical heatsink fins (user selected)",
+  "revision": "0.8",
+  "revision_date": "2026-11-24",
+  "input_source": "shared DC bus powered by a bench power supply",
+  "output_measurement_location": "converter board output terminals; external distribution excluded",
+  "output_transient_tolerance_fraction": 0.03,
+  "output_continuous_W_at_40C": 2000,
+  "mechanical_shape": "optimize footprint and height; 200 x 140 mm is not a requirement",
+  "requirement_status": {
+    "input_source": "user-specified assumption: bench-powered shared bus",
+    "output_measurement_location": "confirmed",
+    "output_tolerance_fraction": "confirmed steady-state only",
+    "output_transient_tolerance_fraction": "confirmed; absolute band around nominal output",
+    "output_continuous_W_at_40C": "confirmed",
+    "mechanical_shape": "confirmed",
+    "input_voltage_range_at_board_terminals": "interpretation pending bus-interface definition",
+    "volume_includes_heatsink_terminals_enclosure": "proposed; includes complete converter, excluding external cables",
+    "slew_both_directions": "proposed; rising and falling must be considered",
+    "efficiency_conditions": "curve confirmed; measurement conditions proposed in requirements.md",
+    "bench_supply.power_limit_W": "user-specified assumption: 3000 W",
+    "input_cable.source_to_converter_length_in": "user-specified assumption: 12 in",
+    "bench_supply.current_limit_A": "user-specified assumption: 150 A",
+    "bench_supply.fault_behavior": "user-specified assumption: 10 us shutdown, 3 retries spaced 60 s, then latch off; reset by bench-supply power cycle",
+    "load_profile.type": "confirmed: constant-power load",
+    "load_profile.settling_time_s": "confirmed: 100 us; after ramp end per the preceding question",
+    "load_profile.ramp_start_interval_s": "confirmed: ramps every second; alternating-direction/start-to-start interpretation documented",
+    "load_profile.power_endpoints_W": "derived: 10-90% of 2kW is 200-1800W",
+    "load_profile.nominal_power_ramp_W_per_s": "proposed nominal-equivalent waveform; actual I slew must be checked",
+    "efficiency_optimization": "User: continue design; do not worry about optimizing efficiency"
+  },
+  "open_decisions": [
+    {
+      "id": "O01",
+      "topic": "shared bus",
+      "needed": "current-limit tolerance and overshoot; physical active-output interruption waveform; supply output capacitance/discharge path; retry startup ramp and successful-retry counter-reset policy; minimum power-cycle off time; other shared loads; cable gauge/routing and R/L; hot-plug and reverse-energy behavior. Assumed settings now include 3 kW, 150 A, 10 us shutdown, three retries at 60 s intervals, power-cycle latch reset and 12 in source distance."
+    },
+    {
+      "id": "O02",
+      "topic": "load-interface modeling details",
+      "needed": "nominal-equivalent power-ramp versus actual-current slew interaction, CPL dynamic bandwidth, low-voltage/current-limit/startup behavior, minimum operating load, ripple-only limit and externally attached capacitance. Settling=100us, ramps every 1s, constant-power load and 200-1800W endpoints are now specified or derived."
+    },
+    {
+      "id": "O03",
+      "topic": "thermal environment",
+      "needed": "allowed accessible-surface temperature, altitude and installation clearance"
+    },
+    {
+      "id": "O04",
+      "topic": "startup and sequencing",
+      "needed": "startup time, prebias behavior, enable/PGOOD and reverse-current policy"
+    },
+    {
+      "id": "O05",
+      "topic": "qualification",
+      "needed": "service life, EMC/environmental targets and fault-response limits"
+    }
+  ],
+  "requirements_gate": "partially baselined; bus stress and acceptance details open",
+  "analysis_status": "parameter bounds only; no hardware validation or schematic placement signoff",
+  "bench_supply": {
+    "power_limit_W": 3000,
+    "status": "user-specified design assumption",
+    "model": null,
+    "current_limit_A": 150,
+    "output_capacitance_F": null,
+    "reverse_energy_absorption": null,
+    "surge_and_fault_response": "10 us active-source shutdown delay / 60 s retry interval / three retries / latch until bench-supply power cycle; voltage overshoot, stored energy and physical interruption waveform remain open",
+    "fault_behavior": {
+      "response": "active supply output drive disabled after a 10 us shutdown delay on fault",
+      "automatic_retries": 3,
+      "final_state": "latched off after unsuccessful retries",
+      "attempt_count_interpretation": "initial energization plus three retries, four faulted energizations maximum per latch cycle; interpretation pending confirmation",
+      "maximum_faulted_energizations_per_latch_cycle": 4,
+      "trip_delay_s": 1e-05,
+      "retry_delay_s": 60,
+      "retry_on_time_s": null,
+      "latch_reset_method": "power cycle the bench supply",
+      "implementation_notes": "10 us shutdown delay, 60 s retry interval and bench-supply power-cycle reset are user-specified assumptions. Physical interruption waveform, current-limit tolerance/overshoot, supply output-capacitor discharge, restart ramp, successful-retry counter-reset policy and minimum power-off dwell remain unverified.",
+      "trip_delay_reference": "first-pass interpretation: total fault onset to active source disable; stored-charge discharge is separate",
+      "retry_interval_reference": "first-pass interpretation: 60 s from shutdown to the next re-energization attempt"
+    }
+  },
+  "input_cable": {
+    "source_to_converter_length_in": 12,
+    "source_to_converter_length_m": 0.3048,
+    "gauge_AWG": null,
+    "routing": null,
+    "loop_resistance_ohm": null,
+    "loop_inductance_H": null,
+    "length_interpretation": "provisionally 12 in one-way for each positive and return lead; 24 in total copper path; confirm interpretation"
+  },
+  "load_profile": {
+    "type": "constant_power",
+    "power_endpoints_W": [
+      200,
+      1800
+    ],
+    "settling_time_s": 0.0001,
+    "settling_reference": "after each load ramp ends; enter and remain within the +/-2% steady-state band until the next ramp",
+    "ramp_start_interval_s": 1,
+    "repetition_interpretation": "first-pass: alternating 200-to-1800W and 1800-to-200W ramp starts one second apart; full up/down cycle two seconds",
+    "nominal_power_ramp_W_per_s": 21875000.0,
+    "power_ramp_status": "proposed construction of test waveform from 3.5A/us at nominal voltage; original actual-current slew requirement is retained and must be checked",
+    "actual_current_slew_limit_A_per_us": 3.5,
+    "ideal_load_equation": "Iload(t)=Pcmd(t)/Vout(t) within the specified voltage operating band",
+    "startup_and_fault_load_behavior": "open; do not extend ideal P/V to zero voltage without an explicit physical load model"
+  },
+  "development_priorities": [
+    "electrical correctness and datasheet layout structure",
+    "control/transient performance and fault protection",
+    "thermal/current/mechanical verification",
+    "qualified sourcing and production handoff"
+  ],
+  "efficiency_optimization_status": "Deferred by user on 2026-11-24; no efficiency-driven topology/component search in this iteration. Previous targets retained as reference; no compliance claim."
+}
