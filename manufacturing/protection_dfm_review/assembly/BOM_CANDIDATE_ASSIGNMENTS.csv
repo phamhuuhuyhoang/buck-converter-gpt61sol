@@ -1,0 +1,98 @@
+Reference,Schematic value,Footprint,Candidate manufacturer,Proposed ordering code,Primary source,Qualification action
+DBOOT1,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia,"PMEG4020ER,115",https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf,Validate reverse stress and pin-1 cathode
+DBOOT2,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia,"PMEG4020ER,115",https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf,Validate reverse stress and pin-1 cathode
+DBOOT3,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia,"PMEG4020ER,115",https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf,Validate reverse stress and pin-1 cathode
+DBOOT4,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia,"PMEG4020ER,115",https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf,Validate reverse stress and pin-1 cathode
+DBOOT5,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia,"PMEG4020ER,115",https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf,Validate reverse stress and pin-1 cathode
+DBOOT6,PMEG4020ER PROV,Diode_SMD:Nexperia_CFP3_SOD-123W,Nexperia,"PMEG4020ER,115",https://assets.nexperia.com/documents/data-sheet/PMEG4020ER.pdf,Validate reverse stress and pin-1 cathode
+JCTRL1,SWD / LOAD READY / STATUS,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,Samtec,TSW-105-07-G-D,https://www.samtec.com/products/tsw-105-07-g-d,Confirm actual mating body and fabrication-side tooling
+LAUX1,22uH / Isat >= 3.2 A,Inductor_SMD:L_Coilcraft_XAL6060-XXX,Coilcraft,XAL6060-223MEC,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xal/xal60xx/xal6060-223/,Electrical alternate Bourns SRP6060FA-220M pending land overlay
+RADC1,39.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060339K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RADC2,15.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060315K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAG1,0R KELVIN STAR,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+RAUXBLEED1,2.2k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF2201V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RAUXBOT1,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAUXPG1,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RAUXTOP1,45.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060345K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAVG1,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAVG2,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAVG3,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAVG4,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAVG5,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RAVG6,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RCCG1,100R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1000V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCCSRC1,100R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1000V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCCT1,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCCZ1,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCOMP1,7.50k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF7501V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCS1,10R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF10R0V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCS2,10R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF10R0V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCS3,10R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF10R0V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCS4,10R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF10R0V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCS5,10R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF10R0V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RCS6,10R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF10R0V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RENPD1,4.7k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RFAULTPD1,47k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4702V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RFBV1,0R TERMINAL TAP,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+RHPD1,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RHPD2,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RHPD3,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RHPD4,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RHPD5,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RHPD6,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RILBOT1,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RILTOP1,9.72k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW06039K72BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RLPDA1,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDA2,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDA3,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDA4,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDA5,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDA6,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDB1,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDB2,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDB3,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDB4,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDB5,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RLPDB6,100k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1003V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RNRST1,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+ROVBOT1,4.99k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW06034K99BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+ROVPU1,4.7k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+ROVREF1,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+ROVTOP1,100k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW0603100KBEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RPG1,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPG2,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPG3,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPG4,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPG5,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPG6,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPOR1,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPWM1,10.0k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPWM2,3.32k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF3321V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPWM3,10.0k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RPWMPD1,47k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4702V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RREADY1,47k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4702V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RREF1,680R,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF6800V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RREFLOW1,40.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060340K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RREFLOW2,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RREFMID1,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RREFMID2,10.0k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060310K0BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RRT1,27.4k 1%,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF2742V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RRT2,27.4k 1%,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF2742V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RRT3,27.4k 1%,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF2742V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RRUNPD1,47k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4702V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RSSE1,10k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1002V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RSSG1,1k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF1001V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RUVBOT1,7.15k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW06037K15BEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RUVH1,294k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW0603294KBEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RUVPU1,4.7k,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RUVTOP1,100k 0.1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW0603100KBEEA,https://www.vishay.com/docs/28758/tnpw_e3.pdf,Check exact order code and divider ratio over temperature
+RVCB1,4.7k PROV,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RVCB2,4.7k PROV,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RVCB3,4.7k PROV,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3EKF4701V,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,"Check exact ordering, operating voltage and rated dissipation"
+RVS1,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+RVS2,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+RVS3,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+RVS4,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+RVS5,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+RVS6,0R KELVIN TAP,Resistor_SMD:R_0603_1608Metric,Panasonic,ERJ3GEY0R00V,https://na.industrial.panasonic.com/products/resistors/smd-chip-resistors/series/57490/model/60293,Verify Kelvin connection and bias current
+CCC1,22n,Capacitor_SMD:C_0603_1608Metric,TDK,C1608X7R1H223K080AA,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H223K080AA,Verify effective capacitance and tolerance over temperature

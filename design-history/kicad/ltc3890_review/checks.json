@@ -1,0 +1,18 @@
+{
+  "schematic_components": 248,
+  "schematic_sheets": 5,
+  "board_sha256": "7a5f43ec0f8f80e2fead68e7696755843dd0a2fb3f23f08e4cfb2931d03f12cd",
+  "electrical_pad_net_checks": 760,
+  "copper_layers": 8,
+  "conventional_through_vias": 384,
+  "controller_pinout_ok": true,
+  "erc_findings": 0,
+  "drc_findings": {},
+  "unconnected_items": 0,
+  "schematic_pcb_parity_findings": 0,
+  "extended_geometry_pass": true,
+  "inherited_zone_outlines_checked": 46,
+  "changed_inherited_zone_outlines": [],
+  "vias_without_explicit_double_tenting": 0,
+  "fabrication_release": "HOLD"
+}

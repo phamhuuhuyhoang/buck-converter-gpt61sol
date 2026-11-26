@@ -1,0 +1,176 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-25T20:34:04",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "schematic_parity": [],
+    "source": "buck_integrated.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_UV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.025
+                    },
+                    "uuid": "6c666a46-097a-46f8-bdf3-a3f8f8ddda9d"
+                },
+                {
+                    "description": "Pad 2 [REF1V25] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.675
+                    },
+                    "uuid": "e9e4f1c2-207b-42a6-9add-219997fcdee3"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [REF1V25] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.675
+                    },
+                    "uuid": "e9e4f1c2-207b-42a6-9add-219997fcdee3"
+                },
+                {
+                    "description": "Pad 3 [UV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.325
+                    },
+                    "uuid": "899eb2c4-e9e3-41b7-be73-47ebcedde32e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 3 [UV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.325
+                    },
+                    "uuid": "899eb2c4-e9e3-41b7-be73-47ebcedde32e"
+                },
+                {
+                    "description": "Pad 4 [AGND] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.975
+                    },
+                    "uuid": "4881d908-780f-46e3-90c2-5cdfeebbdfa6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [OV_REF] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.975
+                    },
+                    "uuid": "1fd9f33a-b590-4c1b-9130-da1ab422ad4d"
+                },
+                {
+                    "description": "Pad 6 [OV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.325
+                    },
+                    "uuid": "177111da-fd7e-4375-9ab1-7b7692108cc1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [OV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.325
+                    },
+                    "uuid": "177111da-fd7e-4375-9ab1-7b7692108cc1"
+                },
+                {
+                    "description": "Pad 7 [VIN_OV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.675
+                    },
+                    "uuid": "aee3a8df-4f33-48d5-93ed-a8912fb710dc"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 7 [VIN_OV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.675
+                    },
+                    "uuid": "aee3a8df-4f33-48d5-93ed-a8912fb710dc"
+                },
+                {
+                    "description": "Pad 8 [AUX5V5] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.025
+                    },
+                    "uuid": "d94c5eb4-e150-4d96-a869-b0f8fd32cb09"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}

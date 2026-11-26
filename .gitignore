@@ -1,51 +1,62 @@
 *.kicad_prl
+~*.lck
+.history/
 *-backups/
 .DS_Store
 __pycache__/
 **/.ltspice-mcp/
 # Local vendor libraries and regenerable step14 simulator outputs.
-analysis/step14/vendor/
-analysis/step14/spice/sim_*.raw
-analysis/step14/spice/sim_*.log
-analysis/step14/spice/sim_*.op.raw
-analysis/step14/spice/*.db
+design-history/14-load-ovp-and-ti-models/vendor/
+design-history/14-load-ovp-and-ti-models/spice/sim_*.raw
+design-history/14-load-ovp-and-ti-models/spice/sim_*.log
+design-history/14-load-ovp-and-ti-models/spice/sim_*.op.raw
+design-history/14-load-ovp-and-ti-models/spice/*.db
 # Regenerable simulator outputs; author-written test decks and reports are tracked.
-analysis/step2/spice/*.raw
-analysis/step2/spice/*.log
-analysis/step2/spice/*.op.raw
-analysis/step2/spice/.ltspice-mcp/
-analysis/step2/spice/**/.ltspice-mcp/
-analysis/step2/spice/*.db
-analysis/step2/spice/*.net
+design-history/02-power-stage-and-control-screen/spice/*.raw
+design-history/02-power-stage-and-control-screen/spice/*.log
+design-history/02-power-stage-and-control-screen/spice/*.op.raw
+design-history/02-power-stage-and-control-screen/spice/.ltspice-mcp/
+design-history/02-power-stage-and-control-screen/spice/**/.ltspice-mcp/
+design-history/02-power-stage-and-control-screen/spice/*.db
+design-history/02-power-stage-and-control-screen/spice/*.net
 
 # Regenerable step3 simulator internals and full CSV exports.
-analysis/step3/spice/**/.ltspice-mcp/
-analysis/step3/spice/.ltspice-mcp/
-analysis/step3/spice/*.raw
-analysis/step3/spice/*.log
-analysis/step3/spice/*.db
-analysis/step3/results/waveforms/
-analysis/step3/results/loss_sweep.csv
+design-history/03-pre-placement-validation/spice/**/.ltspice-mcp/
+design-history/03-pre-placement-validation/spice/.ltspice-mcp/
+design-history/03-pre-placement-validation/spice/*.raw
+design-history/03-pre-placement-validation/spice/*.log
+design-history/03-pre-placement-validation/spice/*.db
+design-history/03-pre-placement-validation/results/waveforms/
+design-history/03-pre-placement-validation/results/loss_sweep.csv
 
 # Selected-stage regenerable simulator outputs.
-analysis/step4/spice/**/.ltspice-mcp/
-analysis/step4/spice/.ltspice-mcp/
-analysis/step4/results/waveforms/
-analysis/step4/results/clock_waveforms/
-analysis/step4/spice/*.raw
-analysis/step4/spice/*.log
+design-history/04-six-phase-selection/spice/**/.ltspice-mcp/
+design-history/04-six-phase-selection/spice/.ltspice-mcp/
+design-history/04-six-phase-selection/results/waveforms/
+design-history/04-six-phase-selection/results/clock_waveforms/
+design-history/04-six-phase-selection/spice/*.raw
+design-history/04-six-phase-selection/spice/*.log
 
 # Reproducible LTC3890 validation runtime data (official model remains installed).
-analysis/step16/spice/sim_*
-analysis/step16/spice/*.raw
-analysis/step16/spice/*.log
-analysis/step16/spice/*.db
-analysis/step16/results/waveforms/
+design-history/16-ltc3890-switched-validation/spice/sim_*
+design-history/16-ltc3890-switched-validation/spice/*.raw
+design-history/16-ltc3890-switched-validation/spice/*.log
+design-history/16-ltc3890-switched-validation/spice/*.db
+design-history/16-ltc3890-switched-validation/results/waveforms/
 
 # Reproducible layout-review router transport and runtime scratch.
-kicad/layout_review/route_*.dsn
-kicad/layout_review/routed*.ses
-kicad/layout_review/*.lck
+design-history/kicad/layout_review/route_*.dsn
+design-history/kicad/layout_review/routed*.ses
+design-history/kicad/layout_review/*.lck
 
 # Local Freerouting diagnostic log.
 logs/freerouting.log
+
+# Local rebuilds of the TI DFM review. Published review snapshots are separate.
+/manufacturing/generated/
+
+# Local outputs from the current firmware and LTspice projects.
+/firmware/protection.elf
+/simulation/*.raw
+/simulation/*.log
+/simulation/*.db

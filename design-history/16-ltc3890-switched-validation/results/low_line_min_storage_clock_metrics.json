@@ -1,0 +1,23 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/low_line_min_storage_detail/sim_1795622956_00ea9f99_transient_20261125T081640_203162.csv",
+  "all_exported_values_finite": true,
+  "frequency_Hz": 124985.14216754877,
+  "rising_edge_count_by_phase": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 10,
+    "5": 10,
+    "6": 10
+  },
+  "phase_deg_by_physical_phase": {
+    "1": 0,
+    "2": 180.0483585077237,
+    "3": 60.97292511307647,
+    "4": 240.8923414366301,
+    "5": 121.81438398556855,
+    "6": 301.6186722921242
+  },
+  "max_phase_error_deg": 1.8143839855685542,
+  "six_phase_5degree_screen_pass": true
+}

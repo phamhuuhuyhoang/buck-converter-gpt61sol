@@ -1,0 +1,1671 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-25T20:34:18",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "schematic_parity": [],
+    "source": "buck_integrated.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 92.4,
+                        "y": 97.25
+                    },
+                    "uuid": "043939a3-41d0-40a0-af35-f5a1a835d9de"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 97.6
+                    },
+                    "uuid": "92777e54-9e65-4531-8c49-b781ebe491a1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Via [CS3_KELVIN] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.05,
+                        "y": 55.9
+                    },
+                    "uuid": "21bda50a-5503-4194-9b8e-75b6cff1f191"
+                },
+                {
+                    "description": "Via [VOUTSNS3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.05,
+                        "y": 56.6
+                    },
+                    "uuid": "31b42877-aa4c-4af0-bc39-e9c09d873828"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 90.4,
+                        "y": 97.35
+                    },
+                    "uuid": "84cdfc95-2c34-4eec-b515-9a7cd44ad637"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 90.6,
+                        "y": 97.65
+                    },
+                    "uuid": "c403f543-67fc-4ab3-b040-c0fb35cc72bf"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 89.95,
+                        "y": 97.25
+                    },
+                    "uuid": "c91d2494-f45f-4bd3-af9d-cbe3180dab22"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 89.8,
+                        "y": 97.55
+                    },
+                    "uuid": "e43d1587-2c69-4d15-af27-3e6b888aa69e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 92.4,
+                        "y": 97.25
+                    },
+                    "uuid": "043939a3-41d0-40a0-af35-f5a1a835d9de"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 92.55,
+                        "y": 97.55
+                    },
+                    "uuid": "ed97f163-fc98-45ce-946f-2955f8a3cf1b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [CS4_KELVIN] on B.Cu, length 7.0000 mm",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 90.0
+                    },
+                    "uuid": "244afdc4-8465-4514-8bcd-9a4f306a1fdb"
+                },
+                {
+                    "description": "Track [AGND] on B.Cu, length 3.7477 mm",
+                    "pos": {
+                        "x": 108.4,
+                        "y": 92.95
+                    },
+                    "uuid": "604965a0-bd23-45f3-849c-d19c9345c602"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [REF1V25] on B.Cu, length 0.9192 mm",
+                    "pos": {
+                        "x": 67.3,
+                        "y": 79.2
+                    },
+                    "uuid": "61ec6409-bed6-47b3-b56f-f469c5883733"
+                },
+                {
+                    "description": "Track [CC_ISRC] on B.Cu, length 1.0500 mm",
+                    "pos": {
+                        "x": 67.45,
+                        "y": 79.5
+                    },
+                    "uuid": "6fd72f4b-9376-4f3f-b620-51d329107f4f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 107.6,
+                        "y": 94.05
+                    },
+                    "uuid": "066ded22-d570-448b-a395-6dec5a5a51cf"
+                },
+                {
+                    "description": "Track [IAVG] on B.Cu, length 3.0000 mm",
+                    "pos": {
+                        "x": 107.75,
+                        "y": 93.75
+                    },
+                    "uuid": "0ce61f66-0cfd-4288-a65d-d48ae390afcb"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [CS4_KELVIN] on B.Cu, length 7.0000 mm",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 90.0
+                    },
+                    "uuid": "244afdc4-8465-4514-8bcd-9a4f306a1fdb"
+                },
+                {
+                    "description": "Track [AGND] on B.Cu, length 0.9192 mm",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 90.3
+                    },
+                    "uuid": "3f816386-86d8-490c-9362-383635701a1a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 90.15,
+                        "y": 97.3
+                    },
+                    "uuid": "05350c40-4ba0-4848-acb7-e644ef062aa8"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 90.2,
+                        "y": 97.6
+                    },
+                    "uuid": "44f87c04-4cfc-4bdd-ac06-3a045a90b212"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 107.6,
+                        "y": 94.05
+                    },
+                    "uuid": "066ded22-d570-448b-a395-6dec5a5a51cf"
+                },
+                {
+                    "description": "Track [IAVG] on B.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 110.75,
+                        "y": 93.75
+                    },
+                    "uuid": "a6b6511c-a1a1-4d09-b1c5-32ccf7ea6b53"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 90.75,
+                        "y": 97.35
+                    },
+                    "uuid": "176d1e18-ba0e-4a38-a92e-5986658b13cf"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 1.2000 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 97.7
+                    },
+                    "uuid": "43a9febc-b1a7-46a6-96e7-6473b9f0f957"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 92.55,
+                        "y": 97.25
+                    },
+                    "uuid": "1a14963c-45bd-4ad3-9a79-5a5e1ac730fb"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 92.5,
+                        "y": 97.6
+                    },
+                    "uuid": "92777e54-9e65-4531-8c49-b781ebe491a1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 107.6,
+                        "y": 94.05
+                    },
+                    "uuid": "066ded22-d570-448b-a395-6dec5a5a51cf"
+                },
+                {
+                    "description": "Track [IAVG] on B.Cu, length 6.7175 mm",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 89.0
+                    },
+                    "uuid": "8e49d4cf-0fdb-45b1-9a2e-345dafb7c88d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 90.25,
+                        "y": 97.65
+                    },
+                    "uuid": "2ceaaa1b-7988-4ba1-88e3-985ffa59041e"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 90.35,
+                        "y": 97.3
+                    },
+                    "uuid": "2d3af80f-0d4f-4eb3-9d6b-82a57f7ee2dc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_OV_OK] on B.Cu, length 0.7071 mm",
+                    "pos": {
+                        "x": 66.45,
+                        "y": 97.75
+                    },
+                    "uuid": "3b06b7f6-4d93-4d51-8320-3d26dd68b6f3"
+                },
+                {
+                    "description": "Track [BIAS_OK] on B.Cu, length 41.9000 mm",
+                    "pos": {
+                        "x": 66.85,
+                        "y": 98.55
+                    },
+                    "uuid": "3b88d5b3-d623-47fb-bd9c-c1895e913abc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [BIAS_OK] on B.Cu, length 41.9000 mm",
+                    "pos": {
+                        "x": 66.85,
+                        "y": 98.55
+                    },
+                    "uuid": "3b88d5b3-d623-47fb-bd9c-c1895e913abc"
+                },
+                {
+                    "description": "Track [VIN_OV_OK] on B.Cu, length 51.1500 mm",
+                    "pos": {
+                        "x": 66.95,
+                        "y": 98.25
+                    },
+                    "uuid": "578d2553-0bc1-450b-ba7c-7aa4407e3cde"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [INPUT_READY] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 130.65,
+                        "y": 102.75
+                    },
+                    "uuid": "1870b815-be5e-4354-9ec9-193f3f2233b9"
+                },
+                {
+                    "description": "Track [VIN_OV_OK] on B.Cu, length 1.3500 mm",
+                    "pos": {
+                        "x": 130.95,
+                        "y": 104.25
+                    },
+                    "uuid": "7f731242-ce82-44ed-acc4-d791bb094225"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [INPUT_READY] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 130.65,
+                        "y": 102.75
+                    },
+                    "uuid": "1870b815-be5e-4354-9ec9-193f3f2233b9"
+                },
+                {
+                    "description": "Track [VIN_OV_OK] on B.Cu, length 0.5657 mm",
+                    "pos": {
+                        "x": 130.95,
+                        "y": 102.9
+                    },
+                    "uuid": "bd2e4812-dc91-4d42-b385-b90a1bcfc3a6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 70.2,
+                        "y": 95.8
+                    },
+                    "uuid": "2d4ae5fb-f434-427d-9386-7853cf6f68c8"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 1.3500 mm",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 95.5
+                    },
+                    "uuid": "4d8632aa-5926-4edb-8e22-d39c9ecf873f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 70.2,
+                        "y": 95.8
+                    },
+                    "uuid": "2d4ae5fb-f434-427d-9386-7853cf6f68c8"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 2.1213 mm",
+                    "pos": {
+                        "x": 68.85,
+                        "y": 94.0
+                    },
+                    "uuid": "56877788-fff5-4f9c-ab0c-898385f4dc92"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 1.2000 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 97.7
+                    },
+                    "uuid": "43a9febc-b1a7-46a6-96e7-6473b9f0f957"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 91.7,
+                        "y": 97.4
+                    },
+                    "uuid": "584d31b0-9ae6-47c3-aff4-3c6a5f20c386"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 97.6
+                    },
+                    "uuid": "01f4341f-94ca-497d-b751-b68ae2600587"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 92.35,
+                        "y": 97.3
+                    },
+                    "uuid": "5cb5d2af-0fe0-40b4-b001-4a583e7e986c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 70.2,
+                        "y": 95.8
+                    },
+                    "uuid": "2d4ae5fb-f434-427d-9386-7853cf6f68c8"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 71.7,
+                        "y": 95.5
+                    },
+                    "uuid": "5dfdfb86-3ae2-4c8b-9df3-9d426a49c20e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [CS4_KELVIN] on B.Cu, length 7.0000 mm",
+                    "pos": {
+                        "x": 106.3,
+                        "y": 90.0
+                    },
+                    "uuid": "244afdc4-8465-4514-8bcd-9a4f306a1fdb"
+                },
+                {
+                    "description": "Track [AGND] on B.Cu, length 2.1000 mm",
+                    "pos": {
+                        "x": 111.05,
+                        "y": 90.3
+                    },
+                    "uuid": "9311f4fa-b4b9-482c-9e88-78ddd9d76a58"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 92.3,
+                        "y": 97.6
+                    },
+                    "uuid": "01f4341f-94ca-497d-b751-b68ae2600587"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 92.15,
+                        "y": 97.3
+                    },
+                    "uuid": "6dcb0b99-e7ab-4d5b-b221-dbc427d9c871"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 97.65
+                    },
+                    "uuid": "6e84c0f7-580b-4b40-8e28-a372f57a360f"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 92.1,
+                        "y": 97.35
+                    },
+                    "uuid": "771bb30b-5aa9-4c81-956e-44e570ebfaa2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 70.2,
+                        "y": 95.8
+                    },
+                    "uuid": "2d4ae5fb-f434-427d-9386-7853cf6f68c8"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 2.1213 mm",
+                    "pos": {
+                        "x": 73.35,
+                        "y": 95.5
+                    },
+                    "uuid": "79481f0e-1cc2-4bbf-a295-54b6ccb8bd5c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 90.25,
+                        "y": 97.65
+                    },
+                    "uuid": "2ceaaa1b-7988-4ba1-88e3-985ffa59041e"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 90.4,
+                        "y": 97.35
+                    },
+                    "uuid": "84cdfc95-2c34-4eec-b515-9a7cd44ad637"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [BIAS_OK] on F.Cu, length 14.9500 mm",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 103.9
+                    },
+                    "uuid": "c43dd6f5-375c-44a3-ba1b-bb9efd62abae"
+                },
+                {
+                    "description": "Track [POR_N] on F.Cu, length 15.2000 mm",
+                    "pos": {
+                        "x": 113.3,
+                        "y": 103.6
+                    },
+                    "uuid": "ed69d601-4871-4b67-aec6-0ff7281cc875"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SS_SHARED] on B.Cu, length 0.2828 mm",
+                    "pos": {
+                        "x": 61.9,
+                        "y": 80.2
+                    },
+                    "uuid": "3e6ae348-d8cb-4a90-84bc-a6f771dea918"
+                },
+                {
+                    "description": "Via [PG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 61.175,
+                        "y": 80.0072
+                    },
+                    "uuid": "b92a8a35-21cd-4cec-a735-52431d888cc2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [BIAS_OK] on F.Cu, length 0.9192 mm",
+                    "pos": {
+                        "x": 128.1,
+                        "y": 103.9
+                    },
+                    "uuid": "d8ea10e3-0deb-48ea-a40d-def5cc91d277"
+                },
+                {
+                    "description": "Track [POR_N] on F.Cu, length 15.2000 mm",
+                    "pos": {
+                        "x": 113.3,
+                        "y": 103.6
+                    },
+                    "uuid": "ed69d601-4871-4b67-aec6-0ff7281cc875"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SS_SHARED] on B.Cu, length 0.4000 mm",
+                    "pos": {
+                        "x": 61.7,
+                        "y": 80.0
+                    },
+                    "uuid": "4df94a8f-9b1f-48e4-9043-66aea8e4040a"
+                },
+                {
+                    "description": "Via [PG2] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 61.175,
+                        "y": 80.0072
+                    },
+                    "uuid": "b92a8a35-21cd-4cec-a735-52431d888cc2"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 91.85,
+                        "y": 97.7
+                    },
+                    "uuid": "4a3969e4-44c2-40f8-8f58-74bbd83259f9"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 91.75,
+                        "y": 97.35
+                    },
+                    "uuid": "9eccecb3-90b6-4127-9922-d7a4ede2cf8e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 70.2,
+                        "y": 95.8
+                    },
+                    "uuid": "2d4ae5fb-f434-427d-9386-7853cf6f68c8"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 1.3500 mm",
+                    "pos": {
+                        "x": 70.35,
+                        "y": 95.5
+                    },
+                    "uuid": "aef67766-5033-4df5-b694-b8a50a5c332f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 97.6
+                    },
+                    "uuid": "4c5b400d-9ab0-4b4e-bfc5-df284c55c8de"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 90.1,
+                        "y": 97.25
+                    },
+                    "uuid": "b1190778-4a5c-4327-b10f-7852e76efc09"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 1.2000 mm",
+                    "pos": {
+                        "x": 90.65,
+                        "y": 97.7
+                    },
+                    "uuid": "43a9febc-b1a7-46a6-96e7-6473b9f0f957"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.9000 mm",
+                    "pos": {
+                        "x": 90.8,
+                        "y": 97.4
+                    },
+                    "uuid": "b57cf804-b7e0-47a9-815f-7747286f567b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 3.3000 mm",
+                    "pos": {
+                        "x": 70.2,
+                        "y": 95.8
+                    },
+                    "uuid": "2d4ae5fb-f434-427d-9386-7853cf6f68c8"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.1414 mm",
+                    "pos": {
+                        "x": 71.9,
+                        "y": 95.4
+                    },
+                    "uuid": "c677ce2f-088c-420b-b2ab-7ed8c263a87f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_OV_OK] on B.Cu, length 51.1500 mm",
+                    "pos": {
+                        "x": 66.95,
+                        "y": 98.25
+                    },
+                    "uuid": "578d2553-0bc1-450b-ba7c-7aa4407e3cde"
+                },
+                {
+                    "description": "Track [BIAS_OK] on B.Cu, length 4.8083 mm",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 98.55
+                    },
+                    "uuid": "75594fa7-2b59-49aa-aada-d3ed69702e0b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 89.95,
+                        "y": 97.55
+                    },
+                    "uuid": "66c81e24-27c9-424f-954c-1a0c4ba86cd6"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 89.95,
+                        "y": 97.25
+                    },
+                    "uuid": "c91d2494-f45f-4bd3-af9d-cbe3180dab22"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1506 mm)",
+            "items": [
+                {
+                    "description": "Track [GH4] on F.Cu, length 0.3000 mm",
+                    "pos": {
+                        "x": 94.225,
+                        "y": 74.075
+                    },
+                    "uuid": "2165dbac-8781-43f8-869f-f35187067c18"
+                },
+                {
+                    "description": "Via [SW3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 73.6
+                    },
+                    "uuid": "f69fb7fd-2d11-4eec-96ec-89273e957b23"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 89.95,
+                        "y": 97.55
+                    },
+                    "uuid": "66c81e24-27c9-424f-954c-1a0c4ba86cd6"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 89.9,
+                        "y": 97.2
+                    },
+                    "uuid": "e8e7a5e5-2438-4875-a9bb-18131d199a18"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1506 mm)",
+            "items": [
+                {
+                    "description": "Track [GH4] on F.Cu, length 0.1768 mm",
+                    "pos": {
+                        "x": 94.1,
+                        "y": 74.2
+                    },
+                    "uuid": "d16ed05c-a75c-4bef-b1cd-a8a6c52deb98"
+                },
+                {
+                    "description": "Via [SW3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 73.6
+                    },
+                    "uuid": "f69fb7fd-2d11-4eec-96ec-89273e957b23"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_OV_OK] on B.Cu, length 1.3500 mm",
+                    "pos": {
+                        "x": 130.95,
+                        "y": 104.25
+                    },
+                    "uuid": "7f731242-ce82-44ed-acc4-d791bb094225"
+                },
+                {
+                    "description": "Track [INPUT_READY] on B.Cu, length 0.9192 mm",
+                    "pos": {
+                        "x": 130.65,
+                        "y": 103.1
+                    },
+                    "uuid": "dccf3fb1-1334-4047-90c2-90c1d6589bee"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [CS2_KELVIN] on B.Cu, length 11.7000 mm",
+                    "pos": {
+                        "x": 53.3,
+                        "y": 92.6
+                    },
+                    "uuid": "76628420-cc1a-446b-ab1c-3cd60d40a19d"
+                },
+                {
+                    "description": "Track [LOGIC3V3] on B.Cu, length 4.5500 mm",
+                    "pos": {
+                        "x": 60.6,
+                        "y": 92.3
+                    },
+                    "uuid": "cbf7c562-88e9-46d6-9a10-358d67a69567"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [LOGIC3V3] on B.Cu, length 4.5500 mm",
+                    "pos": {
+                        "x": 60.6,
+                        "y": 92.3
+                    },
+                    "uuid": "cbf7c562-88e9-46d6-9a10-358d67a69567"
+                },
+                {
+                    "description": "Track [CS2_KELVIN] on B.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 92.6
+                    },
+                    "uuid": "fa00ef97-70fa-4016-87ce-a7ec308c9d61"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [BIAS_OK] on F.Cu, length 14.9500 mm",
+                    "pos": {
+                        "x": 113.15,
+                        "y": 103.9
+                    },
+                    "uuid": "c43dd6f5-375c-44a3-ba1b-bb9efd62abae"
+                },
+                {
+                    "description": "Track [POR_N] on F.Cu, length 1.8385 mm",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 102.3
+                    },
+                    "uuid": "c96f37e1-cde6-4862-a7ee-26e8fd2c02ea"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [REF1V25] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 67.15,
+                        "y": 79.15
+                    },
+                    "uuid": "49e6acb6-72d8-4b3e-9391-e50f83ea8c7c"
+                },
+                {
+                    "description": "Track [CC_ISRC] on B.Cu, length 1.0500 mm",
+                    "pos": {
+                        "x": 67.45,
+                        "y": 79.5
+                    },
+                    "uuid": "6fd72f4b-9376-4f3f-b620-51d329107f4f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [CC_ISRC] on B.Cu, length 1.0500 mm",
+                    "pos": {
+                        "x": 67.45,
+                        "y": 79.5
+                    },
+                    "uuid": "6fd72f4b-9376-4f3f-b620-51d329107f4f"
+                },
+                {
+                    "description": "Track [REF1V25] on B.Cu, length 0.1000 mm",
+                    "pos": {
+                        "x": 67.2,
+                        "y": 79.2
+                    },
+                    "uuid": "b2103959-7d7e-48e1-960f-fabf2c4eefd5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [OV_REF] on F.Cu, length 2.6000 mm",
+                    "pos": {
+                        "x": 26.6,
+                        "y": 91.0
+                    },
+                    "uuid": "2afad523-c498-46bb-a6d6-d60d18e52075"
+                },
+                {
+                    "description": "Track [AUX5V5] on F.Cu, length 0.4243 mm",
+                    "pos": {
+                        "x": 27.2,
+                        "y": 90.7
+                    },
+                    "uuid": "6035333e-cd8a-493e-b63a-3301d970fe9c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [OV_REF] on F.Cu, length 2.6000 mm",
+                    "pos": {
+                        "x": 26.6,
+                        "y": 91.0
+                    },
+                    "uuid": "2afad523-c498-46bb-a6d6-d60d18e52075"
+                },
+                {
+                    "description": "Track [AUX5V5] on F.Cu, length 0.2121 mm",
+                    "pos": {
+                        "x": 26.9,
+                        "y": 89.0
+                    },
+                    "uuid": "6fa5a040-0842-4b73-a58a-361efd2f388f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [OV_REF] on F.Cu, length 2.6000 mm",
+                    "pos": {
+                        "x": 26.6,
+                        "y": 91.0
+                    },
+                    "uuid": "2afad523-c498-46bb-a6d6-d60d18e52075"
+                },
+                {
+                    "description": "Track [AUX5V5] on F.Cu, length 1.4000 mm",
+                    "pos": {
+                        "x": 26.9,
+                        "y": 90.4
+                    },
+                    "uuid": "bd794a4f-bb5a-4869-96c6-31e7c3bcfa3f"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [COMP_Z] on B.Cu, length 0.4243 mm",
+                    "pos": {
+                        "x": 60.85,
+                        "y": 83.35
+                    },
+                    "uuid": "08696307-8855-48bf-ad42-2b25a6b849ad"
+                },
+                {
+                    "description": "Track [SS_GATE] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 61.15,
+                        "y": 83.95
+                    },
+                    "uuid": "8e678aad-a4ac-49ec-8e56-e1a407997db0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SS_GATE] on B.Cu, length 0.1500 mm",
+                    "pos": {
+                        "x": 61.15,
+                        "y": 83.95
+                    },
+                    "uuid": "8e678aad-a4ac-49ec-8e56-e1a407997db0"
+                },
+                {
+                    "description": "Track [COMP_Z] on B.Cu, length 0.5500 mm",
+                    "pos": {
+                        "x": 61.15,
+                        "y": 83.65
+                    },
+                    "uuid": "e914a6d3-5e69-4c5b-8870-9c977700ca16"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [SS_GATE] on B.Cu, length 1.4849 mm",
+                    "pos": {
+                        "x": 62.2,
+                        "y": 85.0
+                    },
+                    "uuid": "361afd08-9210-4ca0-b9d1-63de44448590"
+                },
+                {
+                    "description": "Track [COMP_Z] on B.Cu, length 0.5500 mm",
+                    "pos": {
+                        "x": 61.15,
+                        "y": 83.65
+                    },
+                    "uuid": "e914a6d3-5e69-4c5b-8870-9c977700ca16"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [CS2_KELVIN] on B.Cu, length 11.7000 mm",
+                    "pos": {
+                        "x": 53.3,
+                        "y": 92.6
+                    },
+                    "uuid": "76628420-cc1a-446b-ab1c-3cd60d40a19d"
+                },
+                {
+                    "description": "Track [LOGIC3V3] on B.Cu, length 1.5556 mm",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 91.2
+                    },
+                    "uuid": "d049d57a-c9fb-4e34-95b0-2b768a609f86"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 90.15,
+                        "y": 97.3
+                    },
+                    "uuid": "05350c40-4ba0-4848-acb7-e644ef062aa8"
+                },
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 97.6
+                    },
+                    "uuid": "4c5b400d-9ab0-4b4e-bfc5-df284c55c8de"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.0707 mm",
+                    "pos": {
+                        "x": 92.25,
+                        "y": 97.65
+                    },
+                    "uuid": "4dbcd804-9aeb-42ef-b2e7-d23ee1430c76"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.2000 mm",
+                    "pos": {
+                        "x": 92.15,
+                        "y": 97.3
+                    },
+                    "uuid": "6dcb0b99-e7ab-4d5b-b221-dbc427d9c871"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Track [RUN_PERMIT] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 91.9,
+                        "y": 97.65
+                    },
+                    "uuid": "6e84c0f7-580b-4b40-8e28-a372f57a360f"
+                },
+                {
+                    "description": "Track [VIN_UV_OK] on B.Cu, length 0.3500 mm",
+                    "pos": {
+                        "x": 91.75,
+                        "y": 97.35
+                    },
+                    "uuid": "9eccecb3-90b6-4127-9922-d7a4ede2cf8e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_UV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.025
+                    },
+                    "uuid": "6c666a46-097a-46f8-bdf3-a3f8f8ddda9d"
+                },
+                {
+                    "description": "Pad 2 [REF1V25] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.675
+                    },
+                    "uuid": "e9e4f1c2-207b-42a6-9add-219997fcdee3"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [REF1V25] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.675
+                    },
+                    "uuid": "e9e4f1c2-207b-42a6-9add-219997fcdee3"
+                },
+                {
+                    "description": "Pad 3 [UV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.325
+                    },
+                    "uuid": "899eb2c4-e9e3-41b7-be73-47ebcedde32e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 3 [UV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.325
+                    },
+                    "uuid": "899eb2c4-e9e3-41b7-be73-47ebcedde32e"
+                },
+                {
+                    "description": "Pad 4 [AGND] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.975
+                    },
+                    "uuid": "4881d908-780f-46e3-90c2-5cdfeebbdfa6"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 5 [OV_REF] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.975
+                    },
+                    "uuid": "1fd9f33a-b590-4c1b-9130-da1ab422ad4d"
+                },
+                {
+                    "description": "Pad 6 [OV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.325
+                    },
+                    "uuid": "177111da-fd7e-4375-9ab1-7b7692108cc1"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 6 [OV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.325
+                    },
+                    "uuid": "177111da-fd7e-4375-9ab1-7b7692108cc1"
+                },
+                {
+                    "description": "Pad 7 [VIN_OV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.675
+                    },
+                    "uuid": "aee3a8df-4f33-48d5-93ed-a8912fb710dc"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'PCBWay conventional 1 oz outer copper' clearance 0.1524 mm; actual 0.1500 mm)",
+            "items": [
+                {
+                    "description": "Pad 7 [VIN_OV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.675
+                    },
+                    "uuid": "aee3a8df-4f33-48d5-93ed-a8912fb710dc"
+                },
+                {
+                    "description": "Pad 8 [AUX5V5] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.025
+                    },
+                    "uuid": "d94c5eb4-e150-4d96-a869-b0f8fd32cb09"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [VIN_UV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.025
+                    },
+                    "uuid": "6c666a46-097a-46f8-bdf3-a3f8f8ddda9d"
+                },
+                {
+                    "description": "Pad 2 [REF1V25] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.675
+                    },
+                    "uuid": "e9e4f1c2-207b-42a6-9add-219997fcdee3"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [REF1V25] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 86.675
+                    },
+                    "uuid": "e9e4f1c2-207b-42a6-9add-219997fcdee3"
+                },
+                {
+                    "description": "Pad 3 [UV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.325
+                    },
+                    "uuid": "899eb2c4-e9e3-41b7-be73-47ebcedde32e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 3 [UV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.325
+                    },
+                    "uuid": "899eb2c4-e9e3-41b7-be73-47ebcedde32e"
+                },
+                {
+                    "description": "Pad 4 [AGND] of U30 on B.Cu",
+                    "pos": {
+                        "x": 29.1125,
+                        "y": 87.975
+                    },
+                    "uuid": "4881d908-780f-46e3-90c2-5cdfeebbdfa6"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 5 [OV_REF] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.975
+                    },
+                    "uuid": "1fd9f33a-b590-4c1b-9130-da1ab422ad4d"
+                },
+                {
+                    "description": "Pad 6 [OV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.325
+                    },
+                    "uuid": "177111da-fd7e-4375-9ab1-7b7692108cc1"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 6 [OV_SENSE] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 87.325
+                    },
+                    "uuid": "177111da-fd7e-4375-9ab1-7b7692108cc1"
+                },
+                {
+                    "description": "Pad 7 [VIN_OV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.675
+                    },
+                    "uuid": "aee3a8df-4f33-48d5-93ed-a8912fb710dc"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 7 [VIN_OV_OK] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.675
+                    },
+                    "uuid": "aee3a8df-4f33-48d5-93ed-a8912fb710dc"
+                },
+                {
+                    "description": "Pad 8 [AUX5V5] of U30 on B.Cu",
+                    "pos": {
+                        "x": 24.8875,
+                        "y": 86.025
+                    },
+                    "uuid": "d94c5eb4-e150-4d96-a869-b0f8fd32cb09"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        }
+    ]
+}

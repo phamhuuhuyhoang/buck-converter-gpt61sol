@@ -1,0 +1,28 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/startup_low_line_max_storage_sequence/sim_1795624664_c8344478_transient_20261125T084431_354210.csv",
+  "all_exported_values_finite": true,
+  "startup_peak_V": 6.265267848968506,
+  "events": [
+    {
+      "start_s": 0.0056,
+      "target_W": 2000,
+      "ramp_end_s": 0.005682566397580648,
+      "V_min": 6.232762813568115,
+      "V_max": 6.2491655349731445,
+      "dynamic_band_pass": true,
+      "slew_A_per_us_min": 3.4999822359106365,
+      "slew_A_per_us_max": 3.5000130148177395,
+      "slew_measurement_interval_s": 1e-06,
+      "slew_screen_pass": true,
+      "settling_us_by_static_reserve_fraction": {
+        "0": 0.0,
+        "0.01": 0.0,
+        "0.015": 0.0,
+        "0.018": 32.77735094076375
+      },
+      "post100us_min_V": 6.244049549102783,
+      "post100us_max_V": 6.248557090759277,
+      "settled_100us_pass": true
+    }
+  ]
+}

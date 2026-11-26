@@ -1,0 +1,91 @@
+Category,Item or pricing proxy,PCB or harness references,Fitted quantity,Costed quantity,Unit low USD,Unit base USD,Unit high USD,Extended low USD,Extended base USD,Extended high USD,Basis,Source URL,Notes
+PCB electronics,APSG160ELL272MJ20S,COUT1 COUT2 COUT3 COUT4 COUT5 COUT6 COUT7 COUT8 COUT9 COUT10 COUT11 COUT12 COUT13 COUT14 COUT15 COUT16 COUT17 COUT18 COUT19 COUT20 COUT21 COUT22 COUT23 COUT24 COUT25 COUT26 COUT27 COUT28 COUT29 COUT30 COUT31 COUT32 COUT33 COUT34 COUT35 COUT36 COUT37 COUT38 COUT39 COUT40 COUT41 COUT42 COUT43 COUT44 COUT45 COUT46 COUT47 COUT48,48,50,1.7498,1.7498,2.205,87.49,87.49,110.25,Distributor price anchor,https://www.digikey.com/en/products/detail/chemi-con/APSG160ELL272MJ20S/21804980,50 purchased for 48 fitted. Base is published 50-piece tier.
+PCB electronics,10u/50V Ceff>=4u | C_1210_3225Metric,CIN1 CIN2 CIN3 CIN4 CIN5 CIN6 CIN101 CIN102 CIN103 CIN104 CIN105 CIN106 CIN107 CIN108 CIN109 CIN110 CIN111 CIN112 CIN113 CIN114 CIN115 CIN116 CIN117 CIN118,24,24,0.35,0.60,1.05,8.40,14.40,25.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF1003V,RHPD1 RHPD2 RHPD3 RHPD4 RHPD5 RHPD6 RLPDA1 RLPDA2 RLPDA3 RLPDA4 RLPDA5 RLPDA6 RLPDB1 RLPDB2 RLPDB3 RLPDB4 RLPDB5 RLPDB6,18,18,0.05,0.09,0.20,0.90,1.62,3.60,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,100n | C_0603_1608Metric,CAVG1 CDEC30 CDEC31 CDEC32 CDEC41 CDEC42 CDEC43 CDEC44 CDEC45 CDEC46 CDECU10 CDECU11 CDECU14 CDECU16 CDECX1 CREF1,16,16,0.06,0.14,0.42,0.96,2.24,6.72,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,1R provisional | R_0603_1608Metric,RGH1 RGH3 RGH4 RGH5 RGLA1 RGLA2 RGLA3 RGLA4 RGLA5 RGLA6 RGLB1 RGLB2 RGLB3 RGLB4 RGLB5 RGLB6,16,16,0.05,0.09,0.20,0.80,1.44,3.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF1002V,RAUXPG1 RCCT1 RCCZ1 RNRST1 RPG1 RPG2 RPG3 RPG4 RPG5 RPG6 RPOR1 RPWM1 RPWM3 RSSE1,14,14,0.05,0.09,0.20,0.70,1.26,2.80,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,CSD18510Q5B,QLA1 QLA2 QLA3 QLA4 QLA5 QLA6 QLB1 QLB2 QLB3 QLB4 QLB5 QLB6,12,12,1.967,1.967,2.31,23.60,23.60,27.72,Distributor price anchor,https://www.digikey.com/en/products/detail/texas-instruments/CSD18510Q5B/7056149,Base is published 10-piece cut-tape tier.
+PCB electronics,CSS2H-3920R-L300F,RSA1 RSA2 RSA3 RSA4 RSA5 RSA6 RSB1 RSB2 RSB3 RSB4 RSB5 RSB6,12,12,1.78,1.78,2.66,21.36,21.36,31.92,Distributor price anchor,https://www.mouser.com/en/c/passive-components/resistors/current-sense-resistors/current-sense-resistors-smd/?m=Bourns&series=CSS2H-3920,Base is published 10-piece price tier.
+PCB electronics,TNPW060310K0BEEA,RAUXBOT1 RAVG1 RAVG2 RAVG3 RAVG4 RAVG5 RAVG6 RILBOT1 ROVREF1 RREFLOW2 RREFMID1 RREFMID2,12,12,0.20,0.36,0.75,2.40,4.32,9.00,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3GEY0R00V,RAG1 RFBV1 RVS1 RVS2 RVS3 RVS4 RVS5 RVS6,8,8,0.05,0.09,0.20,0.40,0.72,1.60,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,1n C0G | C_0603_1608Metric,CCS1 CCS2 CCS3 CCS4 CCS5 CCS6,6,6,0.06,0.14,0.42,0.36,0.84,2.52,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,4.7u/25V Ceff>=2u | C_1206_3216Metric,CBOOT1 CBOOT2 CBOOT3 CBOOT4 CBOOT5 CBOOT6,6,6,0.12,0.26,0.68,0.72,1.56,4.08,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,74437625200122,L1 L2 L3 L4 L5 L6,6,6,8.778,8.778,10.87,52.67,52.67,65.22,Distributor price anchor,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/74437625200122/26681934,Base is published 5-piece price tier.
+PCB electronics,CSD18540Q5B,QH1 QH2 QH3 QH4 QH5 QH6,6,6,3.20,3.50,4.50,19.20,21.00,27.00,Distributor price anchor,https://www.digikey.com/en/products/detail/texas-instruments/CSD18540Q5B/5181315,Base is published cut-tape price.
+Busbars and collectors,"M5 copper collectors, turned and finished",JIN1 JIN2 JOUTN1 JOUTN2 JOUTP1 JOUTP2,6,6,8.50,14.00,23.50,51.00,84.00,141.00,Custom machining allowance,https://sendcutsend.com/materials/copper/,Six PCB BOM references. Includes the collector spacer bodies.
+PCB electronics,ERJ3EKF10R0V,RCS1 RCS2 RCS3 RCS4 RCS5 RCS6,6,6,0.05,0.09,0.20,0.30,0.54,1.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF4701V,RENPD1 ROVPU1 RUVPU1 RVCB1 RVCB2 RVCB3,6,6,0.05,0.09,0.20,0.30,0.54,1.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,INA240A1PWR,U41 U42 U43 U44 U45 U46,6,6,3.15,3.33,4.25,18.90,19.98,25.50,Distributor price anchor,https://www.digikey.com/en/products/detail/texas-instruments/INA240A1PWR/6562101,Base is published cut-tape price. Verify availability separately.
+PCB electronics,"PMEG4020ER,115",DBOOT1 DBOOT2 DBOOT3 DBOOT4 DBOOT5 DBOOT6,6,6,0.12,0.26,0.58,0.72,1.56,3.48,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,UHW1H221MPD,CIBULK1 CIBULK2 CIBULK3 CIBULK4 CIBULK5 CIBULK6,6,6,0.75,1.15,2.00,4.50,6.90,12.00,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,ERJ3EKF4702V,RFAULTPD1 RPWMPD1 RREADY1 RRUNPD1,4,4,0.05,0.09,0.20,0.20,0.36,0.80,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,100n/50V | C_0603_1608Metric,CVIN1 CVIN2 CVIN3,3,3,0.06,0.14,0.42,0.18,0.42,1.26,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,10n | C_0603_1608Metric,CADC1 CPOR1 CPWM2,3,3,0.06,0.14,0.42,0.18,0.42,1.26,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,10u Ceff>=4.7u | C_1206_3216Metric,CVCCA1 CVCCA2 CVCCA3,3,3,0.12,0.26,0.68,0.36,0.78,2.04,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,10u | C_1206_3216Metric,CVCCX1 CVCCX2 CVCCX3,3,3,0.12,0.26,0.68,0.36,0.78,2.04,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,1u | C_0603_1608Metric,CVCCB1 CVCCB2 CVCCB3,3,3,0.06,0.14,0.42,0.18,0.42,1.26,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF2742V,RRT1 RRT2 RRT3,3,3,0.05,0.09,0.20,0.15,0.27,0.60,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,LTC3890IUH#PBF,U1 U2 U3,3,3,17.67,17.67,19.50,53.01,53.01,58.50,Distributor price anchor,https://www.digikey.com/en/products/detail/analog-devices-inc/LTC3890IUH-TRPBF/2238466,Price anchor is the industrial-grade cut-tape order code LTC3890IUH#TRPBF.
+PCB electronics,PMEG2010ER,DVCC1 DVCC2 DVCC3,3,3,0.12,0.26,0.58,0.36,0.78,1.74,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,1R provisional | R_0402_1005Metric,RGH2 RGH6,2,2,0.05,0.09,0.20,0.10,0.18,0.40,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,2.2u Ceff>=1u | C_0603_1608Metric,CLDOIN1 CLDOOUT1,2,2,0.06,0.14,0.42,0.12,0.28,0.84,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,22u/16V | C_1206_3216Metric,CAUXOUT1 CAUXOUT2,2,2,0.12,0.26,0.68,0.24,0.52,1.36,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,2N7002,Q20 Q21,2,2,0.12,0.26,0.58,0.24,0.52,1.16,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,ERJ3EKF1000V,RCCG1 RCCSRC1,2,2,0.05,0.09,0.20,0.10,0.18,0.40,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW0603100KBEEA,ROVTOP1 RUVTOP1,2,2,0.20,0.36,0.75,0.40,0.72,1.50,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,1.00k 0.05% | R_0603_1608Metric,RFBB1,1,1,0.50,0.90,1.65,0.50,0.90,1.65,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,100n/100V | C_0603_1608Metric,CAUXHF1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,100n/16V | C_0603_1608Metric,CAUXBOOT1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,100u/10V +1 PROV | CP_D10_P5_H21p5,CAUXBK1,1,1,0.35,0.75,1.50,0.35,0.75,1.50,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,10M | R_0603_1608Metric,RCCL1,1,1,0.05,0.09,0.20,0.05,0.09,0.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,10n TRACK clamp | C_1206_3216Metric,CSS1,1,1,0.12,0.26,0.68,0.12,0.26,0.68,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,10u/100V X7R | C_1206_3216Metric,CAUXIN1,1,1,1.25,2.50,5.00,1.25,2.50,5.00,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,1n | C_0603_1608Metric,CSSE1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,1u/16V | C_0603_1608Metric,CAUXVCC1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,200p | C_0603_1608Metric,CHF1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,33n | C_0603_1608Metric,CPWM1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,4.7u | C_0603_1608Metric,CDECB31,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,6.81k 0.05% | R_0603_1608Metric,RFBT1,1,1,0.50,0.90,1.65,0.50,0.90,1.65,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,604k 0.1% | R_0603_1608Metric,ROVH1,1,1,0.50,0.90,1.65,0.50,0.90,1.65,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,9.4n | C_0603_1608Metric,CCOMP1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ASV-4.000MHZ-EJ-T,X1,1,1,1.30,1.75,3.00,1.30,1.75,3.00,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,B3100-13-F,DAUXREV1,1,1,0.12,0.26,0.58,0.12,0.26,0.58,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,C1608X7R1H223K080AA,CCC1,1,1,0.06,0.14,0.42,0.06,0.14,0.42,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF1001V,RSSG1,1,1,0.05,0.09,0.20,0.05,0.09,0.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF2201V,RAUXBLEED1,1,1,0.05,0.09,0.20,0.05,0.09,0.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF3321V,RPWM2,1,1,0.05,0.09,0.20,0.05,0.09,0.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF6800V,RREF1,1,1,0.05,0.09,0.20,0.05,0.09,0.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,ERJ3EKF7501V,RCOMP1,1,1,0.05,0.09,0.20,0.05,0.09,0.20,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,LM4040A25IDBZR,U33,1,1,0.75,1.30,2.10,0.75,1.30,2.10,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,LMR36520ADDAR,U20,1,1,2.80,3.80,5.25,2.80,3.80,5.25,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,SN74HC11D,U16,1,1,0.45,0.75,1.30,0.45,0.75,1.30,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,SN74HC393D,U10,1,1,0.55,0.90,1.50,0.55,0.90,1.50,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,SN74LVC74AD,U11,1,1,0.55,0.85,1.50,0.55,0.85,1.50,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,STM32G031K8T6,U31,1,1,1.50,2.25,3.00,1.50,2.25,3.00,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,TLV1702AIDGKR,U30,1,1,1.00,1.55,2.45,1.00,1.55,2.45,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,TLV9064IDR,U32,1,1,0.85,1.40,2.20,0.85,1.40,2.20,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,TNPW060315K0BEEA,RADC2,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW0603294KBEEA,RUVH1,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW060339K0BEEA,RADC1,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW060340K0BEEA,RREFLOW1,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW060345K0BEEA,RAUXTOP1,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW06034K99BEEA,ROVBOT1,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW06037K15BEEA,RUVBOT1,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TNPW06039K72BEEA,RILTOP1,1,1,0.20,0.36,0.75,0.20,0.36,0.75,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,TPS3808G33DBVR,U14,1,1,0.75,1.25,2.20,0.75,1.25,2.20,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,TPS7A2033PDBVR,U21,1,1,0.60,0.90,1.50,0.60,0.90,1.50,Unit cost allowance,,Estimated small-quantity part price.
+PCB electronics,TSW-105-07-G-D,JCTRL1,1,1,0.90,1.60,3.00,0.90,1.60,3.00,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+PCB electronics,XAL6060-223MEC,LAUX1,1,1,1.60,2.50,4.00,1.60,2.50,4.00,Unit cost allowance,,Pricing proxy. Verify exact ordering code and rating for release.
+Fuse and wiring,Eaton JJN-150 fuse,F1,1,1,74,90,153,74.00,90.00,153.00,Single-piece price anchor,https://www.fisheriessupply.com/bussmann-fuse-class-t-fuses/jjn-150,
+Fuse and wiring,Eaton TM30200-1CR Class T holder,FH1,1,1,325,380,500,325.00,380.00,500.00,One-piece allowance based on distributor bulk tier,https://www.digikey.com/en/products/detail/eaton-bussmann-electrical-division/TM30200-1CR/14301548,"Published price is $325.60 each at 20 pieces ($6,512.04). One-piece availability and price require a quote."
+Fuse and wiring,"Short input and output power cables, lugs and sleeving",,1,1,85,140,220,85.00,140.00,220.00,Harness materials allowance,https://www.batterycablesusa.com/00-gauge-battery-cable-red-2-0-awg,"Final cable size, length and termination are open."
+Busbars and collectors,Four custom C11000 copper busbar plates,,1,1,110,190,320,110.00,190.00,320.00,"Custom cutting, drilling and finishing allowance",https://sendcutsend.com/materials/copper/,
+Busbars and collectors,Output rail insulating sheet and busbar joint hardware,,1,1,25,45,75,25.00,45.00,75.00,Materials and fabrication allowance,,
+Heatsink and thermal hardware,"Slotted base, 15 fins, bonding and tooling",,1,1,260,450,720,260.00,450.00,720.00,Custom fabrication allowance,https://www.boydcorp.com/thermal/air-cooling/heat-sinks/bonded-brazed-fin-heat-sink-assemblies.html,
+Heatsink and thermal hardware,18 thermal shoes and four cooler supports,,1,1,130,225,390,130.00,225.00,390.00,Custom machining allowance,https://www.boydcorp.com/thermal/air-cooling/heat-sinks/bonded-brazed-fin-heat-sink-assemblies.html,
+Heatsink and thermal hardware,Thermal interface insulation and cooler fasteners,,1,1,25,45,90,25.00,45.00,90.00,Materials allowance,,
+Frame and guards,"Mounting frame, strain relief and guards",,1,1,70,130,235,70.00,130.00,235.00,Materials and fabrication allowance,,
+Bare PCB,8-layer 200 × 140 × 2 mm bare-board lot,,1,1,175,475,850,175.00,475.00,850.00,Prototype lot allowance,https://www.pcbex.com/Product/,"Cost is charged to the first build. One board fitted, supplier may require a small batch. Assumes a conventional 35 µm reference construction pending final stackup."
+Assembly labor,"Double-sided SMT, through-hole assembly and inspection",,1,1,180,325,600,180.00,325.00,600.00,Assembly shop allowance,https://jlcpcb.com/help/article/pcb-assembly-price,"Includes setup, stencil and inspection. Electronics are costed in separate lines."
+Assembly labor,Harness termination and final mechanical fit-up,,1,1,60,110,200,60.00,110.00,200.00,Shop labor allowance,,Engineering bring-up and testing are outside the build cost.

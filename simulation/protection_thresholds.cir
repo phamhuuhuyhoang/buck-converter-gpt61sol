@@ -1,0 +1,57 @@
+LTC3890 protection threshold bench
+* Nominal resistor networks. Ideal open-collector comparators and INA240 gain.
+* The forced VIN waveform keeps the bias and reference supplies ideal on this bench.
+Vinput vin 0 PWL(0 17 14m 31 28m 17)
+Vlogic logic 0 3.3
+Vrefhalf refhalf 0 1.25
+Vref ref 0 2.5
+Voffset offset 0 0.5
+
+Ruvtop vin uv 100k
+Ruvbot uv 0 7.15k
+Ruvh uv uv_ok 294k
+Ruvpu logic uv_ok 4.7k
+Buv uv_drive 0 V=if(V(uv)<V(refhalf),3.3,0)
+Suv uv_ok 0 uv_drive 0 cmp
+
+Rovtop vin ov 100k
+Rovbot ov 0 4.99k
+Rovref refhalf ovref 10k
+Rovh ovref ov_ok 604k
+Rovpu logic ov_ok 4.7k
+Bov ov_drive 0 V=if(V(ov)>V(ovref),3.3,0)
+Sov ov_ok 0 ov_drive 0 cmp
+.model cmp SW(Ron=0.1 Roff=1G Vt=1.65 Vh=0.02)
+
+* Voltages on p1 through p6 represent amperes in each phase.
+* Deliberately unequal currents share the same demand waveform.
+Vload demand 0 PWL(0 0 28m 440)
+Bp1 p1 0 V=0.151*V(demand)
+Bp2 p2 0 V=0.155*V(demand)
+Bp3 p3 0 V=0.162*V(demand)
+Bp4 p4 0 V=0.166*V(demand)
+Bp5 p5 0 V=0.176*V(demand)
+Bp6 p6 0 V=0.190*V(demand)
+Eimon1 im1 offset p1 0 0.012
+Eimon2 im2 offset p2 0 0.012
+Eimon3 im3 offset p3 0 0.012
+Eimon4 im4 offset p4 0 0.012
+Eimon5 im5 offset p5 0 0.012
+Eimon6 im6 offset p6 0 0.012
+Ravg1 im1 iavg 10k
+Ravg2 im2 iavg 10k
+Ravg3 im3 iavg 10k
+Ravg4 im4 iavg 10k
+Ravg5 im5 iavg 10k
+Ravg6 im6 iavg 10k
+Riltop ref iset 9.72k
+Rilbot iset 0 10k
+
+.tran 0 28m 0 1u
+.options plotwinsize=0
+.meas tran vin_uv_release FIND V(vin) WHEN V(uv_ok)=1.65 RISE=1
+.meas tran vin_uv_trip FIND V(vin) WHEN V(uv_ok)=1.65 FALL=1
+.meas tran vin_ov_trip FIND V(vin) WHEN V(ov_ok)=1.65 FALL=1
+.meas tran vin_ov_release FIND V(vin) WHEN V(ov_ok)=1.65 RISE=1
+.meas tran total_current_at_limit FIND V(demand) WHEN V(iavg)=V(iset) RISE=1
+.end

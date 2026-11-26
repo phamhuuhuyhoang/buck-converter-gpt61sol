@@ -1,0 +1,22 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/high_line_max_storage_startup/sim_1795624007_131967d5_transient_20261125T083037_987440.csv",
+  "cpl_enable_s": 0.0027,
+  "startup_output_peak_V": 6.279507160186768,
+  "entered_and_stayed_in_settled_band_s": 0.0020619431792280167,
+  "input_peak_A_after_run": 366.8556823730469,
+  "input_reverse_peak_A_after_run": 613.8114013671875,
+  "aux_peak_A_after_run": 0.5399736166000366,
+  "input_peak_A_including_rail_energization": 1129.8385009765625,
+  "aux_peak_A_including_rail_energization": 28.49810218811035,
+  "longest_over_150A_us_after_run": 58.673814468434266,
+  "longest_over_3kW_us_after_run": 265.59454079839963,
+  "longest_over_150A_us_including_rail_energization": 75.37540091424029,
+  "longest_over_3kW_us_including_rail_energization": 265.59454079839963,
+  "source_10us_screen_pass_after_run": false,
+  "source_10us_screen_pass_including_rail_energization": false,
+  "after_first_0p5ms_until_cpl_enable": {
+    "input_peak_A": 143.40093994140625,
+    "longest_over_150A_us": 0.0,
+    "longest_over_3kW_us": 265.59454079839963
+  }
+}

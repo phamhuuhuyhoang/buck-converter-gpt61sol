@@ -1,0 +1,44 @@
+[
+  {
+    "name": "nominal_sequence",
+    "sha256": "83ca0507178bc37807dee4b1c1f4ac1aeb1978e58442ff2579b24533c099fc02",
+    "controller_instances": 3,
+    "pin_clock_shared_control_kelvin_assertions_pass": true
+  },
+  {
+    "name": "low_line_min_storage",
+    "sha256": "5c980912ccccec334a0bc910363421eb2d960831dfc49c12abe2c8948a6d5a4a",
+    "controller_instances": 3,
+    "pin_clock_shared_control_kelvin_assertions_pass": true
+  },
+  {
+    "name": "high_line_max_storage",
+    "sha256": "b42299dcbd74dd53a17480de19b9f1415d0c9be5aea8b1103b32cc52ca6e5e54",
+    "controller_instances": 3,
+    "pin_clock_shared_control_kelvin_assertions_pass": true
+  },
+  {
+    "name": "steady_10ms",
+    "sha256": "f39ba5164a53aa46210260207c489263f9d5df83551240000123aa82afee4cfa",
+    "controller_instances": 3,
+    "pin_clock_shared_control_kelvin_assertions_pass": true
+  },
+  {
+    "name": "phase_mismatch",
+    "sha256": "a36ba15b644a1ab935414cb84ed17785b8c6008f0fbb913bba57f0852a6e5853",
+    "controller_instances": 3,
+    "pin_clock_shared_control_kelvin_assertions_pass": true
+  },
+  {
+    "name": "startup_low_line_max_storage",
+    "sha256": "f6bf62484ff6e32d9fa7823309e68cea8905aa38767ddaac8a1b9bb4bb0501c2",
+    "controller_instances": 3,
+    "pin_clock_shared_control_kelvin_assertions_pass": true
+  },
+  {
+    "name": "phase_mismatch_adverse",
+    "sha256": "a89af71dd07bb06ecc1ee7450fe6e856f36a6b354d8387cb0b22c885cdddba7d",
+    "controller_instances": 3,
+    "pin_clock_shared_control_kelvin_assertions_pass": true
+  }
+]

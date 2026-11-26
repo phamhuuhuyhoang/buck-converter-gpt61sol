@@ -1,0 +1,36 @@
+Drill report for buck_integrated.kicad_pcb
+Created on 2026-11-25T20:37:02
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  In3.Cu                    in3
+    L5 :  In4.Cu                    in4
+    L6 :  In5.Cu                    in5
+    L7 :  In6.Cu                    in6
+    L8 :  B.Cu                      back
+
+
+Drill file 'buck_integrated-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.250mm  0.0098"  (93 holes))
+    T2  0.300mm  0.0118"  (367 holes))
+    T3  0.350mm  0.0138"  (71 holes))
+    T4  0.400mm  0.0157"  (21 holes))
+    T5  0.900mm  0.0354"  (110 holes))
+    T6  1.000mm  0.0394"  (10 holes))
+    T7  5.500mm  0.2165"  (6 holes))
+    T8  6.000mm  0.2362"  (12 holes))
+
+    Total plated holes count 690
+
+
+Drill file 'buck_integrated-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.200mm  0.1260"  (4 holes))
+
+    Total unplated holes count 4

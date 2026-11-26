@@ -1,0 +1,7 @@
+# Fused input harness
+
+F1 is an off-board Eaton Bussmann JJN-150 Class T fuse in a TM30200-1CR one-pole holder. Mount the guarded holder close to the positive takeoff of the converter branch, before the converter feed cable. Connect the fused output to JIN1 / VIN_PROTECTED. Connect the source return directly to JIN2 / PGND. The fuse holder is mechanically supported by the bench assembly. All converter bias remains downstream of F1. [KiCad harness schematic](input_harness.kicad_sch) · [Harness BOM](BOM.csv)
+
+F1 is rated 150 A and 160 VDC, with a published 20 kA DC interrupt rating. The estimated continuous input at minimum VIN and 2 kW output is 105 A at the 91% efficiency assumption, about 70% of fuse rating. Verify holder and conductor temperature, fitted conductor ampacity, terminations, and available DC fault current for the actual shared-bus installation. Use supply and board terminal measurements to account for harness drop. [Eaton fuse data](https://www.eaton.com/us/en-us/skuPage.JJN-150.html) · [Eaton holder data](https://www.eaton.com/us/en-us/skuPage.TM30200-1CR.html)
+
+F1 independently opens the branch when fault current and duration reach its clearing curve. The bench supply remains responsible for its programmed shutdown and retries. Its 3 kW limit corresponds to approximately 125–143 A over the nominal input range, so a supply-limited fault may leave F1 intact. The fuse also leaves the converter's stored capacitor energy on the PCB side. The prototype scope excludes custom fault fixtures and deliberate high-energy fault injection.

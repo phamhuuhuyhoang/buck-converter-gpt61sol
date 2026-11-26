@@ -1,0 +1,106 @@
+{
+  "cpl_low": [
+    {
+      "start_s": 0.0035,
+      "target_w": 1800,
+      "actual_ramp_end_s": 0.0035736663680871867,
+      "vout_max_v": 6.2476348876953125,
+      "vout_min_v": 6.219224452972412,
+      "max_slew_a_per_us": 3.500015376908891,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    },
+    {
+      "start_s": 0.0049,
+      "target_w": 200,
+      "actual_ramp_end_s": 0.004973352623695975,
+      "vout_max_v": 6.274828910827637,
+      "vout_min_v": 6.246153831481934,
+      "max_slew_a_per_us": 3.5000093183817,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    }
+  ],
+  "cpl_high": [
+    {
+      "start_s": 0.0035,
+      "target_w": 1800,
+      "actual_ramp_end_s": 0.0035736744196740683,
+      "vout_max_v": 6.247330188751221,
+      "vout_min_v": 6.219003677368164,
+      "max_slew_a_per_us": 3.5000106285697257,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    },
+    {
+      "start_s": 0.0049,
+      "target_w": 200,
+      "actual_ramp_end_s": 0.004973376361290274,
+      "vout_max_v": 6.274832248687744,
+      "vout_min_v": 6.245867729187012,
+      "max_slew_a_per_us": 3.5000146506579313,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    }
+  ],
+  "cpl_cold_low": [
+    {
+      "start_s": 0.0035,
+      "target_w": 1800,
+      "actual_ramp_end_s": 0.0035736741193046853,
+      "vout_max_v": 6.24802827835083,
+      "vout_min_v": 6.218698024749756,
+      "max_slew_a_per_us": 3.500014460455361,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    },
+    {
+      "start_s": 0.0049,
+      "target_w": 200,
+      "actual_ramp_end_s": 0.004973358667919833,
+      "vout_max_v": 6.276190757751465,
+      "vout_min_v": 6.245631694793701,
+      "max_slew_a_per_us": 3.500014823099775,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    }
+  ],
+  "cpl_cold_high_gear": [
+    {
+      "start_s": 0.0035,
+      "target_w": 1800,
+      "actual_ramp_end_s": 0.0035736851768158415,
+      "vout_max_v": 6.247939586639404,
+      "vout_min_v": 6.218179225921631,
+      "max_slew_a_per_us": 3.5000195124817424,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    },
+    {
+      "start_s": 0.0049,
+      "target_w": 200,
+      "actual_ramp_end_s": 0.0049733735235535665,
+      "vout_max_v": 6.2762956619262695,
+      "vout_min_v": 6.245142936706543,
+      "max_slew_a_per_us": 3.5000141160714975,
+      "sustained_settling_us": 0.0,
+      "transient_band_pass": true,
+      "slew_pass": true,
+      "settling_pass": true
+    }
+  ]
+}

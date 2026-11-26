@@ -1,0 +1,205 @@
+LTC3890 matched overload with quarter voltage-loop compensation impedance
+.param VIN=22.5 COUT=0.1296 ESR=0.0001 LPH=1.2e-06 RS=0.0006
+.param GSCALE=1 RCOMP=3750 CCOMP=18.8e-09
+.lib LTC3890.sub
+.include protection_analog.inc
+Vinput source 0 {VIN}
+Rsource source cable 1u
+Lcable cable vin 1n Rser=1u
+Cin vin 0 1.56m Rser=2m
+Rtop out fb 6.81k
+Rbottom fb 0 1k
+Rcomp ith z {RCOMP}
+Ccomp z 0 {CCOMP}
+Cpar ith 0 400p
+Css ss 0 10n
+* Iteration2: smooth conductance transition, no artificial switch hysteresis.
+.model PWR_H SW(Ron=3.3m Roff=1G Vt=2.5 Vh=-.1)
+.model PWR_L SW(Ron=1.6m Roff=1G Vt=2.5 Vh=-.1)
+.model BODY D(Is=1n Rs=1m N=1.2 Cjo=1p)
+.model BOOT D(Is=1n Rs=.1 N=1.1 Cjo=1p)
+.model BYPASS D(Is=10u Rs=.1 N=1.05 Cjo=20p BV=30)
+XU1 out freq0 0 sync1 sync0 0 run run out csf2 fb ith ss pg2 tg2 sw2 bst2 bg2 ivcc0 aux 0 vin bg1 bst1 sw1 tg1 pg1 ilim0 ss ith fb csf1 LTC3890
+Rfreq0 freq0 0 27.4k
+Civcc0 ivcc0 0 10u
+Civlocal0 ivcc0 0 1u
+Rilim0 ilim0 0 1T
+Dbypass0 aux ivcc0 BYPASS
+Rpg1 aux pg1 100k
+Dboot1 ivcc0 bst1 BOOT
+Cboot1 bst1 sw1 4.7u
+VISH1 vin hd1 0
+SH1 hd1 sw1 gh1 sw1 PWR_H
+SL1 sw1 0 gl1 0 PWR_L
+DH1 sw1 hd1 BODY
+DL1 0 sw1 BODY
+RGH1 tg1 gh1 1
+RGL1 bg1 gl1 .5
+CGH1 gh1 sw1 {6.24n*GSCALE}
+CGL1 gl1 0 {36n*GSCALE}
+RPDH1 gh1 sw1 100k
+RPDL1 gl1 0 50k
+L1 sw1 cs1 {LPH} Rser=240u
+Rsense1 cs1 out {RS}
+Rcs1 cs1 csf1 10
+Ccs1 csf1 out 1n
+Rpg2 aux pg2 100k
+Dboot2 ivcc0 bst2 BOOT
+Cboot2 bst2 sw2 4.7u
+VISH2 vin hd2 0
+SH2 hd2 sw2 gh2 sw2 PWR_H
+SL2 sw2 0 gl2 0 PWR_L
+DH2 sw2 hd2 BODY
+DL2 0 sw2 BODY
+RGH2 tg2 gh2 1
+RGL2 bg2 gl2 .5
+CGH2 gh2 sw2 {6.24n*GSCALE}
+CGL2 gl2 0 {36n*GSCALE}
+RPDH2 gh2 sw2 100k
+RPDL2 gl2 0 50k
+L2 sw2 cs2 {LPH} Rser=240u
+Rsense2 cs2 out {RS}
+Rcs2 cs2 csf2 10
+Ccs2 csf2 out 1n
+XU2 out freq1 0 sync2 sync1 0 run run out csf4 fb ith ss pg4 tg4 sw4 bst4 bg4 ivcc1 aux 0 vin bg3 bst3 sw3 tg3 pg3 ilim1 ss ith fb csf3 LTC3890
+Rfreq1 freq1 0 27.4k
+Civcc1 ivcc1 0 10u
+Civlocal1 ivcc1 0 1u
+Rilim1 ilim1 0 1T
+Dbypass1 aux ivcc1 BYPASS
+Rpg3 aux pg3 100k
+Dboot3 ivcc1 bst3 BOOT
+Cboot3 bst3 sw3 4.7u
+VISH3 vin hd3 0
+SH3 hd3 sw3 gh3 sw3 PWR_H
+SL3 sw3 0 gl3 0 PWR_L
+DH3 sw3 hd3 BODY
+DL3 0 sw3 BODY
+RGH3 tg3 gh3 1
+RGL3 bg3 gl3 .5
+CGH3 gh3 sw3 {6.24n*GSCALE}
+CGL3 gl3 0 {36n*GSCALE}
+RPDH3 gh3 sw3 100k
+RPDL3 gl3 0 50k
+L3 sw3 cs3 {LPH} Rser=240u
+Rsense3 cs3 out {RS}
+Rcs3 cs3 csf3 10
+Ccs3 csf3 out 1n
+Rpg4 aux pg4 100k
+Dboot4 ivcc1 bst4 BOOT
+Cboot4 bst4 sw4 4.7u
+VISH4 vin hd4 0
+SH4 hd4 sw4 gh4 sw4 PWR_H
+SL4 sw4 0 gl4 0 PWR_L
+DH4 sw4 hd4 BODY
+DL4 0 sw4 BODY
+RGH4 tg4 gh4 1
+RGL4 bg4 gl4 .5
+CGH4 gh4 sw4 {6.24n*GSCALE}
+CGL4 gl4 0 {36n*GSCALE}
+RPDH4 gh4 sw4 100k
+RPDL4 gl4 0 50k
+L4 sw4 cs4 {LPH} Rser=240u
+Rsense4 cs4 out {RS}
+Rcs4 cs4 csf4 10
+Ccs4 csf4 out 1n
+XU3 out freq2 0 sync3 sync2 0 run run out csf6 fb ith ss pg6 tg6 sw6 bst6 bg6 ivcc2 aux 0 vin bg5 bst5 sw5 tg5 pg5 ilim2 ss ith fb csf5 LTC3890
+Rfreq2 freq2 0 27.4k
+Civcc2 ivcc2 0 10u
+Civlocal2 ivcc2 0 1u
+Rilim2 ilim2 0 1T
+Dbypass2 aux ivcc2 BYPASS
+Rpg5 aux pg5 100k
+Dboot5 ivcc2 bst5 BOOT
+Cboot5 bst5 sw5 4.7u
+VISH5 vin hd5 0
+SH5 hd5 sw5 gh5 sw5 PWR_H
+SL5 sw5 0 gl5 0 PWR_L
+DH5 sw5 hd5 BODY
+DL5 0 sw5 BODY
+RGH5 tg5 gh5 1
+RGL5 bg5 gl5 .5
+CGH5 gh5 sw5 {6.24n*GSCALE}
+CGL5 gl5 0 {36n*GSCALE}
+RPDH5 gh5 sw5 100k
+RPDL5 gl5 0 50k
+L5 sw5 cs5 {LPH} Rser=240u
+Rsense5 cs5 out {RS}
+Rcs5 cs5 csf5 10
+Ccs5 csf5 out 1n
+Rpg6 aux pg6 100k
+Dboot6 ivcc2 bst6 BOOT
+Cboot6 bst6 sw6 4.7u
+VISH6 vin hd6 0
+SH6 hd6 sw6 gh6 sw6 PWR_H
+SL6 sw6 0 gl6 0 PWR_L
+DH6 sw6 hd6 BODY
+DL6 0 sw6 BODY
+RGH6 tg6 gh6 1
+RGL6 bg6 gl6 .5
+CGH6 gh6 sw6 {6.24n*GSCALE}
+CGL6 gl6 0 {36n*GSCALE}
+RPDH6 gh6 sw6 100k
+RPDL6 gl6 0 50k
+L6 sw6 cs6 {LPH} Rser=240u
+Rsense6 cs6 out {RS}
+Rcs6 cs6 csf6 10
+Ccs6 csf6 out 1n
+Rsyncend sync3 0 1G
+Cout out 0 {COUT} Rser={ESR}
+
+* Regulated VIN-derived rails approximated here. Separate bias-collapse test covers startup and backfeed.
+Baux_target atarget 0 V=limit(V(vin)-.8,0,5.5)*tanh(time/100u)
+Raux atarget aux .1
+Caux aux 0 144u Rser=10m
+Blogic logic 0 V=limit(V(aux)-.25,0,3.3)
+Bcsref csref 0 V=.5*limit(V(logic)/3.3,0,1)
+Bref ref2v5 0 V=limit(V(aux)-.4,0,2.5)
+Ril_top ref2v5 iset 9.72k
+Ril_bot iset 0 10k
+Vrun_req run_req 0 PWL(0 0 250u 0 250.01u 1)
+Brun run 0 V=3.3*V(run_req)*if(V(aux)>4.8,1,0)
+Vclk clk 0 PULSE(0 1 0 10n 10n 3.98u 8u)
+Bmaster sync0 0 V=V(clk)*V(logic)
+* Accelerated TRACK command for the millisecond switched stress case.
+* The separate firmware/plant case uses the full 100 ms sequence.
+Vsscmd sscmd 0 PWL(0 0 250u 0 1.25m .8 1.27m .815)
+Xtrack ss sscmd logic track_clamp
+Xcc ith iavg iset logic current_ith
+Cavg iavg 0 100n
+Ximon1 cs1 out csref logic mon1 monitor240
+Ravg1 mon1 iavg 10k
+Ximon2 cs2 out csref logic mon2 monitor240
+Ravg2 mon2 iavg 10k
+Ximon3 cs3 out csref logic mon3 monitor240
+Ravg3 mon3 iavg 10k
+Ximon4 cs4 out csref logic mon4 monitor240
+Ravg4 mon4 iavg 10k
+Ximon5 cs5 out csref logic mon5 monitor240
+Ravg5 mon5 iavg 10k
+Ximon6 cs6 out csref logic mon6 monitor240
+Ravg6 mon6 iavg 10k
+
+Vfault fault 0 PWL(0 0 5m 0 5.02m 1 16m 1 16.02m 0)
+Bload out 0 I=max(V(out),0)*(50+V(fault)*(1/.0136-50))
+Bphase phase_sum 0 V=I(L1)+I(L2)+I(L3)+I(L4)+I(L5)+I(L6)
+
+.options plotwinsize=0 reltol=.0003 abstol=1n vntol=1u
+.tran 0 18m 0 100n startup
+.save V(out) V(ith) V(ss) V(phase_sum) V(iavg) V(iset) I(Bload) I(L1) I(L2) I(L3) I(L4) I(L5) I(L6)
+.meas tran pre_vout AVG V(out) FROM 4.5m TO 4.95m
+.meas tran cc_early_out_a AVG I(Bload) FROM 7m TO 8m
+.meas tran cc_final_out_a AVG I(Bload) FROM 15m TO 16m
+.meas tran cc_final_inductor_a AVG V(phase_sum) FROM 15m TO 16m
+.meas tran phase_sum_pkpk PP V(phase_sum) FROM 15m TO 16m
+.meas tran cc_final_min MIN I(Bload) FROM 15m TO 16m
+.meas tran cc_final_max MAX I(Bload) FROM 15m TO 16m
+.meas tran cc_final_vpp PP V(out) FROM 15m TO 16m
+.meas tran recovery_vout AVG V(out) FROM 17.6m TO 18m
+.meas tran phase1_peak MAX I(L1) FROM 5.02m TO 16m
+.meas tran phase2_peak MAX I(L2) FROM 5.02m TO 16m
+.meas tran phase3_peak MAX I(L3) FROM 5.02m TO 16m
+.meas tran phase4_peak MAX I(L4) FROM 5.02m TO 16m
+.meas tran phase5_peak MAX I(L5) FROM 5.02m TO 16m
+.meas tran phase6_peak MAX I(L6) FROM 5.02m TO 16m
+.end

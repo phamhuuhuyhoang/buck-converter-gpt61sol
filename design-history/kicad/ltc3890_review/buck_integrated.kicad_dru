@@ -1,0 +1,31 @@
+(version 1)
+
+(rule "Conventional through vias only"
+  (constraint disallow micro_via blind_via buried_via))
+
+# PCBWay published conventional-process comparison: 0.25 mm at nominal 2.0 mm.
+# Finished hole/tool sizes, plating and thickness tolerance still need DFM signoff.
+(rule "Conventional via drill floor"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.25mm)))
+
+(rule "Conventional via nominal annulus"
+  (condition "A.Type == 'Via'")
+  (constraint annular_width (min 0.15mm)))
+
+(rule "Via lands outside component pads"
+  (condition "A.Type == 'Via' && B.Type == 'Pad'")
+  (constraint physical_clearance (min 0.10mm)))
+
+# Exposed acute corners, short-segment review and enclosed copper gaps are
+# checked by the extended geometry DRC. A pad absorbs a centerline corner,
+# so an unqualified minimum-angle rule would also flag valid land junctions.
+
+# Strict centerline directions, validated against legal and illegal fixtures.
+# Start_X/Start_Y are the coordinate properties in the installed KiCad build.
+(rule "Strict 45 degree track directions"
+  (condition "A.Type == 'Track'")
+  (constraint assertion "A.Start_X == A.End_X || A.Start_Y == A.End_Y || (A.End_X - A.Start_X) == (A.End_Y - A.Start_Y) || (A.End_X - A.Start_X) == (A.Start_Y - A.End_Y)"))
+
+# Track arcs and small enclosed copper-gap areas are checked by
+# analysis/step11/geometry_drc.py using actual saved copper geometry.

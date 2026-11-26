@@ -1,0 +1,57 @@
+reference,net,x_mm,y_mm,side,anchor,anchor_pin,anchor_distance_mm,probe_diameter_mm,added_trace_mm,purpose
+TP101,VIN_PROTECTED,28.69,49.16,B.Cu,U20,2,11.429,1.0,0,Main input and collapse
+TP102,PGND,9.175,49.1235,B.Cu,U20,1,11.405,1.0,0,Bias and input return
+TP103,AUX5V5,26.8,62.4446,B.Cu,U21,1,6.554,1.0,0,5.5 V bias and reverse transient
+TP104,VCC1,38.33,74.37,B.Cu,U1,19,8.399,1.0,0,Controller 1 internal bias
+TP105,VCC2,110.8,71.0127,B.Cu,U2,19,13.016,1.0,0,Controller 2 internal bias
+TP106,VCC3,166.04,71.0318,B.Cu,U3,19,13.252,1.0,0,Controller 3 internal bias
+TP107,BIAS_OK,20.65,59.1,B.Cu,U20,4,7.56,1.0,0,Bias power-good
+TP108,LOGIC3V3,19.2067,61.3667,B.Cu,U21,5,5.721,1.0,0,Logic supply during reset
+TP109,POR_N,25.6,94.2,B.Cu,U31,15,18.651,1.0,0.941,External power-on reset
+TP110,VIN_UV_OK,21.2,90.9686,B.Cu,U30,1,9.33,1.0,0,UVLO comparator output
+TP111,VIN_OV_OK,125.1128,105.2628,B.Cu,U16,4,8.053,1.0,0,OVLO comparator output
+TP112,RUN_PERMIT,58.7474,94.64,B.Cu,U31,9,9.7,1.0,0,Hardware permit to supervisor
+TP113,CTRL_RUN,134.8643,97.6857,B.Cu,U16,2,2.976,1.0,0,Supervisor run request
+TP114,ENABLE6,41.2,74.4,B.Cu,U1,7,2.501,1.0,0.99,Actual six-phase run enable
+TP115,CTRL_LATCH,60.8,107.8,B.Cu,U31,12,19.471,1.0,5.907,Supervisor latch clock
+TP116,SS_CMD,72.2,88.8,B.Cu,RSSE1,1,5.275,1.0,5.846,Filtered 100 ms ramp command
+TP117,SS_SHARED,61.1286,79.0286,B.Cu,CSS1,1,12.43,1.0,0,Shared TRACK/SS
+TP118,VOUT_FB,60.825,54.0022,B.Cu,RFBT1,1,1.998,1.0,0,Output Kelvin feedback
+TP119,OUT_ADC,55.2,89.8,B.Cu,U31,7,5.367,1.0,1.39,MCU output-undervoltage ADC input
+TP120,REF2V5,85.4,84.4,B.Cu,U33,1,4.039,1.0,1.131,ADC and current limit reference
+TP121,IAVG,96.4947,89.0,B.Cu,U32,5,23.337,1.0,0,Summed phase current monitor
+TP122,ISET,78.4,83.6,B.Cu,RILBOT1,1,7.654,1.0,3.253,Aggregate current limit command
+TP123,COMP_SHARED,55.4,81.6,B.Cu,RCOMP1,1,2.245,1.0,1.838,Shared LTC3890 ITH
+TP124,CC_AMP,79.8,91.0,B.Cu,U32,7,8.947,1.0,1.866,Current-limit error amplifier output
+TP125,CS_REF,74.45,74.24,B.Cu,U32,1,1.95,1.0,0,Phase sense zero-current reference
+TP126,AGND,62.225,88.7143,B.Cu,CSS1,2,2.39,1.0,0,Analog probe return near TRACK
+TP127,AGND,101.9,85.4129,B.Cu,RILBOT1,2,20.049,1.0,0,Analog probe return near current regulator
+TP128,AGND,25.92,89.93,B.Cu,U30,4,3.744,1.0,0,Analog return near window and MCU
+TP129,CLK_MASTER,43.6,79.8,B.Cu,U1,5,7.364,1.0,0.9,Master phase clock
+TP130,CLK_LINK1,100.8,79.0,B.Cu,U2,5,6.875,1.0,4.946,Controller 2 phase clock
+TP131,CLK_LINK2,152.0,74.6,B.Cu,U3,5,2.782,0.8,2.473,Controller 3 phase clock
+TP132,AGND,159.45,89.1167,B.Cu,U46,1,9.604,1.0,0,Analog probe return near phases 4 and 6
+TP133,VIN_PROTECTED,46.6,64.0,B.Cu,U1,22,4.014,1.0,1.731,Controller 1 local VIN
+TP134,AUX5V5,41.0,65.2,B.Cu,U1,20,3.625,1.0,3.197,Controller 1 local EXTVCC
+TP135,VIN_PROTECTED,106.0,64.6,B.Cu,U2,22,6.917,1.0,1.1,Controller 2 local VIN
+TP136,AUX5V5,107.2,75.6,B.Cu,U2,20,11.662,1.0,1.5,Controller 2 local EXTVCC
+TP137,VIN_PROTECTED,161.0,64.6,B.Cu,U3,22,6.917,1.0,1.1,Controller 3 local VIN
+TP138,AUX5V5,163.4,70.6,B.Cu,U3,20,10.117,1.0,0.9,Controller 3 local EXTVCC
+TP141,IMON1,30.6,71.8,B.Cu,RAVG1,1,1.935,1.0,0.9,Buffered phase 1 current
+TP142,IMON2,79.6,93.2,B.Cu,RAVG2,1,7.096,1.0,7.138,Buffered phase 2 current
+TP143,IMON3,90.6,57.0,B.Cu,RAVG3,1,1.925,1.0,1.6,Buffered phase 3 current
+TP144,IMON4,121.4,91.0,B.Cu,RAVG4,1,2.019,1.0,1.6,Buffered phase 4 current
+TP145,IMON5,145.0,56.0,B.Cu,RAVG5,1,1.825,1.0,1.5,Buffered phase 5 current
+TP146,IMON6,174.6,93.0,B.Cu,RAVG6,1,1.925,1.0,1.6,Buffered phase 6 current
+TP151,CS1_KELVIN,27.0,69.84,B.Cu,U41,2,2.817,1.0,0,Phase 1 shunt positive
+TP152,VOUTSNS1,32.9443,72.75,B.Cu,U41,3,8.093,1.0,0,Phase 1 shunt negative
+TP153,CS2_KELVIN,56.5168,92.6,B.Cu,U42,2,15.889,1.0,0,Phase 2 shunt positive
+TP154,VOUTSNS2,53.6,76.2,B.Cu,U42,3,24.577,1.0,1.149,Phase 2 shunt negative
+TP155,CS3_KELVIN,92.7574,63.8926,B.Cu,U43,2,11.217,1.0,0,Phase 3 shunt positive
+TP156,VOUTSNS3,94.915,66.175,B.Cu,U43,3,13.9,1.0,0,Phase 3 shunt negative
+TP157,CS4_KELVIN,109.9785,90.0,B.Cu,U44,2,8.012,1.0,0,Phase 4 shunt positive
+TP158,VOUTSNS4,115.4476,84.4476,B.Cu,U44,3,8.001,1.0,0,Phase 4 shunt negative
+TP159,CS5_KELVIN,147.7574,63.8926,B.Cu,U45,2,12.984,1.0,0,Phase 5 shunt positive
+TP160,VOUTSNS5,150.0,66.0,B.Cu,U45,3,15.609,1.0,1.007,Phase 5 shunt negative
+TP161,CS6_KELVIN,152.7802,91.75,B.Cu,U46,2,16.082,1.0,0,Phase 6 shunt positive
+TP162,VOUTSNS6,165.0,79.6,B.Cu,U46,3,13.298,1.0,0.849,Phase 6 shunt negative

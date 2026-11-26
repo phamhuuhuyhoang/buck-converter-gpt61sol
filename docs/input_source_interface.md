@@ -98,4 +98,4 @@ Connect with the supply output disabled, energize the input with the converter d
 
 ## Reproducibility
 
-Run `python3 analysis/input_source_budget.py`. Results are in `analysis/input_source_budget.json`. This is a steady budget and resistance-sensitivity calculation; it also calculates the conditional active-source pulse quantities and idealized retry timeline. No source control-loop, switched fault-current waveform, inrush, inductive hot-plug or cable thermal simulation is claimed.
+Run `python3 design-history/01-requirements-and-feasibility/input_source_budget.py`. Results are in `design-history/01-requirements-and-feasibility/input_source_budget.json`. This is a steady budget and resistance-sensitivity calculation; it also calculates the conditional active-source pulse quantities and idealized retry timeline. No source control-loop, switched fault-current waveform, inrush, inductive hot-plug or cable thermal simulation is claimed.

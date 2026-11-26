@@ -1,0 +1,16 @@
+{
+  "simulator": "LTspice",
+  "test": "31.25 kHz PWM and analog soft-start filter",
+  "measurements": {
+    "command_10ms": 0.0800443531245,
+    "command_50ms": 0.399651660471,
+    "command_90ms": 0.719355027218,
+    "command_100ms": 0.799634189843,
+    "ripple_mid": 0.0033318400383
+  },
+  "failed_measurements": [],
+  "warnings": [],
+  "observations": [
+    "value_scan_skipped"
+  ]
+}

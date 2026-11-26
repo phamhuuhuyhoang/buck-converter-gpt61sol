@@ -1,0 +1,22 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/nominal_sequence_startup/sim_1795595686_8eed1445_transient_20261125T081121_907478.csv",
+  "cpl_enable_s": 0.0027,
+  "startup_output_peak_V": 6.271842002868652,
+  "entered_and_stayed_in_settled_band_s": 0.002061918996532239,
+  "input_peak_A_after_run": 144.91444396972656,
+  "input_reverse_peak_A_after_run": 3.715043783187866,
+  "aux_peak_A_after_run": 0.36097240447998047,
+  "input_peak_A_including_rail_energization": 1754.4014892578125,
+  "aux_peak_A_including_rail_energization": 23.037351608276367,
+  "longest_over_150A_us_after_run": 0.0,
+  "longest_over_3kW_us_after_run": 0.4241775635256857,
+  "longest_over_150A_us_including_rail_energization": 26.24146827145815,
+  "longest_over_3kW_us_including_rail_energization": 26.57892309294692,
+  "source_10us_screen_pass_after_run": true,
+  "source_10us_screen_pass_including_rail_energization": false,
+  "after_first_0p5ms_until_cpl_enable": {
+    "input_peak_A": 144.91444396972656,
+    "longest_over_150A_us": 0.0,
+    "longest_over_3kW_us": 0.4241775635256857
+  }
+}

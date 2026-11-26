@@ -1,0 +1,181 @@
+{
+  "board_side_convention": "X matches KiCad, STEP Y is the negative of KiCad Y, F.Cu surface is Z=0.",
+  "assembly_bbox_mm": [
+    278.0,
+    140.0,
+    207.55
+  ],
+  "bounding_density_w_per_in3_at_2kw": 4.057285568454758,
+  "tested_lug_tool_diameter_mm": 20,
+  "probe_approach_count": 56,
+  "probe_approach_mm": [
+    2,
+    25
+  ],
+  "probe_intersections_with_modeled_rear_fasteners": 0,
+  "front_bank_clearance_nominal_mm": 3.2,
+  "mosfet_nominal_gap_mm": 0.2,
+  "modeled_power_component_interference": 0,
+  "fin_pitch_mm": 10.6,
+  "open_channel_mm": 8.1,
+  "nominal_bond_slot_mm": [
+    2.6,
+    2
+  ],
+  "sink_basis": "Screen uses specified h and ideal fin-base bond. Shoe, mold, TIM and spreading losses are separate.",
+  "terminal_locations_kicad_mm": {
+    "JIN1": [
+      9.0,
+      62.0
+    ],
+    "JIN2": [
+      9.0,
+      80.0
+    ],
+    "JOUTP1": [
+      189.0,
+      11.0
+    ],
+    "JOUTP2": [
+      189.0,
+      129.0
+    ],
+    "JOUTN1": [
+      189.0,
+      29.0
+    ],
+    "JOUTN2": [
+      189.0,
+      111.0
+    ]
+  },
+  "mounting_hole_locations_kicad_mm": {
+    "MH1": [
+      8.0,
+      8.0
+    ],
+    "MH2": [
+      8.0,
+      132.0
+    ],
+    "MH3": [
+      194.0,
+      53.0
+    ],
+    "MH4": [
+      194.0,
+      70.0
+    ]
+  },
+  "sink_aluminum_mass_kg_estimate": 2.3873979568807724,
+  "mosfet_shoe_locations_kicad_mm": {
+    "QH1": [
+      44.0,
+      62.0
+    ],
+    "QH2": [
+      44.0,
+      78.0
+    ],
+    "QH3": [
+      99.0,
+      62.0
+    ],
+    "QH4": [
+      99.0,
+      78.0
+    ],
+    "QH5": [
+      154.0,
+      62.0
+    ],
+    "QH6": [
+      154.0,
+      78.0
+    ],
+    "QLA1": [
+      35.0,
+      64.0
+    ],
+    "QLA2": [
+      53.0,
+      76.0
+    ],
+    "QLA3": [
+      90.0,
+      64.0
+    ],
+    "QLA4": [
+      108.0,
+      76.0
+    ],
+    "QLA5": [
+      145.0,
+      64.0
+    ],
+    "QLA6": [
+      163.0,
+      76.0
+    ],
+    "QLB1": [
+      35.0,
+      56.5
+    ],
+    "QLB2": [
+      53.0,
+      83.5
+    ],
+    "QLB3": [
+      90.0,
+      56.5
+    ],
+    "QLB4": [
+      108.0,
+      83.5
+    ],
+    "QLB5": [
+      145.0,
+      56.5
+    ],
+    "QLB6": [
+      163.0,
+      83.5
+    ]
+  },
+  "conductor_screen": {
+    "hot_copper_resistivity_ohm_m_assumed": 2.12e-08,
+    "output_total_a_reference": 326.53061224489795,
+    "output_tab_current_density_a_mm2_at_equal_share": 1.943634596695821,
+    "output_rail_current_density_a_mm2_at_all_current": 2.2675736961451247,
+    "output_worst_path_copper_uohm": 28.308730158730164,
+    "output_pair_balanced_copper_w": 2.5317281820405517,
+    "output_pair_contact_w_at_20uohm_each_assumption": 6.3973344439816735,
+    "input_pair_copper_w_at_150a": 0.2862,
+    "minimum_bolt_section_output_wing_mm2": 93.0,
+    "minimum_bolt_section_output_tab_mm2": 51.0,
+    "minimum_bolt_section_input_bar_mm2": 37.0
+  },
+  "thermal_screen": [
+    {
+      "h_w_per_m2k": 3,
+      "fin_efficiency": 0.9045433198078741,
+      "sink_air_k_per_w": 0.6219729909331944,
+      "sink_c_at_118_662w_40c_ambient": 113.80455905011472,
+      "heat_at_50k_rise_w": 80.38934283140031
+    },
+    {
+      "h_w_per_m2k": 5,
+      "fin_efficiency": 0.852151032721179,
+      "sink_air_k_per_w": 0.39545152068429695,
+      "sink_c_at_118_662w_40c_ambient": 86.92506834744006,
+      "heat_at_50k_rise_w": 126.43774871184976
+    },
+    {
+      "h_w_per_m2k": 7,
+      "fin_efficiency": 0.8066518947586737,
+      "sink_air_k_per_w": 0.2979023705352373,
+      "sink_c_at_118_662w_40c_ambient": 75.34969109245233,
+      "heat_at_50k_rise_w": 167.8402219833486
+    }
+  ]
+}

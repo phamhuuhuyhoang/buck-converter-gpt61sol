@@ -69,7 +69,7 @@ No startup/fault CPL behavior is specified. An ideal P/V source becomes singular
 
 The earlier 80/120 mF delayed-current-ramp envelopes remain useful historical capacitor-budget estimates. They do **not** model P/V feedback, voltage restoration, CPL bandwidth or the new 100 us settling requirement. Their numerical voltage-allocation margins are not present product-compliance passes.
 
-`analysis/calculate.py` now marks those transient results as inapplicable to the CPL requirement and leaves CPL compliance unassessed. Its steady-state sizing and loss estimates remain illustrative and unchanged.
+`design-history/01-requirements-and-feasibility/calculate.py` now marks those transient results as inapplicable to the CPL requirement and leaves CPL compliance unassessed. Its steady-state sizing and loss estimates remain illustrative and unchanged.
 
 ## Step 2 model and evidence required
 
@@ -81,9 +81,9 @@ The earlier 80/120 mF delayed-current-ramp envelopes remain useful historical ca
 
 ## Reproducibility
 
-Run `python3 analysis/load_profile.py`. Outputs:
+Run `python3 design-history/01-requirements-and-feasibility/load_profile.py`. Outputs:
 
-- `analysis/load_profile.json`: requirements, command timings, nominal references and CPL algebraic corners.
-- `analysis/power_profile_nominal_reference.csv`: commanded power and current **if voltage were exactly 6.25 V**. No measured/simulated converter waveform is included.
+- `design-history/01-requirements-and-feasibility/load_profile.json`: requirements, command timings, nominal references and CPL algebraic corners.
+- `design-history/01-requirements-and-feasibility/power_profile_nominal_reference.csv`: commanded power and current **if voltage were exactly 6.25 V**. No measured/simulated converter waveform is included.
 
 This script does not demonstrate converter settling, stability or transient compliance.

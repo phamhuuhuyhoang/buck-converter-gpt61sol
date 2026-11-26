@@ -1,0 +1,71 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-25T20:33:38",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed",
+            "violations": []
+        },
+        {
+            "path": "/LTC3890 six-phase control/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/f3bd8b37-a10e-4fba-a920-eb411f8ff3de",
+            "violations": []
+        },
+        {
+            "path": "/125 kHz clock, hardware permit and latch/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/017599d0-24ca-4baf-abb9-3691f6d085de",
+            "violations": []
+        },
+        {
+            "path": "/VIN-derived 5.5 V and logic bias/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/e2eb4f13-2f9c-47d9-9b6f-3a769a710e17",
+            "violations": []
+        },
+        {
+            "path": "/Bulk capacitors and prototype power interfaces/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/b880cee7-2d2e-4b30-9f7f-439f7e7cdf56",
+            "violations": []
+        },
+        {
+            "path": "/VIN window and restart supervisor/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/06f57d21-8682-5aa2-b8d4-8031c52d2d5d",
+            "violations": []
+        },
+        {
+            "path": "/Aggregate current regulation and TRACK control/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/d252bef1-24a1-53dc-b8cf-3f6b30e6f513",
+            "violations": []
+        },
+        {
+            "path": "/Rear-side prototype validation probes/",
+            "uuid_path": "/56df7b56-7ef1-480b-8809-adc8043b24ed/4b257227-844b-549c-95a1-642af2a19a64",
+            "violations": []
+        }
+    ],
+    "source": "buck_integrated.kicad_sch"
+}

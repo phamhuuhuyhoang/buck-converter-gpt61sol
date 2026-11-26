@@ -1,0 +1,1695 @@
+{
+  "comparison_width_mm": 0.1524,
+  "tracks_by_layer_width_mm": {
+    "F.Cu": {
+      "0.25": 18,
+      "0.15": 1092,
+      "0.2": 123
+    },
+    "B.Cu": {
+      "0.25": 7,
+      "0.15": 3211,
+      "0.2": 174,
+      "0.3": 1,
+      "0.18": 1,
+      "0.22": 2,
+      "0.4": 1
+    },
+    "In2.Cu": {
+      "0.15": 610,
+      "0.2": 28
+    },
+    "In3.Cu": {
+      "0.15": 1215,
+      "0.2": 36
+    },
+    "In1.Cu": {
+      "0.2": 44,
+      "0.15": 554
+    },
+    "In6.Cu": {
+      "0.15": 379,
+      "0.2": 5
+    },
+    "In5.Cu": {
+      "0.15": 463,
+      "0.2": 8
+    },
+    "In4.Cu": {
+      "0.15": 1173,
+      "0.2": 18
+    }
+  },
+  "below_comparison_width_by_layer": {
+    "F.Cu": 1092,
+    "B.Cu": 3211,
+    "In2.Cu": 610,
+    "In3.Cu": 1215,
+    "In1.Cu": 554,
+    "In6.Cu": 379,
+    "In5.Cu": 463,
+    "In4.Cu": 1173
+  },
+  "below_comparison_width_net_register": [
+    {
+      "layer": "B.Cu",
+      "net": "AGND",
+      "segments": 319
+    },
+    {
+      "layer": "B.Cu",
+      "net": "AUX5V5",
+      "segments": 120
+    },
+    {
+      "layer": "B.Cu",
+      "net": "AUX_FB",
+      "segments": 30
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BG1",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BG2",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BG3",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BG4",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BG5",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BG6",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BIAS_OK",
+      "segments": 46
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BOOST1",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BOOST2",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BOOST3",
+      "segments": 7
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BOOST4",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BOOST5",
+      "segments": 7
+    },
+    {
+      "layer": "B.Cu",
+      "net": "BOOST6",
+      "segments": 7
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CC_AMP",
+      "segments": 16
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CC_ERR_N",
+      "segments": 12
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CC_GATE",
+      "segments": 2
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CC_ISRC",
+      "segments": 15
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CC_Z",
+      "segments": 24
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CLK250K",
+      "segments": 6
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CLK_LINK1",
+      "segments": 13
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CLK_LINK2",
+      "segments": 13
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CLK_MASTER",
+      "segments": 118
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CLOCK_STARTED",
+      "segments": 21
+    },
+    {
+      "layer": "B.Cu",
+      "net": "COMP_SHARED",
+      "segments": 32
+    },
+    {
+      "layer": "B.Cu",
+      "net": "COMP_Z",
+      "segments": 38
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CS1_KELVIN",
+      "segments": 52
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CS2_KELVIN",
+      "segments": 21
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CS3_KELVIN",
+      "segments": 19
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CS4_KELVIN",
+      "segments": 20
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CS5_KELVIN",
+      "segments": 17
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CS6_KELVIN",
+      "segments": 21
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CSF1",
+      "segments": 15
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CSF2",
+      "segments": 21
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CSF3",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CSF4",
+      "segments": 12
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CSF5",
+      "segments": 6
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CSF6",
+      "segments": 10
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CS_REF",
+      "segments": 26
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CTRL_LATCH",
+      "segments": 24
+    },
+    {
+      "layer": "B.Cu",
+      "net": "CTRL_RUN",
+      "segments": 18
+    },
+    {
+      "layer": "B.Cu",
+      "net": "ENABLE6",
+      "segments": 29
+    },
+    {
+      "layer": "B.Cu",
+      "net": "FB6",
+      "segments": 18
+    },
+    {
+      "layer": "B.Cu",
+      "net": "IAVG",
+      "segments": 151
+    },
+    {
+      "layer": "B.Cu",
+      "net": "IMON1",
+      "segments": 10
+    },
+    {
+      "layer": "B.Cu",
+      "net": "IMON2",
+      "segments": 11
+    },
+    {
+      "layer": "B.Cu",
+      "net": "IMON3",
+      "segments": 17
+    },
+    {
+      "layer": "B.Cu",
+      "net": "IMON4",
+      "segments": 7
+    },
+    {
+      "layer": "B.Cu",
+      "net": "IMON5",
+      "segments": 11
+    },
+    {
+      "layer": "B.Cu",
+      "net": "IMON6",
+      "segments": 13
+    },
+    {
+      "layer": "B.Cu",
+      "net": "INPUT_READY",
+      "segments": 58
+    },
+    {
+      "layer": "B.Cu",
+      "net": "ISET",
+      "segments": 6
+    },
+    {
+      "layer": "B.Cu",
+      "net": "LATCH_N",
+      "segments": 18
+    },
+    {
+      "layer": "B.Cu",
+      "net": "LOAD_READY",
+      "segments": 43
+    },
+    {
+      "layer": "B.Cu",
+      "net": "LOGIC3V3",
+      "segments": 124
+    },
+    {
+      "layer": "B.Cu",
+      "net": "MCU_NRST",
+      "segments": 4
+    },
+    {
+      "layer": "B.Cu",
+      "net": "OUT_ADC",
+      "segments": 15
+    },
+    {
+      "layer": "B.Cu",
+      "net": "OV_REF",
+      "segments": 16
+    },
+    {
+      "layer": "B.Cu",
+      "net": "OV_SENSE",
+      "segments": 43
+    },
+    {
+      "layer": "B.Cu",
+      "net": "PG1",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "PG2",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "PG3",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "PG4",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "PG5",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "PG6",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "PGND",
+      "segments": 97
+    },
+    {
+      "layer": "B.Cu",
+      "net": "POR_N",
+      "segments": 19
+    },
+    {
+      "layer": "B.Cu",
+      "net": "REF0V5_RAW",
+      "segments": 13
+    },
+    {
+      "layer": "B.Cu",
+      "net": "REF1V25",
+      "segments": 41
+    },
+    {
+      "layer": "B.Cu",
+      "net": "REF1V25_RAW",
+      "segments": 9
+    },
+    {
+      "layer": "B.Cu",
+      "net": "REF2V5",
+      "segments": 22
+    },
+    {
+      "layer": "B.Cu",
+      "net": "RT1",
+      "segments": 12
+    },
+    {
+      "layer": "B.Cu",
+      "net": "RT2",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "RT3",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "RUN_PERMIT",
+      "segments": 247
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SS_AMP",
+      "segments": 13
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SS_CMD",
+      "segments": 23
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SS_ERR_N",
+      "segments": 33
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SS_GATE",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SS_PWM",
+      "segments": 22
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SS_PWM_F1",
+      "segments": 27
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SS_SHARED",
+      "segments": 63
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SW1",
+      "segments": 8
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SW2",
+      "segments": 4
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SW3",
+      "segments": 5
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SW4",
+      "segments": 7
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SW5",
+      "segments": 5
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SW6",
+      "segments": 7
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SWCLK",
+      "segments": 21
+    },
+    {
+      "layer": "B.Cu",
+      "net": "SWDIO",
+      "segments": 45
+    },
+    {
+      "layer": "B.Cu",
+      "net": "TG1",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "TG2",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "TG3",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "TG4",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "TG5",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "TG6",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "UV_SENSE",
+      "segments": 15
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VCC1",
+      "segments": 80
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VCC2",
+      "segments": 70
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VCC3",
+      "segments": 49
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VIN_OV_OK",
+      "segments": 45
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VIN_PROTECTED",
+      "segments": 85
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VIN_UV_OK",
+      "segments": 197
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VOUTSNS1",
+      "segments": 10
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VOUTSNS2",
+      "segments": 9
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VOUTSNS3",
+      "segments": 16
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VOUTSNS4",
+      "segments": 28
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VOUTSNS5",
+      "segments": 15
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VOUTSNS6",
+      "segments": 10
+    },
+    {
+      "layer": "B.Cu",
+      "net": "VOUT_FB",
+      "segments": 3
+    },
+    {
+      "layer": "B.Cu",
+      "net": "XO4M",
+      "segments": 4
+    },
+    {
+      "layer": "F.Cu",
+      "net": "AGND",
+      "segments": 6
+    },
+    {
+      "layer": "F.Cu",
+      "net": "AUX5V5",
+      "segments": 72
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BG1",
+      "segments": 1
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BG2",
+      "segments": 113
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BG3",
+      "segments": 2
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BG4",
+      "segments": 95
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BG5",
+      "segments": 1
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BG6",
+      "segments": 90
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BIAS_OK",
+      "segments": 30
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BOOST2",
+      "segments": 2
+    },
+    {
+      "layer": "F.Cu",
+      "net": "BOOST4",
+      "segments": 2
+    },
+    {
+      "layer": "F.Cu",
+      "net": "CC_ERR_N",
+      "segments": 1
+    },
+    {
+      "layer": "F.Cu",
+      "net": "CLK250K",
+      "segments": 1
+    },
+    {
+      "layer": "F.Cu",
+      "net": "CLK_MASTER",
+      "segments": 4
+    },
+    {
+      "layer": "F.Cu",
+      "net": "COMP_SHARED",
+      "segments": 2
+    },
+    {
+      "layer": "F.Cu",
+      "net": "CSF3",
+      "segments": 34
+    },
+    {
+      "layer": "F.Cu",
+      "net": "CSF5",
+      "segments": 3
+    },
+    {
+      "layer": "F.Cu",
+      "net": "CSF6",
+      "segments": 1
+    },
+    {
+      "layer": "F.Cu",
+      "net": "CS_REF",
+      "segments": 18
+    },
+    {
+      "layer": "F.Cu",
+      "net": "FB6",
+      "segments": 10
+    },
+    {
+      "layer": "F.Cu",
+      "net": "GH1",
+      "segments": 20
+    },
+    {
+      "layer": "F.Cu",
+      "net": "GH2",
+      "segments": 14
+    },
+    {
+      "layer": "F.Cu",
+      "net": "GH3",
+      "segments": 23
+    },
+    {
+      "layer": "F.Cu",
+      "net": "GH4",
+      "segments": 48
+    },
+    {
+      "layer": "F.Cu",
+      "net": "GH5",
+      "segments": 15
+    },
+    {
+      "layer": "F.Cu",
+      "net": "GH6",
+      "segments": 3
+    },
+    {
+      "layer": "F.Cu",
+      "net": "IAVG",
+      "segments": 4
+    },
+    {
+      "layer": "F.Cu",
+      "net": "IMON2",
+      "segments": 15
+    },
+    {
+      "layer": "F.Cu",
+      "net": "IMON4",
+      "segments": 3
+    },
+    {
+      "layer": "F.Cu",
+      "net": "INPUT_READY",
+      "segments": 21
+    },
+    {
+      "layer": "F.Cu",
+      "net": "ISET",
+      "segments": 2
+    },
+    {
+      "layer": "F.Cu",
+      "net": "LOGIC3V3",
+      "segments": 11
+    },
+    {
+      "layer": "F.Cu",
+      "net": "MCU_NRST",
+      "segments": 1
+    },
+    {
+      "layer": "F.Cu",
+      "net": "OV_REF",
+      "segments": 4
+    },
+    {
+      "layer": "F.Cu",
+      "net": "PGND",
+      "segments": 63
+    },
+    {
+      "layer": "F.Cu",
+      "net": "POR_N",
+      "segments": 14
+    },
+    {
+      "layer": "F.Cu",
+      "net": "REF0V5_RAW",
+      "segments": 30
+    },
+    {
+      "layer": "F.Cu",
+      "net": "REF1V25_RAW",
+      "segments": 3
+    },
+    {
+      "layer": "F.Cu",
+      "net": "REF2V5",
+      "segments": 8
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SS_AMP",
+      "segments": 7
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SS_CMD",
+      "segments": 18
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SW1",
+      "segments": 18
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SW2",
+      "segments": 16
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SW3",
+      "segments": 15
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SW4",
+      "segments": 11
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SW5",
+      "segments": 20
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SW6",
+      "segments": 29
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SWCLK",
+      "segments": 4
+    },
+    {
+      "layer": "F.Cu",
+      "net": "SWDIO",
+      "segments": 67
+    },
+    {
+      "layer": "F.Cu",
+      "net": "TG1",
+      "segments": 1
+    },
+    {
+      "layer": "F.Cu",
+      "net": "TG2",
+      "segments": 7
+    },
+    {
+      "layer": "F.Cu",
+      "net": "TG3",
+      "segments": 9
+    },
+    {
+      "layer": "F.Cu",
+      "net": "TG4",
+      "segments": 3
+    },
+    {
+      "layer": "F.Cu",
+      "net": "TG5",
+      "segments": 2
+    },
+    {
+      "layer": "F.Cu",
+      "net": "TG6",
+      "segments": 18
+    },
+    {
+      "layer": "F.Cu",
+      "net": "VCC1",
+      "segments": 2
+    },
+    {
+      "layer": "F.Cu",
+      "net": "VIN_PROTECTED",
+      "segments": 4
+    },
+    {
+      "layer": "F.Cu",
+      "net": "VIN_UV_OK",
+      "segments": 11
+    },
+    {
+      "layer": "F.Cu",
+      "net": "VOUTSNS1",
+      "segments": 38
+    },
+    {
+      "layer": "F.Cu",
+      "net": "VOUTSNS3",
+      "segments": 2
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "AUX5V5",
+      "segments": 61
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "BG5",
+      "segments": 5
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "CC_AMP",
+      "segments": 3
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "CC_Z",
+      "segments": 12
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "COMP_SHARED",
+      "segments": 2
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "CS2_KELVIN",
+      "segments": 1
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "CSF4",
+      "segments": 2
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "CTRL_LATCH",
+      "segments": 46
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "ENABLE6",
+      "segments": 26
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GH1",
+      "segments": 7
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GH4",
+      "segments": 1
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GH5",
+      "segments": 8
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "GH6",
+      "segments": 12
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "INPUT_READY",
+      "segments": 26
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "LOAD_READY",
+      "segments": 70
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "LOGIC3V3",
+      "segments": 2
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "MCU_NRST",
+      "segments": 3
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "OUT_ADC",
+      "segments": 6
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "PG2",
+      "segments": 2
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "POR_N",
+      "segments": 59
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "REF1V25",
+      "segments": 7
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "REF2V5",
+      "segments": 5
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "SS_SHARED",
+      "segments": 2
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "SW3",
+      "segments": 18
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "SW4",
+      "segments": 2
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "SW5",
+      "segments": 8
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "SWCLK",
+      "segments": 57
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "TG6",
+      "segments": 17
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "UV_SENSE",
+      "segments": 6
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "VCC1",
+      "segments": 3
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "VCC2",
+      "segments": 3
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "VCC3",
+      "segments": 3
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "VIN_UV_OK",
+      "segments": 52
+    },
+    {
+      "layer": "In1.Cu",
+      "net": "VOUTSNS1",
+      "segments": 17
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "AGND",
+      "segments": 29
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "AUX5V5",
+      "segments": 16
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "BG1",
+      "segments": 5
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "BG3",
+      "segments": 17
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "BIAS_OK",
+      "segments": 36
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "CC_ISRC",
+      "segments": 3
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "COMP_SHARED",
+      "segments": 27
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "CSF2",
+      "segments": 24
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "CS_REF",
+      "segments": 41
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "ENABLE6",
+      "segments": 32
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "GH3",
+      "segments": 4
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "IMON1",
+      "segments": 3
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "LATCH_N",
+      "segments": 2
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "LOAD_READY",
+      "segments": 14
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "LOGIC3V3",
+      "segments": 2
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "PGND",
+      "segments": 3
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "POR_N",
+      "segments": 5
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "REF2V5",
+      "segments": 2
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "SS_GATE",
+      "segments": 12
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "SS_PWM",
+      "segments": 24
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "SW2",
+      "segments": 7
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "SW3",
+      "segments": 6
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "SW6",
+      "segments": 9
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "SWCLK",
+      "segments": 177
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "SWDIO",
+      "segments": 29
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "TG1",
+      "segments": 14
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "TG2",
+      "segments": 17
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "TG4",
+      "segments": 13
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "TG6",
+      "segments": 13
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "UV_SENSE",
+      "segments": 2
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "VIN_PROTECTED",
+      "segments": 2
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "VOUT_FB",
+      "segments": 18
+    },
+    {
+      "layer": "In2.Cu",
+      "net": "XO4M",
+      "segments": 2
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "AGND",
+      "segments": 134
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "AUX5V5",
+      "segments": 8
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "BG4",
+      "segments": 10
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "BOOST1",
+      "segments": 4
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CC_AMP",
+      "segments": 17
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CLK_LINK1",
+      "segments": 45
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CLK_MASTER",
+      "segments": 1
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "COMP_SHARED",
+      "segments": 9
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CS2_KELVIN",
+      "segments": 10
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CS3_KELVIN",
+      "segments": 2
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CS4_KELVIN",
+      "segments": 1
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CS5_KELVIN",
+      "segments": 8
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CS_REF",
+      "segments": 8
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "CTRL_LATCH",
+      "segments": 100
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "FB6",
+      "segments": 26
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "GH1",
+      "segments": 3
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "IAVG",
+      "segments": 31
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "LATCH_N",
+      "segments": 18
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "LOAD_READY",
+      "segments": 24
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "LOGIC3V3",
+      "segments": 58
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "OUT_ADC",
+      "segments": 28
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "PG4",
+      "segments": 18
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "PG6",
+      "segments": 4
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "PGND",
+      "segments": 14
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "RUN_PERMIT",
+      "segments": 9
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "SS_PWM",
+      "segments": 17
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "SS_SHARED",
+      "segments": 121
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "SW4",
+      "segments": 23
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "SWDIO",
+      "segments": 344
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "VIN_OV_OK",
+      "segments": 52
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "VOUTSNS2",
+      "segments": 35
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "VOUTSNS3",
+      "segments": 12
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "VOUTSNS4",
+      "segments": 18
+    },
+    {
+      "layer": "In3.Cu",
+      "net": "VOUTSNS5",
+      "segments": 3
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "AUX5V5",
+      "segments": 49
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "BIAS_OK",
+      "segments": 6
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "BOOST6",
+      "segments": 8
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "COMP_SHARED",
+      "segments": 3
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "CTRL_RUN",
+      "segments": 126
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "ENABLE6",
+      "segments": 71
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "FB6",
+      "segments": 23
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "GH2",
+      "segments": 24
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "IAVG",
+      "segments": 166
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "LATCH_N",
+      "segments": 125
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "LOAD_READY",
+      "segments": 98
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "MCU_NRST",
+      "segments": 184
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "PG3",
+      "segments": 4
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "PG5",
+      "segments": 17
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "REF1V25_RAW",
+      "segments": 14
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "REF2V5",
+      "segments": 11
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "SS_CMD",
+      "segments": 56
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "SS_SHARED",
+      "segments": 31
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "SW1",
+      "segments": 7
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "SW3",
+      "segments": 10
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "SWCLK",
+      "segments": 24
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "VOUTSNS1",
+      "segments": 2
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "VOUTSNS2",
+      "segments": 87
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "VOUTSNS5",
+      "segments": 18
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "VOUTSNS6",
+      "segments": 2
+    },
+    {
+      "layer": "In4.Cu",
+      "net": "VOUT_FB",
+      "segments": 7
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "CLK_LINK2",
+      "segments": 41
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "COMP_SHARED",
+      "segments": 23
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "CSF3",
+      "segments": 49
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "FB6",
+      "segments": 11
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "GH4",
+      "segments": 21
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "IAVG",
+      "segments": 26
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "PG6",
+      "segments": 18
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "SS_SHARED",
+      "segments": 17
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "SW5",
+      "segments": 18
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "SWCLK",
+      "segments": 194
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "VOUTSNS3",
+      "segments": 11
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "VOUTSNS5",
+      "segments": 27
+    },
+    {
+      "layer": "In5.Cu",
+      "net": "VOUTSNS6",
+      "segments": 7
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "AGND",
+      "segments": 76
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "AUX5V5",
+      "segments": 19
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "COMP_SHARED",
+      "segments": 38
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "CSF5",
+      "segments": 27
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "CS_REF",
+      "segments": 57
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "FB6",
+      "segments": 18
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "LOGIC3V3",
+      "segments": 1
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "PG1",
+      "segments": 13
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "PG2",
+      "segments": 12
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "PG3",
+      "segments": 18
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "SW1",
+      "segments": 17
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "TG5",
+      "segments": 14
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "VIN_PROTECTED",
+      "segments": 6
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "VOUTSNS3",
+      "segments": 36
+    },
+    {
+      "layer": "In6.Cu",
+      "net": "VOUTSNS6",
+      "segments": 27
+    }
+  ]
+}

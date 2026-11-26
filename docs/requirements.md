@@ -97,7 +97,7 @@ No circuit was optimized and no device performance was established. The load req
 
 These are historical **prescribed-current** envelope allocation results, not present CPL compliance passes. Neither models P/V load feedback or return to the steady-state band. The new 100 us settling and CPL stability requirements are **not evaluated**. The earlier statement that the initial transient study failed was correct for the superseded ±2% combined band.
 
-Efficiency estimates and their shortfalls are unchanged. Requirements clarification does not change the underlying predicted losses. `analysis/calculate.py` now reads the current steady/transient tolerances and efficiency curve from `requirements.json`; it remains an illustrative bounded-parameter study.
+Efficiency estimates and their shortfalls are unchanged. Requirements clarification does not change the underlying predicted losses. `design-history/01-requirements-and-feasibility/calculate.py` now reads the current steady/transient tolerances and efficiency curve from `requirements.json`; it remains an illustrative bounded-parameter study.
 
 ## 6. Step 1 exit criteria
 
@@ -117,3 +117,9 @@ The load is constant power, from 200 W to 1800 W. At nominal voltage a 3.5 A/us 
 ## Development priority update — November 24, 2026
 
 User directed continued design without efficiency optimization. Prioritize datasheet layout, electrical correctness, transient response, protection and thermal/current verification. Earlier efficiency targets remain reference values; defer efficiency-driven optimization and report losses for thermal sizing. This instruction does not waive thermal limits, current capacity, output regulation, transient timing or the no-HDI/no-via-in-pad constraint. Machine baseline revision 0.8.
+
+## First-prototype decisions
+
+The first engineering prototype may use the larger passive bench assembly with custom busbars and heatsink. The density target remains a product packaging requirement. For fault analysis, assume the downstream load can tolerate converter input voltage and has independent protection. The converter PCB, capacitors, sensing circuits and bench cutoff still require a defined fault envelope. The stated load assumption governs the first prototype fault analysis while actual load interface evidence is collected. [Prototype protection validation](validation.md)
+
+The prototype scope excludes custom fault fixtures and fault injection. Independent branch overcurrent protection is an off-board Class T fuse in the positive feed. Programmed supply shutdown remains a separate function. [Fused harness](../kicad/ltc3890_protection/input_harness/README.md)

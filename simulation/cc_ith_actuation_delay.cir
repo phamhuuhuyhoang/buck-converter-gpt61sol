@@ -1,0 +1,18 @@
+Aggregate current limiter actuator diagnostics
+* Drive the aggregate current-sense signal with 32 A, 320 A and 459 A equivalents.
+* Keep ITH at the observed overload-entry level to measure actuator sink current.
+* This isolates the existing Q20 circuit from the power stage and its feedback.
+.include protection_analog.inc
+Vlogic logic 0 3.3
+Viset iset 0 1.2677484787018256
+Vavg iavg 0 PWL(0 0.563976 3.2m 0.563976 3.22m 1.139618 5.2m 1.139618 5.22m 1.418518)
+Vith ith 0 1.61
+Xcc ith iavg iset logic current_ith
+.tran 0 13m 0 2u
+.save V(iavg) V(iset) V(xcc:amp) V(xcc:gate) I(Vith)
+.meas tran current_step WHEN V(iavg)=1.2677484787 RISE=1
+.meas tran gate_at_endpoint FIND V(xcc:gate) AT=7.6m
+.meas tran sink_delay_10ua TRIG V(iavg) VAL=1.2677484787 RISE=1 TARG I(Vith) VAL=-10u FALL=1
+.meas tran sink_delay_100ua TRIG V(iavg) VAL=1.2677484787 RISE=1 TARG I(Vith) VAL=-100u FALL=1
+.meas tran sink_delay_500ua TRIG V(iavg) VAL=1.2677484787 RISE=1 TARG I(Vith) VAL=-500u FALL=1
+.end

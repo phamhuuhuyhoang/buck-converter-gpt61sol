@@ -1,0 +1,354 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid 7407c023-fe23-48c4-a86c-b2d8af644fc4) (paper "A4")
+  (title_block (title "LTC3890 prototype input harness") (rev "FUSED INPUT R1"))
+  (lib_symbols
+(symbol "Device:Fuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at -1.905 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*Fuse*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fuse_0_1"
+			(rectangle
+				(start -0.762 -2.54)
+				(end 0.762 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  )
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 53.34 78.74 0) (mirror y)
+    (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 9da334f4-50c5-5ea5-8f44-9ea0ac44b4bc)
+    (property "Reference" "J1" (at 53.34 71.12 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "Bench branch output" (at 53.34 73.66 0) (effects (font (size 1.27 1.27))))
+
+    (pin "1" (uuid b7bb9ebf-ba99-55ef-8601-d28ddf10a126)) (pin "2" (uuid 1771c464-f9ff-5afe-9f08-8baafc2503a8))
+    (instances (project "input_harness" (path "/7407c023-fe23-48c4-a86c-b2d8af644fc4" (reference "J1") (unit 1)))))
+  (symbol (lib_id "Device:Fuse") (at 124.46 78.74 90)
+    (unit 1) (in_bom yes) (on_board no) (dnp no) (uuid 50f433a4-264b-59a6-952e-f4b8530d6b32)
+    (property "Reference" "F1" (at 124.46 71.12 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "JJN-150 / 150 A Class T" (at 124.46 73.66 0) (effects (font (size 1.27 1.27))))
+    (property "Manufacturer" "Eaton" (at 124.46 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "MPN" "JJN-150" (at 124.46 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (pin "1" (uuid 9e534eef-cbf5-550c-b808-17d10d4d8ef5)) (pin "2" (uuid e57d0136-3e2f-50e7-ac58-0fa66d0da799))
+    (instances (project "input_harness" (path "/7407c023-fe23-48c4-a86c-b2d8af644fc4" (reference "F1") (unit 1)))))
+  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 203.2 78.74 0)
+    (unit 1) (in_bom no) (on_board no) (dnp no) (uuid dac2e032-b2f8-5536-8418-f14bbbaf5927)
+    (property "Reference" "J2" (at 203.2 71.12 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "Converter terminals" (at 203.2 73.66 0) (effects (font (size 1.27 1.27))))
+
+    (pin "1" (uuid db74cb73-5398-58da-94d2-1d410bede6e4)) (pin "2" (uuid 67740378-f3e7-5228-9915-c23e3619f73f))
+    (instances (project "input_harness" (path "/7407c023-fe23-48c4-a86c-b2d8af644fc4" (reference "J2") (unit 1)))))
+  (wire (pts (xy 58.42 78.74) (xy 83.82 78.74)) (stroke (width 0) (type default)) (uuid 660b8c11-c37e-5887-9cae-9c05ed364324))
+  (wire (pts (xy 83.82 78.74) (xy 120.65 78.74)) (stroke (width 0) (type default)) (uuid 772090c2-aaec-556d-8839-4fe3ffeadf47))
+  (wire (pts (xy 128.27 78.74) (xy 154.94 78.74)) (stroke (width 0) (type default)) (uuid 36ebd322-8358-56ed-b731-be6a6bd60e2b))
+  (wire (pts (xy 154.94 78.74) (xy 198.12 78.74)) (stroke (width 0) (type default)) (uuid ddefa345-5f1c-516a-81cb-be2f83765117))
+  (wire (pts (xy 58.42 81.28) (xy 67.31 81.28)) (stroke (width 0) (type default)) (uuid 30cb57b2-3ae2-541b-a1d7-303a7065161a))
+  (wire (pts (xy 67.31 81.28) (xy 67.31 96.52)) (stroke (width 0) (type default)) (uuid 0b56eb25-1c70-5d28-bff0-e92d4bb99fef))
+  (wire (pts (xy 67.31 96.52) (xy 104.14 96.52)) (stroke (width 0) (type default)) (uuid 1f065eb0-b96c-547a-b12d-51aa69314fce))
+  (wire (pts (xy 104.14 96.52) (xy 189.23 96.52)) (stroke (width 0) (type default)) (uuid 58e1e807-dd5d-509d-8b70-0a20c76393fc))
+  (wire (pts (xy 189.23 96.52) (xy 189.23 81.28)) (stroke (width 0) (type default)) (uuid c8a2556c-418a-51f4-abb9-63e49ed4d291))
+  (wire (pts (xy 189.23 81.28) (xy 198.12 81.28)) (stroke (width 0) (type default)) (uuid 9cb0ce7c-7ef2-50c1-90cb-c43920d18733))
+  (label "SOURCE_POS" (at 83.82 78.74 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid bace0ce2-f6f4-55c1-bb6d-4ca069104c05))
+  (label "VIN_PROTECTED" (at 154.94 78.74 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 0e8e4607-17ad-5681-af54-d39e2dd8a9ea))
+  (label "PGND" (at 104.14 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid d45baafd-0164-5a8a-9580-6c0f21475eb0))
+  (text "Mount F1 in a guarded TM30200-1CR holder at the source end of the converter branch." (at 53.34 111.76 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9459f204-d2b6-5945-b171-fa928a232cbf))
+  (text "J2 pin 1 connects to PCB JIN1. J2 pin 2 connects to PCB JIN2." (at 53.34 118.11 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 97536d69-6eae-5edf-a5b2-de90060fc615))
+  (text "The fuse provides overcurrent backup. The bench supply handles its programmed shutdown." (at 53.34 124.46 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 13523f5a-f65d-591d-8f63-e3e19257ec86))
+  (sheet_instances (path "/" (page "1")))
+)

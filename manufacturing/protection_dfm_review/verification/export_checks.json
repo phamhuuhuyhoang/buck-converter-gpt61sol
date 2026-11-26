@@ -1,0 +1,53 @@
+{
+  "state": "engineering review only",
+  "source_sha256": {
+    "aux_bias.kicad_sch": "d89882fe0281235774233da64bb85ee0d29c7b6a2d85bd56a02ceff5066d94e2",
+    "bench_access.kicad_sch": "a251d7761a3c8fa2aaeb0e8b188992e933fbbafe1e1706d0646dcef0a5207cb1",
+    "buck_integrated.kicad_dru": "7d93f2d9d00c0e8bbd0066d6adab897c5cbe3679d1f7a5a3f4e3690f0c25c7de",
+    "buck_integrated.kicad_pcb": "c80315c3db55da24f38920356f93e33b5685393e2da8b95d08fd306d46e2af86",
+    "buck_integrated.kicad_pro": "40f61c673eda53340709c47cd6129dbbccac3d6261d288b7b7909d70f4c383f8",
+    "buck_integrated.kicad_sch": "45dc7ceb53da4446969de1d8150c84ee6fce0cf8acf7f54b0c4ff21db3bf118c",
+    "bulk_interfaces.kicad_sch": "f88eed8c576e6d50e9a738f0591147d6a87d16d810f22ed1098f1c188f1b794b",
+    "clock_reset.kicad_sch": "69d04b1eae6f4a7269a12589d81c8d2ac3d5014a298cc5ae9831ac5547660640",
+    "controllers.kicad_sch": "8f5f0f645c3748c17bf4bd23835a2fc50a5e790d4d935fac24d1d84588dedddf",
+    "current_limit.kicad_sch": "44674cd213f8af5a86f905269451f5c6f3c71d17dd63c01098f97b33c00a73ae",
+    "protection.kicad_sch": "67f59f6076c4172a8596d615c5d370316a318cc1ded04db83af5e03d43e40f56",
+    "input_harness/input_harness.kicad_sch": "855052fa01d788a47497aea435d758265154927b346c7b37772e6b566436792b"
+  },
+  "gerber_layers": [
+    "buck_integrated-B_Cu.gbl",
+    "buck_integrated-B_Mask.gbs",
+    "buck_integrated-B_Paste.gbp",
+    "buck_integrated-B_Silkscreen.gbo",
+    "buck_integrated-Edge_Cuts.gm1",
+    "buck_integrated-F_Cu.gtl",
+    "buck_integrated-F_Mask.gts",
+    "buck_integrated-F_Paste.gtp",
+    "buck_integrated-F_Silkscreen.gto",
+    "buck_integrated-In1_Cu.g1",
+    "buck_integrated-In2_Cu.g2",
+    "buck_integrated-In3_Cu.g3",
+    "buck_integrated-In4_Cu.g4",
+    "buck_integrated-In5_Cu.g5",
+    "buck_integrated-In6_Cu.g6"
+  ],
+  "drc_erc_schematic_parity": "zero",
+  "assembly": {
+    "bom_count": 323,
+    "smt_count": 255,
+    "manual_count": 68,
+    "no_orderable_number_count": 207,
+    "unresolved_ordering_groups": 60,
+    "native_position_refs_outside_bom": [],
+    "candidate_reference_count": 97,
+    "current_limit_ccc1_value": "22n",
+    "source_fuse": "Off-board Eaton JJN-150 in TM30200-1CR"
+  },
+  "dfm_comparison": "verification/vendor_drc/REPORT.md",
+  "mechanical_3d_models": {
+    "footprints": 6,
+    "step_models": 8,
+    "solids_verified": 34,
+    "gerber_layers_unchanged": 15
+  }
+}

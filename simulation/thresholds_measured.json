@@ -1,0 +1,13 @@
+{
+  "simulator": "LTspice",
+  "test": "Nominal input resistor window and aggregate current sense",
+  "measurements": {
+    "vin_uv_release": 19.1576633453,
+    "vin_uv_trip": 18.0462150574,
+    "vin_ov_trip": 26.9972362518,
+    "vin_ov_release": 25.8717842102,
+    "total_current_at_limit": 383.874232668
+  },
+  "failed_measurements": [],
+  "warnings": []
+}

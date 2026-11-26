@@ -1,0 +1,541 @@
+{
+  "board_sha256": "c80315c3db55da24f38920356f93e33b5685393e2da8b95d08fd306d46e2af86",
+  "outline_mm": [
+    200.0,
+    140.0
+  ],
+  "copper_layers": 8,
+  "board_thickness_mm": 2.0,
+  "minimum_track_width_mm": 0.15,
+  "via_drill_histogram_mm": {
+    "0.3": 367,
+    "0.35": 71,
+    "0.25": 93,
+    "0.4": 21
+  },
+  "plated_component_hole_histogram_mm": {
+    "0.9": 110,
+    "6.0": 12,
+    "5.5": 6,
+    "1.0": 10
+  },
+  "npth_histogram_mm": {
+    "3.2": 4
+  },
+  "via_min_land_mm": 0.55,
+  "minimum_nominal_via_annulus_mm": 0.15,
+  "nominal_thickness_to_minimum_via_drill": 8.0,
+  "both_side_tented_via_count": 552,
+  "green_mask_web_mm": 0.127,
+  "drawn_mask_expansion_mm": 0.0,
+  "visible_silkscreen_text_count": 62,
+  "minimum_visible_silkscreen_text_height_mm": 1.0,
+  "minimum_visible_silkscreen_text_stroke_mm": 0.15,
+  "minimum_silkscreen_graphic_stroke_mm": 0.15,
+  "jlcpcb_parallel_same_net_gaps_under_0p25_mm": [
+    {
+      "net": "AGND",
+      "layer": "B.Cu",
+      "gap_mm": 0.026777,
+      "parallel_overlap_mm": 0.176777,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          132.0,
+          53.5
+        ],
+        [
+          131.8,
+          53.3
+        ]
+      ],
+      "track_b_mm": [
+        [
+          131.5,
+          53.25
+        ],
+        [
+          131.8,
+          53.55
+        ]
+      ]
+    },
+    {
+      "net": "ENABLE6",
+      "layer": "B.Cu",
+      "gap_mm": 0.040919,
+      "parallel_overlap_mm": 0.049497,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          41.9,
+          73.7
+        ],
+        [
+          41.2,
+          74.4
+        ]
+      ],
+      "track_b_mm": [
+        [
+          42.75,
+          73.12
+        ],
+        [
+          42.0,
+          73.87
+        ]
+      ]
+    },
+    {
+      "net": "AGND",
+      "layer": "In3.Cu",
+      "gap_mm": 0.05,
+      "parallel_overlap_mm": 0.05,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          151.1,
+          72.05
+        ],
+        [
+          151.1,
+          72.1
+        ]
+      ],
+      "track_b_mm": [
+        [
+          150.9,
+          72.8
+        ],
+        [
+          150.9,
+          71.75
+        ]
+      ]
+    },
+    {
+      "net": "GH2",
+      "layer": "F.Cu",
+      "gap_mm": 0.065,
+      "parallel_overlap_mm": 0.05,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          46.77,
+          76.21
+        ],
+        [
+          48.5,
+          76.21
+        ]
+      ],
+      "track_b_mm": [
+        [
+          48.2,
+          76.45
+        ],
+        [
+          48.25,
+          76.45
+        ]
+      ]
+    },
+    {
+      "net": "VIN_PROTECTED",
+      "layer": "B.Cu",
+      "gap_mm": 0.1,
+      "parallel_overlap_mm": 0.35,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          23.9,
+          50.9
+        ],
+        [
+          14.05,
+          50.9
+        ]
+      ],
+      "track_b_mm": [
+        [
+          17.05,
+          51.15
+        ],
+        [
+          16.7,
+          51.15
+        ]
+      ]
+    },
+    {
+      "net": "GH2",
+      "layer": "F.Cu",
+      "gap_mm": 0.115,
+      "parallel_overlap_mm": 0.05,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          46.77,
+          76.21
+        ],
+        [
+          48.5,
+          76.21
+        ]
+      ],
+      "track_b_mm": [
+        [
+          48.1,
+          76.5
+        ],
+        [
+          48.15,
+          76.5
+        ]
+      ]
+    },
+    {
+      "net": "VIN_PROTECTED",
+      "layer": "B.Cu",
+      "gap_mm": 0.15,
+      "parallel_overlap_mm": 0.1,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          23.9,
+          50.9
+        ],
+        [
+          14.05,
+          50.9
+        ]
+      ],
+      "track_b_mm": [
+        [
+          17.2,
+          51.2
+        ],
+        [
+          17.1,
+          51.2
+        ]
+      ]
+    },
+    {
+      "net": "LOGIC3V3",
+      "layer": "B.Cu",
+      "gap_mm": 0.15,
+      "parallel_overlap_mm": 0.3,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          161.0,
+          91.0
+        ],
+        [
+          161.0,
+          91.7
+        ]
+      ],
+      "track_b_mm": [
+        [
+          160.7,
+          91.4
+        ],
+        [
+          160.7,
+          91.8
+        ]
+      ]
+    },
+    {
+      "net": "GH2",
+      "layer": "F.Cu",
+      "gap_mm": 0.165,
+      "parallel_overlap_mm": 0.05,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          46.77,
+          76.21
+        ],
+        [
+          48.5,
+          76.21
+        ]
+      ],
+      "track_b_mm": [
+        [
+          48.0,
+          76.55
+        ],
+        [
+          48.05,
+          76.55
+        ]
+      ]
+    },
+    {
+      "net": "AGND",
+      "layer": "In3.Cu",
+      "gap_mm": 0.168198,
+      "parallel_overlap_mm": 4.985103,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          150.9,
+          71.75
+        ],
+        [
+          157.35,
+          65.3
+        ]
+      ],
+      "track_b_mm": [
+        [
+          158.25,
+          64.85
+        ],
+        [
+          154.05,
+          69.05
+        ]
+      ]
+    },
+    {
+      "net": "VIN_PROTECTED",
+      "layer": "B.Cu",
+      "gap_mm": 0.2,
+      "parallel_overlap_mm": 2.55,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          23.9,
+          50.9
+        ],
+        [
+          14.05,
+          50.9
+        ]
+      ],
+      "track_b_mm": [
+        [
+          17.25,
+          51.25
+        ],
+        [
+          19.8,
+          51.25
+        ]
+      ]
+    },
+    {
+      "net": "VIN_PROTECTED",
+      "layer": "B.Cu",
+      "gap_mm": 0.2,
+      "parallel_overlap_mm": 1.4,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          23.9,
+          50.9
+        ],
+        [
+          14.05,
+          50.9
+        ]
+      ],
+      "track_b_mm": [
+        [
+          22.2,
+          51.25
+        ],
+        [
+          23.6,
+          51.25
+        ]
+      ]
+    },
+    {
+      "net": "ENABLE6",
+      "layer": "B.Cu",
+      "gap_mm": 0.203553,
+      "parallel_overlap_mm": 0.657609,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          42.25,
+          73.12
+        ],
+        [
+          41.785,
+          73.585
+        ]
+      ],
+      "track_b_mm": [
+        [
+          42.75,
+          73.12
+        ],
+        [
+          42.0,
+          73.87
+        ]
+      ]
+    },
+    {
+      "net": "ENABLE6",
+      "layer": "B.Cu",
+      "gap_mm": 0.203553,
+      "parallel_overlap_mm": 0.707107,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          97.25,
+          73.12
+        ],
+        [
+          96.2,
+          74.17
+        ]
+      ],
+      "track_b_mm": [
+        [
+          97.75,
+          73.12
+        ],
+        [
+          97.0,
+          73.87
+        ]
+      ]
+    },
+    {
+      "net": "ENABLE6",
+      "layer": "B.Cu",
+      "gap_mm": 0.203553,
+      "parallel_overlap_mm": 0.551543,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          152.25,
+          73.12
+        ],
+        [
+          151.2,
+          74.17
+        ]
+      ],
+      "track_b_mm": [
+        [
+          152.75,
+          73.12
+        ],
+        [
+          152.11,
+          73.76
+        ]
+      ]
+    },
+    {
+      "net": "AGND",
+      "layer": "In3.Cu",
+      "gap_mm": 0.203553,
+      "parallel_overlap_mm": 4.101219,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          150.9,
+          71.75
+        ],
+        [
+          157.35,
+          65.3
+        ]
+      ],
+      "track_b_mm": [
+        [
+          154.05,
+          69.1
+        ],
+        [
+          151.1,
+          72.05
+        ]
+      ]
+    },
+    {
+      "net": "GH2",
+      "layer": "F.Cu",
+      "gap_mm": 0.215,
+      "parallel_overlap_mm": 0.05,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          46.77,
+          76.21
+        ],
+        [
+          48.5,
+          76.21
+        ]
+      ],
+      "track_b_mm": [
+        [
+          47.9,
+          76.6
+        ],
+        [
+          47.95,
+          76.6
+        ]
+      ]
+    },
+    {
+      "net": "AGND",
+      "layer": "In3.Cu",
+      "gap_mm": 0.238909,
+      "parallel_overlap_mm": 0.070711,
+      "samples_inside_same_net_zone_fill": 0,
+      "total_samples": 15,
+      "track_a_mm": [
+        [
+          157.35,
+          65.2
+        ],
+        [
+          157.4,
+          65.15
+        ]
+      ],
+      "track_b_mm": [
+        [
+          158.25,
+          64.85
+        ],
+        [
+          154.05,
+          69.05
+        ]
+      ]
+    }
+  ]
+}

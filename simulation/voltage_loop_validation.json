@@ -1,0 +1,102 @@
+{
+  "simulator": "LTspice 26.0.2",
+  "load": "20 m\u03a9 to 13.6 m\u03a9 at 5 ms with 20 \u00b5s transition; unload starts at 16 ms.",
+  "overload_measurement_window_s": [
+    0.015,
+    0.016
+  ],
+  "model": "Three LTC3890 vendor macros; approximated current-limit amplifier, shunt monitors and gate components.",
+  "cases": {
+    "baseline": {
+      "deck": "protection_switched_long_overload.cir",
+      "sha256": "c563f38c487b9ce840542f59cf8a0aed0a6c0e2ba956f20ab1926da180562612",
+      "measurements": {
+        "pre_vout": 6.24628578371,
+        "cc_early_out_a": 437.010734343,
+        "cc_final_out_a": 385.899615594,
+        "cc_final_inductor_a": 382.969955123,
+        "phase_sum_pkpk": 641.311542511,
+        "cc_final_min": 382.382476807,
+        "cc_final_max": 388.57208252,
+        "cc_final_vpp": 0.0841784477234,
+        "recovery_vout": 6.24410364632,
+        "phase1_peak": 126.452850342,
+        "phase2_peak": 126.443862915,
+        "phase3_peak": 126.451301575,
+        "phase4_peak": 126.472579956,
+        "phase5_peak": 126.447921753,
+        "phase6_peak": 126.456695557,
+        "largest_individual_phase_peak_a": 126.472579956,
+        "recovery_to_steady_voltage_band_s": 0.0013453314344236897
+      },
+      "waveform_analysis": {
+        "time_end_s": 0.017999989724099098,
+        "ith_min_v": 0.14526037871837616,
+        "ith_max_v": 2.3995258808135986,
+        "dominant_subharmonic_hz": 23997.600239976004,
+        "dominant_subharmonic_to_750khz_amplitude_ratio": 656.0268942388716
+      }
+    },
+    "half": {
+      "deck": "protection_switched_voltage_loop_half.cir",
+      "sha256": "3811cc35c24fe552a8be7ea926b3d222f4259263a558aaa141d66a454d0760c5",
+      "measurements": {
+        "pre_vout": 6.24628257591,
+        "cc_early_out_a": 437.013527295,
+        "cc_final_out_a": 385.883189866,
+        "cc_final_inductor_a": 384.424589485,
+        "phase_sum_pkpk": 9.0881652832,
+        "cc_final_min": 385.481231689,
+        "cc_final_max": 386.353240967,
+        "cc_final_vpp": 0.0118594169617,
+        "recovery_vout": 6.24454258418,
+        "phase1_peak": 94.6225662231,
+        "phase2_peak": 94.6605606079,
+        "phase3_peak": 94.6363754272,
+        "phase4_peak": 94.6416473389,
+        "phase5_peak": 94.6314315796,
+        "phase6_peak": 94.6218032837,
+        "largest_individual_phase_peak_a": 94.6605606079,
+        "recovery_to_steady_voltage_band_s": 0.0012914680729673965
+      },
+      "waveform_analysis": {
+        "time_end_s": 0.01799999668856454,
+        "ith_min_v": 1.4238011837005615,
+        "ith_max_v": 1.4306018352508545,
+        "dominant_subharmonic_hz": 36996.300369963006,
+        "dominant_subharmonic_to_750khz_amplitude_ratio": 0.1592700858589105
+      }
+    },
+    "quarter": {
+      "deck": "protection_switched_voltage_loop_quarter.cir",
+      "sha256": "b12a009025fa3f1fba7a5ceb66c0834647321650368959dd0e3c87d947a20030",
+      "measurements": {
+        "pre_vout": 6.24629799985,
+        "cc_early_out_a": 436.981741866,
+        "cc_final_out_a": 385.87954099,
+        "cc_final_inductor_a": 384.427048366,
+        "phase_sum_pkpk": 7.77117919922,
+        "cc_final_min": 385.481170654,
+        "cc_final_max": 386.345397949,
+        "cc_final_vpp": 0.0117540359497,
+        "recovery_vout": 6.24564871416,
+        "phase1_peak": 96.3417434692,
+        "phase2_peak": 96.3284378052,
+        "phase3_peak": 96.3285751343,
+        "phase4_peak": 96.3041305542,
+        "phase5_peak": 96.3269271851,
+        "phase6_peak": 96.3212661743,
+        "largest_individual_phase_peak_a": 96.3417434692,
+        "recovery_to_steady_voltage_band_s": 0.0012914307204946636
+      },
+      "waveform_analysis": {
+        "time_end_s": 0.017999999439015632,
+        "ith_min_v": 1.4262052774429321,
+        "ith_max_v": 1.4283819198608398,
+        "dominant_subharmonic_hz": 26997.300269973006,
+        "dominant_subharmonic_to_750khz_amplitude_ratio": 0.052986362117216
+      }
+    }
+  },
+  "analog_model_sha256": "bc4d2838631573fa2cc2be686afef146336d4e353c199a640881d1797743b635"
+}

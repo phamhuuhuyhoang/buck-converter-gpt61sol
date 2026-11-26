@@ -1,0 +1,81 @@
+{
+  "simulator": "LTspice 26.0.2",
+  "deck": "fixture_high_side_short.cir",
+  "opening_time_after_fault_inception_s": [
+    2e-06,
+    1e-05,
+    5e-05,
+    null
+  ],
+  "scope": "Linear failed phase, hypothetical other-phase injection, ideal source-side isolation with cable clamp. Fourth step keeps source connected throughout.",
+  "uninterrupted_case_first_crossings": {
+    "input_crosses_150a_s": 3.031572224765843e-05,
+    "vout_crosses_7v_s": 4.7815722247658844e-05,
+    "adc_crosses_4v_s": 0.00046451572224766893,
+    "out_crosses_16v_s": 0.00042031572224766786
+  },
+  "measures": {
+    "peak_out": [
+      7.33167982101,
+      7.36844825745,
+      7.72196102142,
+      25.5673999786
+    ],
+    "peak_adc": [
+      1.95935714245,
+      1.96790635586,
+      2.0549082756,
+      7.09089994431
+    ],
+    "peak_feed": [
+      93.7081680298,
+      93.7081680298,
+      416.753631592,
+      1563.03405762
+    ],
+    "peak_phase": [
+      680.476867676,
+      680.173706055,
+      765.360351562,
+      1526.09057617
+    ],
+    "peak_iso_voltage": [
+      25.351302743,
+      25.3472737074,
+      26.2505782843,
+      0.93782043457
+    ]
+  },
+  "open_load_measures": {
+    "peak_out": [
+      7.406457901,
+      7.44345808029,
+      7.80456542969,
+      26.3410987854
+    ],
+    "peak_adc": [
+      2.00359249115,
+      2.01348996162,
+      2.10990476608,
+      7.29864501953
+    ],
+    "peak_feed": [
+      93.7081680298,
+      93.7081680298,
+      416.559265137,
+      1553.30175781
+    ],
+    "peak_phase": [
+      679.692260742,
+      679.386352539,
+      764.409729004,
+      1512.61181641
+    ],
+    "peak_iso_voltage": [
+      25.3459094763,
+      25.3418381214,
+      26.2443944216,
+      0.931982040405
+    ]
+  }
+}

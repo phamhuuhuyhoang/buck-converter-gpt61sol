@@ -1,0 +1,54 @@
+{
+  "scope": "Engineering acceptance evidence, separate from native and extended CAD checks. Do not set a gate true without reviewing evidence for the current circuit and PCB.",
+  "gates": [
+    {
+      "id": "E01",
+      "name": "Bias and shutdown sequencing",
+      "passed": false,
+      "evidence": "design-history/12-feedback-correction/results/electrical_readiness.json",
+      "remaining": "Resolve VIN/VCCX interruption; positively inhibit SYNC when relying on low-IQ shutdown; bound inhibit/discharge/holdup timing and bootstrap gate drive."
+    },
+    {
+      "id": "E02",
+      "name": "Control and CPL transients",
+      "passed": false,
+      "evidence": "design-history/14-load-ovp-and-ti-models/load_ovp_and_vendor_controller.md",
+      "remaining": "Execute an exact-part-approved manufacturer controller model in a compatible simulator; verify six-phase synchronization, current sharing, actual load slew and100us settling with1.7% static reserve and physical tolerances/parasitics. Public LM5143 family model is PSpice-encrypted and not approved for the fitted LM5143A-Q1; prior64 authored proxies remain failed."
+    },
+    {
+      "id": "E03",
+      "name": "Controller ground and drive-loop layout",
+      "passed": false,
+      "evidence": "design-history/09-controller-cell-rework/layout_rework.md",
+      "remaining": "Integrate a valid shared-control ground architecture and compact driver geometry across the complete board; cell geometry success is not full-board acceptance."
+    },
+    {
+      "id": "E04",
+      "name": "Autonomous source and output fault protection",
+      "passed": false,
+      "evidence": "design-history/14-load-ovp-and-ti-models/results/verification.json",
+      "remaining": "Nominal load7V/approximately1us trip,8V for1s OVP-circuit withstand and6.25V automatic restart are defined. Bound threshold tolerances, maximum delay, input capacitance/isolation/restart ramp and source energy; implement/verify autonomous protection, input cutoff, discharge, SOA and retry/latch coordination. Updated isolated load-OVP cases are not a complete fault qualification."
+    },
+    {
+      "id": "E05",
+      "name": "Continuous current, thermal and mechanical density",
+      "passed": false,
+      "evidence": "design-history/03-pre-placement-validation/results/worst_case_budgets.json",
+      "remaining": "Existing stacked sink concept exceeds complete-assembly volume and conditional heat rejection. Complete busbar/contact/plating and hot-current proof, natural-convection mechanical design and2kW/40C thermal analysis."
+    },
+    {
+      "id": "E06",
+      "name": "Footprints, stackup and fabricator DFM",
+      "passed": false,
+      "evidence": "design-history/kicad/layout_review/package_audit.csv",
+      "remaining": "Approve real laminate/dielectric/copper/plating/finish construction; recheck copper-weight-specific spacing, hole registration and mask webs. Resolve6mm round inductor-hole deviation, auxiliary inductor selection, paste and power-terminal hardware. Published drill comparison is partial."
+    },
+    {
+      "id": "E07",
+      "name": "Qualified independent-manufacturer BOM and assembly",
+      "passed": false,
+      "evidence": "design-history/kicad/layout_review/review_bom.csv",
+      "remaining": "Select and verify exact primary and independent-manufacturer alternate for every fitted item/variant. Approve pickup origins/rotations, polarity, stencil, heavy THT/terminal assembly process, drawings and acceptance tests."
+    }
+  ]
+}

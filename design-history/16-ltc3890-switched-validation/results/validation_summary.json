@@ -1,0 +1,766 @@
+{
+  "cases": [
+    {
+      "name": "nominal_sequence",
+      "status": "completed",
+      "job_id": "sim_1795595686_8eed1445",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.007
+      },
+      "requested_deck_sha256": "83ca0507178bc37807dee4b1c1f4ac1aeb1978e58442ff2579b24533c099fc02",
+      "executed_deck_sha256": "83ca0507178bc37807dee4b1c1f4ac1aeb1978e58442ff2579b24533c099fc02",
+      "final_V": 6.24826401098,
+      "ripple_V_pp": 0.000568866729736,
+      "phase_mean_A": [
+        53.3134043198,
+        53.3635472174,
+        53.3847258149,
+        53.3228911594,
+        53.4135642391,
+        53.292903126
+      ],
+      "max_phase_mean_deviation_pct": 0.12194954380118084,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": true,
+      "startup_peak_V": 6.271842002868652,
+      "ramp_voltage_min_V": 6.2330217361450195,
+      "ramp_voltage_max_V": 6.263465404510498,
+      "all_ramps_dynamic_band_pass": true,
+      "all_ramps_settled100us_pass": true,
+      "all_ramps_slew_screen_pass": true,
+      "settling_us_with_1p8pct_reserve": [
+        23.138280374738855,
+        3.843088150537119,
+        29.74204290673039
+      ],
+      "settled100us_with_1p8pct_reserve_pass": true,
+      "switch_frequency_Hz": 124999.95417958351,
+      "phase_deg": {
+        "1": 0,
+        "2": 180.0429942599186,
+        "3": 60.44165753125649,
+        "4": 240.49242313521273,
+        "5": 120.92220399301748,
+        "6": 300.910260594215
+      },
+      "six_phase_clock_screen_pass": true,
+      "min_high_side_gate_plateau_V": 5.50914192199707,
+      "min_low_side_gate_plateau_V": 5.239448070526123,
+      "startup_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/nominal_sequence_startup/sim_1795595686_8eed1445_transient_20261125T081121_907478.csv",
+        "cpl_enable_s": 0.0027,
+        "startup_output_peak_V": 6.271842002868652,
+        "entered_and_stayed_in_settled_band_s": 0.002061918996532239,
+        "input_peak_A_after_run": 144.91444396972656,
+        "input_reverse_peak_A_after_run": 3.715043783187866,
+        "aux_peak_A_after_run": 0.36097240447998047,
+        "input_peak_A_including_rail_energization": 1754.4014892578125,
+        "aux_peak_A_including_rail_energization": 23.037351608276367,
+        "longest_over_150A_us_after_run": 0.0,
+        "longest_over_3kW_us_after_run": 0.4241775635256857,
+        "longest_over_150A_us_including_rail_energization": 26.24146827145815,
+        "longest_over_3kW_us_including_rail_energization": 26.57892309294692,
+        "source_10us_screen_pass_after_run": true,
+        "source_10us_screen_pass_including_rail_energization": false,
+        "after_first_0p5ms_until_cpl_enable": {
+          "input_peak_A": 144.91444396972656,
+          "longest_over_150A_us": 0.0,
+          "longest_over_3kW_us": 0.4241775635256857
+        }
+      },
+      "load_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/nominal_sequence_load_source/sim_1795595686_8eed1445_transient_20261125T083323_027653.csv",
+        "windows": [
+          {
+            "from_s": 0.0027,
+            "to_s": 0.0032,
+            "input_peak_A": 13.773667335510254,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 309.9075150489807,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0032,
+            "to_s": 0.0044,
+            "input_peak_A": 102.36447143554688,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2303.2006072998047,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0044,
+            "to_s": 0.0056,
+            "input_peak_A": 96.3451156616211,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2167.7651023864746,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0056,
+            "to_s": 0.007,
+            "input_peak_A": 113.52406311035156,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2554.29141998291,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          }
+        ],
+        "longest_over_150A_us": 0.0,
+        "longest_over_3kW_us": 0.0,
+        "all_load_intervals_source_10us_screen_pass": true
+      },
+      "required_waveform_metrics_available": true
+    },
+    {
+      "name": "low_line_min_storage",
+      "status": "completed",
+      "job_id": "sim_1795622956_00ea9f99",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.007
+      },
+      "requested_deck_sha256": "5c980912ccccec334a0bc910363421eb2d960831dfc49c12abe2c8948a6d5a4a",
+      "executed_deck_sha256": "5c980912ccccec334a0bc910363421eb2d960831dfc49c12abe2c8948a6d5a4a",
+      "final_V": 6.24816469175,
+      "ripple_V_pp": 0.000746726989746,
+      "phase_mean_A": [
+        53.2815877483,
+        53.3452640305,
+        53.3979334654,
+        53.3428823961,
+        53.4120992551,
+        53.3153795546
+      ],
+      "max_phase_mean_deviation_pct": 0.12671855999646375,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": true,
+      "startup_peak_V": 6.267426490783691,
+      "ramp_voltage_min_V": 6.232405185699463,
+      "ramp_voltage_max_V": 6.264140605926514,
+      "all_ramps_dynamic_band_pass": true,
+      "all_ramps_settled100us_pass": true,
+      "all_ramps_slew_screen_pass": true,
+      "settling_us_with_1p8pct_reserve": [
+        25.745498950820526,
+        3.9766812666031797,
+        30.000920158152443
+      ],
+      "settled100us_with_1p8pct_reserve_pass": true,
+      "switch_frequency_Hz": 124985.14216754877,
+      "phase_deg": {
+        "1": 0,
+        "2": 180.0483585077237,
+        "3": 60.97292511307647,
+        "4": 240.8923414366301,
+        "5": 121.81438398556855,
+        "6": 301.6186722921242
+      },
+      "six_phase_clock_screen_pass": true,
+      "min_high_side_gate_plateau_V": 5.392887115478516,
+      "min_low_side_gate_plateau_V": 5.12080192565918,
+      "startup_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/low_line_min_storage_startup/sim_1795622956_00ea9f99_transient_20261125T081649_337625.csv",
+        "cpl_enable_s": 0.0027,
+        "startup_output_peak_V": 6.267426490783691,
+        "entered_and_stayed_in_settled_band_s": 0.0020619249252708783,
+        "input_peak_A_after_run": 312.61505126953125,
+        "input_reverse_peak_A_after_run": 537.390625,
+        "aux_peak_A_after_run": 0.5074399709701538,
+        "input_peak_A_including_rail_energization": 982.21337890625,
+        "aux_peak_A_including_rail_energization": 28.33720588684082,
+        "longest_over_150A_us_after_run": 54.60565018841903,
+        "longest_over_3kW_us_after_run": 55.85650570706437,
+        "longest_over_150A_us_including_rail_energization": 73.94461124390217,
+        "longest_over_3kW_us_including_rail_energization": 74.42664161699668,
+        "source_10us_screen_pass_after_run": false,
+        "source_10us_screen_pass_including_rail_energization": false,
+        "after_first_0p5ms_until_cpl_enable": {
+          "input_peak_A": 111.85739135742188,
+          "longest_over_150A_us": 0.0,
+          "longest_over_3kW_us": 0.0
+        }
+      },
+      "load_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/low_line_min_storage_load_source/sim_1795622956_00ea9f99_transient_20261125T083321_146696.csv",
+        "windows": [
+          {
+            "from_s": 0.0027,
+            "to_s": 0.0032,
+            "input_peak_A": 10.494340896606445,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 219.59408326148989,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0032,
+            "to_s": 0.0044,
+            "input_peak_A": 129.88319396972656,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2717.8058338165283,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0044,
+            "to_s": 0.0056,
+            "input_peak_A": 89.96041107177734,
+            "input_reverse_peak_A": 21.108001708984375,
+            "power_peak_W": 1882.421601676941,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0056,
+            "to_s": 0.007,
+            "input_peak_A": 142.78341674804688,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2987.742995452881,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          }
+        ],
+        "longest_over_150A_us": 0.0,
+        "longest_over_3kW_us": 0.0,
+        "all_load_intervals_source_10us_screen_pass": true
+      },
+      "required_waveform_metrics_available": true
+    },
+    {
+      "name": "high_line_max_storage",
+      "status": "completed",
+      "job_id": "sim_1795624007_131967d5",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.007
+      },
+      "requested_deck_sha256": "b42299dcbd74dd53a17480de19b9f1415d0c9be5aea8b1103b32cc52ca6e5e54",
+      "executed_deck_sha256": "b42299dcbd74dd53a17480de19b9f1415d0c9be5aea8b1103b32cc52ca6e5e54",
+      "final_V": 6.24833747507,
+      "ripple_V_pp": 0.000297546386719,
+      "phase_mean_A": [
+        53.3159983435,
+        53.3793388717,
+        53.3659281261,
+        53.324627895,
+        53.4058143786,
+        53.296550103
+      ],
+      "max_phase_mean_deviation_pct": 0.10829155563885084,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": true,
+      "startup_peak_V": 6.279507160186768,
+      "ramp_voltage_min_V": 6.233222484588623,
+      "ramp_voltage_max_V": 6.26315975189209,
+      "all_ramps_dynamic_band_pass": true,
+      "all_ramps_settled100us_pass": true,
+      "all_ramps_slew_screen_pass": true,
+      "settling_us_with_1p8pct_reserve": [
+        25.619223921273612,
+        6.341324840110525,
+        29.859498916206228
+      ],
+      "settled100us_with_1p8pct_reserve_pass": true,
+      "switch_frequency_Hz": 125003.06111967615,
+      "phase_deg": {
+        "1": 0,
+        "2": 179.9955271517059,
+        "3": 60.61582595124173,
+        "4": 240.60371260948816,
+        "5": 121.27068516612051,
+        "6": 301.2708588009551
+      },
+      "six_phase_clock_screen_pass": true,
+      "min_high_side_gate_plateau_V": 5.598775863647461,
+      "min_low_side_gate_plateau_V": 5.336632251739502,
+      "startup_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/high_line_max_storage_startup/sim_1795624007_131967d5_transient_20261125T083037_987440.csv",
+        "cpl_enable_s": 0.0027,
+        "startup_output_peak_V": 6.279507160186768,
+        "entered_and_stayed_in_settled_band_s": 0.0020619431792280167,
+        "input_peak_A_after_run": 366.8556823730469,
+        "input_reverse_peak_A_after_run": 613.8114013671875,
+        "aux_peak_A_after_run": 0.5399736166000366,
+        "input_peak_A_including_rail_energization": 1129.8385009765625,
+        "aux_peak_A_including_rail_energization": 28.49810218811035,
+        "longest_over_150A_us_after_run": 58.673814468434266,
+        "longest_over_3kW_us_after_run": 265.59454079839963,
+        "longest_over_150A_us_including_rail_energization": 75.37540091424029,
+        "longest_over_3kW_us_including_rail_energization": 265.59454079839963,
+        "source_10us_screen_pass_after_run": false,
+        "source_10us_screen_pass_including_rail_energization": false,
+        "after_first_0p5ms_until_cpl_enable": {
+          "input_peak_A": 143.40093994140625,
+          "longest_over_150A_us": 0.0,
+          "longest_over_3kW_us": 265.59454079839963
+        }
+      },
+      "load_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/high_line_max_storage_load_source/sim_1795624007_131967d5_transient_20261125T083226_318216.csv",
+        "windows": [
+          {
+            "from_s": 0.0027,
+            "to_s": 0.0032,
+            "input_peak_A": 9.557741165161133,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 230.10261855125427,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0032,
+            "to_s": 0.0044,
+            "input_peak_A": 118.13337707519531,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2844.061053085327,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0044,
+            "to_s": 0.0056,
+            "input_peak_A": 77.75898742675781,
+            "input_reverse_peak_A": 21.378768920898438,
+            "power_peak_W": 1872.0476222991942,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0056,
+            "to_s": 0.007,
+            "input_peak_A": 129.98391723632812,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 3129.3628074645994,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 27.151542826238384,
+            "source_10us_screen_pass": false
+          }
+        ],
+        "longest_over_150A_us": 0.0,
+        "longest_over_3kW_us": 27.151542826238384,
+        "all_load_intervals_source_10us_screen_pass": false
+      },
+      "required_waveform_metrics_available": true
+    },
+    {
+      "name": "steady_10ms",
+      "status": "completed",
+      "job_id": "sim_1795625070_6e3bbec8",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.014
+      },
+      "requested_deck_sha256": "f39ba5164a53aa46210260207c489263f9d5df83551240000123aa82afee4cfa",
+      "executed_deck_sha256": "f39ba5164a53aa46210260207c489263f9d5df83551240000123aa82afee4cfa",
+      "final_V": 6.24826399732,
+      "ripple_V_pp": 0.000575542449951,
+      "phase_mean_A": [
+        53.3396644411,
+        53.338439767,
+        53.3520841804,
+        53.3539778457,
+        53.3525147188,
+        53.3554321917
+      ],
+      "max_phase_mean_deviation_pct": 0.019205266289146206,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": true,
+      "switch_frequency_Hz": 125002.50828734072,
+      "phase_deg": {
+        "1": 0,
+        "2": 180.05281979672176,
+        "3": 60.39679045708439,
+        "4": 240.50310873833354,
+        "5": 121.01210559115786,
+        "6": 301.1347268246496
+      },
+      "six_phase_clock_screen_pass": true,
+      "min_high_side_gate_plateau_V": 5.509143829345703,
+      "min_low_side_gate_plateau_V": 5.239450454711914,
+      "steady_window_drift": {
+        "V(out)": 8.904853920910227e-08,
+        "I(Bload)": -4.580417339639098e-06,
+        "I(L1)": -4.309763955490098e-05,
+        "I(L2)": 0.000935962151942249,
+        "I(L3)": -0.0003790276656019387,
+        "I(L4)": -0.0006816941704670398,
+        "I(L5)": -0.0004920794025977671,
+        "I(L6)": 0.0008090647218566005
+      },
+      "steady_window_drift_pass": true,
+      "required_waveform_metrics_available": true
+    },
+    {
+      "name": "phase_mismatch",
+      "status": "completed",
+      "job_id": "sim_1795623595_9015246b",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.007
+      },
+      "requested_deck_sha256": "a36ba15b644a1ab935414cb84ed17785b8c6008f0fbb913bba57f0852a6e5853",
+      "executed_deck_sha256": "a36ba15b644a1ab935414cb84ed17785b8c6008f0fbb913bba57f0852a6e5853",
+      "final_V": 6.24827014364,
+      "ripple_V_pp": 0.00300693511963,
+      "phase_mean_A": [
+        52.7707102965,
+        53.3036799299,
+        53.2552102444,
+        53.6311784832,
+        52.7456435194,
+        54.3844331029
+      ],
+      "max_phase_mean_deviation_pct": 1.9418683579413676,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": true,
+      "startup_peak_V": 6.26763391494751,
+      "ramp_voltage_min_V": 6.2318596839904785,
+      "ramp_voltage_max_V": 6.264022350311279,
+      "all_ramps_dynamic_band_pass": true,
+      "all_ramps_settled100us_pass": true,
+      "all_ramps_slew_screen_pass": true,
+      "settling_us_with_1p8pct_reserve": [
+        30.89678444617933,
+        3.9233451587907324,
+        30.263833134228264
+      ],
+      "settled100us_with_1p8pct_reserve_pass": true,
+      "switch_frequency_Hz": 125007.24011703284,
+      "phase_deg": {
+        "1": 0,
+        "2": 180.07455234287104,
+        "3": 60.58413091785118,
+        "4": 240.66259954342186,
+        "5": 121.18515278352537,
+        "6": 301.18552745487267
+      },
+      "six_phase_clock_screen_pass": true,
+      "min_high_side_gate_plateau_V": 5.3858489990234375,
+      "min_low_side_gate_plateau_V": 5.119507789611816,
+      "startup_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/phase_mismatch_startup/sim_1795623595_9015246b_transient_20261125T082656_769528.csv",
+        "cpl_enable_s": 0.0027,
+        "startup_output_peak_V": 6.26763391494751,
+        "entered_and_stayed_in_settled_band_s": 0.0020618374173141806,
+        "input_peak_A_after_run": 355.8097229003906,
+        "input_reverse_peak_A_after_run": 618.52099609375,
+        "aux_peak_A_after_run": 0.46864011883735657,
+        "input_peak_A_including_rail_energization": 1130.1790771484375,
+        "aux_peak_A_including_rail_energization": 26.88709259033203,
+        "longest_over_150A_us_after_run": 57.77395150067491,
+        "longest_over_3kW_us_after_run": 61.8124775811277,
+        "longest_over_150A_us_including_rail_energization": 75.37900841485343,
+        "longest_over_3kW_us_including_rail_energization": 77.073420282299,
+        "source_10us_screen_pass_after_run": false,
+        "source_10us_screen_pass_including_rail_energization": false,
+        "after_first_0p5ms_until_cpl_enable": {
+          "input_peak_A": 96.61582946777344,
+          "longest_over_150A_us": 0.0,
+          "longest_over_3kW_us": 0.0
+        }
+      },
+      "load_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/phase_mismatch_load_source/sim_1795623595_9015246b_transient_20261125T083328_229385.csv",
+        "windows": [
+          {
+            "from_s": 0.0027,
+            "to_s": 0.0032,
+            "input_peak_A": 9.068266868591309,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 218.31852486133576,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0032,
+            "to_s": 0.0044,
+            "input_peak_A": 112.32862854003906,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2704.31173210144,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0044,
+            "to_s": 0.0056,
+            "input_peak_A": 77.81693267822266,
+            "input_reverse_peak_A": 17.951190948486328,
+            "power_peak_W": 1873.4426542282104,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0056,
+            "to_s": 0.007,
+            "input_peak_A": 123.47937774658203,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2972.7660192489625,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          }
+        ],
+        "longest_over_150A_us": 0.0,
+        "longest_over_3kW_us": 0.0,
+        "all_load_intervals_source_10us_screen_pass": true
+      },
+      "required_waveform_metrics_available": true
+    },
+    {
+      "name": "startup_low_line_max_storage",
+      "status": "completed",
+      "job_id": "sim_1795624664_c8344478",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.007
+      },
+      "requested_deck_sha256": "f6bf62484ff6e32d9fa7823309e68cea8905aa38767ddaac8a1b9bb4bb0501c2",
+      "executed_deck_sha256": "f6bf62484ff6e32d9fa7823309e68cea8905aa38767ddaac8a1b9bb4bb0501c2",
+      "final_V": 6.24816448403,
+      "ripple_V_pp": 0.000783443450928,
+      "phase_mean_A": [
+        53.2694358836,
+        53.3223675957,
+        53.4005667411,
+        53.3505661244,
+        53.4199884403,
+        53.3315598964
+      ],
+      "max_phase_mean_deviation_pct": 0.14929010113232666,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": true,
+      "startup_peak_V": 6.265267848968506,
+      "ramp_voltage_min_V": 6.232762813568115,
+      "ramp_voltage_max_V": 6.2491655349731445,
+      "all_ramps_dynamic_band_pass": true,
+      "all_ramps_settled100us_pass": true,
+      "all_ramps_slew_screen_pass": true,
+      "settling_us_with_1p8pct_reserve": [
+        32.77735094076375
+      ],
+      "settled100us_with_1p8pct_reserve_pass": true,
+      "switch_frequency_Hz": 125012.44864758308,
+      "phase_deg": {
+        "1": 0,
+        "2": 180.05889321647146,
+        "3": 61.63981405238966,
+        "4": 241.84701394881097,
+        "5": 122.230629903161,
+        "6": 302.4786078767791
+      },
+      "six_phase_clock_screen_pass": true,
+      "min_high_side_gate_plateau_V": 5.392892837524414,
+      "min_low_side_gate_plateau_V": 5.120903968811035,
+      "startup_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/startup_low_line_max_storage_startup/sim_1795624664_c8344478_transient_20261125T084439_658236.csv",
+        "cpl_enable_s": 0.0036,
+        "startup_output_peak_V": 6.265267848968506,
+        "entered_and_stayed_in_settled_band_s": 0.0030285019269320557,
+        "input_peak_A_after_run": 313.5890808105469,
+        "input_reverse_peak_A_after_run": 538.4739379882812,
+        "aux_peak_A_after_run": 0.4907900393009186,
+        "input_peak_A_including_rail_energization": 982.2135620117188,
+        "aux_peak_A_including_rail_energization": 28.337345123291016,
+        "longest_over_150A_us_after_run": 54.611338627614025,
+        "longest_over_3kW_us_after_run": 55.855919621348555,
+        "longest_over_150A_us_including_rail_energization": 73.94461576805787,
+        "longest_over_3kW_us_including_rail_energization": 74.42664623994173,
+        "source_10us_screen_pass_after_run": false,
+        "source_10us_screen_pass_including_rail_energization": false,
+        "after_first_0p5ms_until_cpl_enable": {
+          "input_peak_A": 112.44913482666016,
+          "longest_over_150A_us": 0.0,
+          "longest_over_3kW_us": 0.0
+        }
+      },
+      "load_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/startup_low_line_max_storage_load_source/sim_1795624664_c8344478_transient_20261125T084443_966791.csv",
+        "windows": [
+          {
+            "from_s": 0.0036,
+            "to_s": 0.0056,
+            "input_peak_A": 11.29663372039795,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 236.3820605993271,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0056,
+            "to_s": 0.007,
+            "input_peak_A": 140.4336395263672,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2938.5739070892337,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          }
+        ],
+        "longest_over_150A_us": 0.0,
+        "longest_over_3kW_us": 0.0,
+        "all_load_intervals_source_10us_screen_pass": true
+      },
+      "required_waveform_metrics_available": true
+    },
+    {
+      "name": "phase_mismatch_adverse",
+      "status": "completed",
+      "job_id": "sim_1795624229_a9c47bab",
+      "simulation_range_s": {
+        "time_start": 0,
+        "time_end": 0.007
+      },
+      "requested_deck_sha256": "a89af71dd07bb06ecc1ee7450fe6e856f36a6b354d8387cb0b22c885cdddba7d",
+      "executed_deck_sha256": "a89af71dd07bb06ecc1ee7450fe6e856f36a6b354d8387cb0b22c885cdddba7d",
+      "final_V": 6.24827043451,
+      "ripple_V_pp": 0.00299835205078,
+      "phase_mean_A": [
+        48.6877703652,
+        57.3374836222,
+        50.6140771762,
+        56.3032060947,
+        51.3897160186,
+        55.758132607
+      ],
+      "max_phase_mean_deviation_pct": 8.736208560429159,
+      "final_voltage_screen_pass": true,
+      "failed_measurements": [],
+      "warnings": [],
+      "phase_sharing_5pct_engineering_screen_pass": false,
+      "startup_peak_V": 6.267666339874268,
+      "ramp_voltage_min_V": 6.231891632080078,
+      "ramp_voltage_max_V": 6.264059543609619,
+      "all_ramps_dynamic_band_pass": true,
+      "all_ramps_settled100us_pass": true,
+      "all_ramps_slew_screen_pass": true,
+      "settling_us_with_1p8pct_reserve": [
+        30.90513728015113,
+        3.9535142660586735,
+        30.27904570712496
+      ],
+      "settled100us_with_1p8pct_reserve_pass": true,
+      "switch_frequency_Hz": 124999.89983368783,
+      "phase_deg": {
+        "1": 0,
+        "2": 180.0542748822725,
+        "3": 60.59772001423312,
+        "4": 240.6927083305412,
+        "5": 121.17746670227956,
+        "6": 301.29589023266414
+      },
+      "six_phase_clock_screen_pass": true,
+      "min_high_side_gate_plateau_V": 5.387636184692383,
+      "min_low_side_gate_plateau_V": 5.1193695068359375,
+      "startup_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/phase_mismatch_adverse_startup/sim_1795624229_a9c47bab_transient_20261125T083756_290681.csv",
+        "cpl_enable_s": 0.0027,
+        "startup_output_peak_V": 6.267666339874268,
+        "entered_and_stayed_in_settled_band_s": 0.0020618430309610886,
+        "input_peak_A_after_run": 355.8798522949219,
+        "input_reverse_peak_A_after_run": 618.4931030273438,
+        "aux_peak_A_after_run": 0.4687255024909973,
+        "input_peak_A_including_rail_energization": 1130.1790771484375,
+        "aux_peak_A_including_rail_energization": 26.88709831237793,
+        "longest_over_150A_us_after_run": 57.778447106105126,
+        "longest_over_3kW_us_after_run": 61.81533334231643,
+        "longest_over_150A_us_including_rail_energization": 75.37900792885057,
+        "longest_over_3kW_us_including_rail_energization": 77.07341983146065,
+        "source_10us_screen_pass_after_run": false,
+        "source_10us_screen_pass_including_rail_energization": false,
+        "after_first_0p5ms_until_cpl_enable": {
+          "input_peak_A": 96.66593933105469,
+          "longest_over_150A_us": 0.0,
+          "longest_over_3kW_us": 0.0
+        }
+      },
+      "load_source_screen": {
+        "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/phase_mismatch_adverse_load_source/sim_1795624229_a9c47bab_transient_20261125T083751_456218.csv",
+        "windows": [
+          {
+            "from_s": 0.0027,
+            "to_s": 0.0032,
+            "input_peak_A": 9.09107780456543,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 218.8676981449127,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0032,
+            "to_s": 0.0044,
+            "input_peak_A": 112.44026947021484,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2706.9994874954223,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0044,
+            "to_s": 0.0056,
+            "input_peak_A": 77.8561019897461,
+            "input_reverse_peak_A": 17.945186614990234,
+            "power_peak_W": 1874.3856554031372,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          },
+          {
+            "from_s": 0.0056,
+            "to_s": 0.007,
+            "input_peak_A": 123.54735565185547,
+            "input_reverse_peak_A": 0,
+            "power_peak_W": 2974.4025873184205,
+            "longest_over_150A_us": 0.0,
+            "longest_over_3kW_us": 0.0,
+            "source_10us_screen_pass": true
+          }
+        ],
+        "longest_over_150A_us": 0.0,
+        "longest_over_3kW_us": 0.0,
+        "all_load_intervals_source_10us_screen_pass": true
+      },
+      "required_waveform_metrics_available": true
+    }
+  ],
+  "all_requested_cases_completed": true,
+  "all_required_waveform_metrics_available": true,
+  "scope": "Manufacturer-macro functional tests with ideal power switches; not design qualification",
+  "PCB_controller_changed": false,
+  "loop_gain_phase_margin_verified": false,
+  "controller_process_temperature_corners_verified": false,
+  "source_fault_load_OVP_restart_qualified": false,
+  "fabrication_release": "HOLD"
+}

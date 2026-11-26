@@ -1,0 +1,35 @@
+{
+  "deck": "full_six_phase_sharing_offsets.cir",
+  "max_offset_mv_assumed": 1,
+  "source_set_v": 24.075,
+  "cases": {
+    "sharing_loaded_half": {
+      "pairing_scale": 0.5,
+      "phase_averages_a": [
+        49.2551113205,
+        57.2004272027,
+        51.0798816914,
+        55.5687254278,
+        52.0828284497,
+        54.6251545292
+      ],
+      "max_sharing_error_percent": 7.592413959713362,
+      "independent_window_error_percent": 7.591861486192764,
+      "pass_5pct": false
+    },
+    "sharing_loaded_tight": {
+      "pairing_scale": 0.2,
+      "phase_averages_a": [
+        50.7123777982,
+        55.8578129146,
+        51.9122568324,
+        54.7008782648,
+        52.55591625,
+        54.0754736321
+      ],
+      "max_sharing_error_percent": 4.859203826587355,
+      "independent_window_error_percent": 4.853202298330617,
+      "pass_5pct": true
+    }
+  }
+}

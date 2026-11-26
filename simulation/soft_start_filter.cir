@@ -1,0 +1,22 @@
+LTC3890 100 ms soft-start command filter bench
+* Emulates the 1 ms firmware staircase and the TIM3 9-bit compare.
+* The sink-only clamp, LTC3890 controllers, and power stage are outside this bench.
+Vdd vdd 0 3.3
+Btick step_count 0 V=min(100,int(time/1m))
+Bduty duty 0 V=limit(round(V(step_count)*0.008/3.3*(13.32/3.32)*512),0,512)
+Bpwm ss_pwm 0 V=if((time*31250-int(time*31250))*512<V(duty),V(vdd),0) tripdv=1 tripdt=20n
+Rpd ss_pwm 0 47k
+Rpwm1 ss_pwm ss_pwm_f1 10k
+Rpwm2 ss_pwm_f1 0 3.32k
+Cpwm1 ss_pwm_f1 0 33n
+Rpwm3 ss_pwm_f1 ss_cmd 10k
+Cpwm2 ss_cmd 0 10n
+Rprobe ss_cmd 0 100Meg
+.tran 0 103m 0 0.25u
+.options plotwinsize=0
+.meas tran command_10ms AVG V(ss_cmd) FROM 10.4m TO 10.9m
+.meas tran command_50ms AVG V(ss_cmd) FROM 50.4m TO 50.9m
+.meas tran command_90ms AVG V(ss_cmd) FROM 90.4m TO 90.9m
+.meas tran command_100ms AVG V(ss_cmd) FROM 100.4m TO 100.9m
+.meas tran ripple_mid PP V(ss_cmd) FROM 50.64m TO 50.96m
+.end

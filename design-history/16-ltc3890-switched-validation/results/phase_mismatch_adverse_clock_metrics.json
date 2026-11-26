@@ -1,0 +1,23 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/phase_mismatch_adverse_detail/sim_1795624229_a9c47bab_transient_20261125T083744_997274.csv",
+  "all_exported_values_finite": true,
+  "frequency_Hz": 124999.89983368783,
+  "rising_edge_count_by_phase": {
+    "1": 10,
+    "2": 10,
+    "3": 10,
+    "4": 10,
+    "5": 10,
+    "6": 10
+  },
+  "phase_deg_by_physical_phase": {
+    "1": 0,
+    "2": 180.0542748822725,
+    "3": 60.59772001423312,
+    "4": 240.6927083305412,
+    "5": 121.17746670227956,
+    "6": 301.29589023266414
+  },
+  "max_phase_error_deg": 1.295890232664135,
+  "six_phase_5degree_screen_pass": true
+}

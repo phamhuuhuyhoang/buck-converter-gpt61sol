@@ -1,0 +1,31 @@
+VIN-derived bias and reverse-current hard-clamp screen
+* Behavioral regulator with finite output current and output isolation.
+* Use the exact 5.5 V / 3.3 V targets, populated output capacitance and bleed.
+* The Schottky is an illustrative diode model. Switch, clamp and reverse paths are not vendor macromodels.
+Vsource source 0 PWL(0 0 .5m 0 2m 22.5 8m 22.5 8.0001m 0 15m 0 17m 22.5)
+Bpre 0 vin I=limit(V(source,vin)/.03,-1000,1000)
+* Retain only local regulator input C. Upstream main bus collapse is imposed by the low-Z fixture.
+Cin vin 0 10.1u Rser=.025
+Breg 0 aux I=if(V(vin)>5.8,limit((5.5-V(aux))/.10,0,2),0)
+Caux aux 0 144u Rser=.025
+Rbleed aux 0 2.2k
+Bgates aux 0 I=.18*limit(V(aux)/5.5,0,1)
+Bldo_target vldot 0 V=limit(V(aux)-.25,0,3.3)
+Rldo vldot logic .25
+Clogic logic 0 6.9u
+Rlogic logic 0 150
+Vpick aux aux_diode 0
+Dreverse aux_diode vin B3100Approx
+.model B3100Approx D(Is=1u Rs=.055 N=1.11 Cjo=100p Bv=100)
+Bdelta aux_minus_vin 0 V=V(aux,vin)
+.options plotwinsize=0
+.tran 0 20m 0 .1u
+.save V(vin) V(aux) V(logic) V(aux_minus_vin) I(Vpick)
+.meas tran aux_before AVG V(aux) FROM 7m TO 7.9m
+.meas tran logic_before AVG V(logic) FROM 7m TO 7.9m
+.meas tran extvcc_above_vin MAX V(aux_minus_vin) FROM 8m TO 8.2m
+.meas tran reverse_peak MAX I(Vpick) FROM 8m TO 8.2m
+.meas tran aux_off FIND V(aux) AT=12m
+.meas tran logic_off FIND V(logic) AT=12m
+.meas tran aux_recovered AVG V(aux) FROM 19m TO 20m
+.end

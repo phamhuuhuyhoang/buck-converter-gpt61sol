@@ -1,0 +1,448 @@
+{
+  "simulator": "LTspice 26.0.2",
+  "date_pacific": "2026-11-25",
+  "disposition": "HOLD: current-limit dynamics, EXTVCC/VIN collapse and fitted heatsink interference",
+  "units": "Measurements use seconds, volts and amperes; time-dependent .meas records include at_s or from_s/to_s.",
+  "cases": [
+    {
+      "case": "Input window and DC current-sense thresholds",
+      "deck": "protection_thresholds.cir",
+      "status": "completed",
+      "screen": "Nominal setpoints pass",
+      "measurements": {
+        "vin_uv_release": {
+          "value": 19.1576633453,
+          "at_s": 0.00215766342597
+        },
+        "vin_uv_trip": {
+          "value": 18.0462150574,
+          "at_s": 0.0269537843877
+        },
+        "vin_ov_trip": {
+          "value": 26.9972362518,
+          "at_s": 0.00999723664713
+        },
+        "vin_ov_release": {
+          "value": 25.8717842102,
+          "at_s": 0.0191282160318
+        },
+        "total_current_at_limit": {
+          "value": 383.874232668,
+          "at_s": 0.0244283606665
+        }
+      }
+    },
+    {
+      "case": "Switching PWM filter",
+      "deck": "soft_start_filter.cir",
+      "status": "completed",
+      "screen": "Nominal command passes",
+      "measurements": {
+        "command_10ms": {
+          "value": 0.0800443531245,
+          "from_s": 0.0104,
+          "to_s": 0.0109
+        },
+        "command_50ms": {
+          "value": 0.399651660471,
+          "from_s": 0.0504,
+          "to_s": 0.0509
+        },
+        "command_90ms": {
+          "value": 0.719355027218,
+          "from_s": 0.0904,
+          "to_s": 0.0909
+        },
+        "command_100ms": {
+          "value": 0.799634189843,
+          "from_s": 0.1004,
+          "to_s": 0.1009
+        },
+        "ripple_mid": {
+          "value": 0.0033318400383,
+          "from_s": 0.05064,
+          "to_s": 0.05096
+        }
+      }
+    },
+    {
+      "case": "Firmware sequence and averaged startup",
+      "deck": "protection_sequence.cir",
+      "status": "completed",
+      "screen": "Timing passes; first-millisecond pulse requires confirmation",
+      "measurements": {
+        "first_enable": {
+          "value": 1.65,
+          "at_s": 0.0239995
+        },
+        "first_t10": {
+          "value": 0.6248,
+          "at_s": 0.0352983365553
+        },
+        "first_t90": {
+          "value": 5.6232,
+          "at_s": 0.115355971535
+        },
+        "first_ramp_10_90": {
+          "value": 0.0800576349793
+        },
+        "first_target_time": {
+          "value": 0.799,
+          "at_s": 0.124406299117
+        },
+        "brownout_stop": {
+          "value": 1.65,
+          "at_s": 0.1599995
+        },
+        "brownout_restart": {
+          "value": 1.65,
+          "at_s": 0.1789995
+        },
+        "fault_stop": {
+          "value": 1.65,
+          "at_s": 0.3889995
+        },
+        "retry1": {
+          "value": 1.65,
+          "at_s": 1.3939995
+        },
+        "retry2": {
+          "value": 1.65,
+          "at_s": 2.5289995
+        },
+        "retry3": {
+          "value": 1.65,
+          "at_s": 3.6639995
+        },
+        "latch_time": {
+          "value": 1.65,
+          "at_s": 3.7939995
+        },
+        "latch_during_mcu_reset": {
+          "value": 0,
+          "at_s": 4.2405
+        },
+        "run_while_latched": {
+          "value": 0,
+          "from_s": 3.85,
+          "to_s": 4.64
+        },
+        "latch_after_por": {
+          "value": 3.29999995232,
+          "at_s": 4.7
+        },
+        "por_restart": {
+          "value": 1.65,
+          "at_s": 4.7539995
+        },
+        "por_ss_time": {
+          "value": 0.799,
+          "at_s": 4.85440629912
+        },
+        "recovered_vout": {
+          "value": 6.24800014495,
+          "from_s": 4.95,
+          "to_s": 5
+        },
+        "first_millisecond_command_peak": {
+          "value": 0.0744975656271,
+          "from_s": 0.024,
+          "to_s": 0.025
+        },
+        "first_millisecond_track_peak": {
+          "value": 0.168093264103,
+          "from_s": 0.024,
+          "to_s": 0.025
+        },
+        "first_millisecond_vout_peak": {
+          "value": 0.306790083647,
+          "from_s": 0.024,
+          "to_s": 0.025
+        },
+        "por_first_millisecond_vout_peak": {
+          "value": 0.306790083647,
+          "from_s": 4.754,
+          "to_s": 4.755
+        }
+      }
+    },
+    {
+      "case": "Switched overload and release",
+      "deck": "protection_switched_overload.cir",
+      "status": "completed",
+      "screen": "FAIL: 410.68 A in the early measurement window; large aggregate inductor current oscillation",
+      "measurements": {
+        "pre_vout": {
+          "value": 6.21973470323,
+          "from_s": 0.003,
+          "to_s": 0.0034
+        },
+        "cc_out_a": {
+          "value": 410.679665452,
+          "from_s": 0.006,
+          "to_s": 0.007
+        },
+        "cc_inductor_a": {
+          "value": 392.191542596,
+          "from_s": 0.006,
+          "to_s": 0.007
+        },
+        "cc_out_v": {
+          "value": 5.58524345088,
+          "from_s": 0.006,
+          "to_s": 0.007
+        },
+        "cc_out_min": {
+          "value": 5.47783279419,
+          "from_s": 0.006,
+          "to_s": 0.007
+        },
+        "cc_out_max": {
+          "value": 5.68169784546,
+          "from_s": 0.006,
+          "to_s": 0.007
+        },
+        "ith_overload": {
+          "value": 1.25558020762,
+          "from_s": 0.006,
+          "to_s": 0.007
+        },
+        "recovery_vout": {
+          "value": 6.24629108375,
+          "from_s": 0.0086,
+          "to_s": 0.009
+        },
+        "phase1_peak": {
+          "value": 126.416061401,
+          "from_s": 0.0035,
+          "to_s": 0.007
+        },
+        "phase2_peak": {
+          "value": 126.433853149,
+          "from_s": 0.0035,
+          "to_s": 0.007
+        },
+        "phase3_peak": {
+          "value": 126.43309021,
+          "from_s": 0.0035,
+          "to_s": 0.007
+        },
+        "phase4_peak": {
+          "value": 126.438240051,
+          "from_s": 0.0035,
+          "to_s": 0.007
+        },
+        "phase5_peak": {
+          "value": 126.443885803,
+          "from_s": 0.0035,
+          "to_s": 0.007
+        },
+        "phase6_peak": {
+          "value": 126.438224792,
+          "from_s": 0.0035,
+          "to_s": 0.007
+        }
+      }
+    },
+    {
+      "case": "Extended switched overload",
+      "deck": "protection_switched_long_overload.cir",
+      "status": "completed",
+      "screen": "FAIL: average reaches setpoint band, but aggregate inductor current oscillation persists",
+      "measurements": {
+        "pre_vout": {
+          "value": 6.24628578371,
+          "from_s": 0.0045,
+          "to_s": 0.00495
+        },
+        "cc_early_out_a": {
+          "value": 437.010734343,
+          "from_s": 0.007,
+          "to_s": 0.008
+        },
+        "cc_final_out_a": {
+          "value": 385.899615594,
+          "from_s": 0.015,
+          "to_s": 0.016
+        },
+        "cc_final_inductor_a": {
+          "value": 382.969955123,
+          "from_s": 0.015,
+          "to_s": 0.016
+        },
+        "phase_sum_pkpk": {
+          "value": 641.311542511,
+          "from_s": 0.015,
+          "to_s": 0.016
+        },
+        "cc_final_min": {
+          "value": 382.382476807,
+          "from_s": 0.015,
+          "to_s": 0.016
+        },
+        "cc_final_max": {
+          "value": 388.57208252,
+          "from_s": 0.015,
+          "to_s": 0.016
+        },
+        "cc_final_vpp": {
+          "value": 0.0841784477234,
+          "from_s": 0.015,
+          "to_s": 0.016
+        },
+        "recovery_vout": {
+          "value": 6.24410364632,
+          "from_s": 0.0176,
+          "to_s": 0.018
+        },
+        "phase1_peak": {
+          "value": 126.452850342,
+          "from_s": 0.00502,
+          "to_s": 0.016
+        },
+        "phase2_peak": {
+          "value": 126.443862915,
+          "from_s": 0.00502,
+          "to_s": 0.016
+        },
+        "phase3_peak": {
+          "value": 126.451301575,
+          "from_s": 0.00502,
+          "to_s": 0.016
+        },
+        "phase4_peak": {
+          "value": 126.472579956,
+          "from_s": 0.00502,
+          "to_s": 0.016
+        },
+        "phase5_peak": {
+          "value": 126.447921753,
+          "from_s": 0.00502,
+          "to_s": 0.016
+        },
+        "phase6_peak": {
+          "value": 126.456695557,
+          "from_s": 0.00502,
+          "to_s": 0.016
+        }
+      }
+    },
+    {
+      "case": "Switched prebias startup",
+      "deck": "protection_switched_prebias.cir",
+      "status": "completed",
+      "screen": "Light-load prebias screen passes in this stimulus",
+      "measurements": {
+        "prebias_at_enable": {
+          "value": 2.69154834747,
+          "at_s": 0.00025
+        },
+        "lowest_vout": {
+          "value": 2.68961906433,
+          "from_s": 0.00025,
+          "to_s": 0.00125
+        },
+        "negative_phase_sum": {
+          "value": -7.16190770618e-05,
+          "from_s": 0.00025,
+          "to_s": 0.00125
+        },
+        "final_vout": {
+          "value": 6.24705973854,
+          "from_s": 0.0032,
+          "to_s": 0.0035
+        }
+      }
+    },
+    {
+      "case": "Switched severe output fault",
+      "deck": "protection_switched_foldback.cir",
+      "status": "completed",
+      "screen": "Threshold was crossed; capacitor and phase current peaks require independent energy cutoff",
+      "measurements": {
+        "uv_cross": {
+          "value": 4.375,
+          "at_s": 0.00481830677578
+        },
+        "initial_fault_a": {
+          "value": 776.849853516,
+          "from_s": 0.0037,
+          "to_s": 0.0043
+        },
+        "final_out_v": {
+          "value": 3.67110686545,
+          "from_s": 0.0055,
+          "to_s": 0.006
+        },
+        "final_fault_a": {
+          "value": 458.888358137,
+          "from_s": 0.0055,
+          "to_s": 0.006
+        },
+        "final_phase_a": {
+          "value": 383.03541327,
+          "from_s": 0.0055,
+          "to_s": 0.006
+        },
+        "phase_sum_max": {
+          "value": 695.949279785,
+          "from_s": 0.0037,
+          "to_s": 0.006
+        }
+      }
+    },
+    {
+      "case": "VIN collapse and reverse current",
+      "deck": "protection_bias_collapse.cir",
+      "status": "completed",
+      "screen": "FAIL: EXTVCC exceeds VIN",
+      "measurements": {
+        "aux_before": {
+          "value": 5.48181056976,
+          "from_s": 0.007,
+          "to_s": 0.0079
+        },
+        "logic_before": {
+          "value": 3.29450917244,
+          "from_s": 0.007,
+          "to_s": 0.0079
+        },
+        "extvcc_above_vin": {
+          "value": 2.72466087341,
+          "from_s": 0.008,
+          "to_s": 0.0082
+        },
+        "reverse_peak": {
+          "value": 40.396812439,
+          "from_s": 0.008,
+          "to_s": 0.0082
+        },
+        "aux_off": {
+          "value": 0.103800170037,
+          "at_s": 0.012
+        },
+        "logic_off": {
+          "value": 0,
+          "at_s": 0.012
+        },
+        "aux_recovered": {
+          "value": 5.48181056975,
+          "from_s": 0.019,
+          "to_s": 0.02
+        }
+      }
+    }
+  ],
+  "simulation_source_sha256": {
+    "protection_analog.inc": "bc4d2838631573fa2cc2be686afef146336d4e353c199a640881d1797743b635",
+    "firmware_stimulus.inc": "91d79dc180a2776a7f929faefdb7bb596d9e2bcd86766f3d3af5b47ed098fce3",
+    "protection_thresholds.cir": "e9e8aa545b08b5d8c23104656dcafa9dc6455f0d220e1dcc24407e34f5fb7313",
+    "soft_start_filter.cir": "58cb8f825e8e5bc6320c14ac170312cc5a61941b80715ed8b2bceae39cf17a65",
+    "protection_sequence.cir": "636f6d7ced38d6fa425425bb06de382dd918200a182ec0f337e444913b7df563",
+    "protection_switched_overload.cir": "2bfe3829fce30abf23e090f3c965ddf022bcd4db81cb8d816ed923bb09590caa",
+    "protection_switched_long_overload.cir": "c563f38c487b9ce840542f59cf8a0aed0a6c0e2ba956f20ab1926da180562612",
+    "protection_switched_prebias.cir": "604764284b2aa409d57482eba48eb5333e728453aacc564c7d51fde364eeae41",
+    "protection_switched_foldback.cir": "1cdb77f20d8749bc9b2fc64f29193a53133aa78de6621f055ad0af0d6d47d5b7",
+    "protection_bias_collapse.cir": "b0424966372305fc834a3f116b924b7fee8a3e6b73d86c51fe0f527a57883957"
+  }
+}

@@ -1,0 +1,54 @@
+LTC3890 100 ms TRACK, full retry timing and power-on reset
+* Real supervisor PWL generated from firmware with controlled Kelvin ADC stimulus.
+* Output load is 200 W equivalent at 6.25 V. Power plant is an averaged current source.
+* Senseout is independently forced during fault injection. This is an ADC/sequence test.
+* An enabled plant may sink prebias in forced-continuous mode. Measure that separately.
+.include firmware_stimulus.inc
+.include protection_analog.inc
+Vvin vin 0 22.5
+Baux aux 0 V=limit(V(vin)-.8,0,5.5)
+Blogic logic 0 V=limit(V(aux)-.25,0,3.3)
+Rpwm1 pwmean pwf 10k
+Rpwm2 pwf 0 3.32k
+Rpwm3 pwf sscmd 10k
+Cpwm1 pwf 0 33n
+Cpwm2 sscmd 0 10n
+Btrackcharge 0 track I=if(V(run)>1.65,6u,0)
+Btrackdischarge track 0 I=if(V(run)>1.65,0,V(track)/10)
+Rtrack track 0 1G
+Ctrack track 0 10n
+Btracklimit track 0 I=max(V(track)-1.2,0)/10
+Xtrack track sscmd logic track_clamp
+Bsetpoint target 0 V=limit(V(track)*6.248/.8,0,6.248)
+Bconv 0 out I=if(V(run)>1.65,limit(220*V(target,out)+V(out)/.1953125,-100,384),0)
+Cout out 0 .1296 Rser=.0001
+Rload out 0 .1953125
+Radctop senseout adc 39k
+Radcbot adc 0 15k
+Cadc adc 0 10n
+.options plotwinsize=0
+.tran 0 5 0 100u
+.save V(out) V(target) V(sscmd) V(track) V(run) V(latch) V(por) V(permit) V(adc) V(senseout) V(ready) V(mcureset)
+.meas tran first_enable WHEN V(run)=1.65 RISE=1
+.meas tran first_t10 WHEN V(out)=.6248 RISE=1
+.meas tran first_t90 WHEN V(out)=5.6232 RISE=1
+.meas tran first_ramp_10_90 PARAM first_t90-first_t10
+.meas tran first_target_time WHEN V(sscmd)=.799 RISE=1
+.meas tran first_millisecond_command_peak MAX V(sscmd) FROM .024 TO .025
+.meas tran first_millisecond_track_peak MAX V(track) FROM .024 TO .025
+.meas tran first_millisecond_vout_peak MAX V(out) FROM .024 TO .025
+.meas tran por_first_millisecond_vout_peak MAX V(out) FROM 4.754 TO 4.755
+.meas tran brownout_stop WHEN V(run)=1.65 FALL=1
+.meas tran brownout_restart WHEN V(run)=1.65 RISE=2
+.meas tran fault_stop WHEN V(run)=1.65 FALL=2
+.meas tran retry1 WHEN V(run)=1.65 RISE=3
+.meas tran retry2 WHEN V(run)=1.65 RISE=4
+.meas tran retry3 WHEN V(run)=1.65 RISE=5
+.meas tran latch_time WHEN V(latch)=1.65 FALL=1
+.meas tran latch_during_mcu_reset FIND V(latch) AT=4.2405
+.meas tran run_while_latched MAX V(run) FROM 3.85 TO 4.64
+.meas tran latch_after_por FIND V(latch) AT=4.70
+.meas tran por_restart WHEN V(run)=1.65 RISE=6
+.meas tran por_ss_time WHEN V(sscmd)=.799 RISE=6
+.meas tran recovered_vout AVG V(out) FROM 4.95 TO 5
+.end

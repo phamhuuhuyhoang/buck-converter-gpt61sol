@@ -1,0 +1,22 @@
+{
+  "simulator": "LTspice 26.0.2",
+  "deck": "full_six_phase_bias_collapse_lt8620.cir",
+  "schematic": "full_six_phase_bias_collapse_lt8620.asc",
+  "status": "completed",
+  "peak_time_s": 0.004882258775976801,
+  "peak_vin_v": 4.3566785,
+  "peak_extvcc_v": 5.092324,
+  "measurements": {
+    "aux_before": 5.50063928735,
+    "out_before": 6.24930376575,
+    "ivcc1_before": 5.26156002152,
+    "ivcc2_before": 5.26156231592,
+    "ivcc3_before": 5.26156771327,
+    "aux_input_a": 0.0497100871773,
+    "extvcc_above_vin": 0.735645294189,
+    "reverse_peak": 5.29372024536,
+    "vin_at_40us": 9.39819145203,
+    "aux_at_40us": 5.5277838707,
+    "aux_at_200us": 5.08526325226
+  }
+}

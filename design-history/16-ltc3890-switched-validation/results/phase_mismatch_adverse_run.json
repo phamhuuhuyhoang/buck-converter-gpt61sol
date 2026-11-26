@@ -1,0 +1,149 @@
+{
+  "job_id": "sim_1795624229_a9c47bab",
+  "status": "completed",
+  "sim_type": "Transient Analysis",
+  "duration": 424.855004,
+  "step_count": 1,
+  "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795624229_a9c47bab.raw",
+  "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795624229_a9c47bab.log",
+  "signals": [
+    "time",
+    "V(aux)",
+    "V(gh1)",
+    "V(gh2)",
+    "V(gh3)",
+    "V(gh4)",
+    "V(gh5)",
+    "V(gh6)",
+    "V(gl1)",
+    "V(gl2)",
+    "V(gl3)",
+    "V(gl4)",
+    "V(gl5)",
+    "V(gl6)",
+    "V(ith)",
+    "V(ivcc0)",
+    "V(ivcc1)",
+    "V(ivcc2)",
+    "V(out)",
+    "V(simtime)",
+    "V(ss)",
+    "V(sw1)",
+    "V(sw2)",
+    "V(sw3)",
+    "V(sw4)",
+    "V(sw5)",
+    "V(sw6)",
+    "V(sync0)",
+    "V(sync1)",
+    "V(sync2)",
+    "V(sync3)",
+    "V(vin)",
+    "I(Bload)",
+    "I(Dbypass0)",
+    "I(Dbypass1)",
+    "I(Dbypass2)",
+    "I(L1)",
+    "I(L2)",
+    "I(L3)",
+    "I(L4)",
+    "I(L5)",
+    "I(L6)",
+    "I(VISH1)",
+    "I(VISH2)",
+    "I(VISH3)",
+    "I(VISH4)",
+    "I(VISH5)",
+    "I(VISH6)",
+    "I(Vaux)",
+    "I(Vinput)",
+    "L1:flux",
+    "L2:flux",
+    "L3:flux",
+    "L4:flux",
+    "L5:flux",
+    "L6:flux"
+  ],
+  "warnings": [],
+  "observations": [
+    {
+      "code": "value_scan_skipped",
+      "kind": "coverage",
+      "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+      "evidence": {
+        "point_count": 3048664
+      }
+    }
+  ],
+  "measurements": {
+    "vfinal": {
+      "values": [
+        6.24827043451
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    },
+    "vpp": {
+      "values": [
+        0.00299835205078
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    },
+    "startup_peak": {
+      "values": [
+        6.26766633987
+      ],
+      "range_from": 0,
+      "range_to": 0.0027
+    },
+    "i1": {
+      "values": [
+        48.6877703652
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    },
+    "i2": {
+      "values": [
+        57.3374836222
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    },
+    "i3": {
+      "values": [
+        50.6140771762
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    },
+    "i4": {
+      "values": [
+        56.3032060947
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    },
+    "i5": {
+      "values": [
+        51.3897160186
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    },
+    "i6": {
+      "values": [
+        55.758132607
+      ],
+      "range_from": 0.0065,
+      "range_to": 0.007
+    }
+  },
+  "range": {
+    "time_start": 0,
+    "time_end": 0.007
+  },
+  "point_count": 3048664,
+  "executed_deck_sha256": "a89af71dd07bb06ecc1ee7450fe6e856f36a6b354d8387cb0b22c885cdddba7d"
+}

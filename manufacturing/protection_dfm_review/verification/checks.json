@@ -1,0 +1,34 @@
+{
+  "schematic_components": 379,
+  "schematic_sheets": 8,
+  "mechanical_3d_footprints": 6,
+  "mechanical_step_models": 8,
+  "board_sha256": "c80315c3db55da24f38920356f93e33b5685393e2da8b95d08fd306d46e2af86",
+  "electrical_pad_net_checks": 1062,
+  "copper_layers": 8,
+  "conventional_through_vias": 552,
+  "controller_pinout_ok": true,
+  "protection_topology_ok": true,
+  "ith_compensation": {
+    "RCOMP1": "7.50k",
+    "CCOMP1": "9.4n",
+    "CHF1": "200p"
+  },
+  "erc_findings": 0,
+  "drc_findings": {},
+  "unconnected_items": 0,
+  "schematic_pcb_parity_findings": 0,
+  "extended_geometry_pass": true,
+  "inherited_zone_outlines_checked": 46,
+  "changed_inherited_zone_outlines": [],
+  "vias_without_explicit_double_tenting": 0,
+  "prototype_probe_access": {
+    "rear_probe_pads": 56,
+    "minimum_center_pitch_mm": 2.209,
+    "minimum_rear_courtyard_distance_mm": 1.087,
+    "specified_probe_approach_diameter_mm": 2.0,
+    "specified_rear_clear_height_mm": 25,
+    "fitted_heatsink_interference_check": "PENDING_ASSEMBLY_GEOMETRY"
+  },
+  "fabrication_release": "HOLD"
+}

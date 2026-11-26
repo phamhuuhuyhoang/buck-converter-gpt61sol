@@ -1,0 +1,38 @@
+Prototype input-isolation screen, one LTC3890 power-stage high-side modeled as a closed switch
+* Scope: protected load can withstand VIN. The fixture protects the converter itself.
+* Source is stiff on the source side of the fixture. Cable L unloads into the source-side diode.
+* An externally latched disconnect is represented by a fixed elapsed clearing time from fault inception.
+* Other five phases are represented by a conservative 320 A output contribution before inhibit,
+* then an assumed 8 us freewheel decay. Full switching and protection SOA are separate.
+.param VIN0=24.075 CIN0=1.884m COUT0=.0663552 VOUT0=6.4375 RLOAD=.1953125
+.param TDEL=10u
+.step param TDEL list 2u 10u 50u 10m
+Vsource src 0 {VIN0}
+Rsource src sr 4m
+Lcable sr wire 400n IC=0
+Dsource wire src DFAST
+Dwheel 0 sw DFAST
+.model DFAST D(Is=1u Rs=.002 N=1.2 Cjo=100p)
+Siso wire swf gate 0 IDEALISO
+.model IDEALISO SW(Ron=.6m Roff=1G Vt=.5 Vh=-.1)
+Vfeed swf vin 0
+Cinput vin 0 {CIN0} Rser=2m IC={VIN0}
+Rshort vin sw 1m
+Lphase sw sense .96u Rser=.24m IC=68
+Rshunt sense out .6m
+Coutput out 0 {COUT0} Rser=50u IC={VOUT0}
+Rload out 0 {RLOAD}
+Vgate gate 0 PWL(0 1 {TDEL} 1 {TDEL+50n} 0)
+Bother 0 out I=320*exp(-max(time-TDEL,0)/8u)
+Radc1 out adc 39k
+Radc2 adc 0 15k
+Cadc adc 0 10n IC={VOUT0*15/54}
+.options method=gear
+.tran 0 1.9m 0 100n uic
+.save V(out) V(vin) V(adc) V(gate) V(wire,swf) I(Vfeed) I(Lphase)
+.meas tran peak_out MAX V(out)
+.meas tran peak_adc MAX V(adc)
+.meas tran peak_feed MAX I(Vfeed)
+.meas tran peak_phase MAX I(Lphase)
+.meas tran peak_iso_voltage MAX V(wire,swf)
+.end

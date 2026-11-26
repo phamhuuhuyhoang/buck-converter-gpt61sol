@@ -1,0 +1,214 @@
+{
+  "job_id": "sim_1795594913_50c7a471",
+  "status": "completed",
+  "sim_type": "Transient Analysis",
+  "duration": 517.148495,
+  "step_count": 1,
+  "raw_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795594913_50c7a471.raw",
+  "log_file": "/Users/hoangpham/Documents/KiCad/scratch/.ltspice-mcp/runs/sim_1795594913_50c7a471.log",
+  "signals": [
+    "time",
+    "V(aux)",
+    "V(gh1)",
+    "V(gh2)",
+    "V(gh3)",
+    "V(gh4)",
+    "V(gh5)",
+    "V(gh6)",
+    "V(gl1)",
+    "V(gl2)",
+    "V(gl3)",
+    "V(gl4)",
+    "V(gl5)",
+    "V(gl6)",
+    "V(ith)",
+    "V(ivcc0)",
+    "V(ivcc1)",
+    "V(ivcc2)",
+    "V(out)",
+    "V(ss)",
+    "V(sw1)",
+    "V(sw2)",
+    "V(sw3)",
+    "V(sw4)",
+    "V(sw5)",
+    "V(sw6)",
+    "V(sync0)",
+    "V(sync1)",
+    "V(sync2)",
+    "V(sync3)",
+    "V(vin)",
+    "I(Bload)",
+    "I(Dbypass0)",
+    "I(Dbypass1)",
+    "I(Dbypass2)",
+    "I(L1)",
+    "I(L2)",
+    "I(L3)",
+    "I(L4)",
+    "I(L5)",
+    "I(L6)",
+    "I(VISH1)",
+    "I(VISH2)",
+    "I(VISH3)",
+    "I(VISH4)",
+    "I(VISH5)",
+    "I(VISH6)",
+    "I(Vaux)",
+    "I(Vinput)",
+    "L1:flux",
+    "L2:flux",
+    "L3:flux",
+    "L4:flux",
+    "L5:flux",
+    "L6:flux"
+  ],
+  "warnings": [],
+  "observations": [
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'vfinal' was requested but not produced (failed)",
+      "evidence": {
+        "name": "vfinal",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'vpp' was requested but not produced (failed)",
+      "evidence": {
+        "name": "vpp",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'i1' was requested but not produced (failed)",
+      "evidence": {
+        "name": "i1",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'i2' was requested but not produced (failed)",
+      "evidence": {
+        "name": "i2",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'i3' was requested but not produced (failed)",
+      "evidence": {
+        "name": "i3",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'i4' was requested but not produced (failed)",
+      "evidence": {
+        "name": "i4",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'i5' was requested but not produced (failed)",
+      "evidence": {
+        "name": "i5",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "unmet_request",
+      "kind": "reconciliation",
+      "detail": ".meas 'i6' was requested but not produced (failed)",
+      "evidence": {
+        "name": "i6",
+        "request_kind": "meas",
+        "reason": "failed"
+      }
+    },
+    {
+      "code": "value_scan_skipped",
+      "kind": "coverage",
+      "detail": "Result is too large to scan (trace samples exceed the value-scan budget); traces were not scanned for NaN/Inf or extreme values. Inspect specific signals with signal_stats/query_value if a degenerate result is suspected.",
+      "evidence": {
+        "point_count": 4071072
+      }
+    }
+  ],
+  "measurements": {
+    "vfinal": {
+      "values": [
+        null
+      ]
+    },
+    "vpp": {
+      "values": [
+        null
+      ]
+    },
+    "i1": {
+      "values": [
+        null
+      ]
+    },
+    "i2": {
+      "values": [
+        null
+      ]
+    },
+    "i3": {
+      "values": [
+        null
+      ]
+    },
+    "i4": {
+      "values": [
+        null
+      ]
+    },
+    "i5": {
+      "values": [
+        null
+      ]
+    },
+    "i6": {
+      "values": [
+        null
+      ]
+    }
+  },
+  "range": {
+    "time_start": 0,
+    "time_end": 0.01
+  },
+  "failed_measurements": [
+    "vfinal",
+    "vpp",
+    "i1",
+    "i2",
+    "i3",
+    "i4",
+    "i5",
+    "i6"
+  ],
+  "point_count": 4071072
+}

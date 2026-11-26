@@ -1,0 +1,22 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/phase_mismatch_startup/sim_1795623595_9015246b_transient_20261125T082656_769528.csv",
+  "cpl_enable_s": 0.0027,
+  "startup_output_peak_V": 6.26763391494751,
+  "entered_and_stayed_in_settled_band_s": 0.0020618374173141806,
+  "input_peak_A_after_run": 355.8097229003906,
+  "input_reverse_peak_A_after_run": 618.52099609375,
+  "aux_peak_A_after_run": 0.46864011883735657,
+  "input_peak_A_including_rail_energization": 1130.1790771484375,
+  "aux_peak_A_including_rail_energization": 26.88709259033203,
+  "longest_over_150A_us_after_run": 57.77395150067491,
+  "longest_over_3kW_us_after_run": 61.8124775811277,
+  "longest_over_150A_us_including_rail_energization": 75.37900841485343,
+  "longest_over_3kW_us_including_rail_energization": 77.073420282299,
+  "source_10us_screen_pass_after_run": false,
+  "source_10us_screen_pass_including_rail_energization": false,
+  "after_first_0p5ms_until_cpl_enable": {
+    "input_peak_A": 96.61582946777344,
+    "longest_over_150A_us": 0.0,
+    "longest_over_3kW_us": 0.0
+  }
+}

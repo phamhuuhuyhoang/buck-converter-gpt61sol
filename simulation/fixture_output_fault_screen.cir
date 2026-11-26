@@ -1,0 +1,24 @@
+Prototype low-impedance output pulse fixture with local output-bank energy only
+* Converter feed and source energy must be accounted for independently.
+* Resistance is total fault-branch resistance; parasitic inductance is an assumed 20 nH.
+.param VPRE=6.4375 COUT0=.15552 ESROUT=50u
+.param TFAULT=50u RFAULT=8m
+.step param TFAULT list 10u 50u 100u 1m
+Cbank vo 0 {COUT0} Rser={ESROUT} IC={VPRE}
+Lfixt vo vo_l 20n
+Vmeasure vo_l vo_s 0
+Sfault vo_s vo_r trig 0 SF
+.model SF SW(Ron=0.1m Roff=1G Vt=0.5 Vh=0)
+Rfault vo_r 0 {RFAULT-.0001}
+Dclamp 0 vo_l DCL
+.model DCL D(Is=1n Rs=10m Cjo=1p)
+Vtrig trig 0 PULSE(0 1 5u 1n 1n {TFAULT} 2m)
+Bi2 i2 0 V=I(Vmeasure)*I(Vmeasure)
+Bpfix pfix 0 V=V(i2)*{RFAULT}
+.tran 0 1.2m 0 20n uic
+.save V(vo) I(Vmeasure) V(i2) V(pfix)
+.meas tran fault_peak MAX I(Vmeasure) FROM 5u TO {5u+TFAULT}
+.meas tran fault_i2t INTEG V(i2) FROM 5u TO {5u+TFAULT}
+.meas tran fault_resistor_energy INTEG V(pfix) FROM 5u TO {5u+TFAULT}
+.meas tran vout_end FIND V(vo) AT={5u+TFAULT}
+.end

@@ -1,0 +1,15 @@
+(footprint "ProbePad_D0p8"
+  (version 20241229)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "0.8 mm exposed signal probe pad for prototype pogo fixture")
+  (tags "probe test point")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (property "Reference" "TP" (at 0 -1.35) (layer "F.Fab")
+    (effects (font (size 0.65 0.65) (thickness 0.13))))
+  (property "Value" "ProbePad_D0p8" (at 0 1.35) (layer "F.Fab") hide
+    (effects (font (size 0.65 0.65) (thickness 0.13))))
+  (fp_circle (center 0 0) (end 0 0.95)
+    (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd circle (at 0 0) (size 0.8 0.8) (layers "F.Cu" "F.Mask"))
+)

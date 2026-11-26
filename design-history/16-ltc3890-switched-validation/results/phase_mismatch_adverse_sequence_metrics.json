@@ -1,0 +1,70 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/phase_mismatch_adverse_sequence/sim_1795624229_a9c47bab_transient_20261125T083746_013591.csv",
+  "all_exported_values_finite": true,
+  "startup_peak_V": 6.267666339874268,
+  "events": [
+    {
+      "start_s": 0.0032,
+      "target_W": 1800,
+      "ramp_end_s": 0.003273379168817778,
+      "V_min": 6.232863903045654,
+      "V_max": 6.249736785888672,
+      "dynamic_band_pass": true,
+      "slew_A_per_us_min": 3.4999822188045187,
+      "slew_A_per_us_max": 3.500016955292779,
+      "slew_measurement_interval_s": 1e-06,
+      "slew_screen_pass": true,
+      "settling_us_by_static_reserve_fraction": {
+        "0": 0.0,
+        "0.01": 0.0,
+        "0.015": 0.0,
+        "0.018": 30.90513728015113
+      },
+      "post100us_min_V": 6.2437849044799805,
+      "post100us_max_V": 6.249736785888672,
+      "settled_100us_pass": true
+    },
+    {
+      "start_s": 0.0044,
+      "target_W": 200,
+      "ramp_end_s": 0.004473220008926559,
+      "V_min": 6.24688720703125,
+      "V_max": 6.264059543609619,
+      "dynamic_band_pass": true,
+      "slew_A_per_us_min": -3.5000198229882926,
+      "slew_A_per_us_max": -3.4999798653771563,
+      "slew_measurement_interval_s": 1e-06,
+      "slew_screen_pass": true,
+      "settling_us_by_static_reserve_fraction": {
+        "0": 0.0,
+        "0.01": 0.0,
+        "0.015": 0.0,
+        "0.018": 3.9535142660586735
+      },
+      "post100us_min_V": 6.24731969833374,
+      "post100us_max_V": 6.253127574920654,
+      "settled_100us_pass": true
+    },
+    {
+      "start_s": 0.0056,
+      "target_W": 2000,
+      "ramp_end_s": 0.0056825499115777355,
+      "V_min": 6.231891632080078,
+      "V_max": 6.249668121337891,
+      "dynamic_band_pass": true,
+      "slew_A_per_us_min": 3.4999878350592444,
+      "slew_A_per_us_max": 3.500018385674707,
+      "slew_measurement_interval_s": 1e-06,
+      "slew_screen_pass": true,
+      "settling_us_by_static_reserve_fraction": {
+        "0": 0.0,
+        "0.01": 0.0,
+        "0.015": 0.0,
+        "0.018": 30.27904570712496
+      },
+      "post100us_min_V": 6.2434492111206055,
+      "post100us_max_V": 6.249668121337891,
+      "settled_100us_pass": true
+    }
+  ]
+}

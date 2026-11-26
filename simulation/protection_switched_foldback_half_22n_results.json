@@ -1,0 +1,39 @@
+{
+  "deck": "protection_switched_foldback_half_22n.cir",
+  "cases": {
+    "foldback_22n": {
+      "uv_cross": 4.375,
+      "initial_fault_a": 763.598388672,
+      "final_out_v": 3.51105187073,
+      "final_fault_a": 438.881483876,
+      "final_phase_a": 367.826629293,
+      "phase_sum_max": 476.567901611,
+      "phase1_peak_a": 92.3001785278,
+      "phase2_peak_a": 93.7383270264,
+      "phase3_peak_a": 92.9865875244,
+      "phase4_peak_a": 93.6070861816,
+      "phase5_peak_a": 93.409576416,
+      "phase6_peak_a": 93.3227386475,
+      "peak_phase_a": 93.7383270264,
+      "uv_cross_s": 0.00463957227095,
+      "uv_delay_from_fault_ms": 0.93957227095
+    },
+    "foldback_22n_gear": {
+      "uv_cross": 4.375,
+      "initial_fault_a": 763.598083496,
+      "final_out_v": 3.5110822914,
+      "final_fault_a": 438.885286516,
+      "final_phase_a": 367.766662783,
+      "phase_sum_max": 476.470184326,
+      "phase1_peak_a": 92.333442688,
+      "phase2_peak_a": 93.5856246948,
+      "phase3_peak_a": 92.9989929199,
+      "phase4_peak_a": 93.6721878052,
+      "phase5_peak_a": 93.3964385986,
+      "phase6_peak_a": 93.337677002,
+      "peak_phase_a": 93.6721878052,
+      "uv_cross_s": 0.00463891780605,
+      "uv_delay_from_fault_ms": 0.9389178060500002
+    }
+  }
+}

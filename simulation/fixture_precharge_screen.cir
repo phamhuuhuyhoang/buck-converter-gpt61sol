@@ -1,0 +1,24 @@
+Input fixture controlled-ramp screen with bounded input-bank and cable sensitivity
+* Dedicated source ramps at 2 V/ms. Power command is for a light-load fixture.
+* Conduction is represented by an averaged load once at the presumed enable time.
+* Source output capacitance, actual fault behavior and converter loop are outside this screen.
+.param VSET=24.075 CIN0=1.5701m RCABLE=4m LCABLE=400n
+.param VLO=19.125 TVALID=5m TRAMP=100m ETA=.85 COUT0=.15552
+.param TVIN={VSET/2000} TCONV={VLO/2000+TVALID}
+.step param CIN_SCALE list 0.8 1 1.2
+Vsource source 0 PWL(0 0 {TVIN} {VSET})
+Rcable source wire {RCABLE}
+Lcable wire vin {LCABLE}
+Cin vin 0 {CIN0*CIN_SCALE} Rser=2m
+Bbiasa vin 0 I=0.3*limit((V(vin)-4)/4,0,1)
+Btrack out_ref 0 V=6.25*limit((time-TCONV)/TRAMP,0,1)
+Bconverter vin 0 I=(V(out_ref)*V(out_ref)/0.1953125+V(out_ref)*COUT0*ddt(V(out_ref)))/(ETA*max(V(vin),5))
+Bsource_a sa 0 V=-I(Vsource)
+Bsource_w pw 0 V=V(source)*V(sa)
+.tran 0 125m 0 2u
+.save V(vin) V(sa) V(pw) V(out_ref)
+.meas tran input_charging_peak MAX V(sa) FROM 0 TO {TVIN}
+.meas tran input_power_peak MAX V(pw) FROM 0 TO 125m
+.meas tran vin_at_enable FIND V(vin) AT={TCONV}
+.meas tran source_current_peak MAX V(sa) FROM 0 TO 125m
+.end

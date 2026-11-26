@@ -1,0 +1,9 @@
+{
+  "nominal_sequence": "sim_1795595686_8eed1445",
+  "low_line_min_storage": "sim_1795622956_00ea9f99",
+  "high_line_max_storage": "sim_1795624007_131967d5",
+  "steady_10ms": "sim_1795625070_6e3bbec8",
+  "phase_mismatch": "sim_1795623595_9015246b",
+  "startup_low_line_max_storage": "sim_1795624664_c8344478",
+  "phase_mismatch_adverse": "sim_1795624229_a9c47bab"
+}

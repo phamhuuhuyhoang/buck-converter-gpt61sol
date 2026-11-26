@@ -1,0 +1,17 @@
+{
+  "controller_model": "Official LTC3890, unchanged in iteration2",
+  "nominal_sequence_completed": true,
+  "steady_capture_completed": true,
+  "steady_capture_reported_axis_s": [0, 0.01],
+  "steady_capture_requested_absolute_window_s": [0.006, 0.016],
+  "steady_meas_issue": "The returned time axis is0..10ms;15..16ms scalar requests failed. Preserve failures and obtain statistics directly from the recorded data. Iteration2 saves the entire0..14ms trajectory and includes an explicit V(simtime) trace.",
+  "switch_current_peak_phase2_A": 4113.7216796875,
+  "spike_capture_time_s": 0.0061322386334438424,
+  "spike_HS_Vgs_V": 2.600006103515625,
+  "spike_LS_Vgs_V": 2.201443910598755,
+  "spike_phase_IL_A": 38.142948150634766,
+  "interpretation": "Abrupt ideal-SW commutation produces femtosecond displacement-current impulses. LS gate is below switch turn-off threshold, so this captured event is not evidence of simultaneous commanded FET conduction.",
+  "single_cycle_replay": "A separate three-Vh captured-gate replay did not reproduce the worst full-run impulse; it is not sufficient validation of the correction.",
+  "action": "Reject peak switch-current interpretation and rerun the complete manufacturer-controller benches using a smooth, nonhysteretic SW conductance transition. No anti-overlap interlock is added and the manufacturer controller is unchanged.",
+  "physical_peak_current_or_SOA_qualified": false
+}

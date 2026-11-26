@@ -1,0 +1,204 @@
+{
+  "scope": "Hot DC copper sheets only. Source is uniformly distributed over each collector ring. Output lug ring is equipotential. Joint, spacer and external cable resistance are excluded.",
+  "hot_copper_resistivity_ohm_m": 2.12e-08,
+  "output_current_a": 326.53061224489795,
+  "input_current_a": 150,
+  "runs": [
+    {
+      "grid_mm": 1,
+      "input_single_rail": {
+        "copper_loss_w": 0.10968918334395626,
+        "mean_feeds_millivolts": [
+          0.7312612222930417
+        ],
+        "pin_count_cells": [
+          64
+        ],
+        "active_grid_cells": 396,
+        "iterations": 84
+      },
+      "output": {
+        "positive": {
+          "balanced": {
+            "copper_loss_w": 0.9145915154726086,
+            "mean_feeds_millivolts": [
+              2.299599031768453,
+              3.3022740005012747
+            ],
+            "pin_count_cells": [
+              64,
+              64
+            ],
+            "active_grid_cells": 4200,
+            "iterations": 460
+          },
+          "all_current_first": {
+            "copper_loss_w": 1.2955156601805464,
+            "mean_feeds_millivolts": [
+              3.9675167093029247,
+              0.6316813542340796
+            ],
+            "pin_count_cells": [
+              64,
+              64
+            ],
+            "active_grid_cells": 4200,
+            "iterations": 466
+          },
+          "all_current_second": {
+            "copper_loss_w": 1.950323803026806,
+            "mean_feeds_millivolts": [
+              0.631681354235403,
+              5.972866646769592
+            ],
+            "pin_count_cells": [
+              64,
+              64
+            ],
+            "active_grid_cells": 4200,
+            "iterations": 466
+          }
+        },
+        "return": {
+          "balanced": {
+            "copper_loss_w": 0.7890312451439981,
+            "mean_feeds_millivolts": [
+              2.8897151361777094,
+              1.9431012403292796
+            ],
+            "pin_count_cells": [
+              64,
+              64
+            ],
+            "active_grid_cells": 3336,
+            "iterations": 396
+          },
+          "all_current_first": {
+            "copper_loss_w": 1.6680171753329973,
+            "mean_feeds_millivolts": [
+              5.108302599457305,
+              0.6711276728985525
+            ],
+            "pin_count_cells": [
+              64,
+              64
+            ],
+            "active_grid_cells": 3336,
+            "iterations": 396
+          },
+          "all_current_second": {
+            "copper_loss_w": 1.0498203453898645,
+            "mean_feeds_millivolts": [
+              0.6711276729020207,
+              3.21507480775646
+            ],
+            "pin_count_cells": [
+              64,
+              64
+            ],
+            "active_grid_cells": 3336,
+            "iterations": 394
+          }
+        }
+      }
+    },
+    {
+      "grid_mm": 0.5,
+      "input_single_rail": {
+        "copper_loss_w": 0.10790872794028822,
+        "mean_feeds_millivolts": [
+          0.7193915196019214
+        ],
+        "pin_count_cells": [
+          296
+        ],
+        "active_grid_cells": 1632,
+        "iterations": 176
+      },
+      "output": {
+        "positive": {
+          "balanced": {
+            "copper_loss_w": 0.9059626194895943,
+            "mean_feeds_millivolts": [
+              2.2732207213999964,
+              3.2758003229737684
+            ],
+            "pin_count_cells": [
+              296,
+              296
+            ],
+            "active_grid_cells": 16836,
+            "iterations": 924
+          },
+          "all_current_first": {
+            "copper_loss_w": 1.280909498109578,
+            "mean_feeds_millivolts": [
+              3.9227853379605837,
+              0.6236561048367827
+            ],
+            "pin_count_cells": [
+              296,
+              296
+            ],
+            "active_grid_cells": 16836,
+            "iterations": 926
+          },
+          "all_current_second": {
+            "copper_loss_w": 1.9356553603620719,
+            "mean_feeds_millivolts": [
+              0.6236561048370645,
+              5.927944541108845
+            ],
+            "pin_count_cells": [
+              296,
+              296
+            ],
+            "active_grid_cells": 16836,
+            "iterations": 926
+          }
+        },
+        "return": {
+          "balanced": {
+            "copper_loss_w": 0.7805639387849069,
+            "mean_feeds_millivolts": [
+              2.863382066460235,
+              1.91757205859732
+            ],
+            "pin_count_cells": [
+              296,
+              296
+            ],
+            "active_grid_cells": 13380,
+            "iterations": 787
+          },
+          "all_current_first": {
+            "copper_loss_w": 1.6533465121262005,
+            "mean_feeds_millivolts": [
+              5.063373693386489,
+              0.6633904395347027
+            ],
+            "pin_count_cells": [
+              296,
+              296
+            ],
+            "active_grid_cells": 13380,
+            "iterations": 791
+          },
+          "all_current_second": {
+            "copper_loss_w": 1.0356746702560382,
+            "mean_feeds_millivolts": [
+              0.6633904395360937,
+              3.1717536776591175
+            ],
+            "pin_count_cells": [
+              296,
+              296
+            ],
+            "active_grid_cells": 13380,
+            "iterations": 787
+          }
+        }
+      }
+    }
+  ]
+}

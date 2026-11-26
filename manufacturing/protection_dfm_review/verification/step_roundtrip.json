@@ -1,0 +1,58 @@
+{
+  "bare_board.step": {
+    "valid_brep": true,
+    "volume_mm3": 52349.549329425514
+  },
+  "busbar_collector_spacers.step": {
+    "valid_brep": true,
+    "volume_mm3": 5701.990666266603
+  },
+  "busbar_in_positive.step": {
+    "valid_brep": true,
+    "volume_mm3": 2370.1488077981635
+  },
+  "busbar_in_return.step": {
+    "valid_brep": true,
+    "volume_mm3": 2370.1488077981635
+  },
+  "busbar_insulator.step": {
+    "valid_brep": true,
+    "volume_mm3": 15232.000000000004
+  },
+  "busbar_out_positive.step": {
+    "valid_brep": true,
+    "volume_mm3": 26110.430362853884
+  },
+  "busbar_out_return.step": {
+    "valid_brep": true,
+    "volume_mm3": 20926.430362853895
+  },
+  "heatsink_base_slotted.step": {
+    "valid_brep": true,
+    "volume_mm3": 154235.46551139606
+  },
+  "heatsink_fin_blank.step": {
+    "valid_brep": true,
+    "volume_mm3": 48639.99999999999
+  },
+  "heatsink_plate_and_fins.step": {
+    "valid_brep": true,
+    "volume_mm3": 884221.465511397
+  },
+  "heatsink_supports_and_shoes.step": {
+    "valid_brep": true,
+    "volume_mm3": 19075.773087610676
+  },
+  "mechanical_assembly.step": {
+    "valid_brep": true,
+    "volume_mm3": 1214182.4098013747
+  },
+  "power_component_envelopes.step": {
+    "valid_brep": true,
+    "volume_mm3": 180876.46443598138
+  },
+  "rear_probe_keepouts.step": {
+    "valid_brep": true,
+    "volume_mm3": 4398.229715025708
+  }
+}

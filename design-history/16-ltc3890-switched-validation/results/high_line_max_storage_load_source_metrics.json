@@ -1,0 +1,48 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/high_line_max_storage_load_source/sim_1795624007_131967d5_transient_20261125T083226_318216.csv",
+  "windows": [
+    {
+      "from_s": 0.0027,
+      "to_s": 0.0032,
+      "input_peak_A": 9.557741165161133,
+      "input_reverse_peak_A": 0,
+      "power_peak_W": 230.10261855125427,
+      "longest_over_150A_us": 0.0,
+      "longest_over_3kW_us": 0.0,
+      "source_10us_screen_pass": true
+    },
+    {
+      "from_s": 0.0032,
+      "to_s": 0.0044,
+      "input_peak_A": 118.13337707519531,
+      "input_reverse_peak_A": 0,
+      "power_peak_W": 2844.061053085327,
+      "longest_over_150A_us": 0.0,
+      "longest_over_3kW_us": 0.0,
+      "source_10us_screen_pass": true
+    },
+    {
+      "from_s": 0.0044,
+      "to_s": 0.0056,
+      "input_peak_A": 77.75898742675781,
+      "input_reverse_peak_A": 21.378768920898438,
+      "power_peak_W": 1872.0476222991942,
+      "longest_over_150A_us": 0.0,
+      "longest_over_3kW_us": 0.0,
+      "source_10us_screen_pass": true
+    },
+    {
+      "from_s": 0.0056,
+      "to_s": 0.007,
+      "input_peak_A": 129.98391723632812,
+      "input_reverse_peak_A": 0,
+      "power_peak_W": 3129.3628074645994,
+      "longest_over_150A_us": 0.0,
+      "longest_over_3kW_us": 27.151542826238384,
+      "source_10us_screen_pass": false
+    }
+  ],
+  "longest_over_150A_us": 0.0,
+  "longest_over_3kW_us": 27.151542826238384,
+  "all_load_intervals_source_10us_screen_pass": false
+}

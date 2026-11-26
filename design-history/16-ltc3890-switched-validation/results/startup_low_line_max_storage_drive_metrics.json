@@ -1,0 +1,56 @@
+{
+  "source_csv": "/Users/hoangpham/Documents/KiCad/scratch/buck_2kw/analysis/step16/results/waveforms/startup_low_line_max_storage_detail/sim_1795624664_c8344478_transient_20261125T084430_450547.csv",
+  "all_exported_values_finite": true,
+  "plateau_definition": "Middle50% of each SW-high/low interval",
+  "phases": {
+    "1": {
+      "HS_Vgs_on_plateau_min_V": 5.392927169799805,
+      "LS_Vgs_on_plateau_min_V": 5.120903968811035,
+      "HS_Vgs_overall_max_V": 5.393074035644531,
+      "HS_Vgs_overall_min_V": 8.046627044677734e-07,
+      "LS_Vgs_overall_max_V": 5.135364055633545,
+      "both_on_plateaus_above_4p5V": true
+    },
+    "2": {
+      "HS_Vgs_on_plateau_min_V": 5.392892837524414,
+      "LS_Vgs_on_plateau_min_V": 5.120909214019775,
+      "HS_Vgs_overall_max_V": 5.393100738525391,
+      "HS_Vgs_overall_min_V": 8.046627044677734e-07,
+      "LS_Vgs_overall_max_V": 5.13538122177124,
+      "both_on_plateaus_above_4p5V": true
+    },
+    "3": {
+      "HS_Vgs_on_plateau_min_V": 5.39293098449707,
+      "LS_Vgs_on_plateau_min_V": 5.1209211349487305,
+      "HS_Vgs_overall_max_V": 5.393150329589844,
+      "HS_Vgs_overall_min_V": 8.046627044677734e-07,
+      "LS_Vgs_overall_max_V": 5.135448932647705,
+      "both_on_plateaus_above_4p5V": true
+    },
+    "4": {
+      "HS_Vgs_on_plateau_min_V": 5.393001556396484,
+      "LS_Vgs_on_plateau_min_V": 5.120917320251465,
+      "HS_Vgs_overall_max_V": 5.393117904663086,
+      "HS_Vgs_overall_min_V": 8.046627044677734e-07,
+      "LS_Vgs_overall_max_V": 5.13539457321167,
+      "both_on_plateaus_above_4p5V": true
+    },
+    "5": {
+      "HS_Vgs_on_plateau_min_V": 5.392980575561523,
+      "LS_Vgs_on_plateau_min_V": 5.120965480804443,
+      "HS_Vgs_overall_max_V": 5.393089294433594,
+      "HS_Vgs_overall_min_V": 8.046627044677734e-07,
+      "LS_Vgs_overall_max_V": 5.13540506362915,
+      "both_on_plateaus_above_4p5V": true
+    },
+    "6": {
+      "HS_Vgs_on_plateau_min_V": 5.393144607543945,
+      "LS_Vgs_on_plateau_min_V": 5.120945453643799,
+      "HS_Vgs_overall_max_V": 5.393299102783203,
+      "HS_Vgs_overall_min_V": 8.046627044677734e-07,
+      "LS_Vgs_overall_max_V": 5.1353840827941895,
+      "both_on_plateaus_above_4p5V": true
+    }
+  },
+  "scope": "Linear Cgs / generic diode plateau check, not guaranteed real-MOSFET drive."
+}

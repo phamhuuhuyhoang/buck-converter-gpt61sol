@@ -1,0 +1,114 @@
+{
+  "scope": "LTspice fixture sensitivity with prescribed source and isolated output storage. Physical cutoff, supply stored energy and active fault contribution require qualification.",
+  "precharge": {
+    "input_bank_scale": [
+      0.8,
+      1,
+      1.2
+    ],
+    "input_charging_peak": {
+      "values": [
+        3.85242605209,
+        4.69011068344,
+        5.50090265274
+      ],
+      "range_from": 0,
+      "range_to": 0.0120375
+    },
+    "input_power_peak": {
+      "values": [
+        314.789428711,
+        314.780822754,
+        314.76953125
+      ],
+      "range_from": 0,
+      "range_to": 0.125
+    },
+    "vin_at_enable": {
+      "values": [
+        24.0734996796,
+        24.0734996796,
+        24.0734996796
+      ],
+      "at": 0.0145625
+    },
+    "source_current_peak": {
+      "values": [
+        13.0753650665,
+        13.0750083923,
+        13.0745391846
+      ],
+      "range_from": 0,
+      "range_to": 0.125
+    }
+  },
+  "output_fault": {
+    "pulse_s": [
+      0.00001,
+      0.00005,
+      0.0001,
+      0.001
+    ],
+    "resistance_ohm": 0.008,
+    "series_inductance_h": 2e-8,
+    "fault_peak": {
+      "values": [
+        700.733873068,
+        705.242675781,
+        705.242675781,
+        705.242675781
+      ],
+      "range_from": 0.000005,
+      "range_to": [
+        0.000015,
+        0.000055,
+        0.000105,
+        0.001005
+      ]
+    },
+    "fault_i2t": {
+      "values": [
+        3.3927557012,
+        22.887067143,
+        45.7734758525,
+        269.879123865
+      ],
+      "range_from": 0.000005,
+      "range_to": [
+        0.000015,
+        0.000055,
+        0.000105,
+        0.001005
+      ]
+    },
+    "fault_resistor_energy": {
+      "values": [
+        0.0271420456132,
+        0.183096537123,
+        0.366187806833,
+        2.15903299054
+      ],
+      "range_from": 0.000005,
+      "range_to": [
+        0.000015,
+        0.000055,
+        0.000105,
+        0.001005
+      ]
+    },
+    "vout_end": {
+      "values": [
+        6.36679160243,
+        6.18784629338,
+        5.97154708966,
+        3.14730724899
+      ],
+      "at": [
+        0.000015,
+        0.000055,
+        0.000105,
+        0.001005
+      ]
+    }
+  }
+}
